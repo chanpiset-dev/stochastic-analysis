@@ -1,3 +1,5 @@
 # Session recovery
 Start a new session with: Resume the Stochastic Analysis textbook at https://github.com/chanpiset-dev/stochastic-analysis. Read MASTER_PROMPT.md and PROJECT_STATE.md on feature/chapter-01 (or the latest explicitly authorized development branch). Follow linked standards, decisions, active batch plan and quality gates. Verify actual head, PR and logs. Continue only authorized work; update project state and audit evidence before ending. Never merge or modify production without explicit approval.
 At handoff: commit coherent work, record branch/head, completed and remaining tasks, approval scope, evidence links, known issues and exact next action. Do not depend on chat history. If source access fails, report it and request access rather than inventing status.
+
+Read CODEX_EXECUTION.md, AUTONOMOUS_PROTOCOL.md and tasks/part01.json. Reconcile task evidence with actual git history. Resume first ready task; do not rerun completed work unless evidence is stale or regression requires it.
