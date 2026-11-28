@@ -1,0 +1,26 @@
+[
+  {
+    "width": 1280,
+    "paths": 6,
+    "toggle": true,
+    "count": true,
+    "reset": true,
+    "reproducible": true
+  },
+  {
+    "width": 390,
+    "paths": 6,
+    "toggle": true,
+    "count": true,
+    "reset": true,
+    "reproducible": true
+  },
+  {
+    "width": 320,
+    "paths": 6,
+    "toggle": true,
+    "count": true,
+    "reset": true,
+    "reproducible": true
+  }
+]

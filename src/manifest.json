@@ -1,0 +1,11 @@
+{
+  "author": "UM Chanpiset",
+  "chapters": [
+    {
+      "number": 19,
+      "title": "Brownian Motion and the Heat Equation",
+      "source": "chapters/19.html",
+      "slug": "19-heat-equation"
+    }
+  ]
+}
