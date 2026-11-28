@@ -377,8 +377,9 @@
       "depends": [
         "ch04-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full textbook development gate passed with 31 numerical checks, four-width exact Chapter 4 benchmarks and expanded-math checks. See audits/chapter04-review.md."
     },
     {
       "id": "appE-manuscript",

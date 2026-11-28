@@ -68,3 +68,5 @@ Chapter 4 manuscript drafted in manuscripts/chapter04.html, including the strong
 Chapter 4 independent review complete. The next eligible task is implementing the coupled sequence, mean variance, and binomial-to-normal figures.
 
 Chapter 4 is registered with coupled dyadic indicators, seeded Bernoulli averages and exact standardized binomial masses. Targeted numerical and keyboard checks passed at four widths; full gate running.
+
+Chapter 4 passed the full local development gate. Its audit preserves exact convergence figure benchmarks, expanded mathematics and cross-page reference checks. Appendix E is next in ledger order; Chapter 5 is independently eligible. No integrated Part I preview has been deployed.
