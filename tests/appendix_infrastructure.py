@@ -29,7 +29,9 @@ with TemporaryDirectory() as directory:
     manifest_path.write_text(json.dumps({"author": "UM Chanpiset", "chapters": [chapter], "appendices": [appendix]}))
     (root / "src/fixture.html").write_text(
         '<section id="chapter-fixture"><h2>Chapter fixture</h2>'
+        '<div class="definition"><h3>Definition 1.1</h3></div>'
         '<div class="theorem"><h3>Proposition 1.1</h3></div>'
+        '<p>Definition 1.1, Proposition 1.1, and Example 1.1 have distinct meanings.</p>'
         '<p>See Theorem A.1 and Equation A.2.</p></section>'
     )
     (root / "src/fixture-a.html").write_text(
@@ -44,6 +46,9 @@ with TemporaryDirectory() as directory:
     appendix_url = "appendices/a-fixture/index.html"
     assert parse(docs / "index.html").find("a", href=appendix_url)
     chapter_page = parse(docs / chapter_url)
+    assert chapter_page.find("a", href="#definition-1-1").get_text() == "Definition 1.1"
+    assert chapter_page.find("a", href="#result-1-1").get_text() == "Proposition 1.1"
+    assert not chapter_page.find("a", string="Example 1.1")
     assert chapter_page.find("a", href=f"../../{appendix_url}#fixture-theorem")
     assert chapter_page.find("a", href=f"../../{appendix_url}#eq-A-2")
     appendix_page = parse(docs / appendix_url)

@@ -10,6 +10,7 @@ from bs4 import BeautifulSoup
 ROOT = Path(__file__).resolve().parent
 NUMBER = r"(?:\d+|[A-H])\.\d+(?:\.\d+)*"
 RESULT = r"Definition|Axiom|Theorem|Lemma|Proposition|Corollary|Result|Example|Remark"
+RESULT_TYPES = {"Theorem", "Lemma", "Proposition", "Corollary", "Result"}
 
 
 def build(root=ROOT):
@@ -20,7 +21,7 @@ def build(root=ROOT):
     pages = {}
     index = []
     references = {}
-    for collection, kind, key in (
+    for collection, unit_kind, key in (
         ("chapters", "Chapter", "number"),
         ("appendices", "Appendix", "letter"),
     ):
@@ -35,29 +36,34 @@ def build(root=ROOT):
                 nav.append(f'<a href="{html.escape(href, quote=True)}">{html.escape(title)}</a>')
                 index.append(dict(title=title, url=url + href, text=section.get_text(" ", strip=True)))
             for element in source.select(".theorem h3,.definition h3,.example h3,.remark h3,.display-math"):
-                equation = "display-math" in element.get("class", [])
-                match = (
-                    re.search(r"\\tag\{(" + NUMBER + r")\}", element.get_text())
-                    if equation else
-                    re.match(r"(?:(?:" + RESULT + r")\s+)?(" + NUMBER + r")(?!\w|\.\d)", element.get_text(strip=True))
-                )
-                if match:
-                    prefix = "eq" if equation else "result"
-                    anchor = element.get("id") or f"{prefix}-{match[1].replace('.', '-')}"
-                    element["id"] = anchor
-                    references[unit, prefix, match[1]] = anchor
-                    index.append(dict(title=("Equation " if equation else "Result ") + match[1],
-                                      url=url + "#" + anchor, text=element.get_text(" ", strip=True)))
+                text = element.get_text(strip=True)
+                if "display-math" in element.get("class", []):
+                    match = re.search(r"\\tag\{(" + NUMBER + r")\}", text)
+                    if not match:
+                        continue
+                    kind, number = "Equation", match[1]
+                else:
+                    match = re.match(r"(?:(" + RESULT + r")\s+)?(" + NUMBER + r")(?!\w|\.\d)", text)
+                    if not match:
+                        continue
+                    kind, number = match[1] or "Result", match[2]
+                prefix = "eq" if kind == "Equation" else "result" if kind in RESULT_TYPES else kind.lower()
+                anchor = element.get("id") or f"{prefix}-{number.replace('.', '-')}"
+                element["id"] = anchor
+                references[unit, kind, number] = anchor
+                if kind in RESULT_TYPES:
+                    references.setdefault((unit, "Result", number), anchor)
+                index.append(dict(title=f"{kind} {number}", url=url + "#" + anchor, text=text))
             anchors = [element["id"] for element in source.select("[id]")]
             if len(anchors) != len(set(anchors)):
                 raise ValueError(f"Duplicate IDs in {entry['source']}")
             if unit in pages:
                 raise ValueError(f"Duplicate unit {unit}")
-            label = f"{kind} {unit}"
-            pages[unit] = (url, label, entry["title"], source, nav, set(anchors))
+            label = f"{unit_kind} {unit}"
+            pages[unit] = (url, label, entry["title"], source, nav)
 
     pattern = re.compile(r"\b(Equation|" + RESULT + r")\s+(" + NUMBER + r")(?!\w|\.\d)")
-    for unit, (url, label, title, source, nav, anchors) in pages.items():
+    for unit, (url, label, title, source, nav) in pages.items():
         for node in list(source.find_all(string=True)):
             if node.find_parent(["a", "script", "style", "h2", "h3"]) or node.find_parent(
                 class_=lambda value: value in {"inline-math", "display-math"}
@@ -65,15 +71,22 @@ def build(root=ROOT):
                 continue
 
             def link(match):
-                number = match[2]
+                kind, number = match.groups()
                 target_unit = number.split(".")[0]
-                prefix = "eq" if match[1] == "Equation" else "result"
-                anchor = references.get((unit, prefix, number), f"{prefix}-{number.replace('.', '-')}")
-                remote_anchor = references.get((target_unit, prefix, number))
-                if anchor in anchors:
+
+                def anchor_for(unit_id):
+                    anchor = references.get((unit_id, kind, number))
+                    if anchor is None and kind in RESULT_TYPES:
+                        candidate = references.get((unit_id, "Result", number))
+                        typed = any((unit_id, name, number) in references for name in RESULT_TYPES - {"Result"})
+                        if not typed:
+                            anchor = candidate
+                    return anchor
+
+                if anchor := anchor_for(unit):
                     href = "#" + anchor
-                elif remote_anchor:
-                    href = "../../" + pages[target_unit][0] + "#" + remote_anchor
+                elif anchor := anchor_for(target_unit):
+                    href = "../../" + pages[target_unit][0] + "#" + anchor
                 else:
                     return match[0]
                 return f'<a href="{html.escape(href, quote=True)}">{match[0]}</a>'

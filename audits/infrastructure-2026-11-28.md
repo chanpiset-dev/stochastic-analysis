@@ -14,3 +14,5 @@ The checkpoint requires remote CI verification. There is no new academic manuscr
 ## Remote validation
 
 Both runs succeeded on infrastructure commit `20a24cbfa4f78e77644e1d3228223f57761b4a54`: [Textbook validation 46158115445](https://github.com/chanpiset-dev/stochastic-analysis/actions/runs/46158115445) and [PR preview artifact 46158115405](https://github.com/chanpiset-dev/stochastic-analysis/actions/runs/46158115405). The validation workflow invokes the same development gate tested locally.
+
+The later Chapter 1 audit found that different classes of statement could reuse a number and receive an incorrect automatic link. Reference lookup now distinguishes statement types, retains the original IDs, and leaves unmatched types as plain text. The fixture covers a definition, a proposition and an unresolved example that all share the same number.

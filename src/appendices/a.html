@@ -5,7 +5,7 @@
 <h2>A.1 Sequences and tail bounds</h2>
 <p>We use the least-upper-bound property of the real numbers. Every nonempty subset of <span class="inline-math">\(\mathbb R\)</span> bounded above has a supremum in <span class="inline-math">\(\mathbb R\)</span>. Applying the property to the reflected set gives the corresponding statement for infima.</p>
 <div class="definition">
-<h3>Definition A.1 — Limits and Cauchy sequences</h3>
+<h3 id="result-A-1">Definition A.1 — Limits and Cauchy sequences</h3>
 <p>Let <span class="inline-math">\((X,d)\)</span> be a metric space with distance function <span class="inline-math">\(d:X\times X\to[0,\infty)\)</span>, and let <span class="inline-math">\((x_n)_{n\ge 1}\)</span> be a sequence in <span class="inline-math">\(X\)</span>. It converges to <span class="inline-math">\(x\in X\)</span> if for every <span class="inline-math">\(\varepsilon&gt;0\)</span> there is an integer <span class="inline-math">\(N\ge 1\)</span> such that <span class="inline-math">\(d(x_n,x)&lt;\varepsilon\)</span> for all <span class="inline-math">\(n\ge N\)</span>. It is Cauchy if for every <span class="inline-math">\(\varepsilon&gt;0\)</span> there is an integer <span class="inline-math">\(N\ge 1\)</span> such that <span class="inline-math">\(d(x_m,x_n)&lt;\varepsilon\)</span> whenever <span class="inline-math">\(m,n\ge N\)</span>. The space is complete if every Cauchy sequence in it converges to a point of <span class="inline-math">\(X\)</span>.</p>
 </div>
 <div class="theorem">
@@ -16,7 +16,7 @@
 </details>
 </div>
 <div class="definition">
-<h3>Definition A.3 — Limit inferior and limit superior</h3>
+<h3 id="result-A-3">Definition A.3 — Limit inferior and limit superior</h3>
 <p>For a real sequence <span class="inline-math">\((a_n)_{n\ge 1}\)</span>, form its tail bounds <span class="inline-math">\(\ell_n=\inf_{k\ge n}a_k\)</span> and <span class="inline-math">\(u_n=\sup_{k\ge n}a_k\)</span> in <span class="inline-math">\([-\infty,\infty]\)</span>. Its limit inferior and limit superior are</p>
 <div class="display-math">\[\liminf_{n\to\infty}a_n=\sup_{n\ge 1}\ell_n,\qquad
 \limsup_{n\to\infty}a_n=\inf_{n\ge 1}u_n.\tag{A.1}\]</div>
@@ -39,7 +39,7 @@
 </details>
 </div>
 <div class="example">
-<h3>Example A.6 — A geometric Cauchy estimate</h3>
+<h3 id="result-A-6">Example A.6 — A geometric Cauchy estimate</h3>
 <p>Let <span class="inline-math">\(s_n=\sum_{k=1}^n 2^{-k}\)</span> with <span class="inline-math">\(s_0=0\)</span>. Subtracting one half of the finite sum from itself gives <span class="inline-math">\(s_n=1-2^{-n}\)</span>, including <span class="inline-math">\(n=0\)</span>. For <span class="inline-math">\(m\ge n\)</span>,</p>
 <div class="display-math">\[0\le s_m-s_n=2^{-n}-2^{-m}\le 2^{-n},\qquad 1-s_n=2^{-n}.\tag{A.3}\]</div>
 <p>The same number bounds the distance from <span class="inline-math">\(s_n\)</span> to every later partial sum and gives its exact error relative to the limit.</p>
@@ -61,7 +61,7 @@
 <section id="compactness">
 <h2>A.2 Compactness in metric spaces</h2>
 <div class="definition">
-<h3>Definition A.7 — Compactness and total boundedness</h3>
+<h3 id="result-A-7">Definition A.7 — Compactness and total boundedness</h3>
 <p>A subset <span class="inline-math">\(K\)</span> of a metric space <span class="inline-math">\((X,d)\)</span> is compact if every family of relatively open subsets of <span class="inline-math">\(K\)</span> whose union contains <span class="inline-math">\(K\)</span> has a finite subfamily whose union contains <span class="inline-math">\(K\)</span>. It is sequentially compact if every sequence in <span class="inline-math">\(K\)</span> has a subsequence converging to an element of <span class="inline-math">\(K\)</span>. It is totally bounded if, for each <span class="inline-math">\(r&gt;0\)</span>, finitely many balls <span class="inline-math">\(B_K(x,r)=\{y\in K:d(x,y)&lt;r\}\)</span> with centers <span class="inline-math">\(x\in K\)</span> cover it.</p>
 </div>
 <div class="theorem">
@@ -93,7 +93,7 @@
 <section id="uniform">
 <h2>A.3 Uniform convergence and completeness of functions</h2>
 <div class="definition">
-<h3>Definition A.10 — Pointwise and uniform limits</h3>
+<h3 id="result-A-10">Definition A.10 — Pointwise and uniform limits</h3>
 <p>Let <span class="inline-math">\(S\)</span> be a nonempty set and let <span class="inline-math">\(f_n,f:S\to\mathbb R\)</span>. Pointwise convergence means that for every <span class="inline-math">\(x\in S\)</span> and <span class="inline-math">\(\varepsilon&gt;0\)</span> there is <span class="inline-math">\(N\)</span> such that <span class="inline-math">\(|f_n(x)-f(x)|&lt;\varepsilon\)</span> for <span class="inline-math">\(n\ge N\)</span>. Uniform convergence means that the same <span class="inline-math">\(N\)</span> can be chosen for all <span class="inline-math">\(x\in S\)</span>, for each <span class="inline-math">\(\varepsilon&gt;0\)</span>. On the space <span class="inline-math">\(B(S)\)</span> of bounded functions define <span class="inline-math">\(\|g\|_\infty=\sup_{x\in S}|g(x)|\)</span> and <span class="inline-math">\(d_\infty(f,g)=\|f-g\|_\infty\)</span>. This is a metric by the pointwise triangle inequality, and convergence in it is uniform convergence. In the implication from uniform convergence to metric convergence one can apply the uniform bound at <span class="inline-math">\(\varepsilon/2\)</span> before taking the supremum.</p>
 </div>
 <div class="theorem">
@@ -109,7 +109,7 @@
 </details>
 </div>
 <div class="example">
-<h3>Example A.12 — The effect of changing the domain</h3>
+<h3 id="result-A-12">Example A.12 — The effect of changing the domain</h3>
 <p>On <span class="inline-math">\([0,1]\)</span> the continuous functions <span class="inline-math">\(f_n(x)=x^n\)</span>, <span class="inline-math">\(n\ge1\)</span>, tend to zero at every <span class="inline-math">\(x&lt;1\)</span> and equal one at <span class="inline-math">\(x=1\)</span>. Their limit is discontinuous, so convergence fails to be uniform by Theorem A.11. For <span class="inline-math">\(0\le r&lt;1\)</span>, the same functions on <span class="inline-math">\([0,r]\)</span> converge uniformly to zero because the supremum of their error there equals <span class="inline-math">\(r^n\)</span>.</p>
 </div>
 
