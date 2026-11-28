@@ -389,8 +389,9 @@
         "ch03-validate",
         "ch04-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original proofs in manuscripts/appendix-e.html and inspected probability source locators in SOURCE_LEDGER.md."
     },
     {
       "id": "appE-review",

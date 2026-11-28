@@ -97,3 +97,11 @@ Cross-checked against mathlib source pinned to revision 02a839bc624a28155c9f37ed
 | 4.5–4.6 | Tao preliminary PDF, Def. 1.5.11, p. 126, and Thm. 1.5.13, p. 128 | Uniform integrability and mean convergence; Chapter 4 specializes to probability spaces. |
 | 4.7–4.8 | [mathlib \`strong_law_ae_real\`](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/StrongLaw.lean#L598) | The inspected law assumes pairwise independence and identical distributions. The chapter proves the mutual independence case using the maximal bound, truncation and summation by parts. |
 | 4.9–4.11 | [mathlib \`tendstoInDistribution_inv_sqrt_mul_sum\`](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/CentralLimitTheorem.lean#L89), [normal characteristic function](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Distributions/Gaussian/Real.lean#L483) | Verified the centered unit-variance CLT and Gaussian characteristic function. The manuscript directly proves the tight-subsequence and uniqueness steps it uses. |
+
+## Appendix E — Numerical analysis and Monte Carlo
+
+| Results | Inspected source locator | Correspondence |
+|---|---|---|
+| E.1–E.2 | [mathlib \`strong_law_ae_real\`](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/StrongLaw.lean#L598) and the Chapter 4 source crosswalk | Verified the law used for consistency. The estimator identities and variance benchmark are derived from the preceding textbook results. |
+| E.3–E.4 | [mathlib \`tendstoInDistribution_inv_sqrt_mul_sum\`](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/CentralLimitTheorem.lean#L89) | Verified the limiting law input. The sample-variance identity and asymptotic coverage proof are derived independently. |
+| E.5–E.6 and simulation | Original proofs and the repository's shared \`rng\` implementation in \`assets/scientific.js\` | Algebraic bias and error bounds; exact documented finite-state recurrence for reproducibility. |

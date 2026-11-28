@@ -70,3 +70,5 @@ Chapter 4 independent review complete. The next eligible task is implementing th
 Chapter 4 is registered with coupled dyadic indicators, seeded Bernoulli averages and exact standardized binomial masses. Targeted numerical and keyboard checks passed at four widths; full gate running.
 
 Chapter 4 passed the full local development gate. Its audit preserves exact convergence figure benchmarks, expanded mathematics and cross-page reference checks. Appendix E is next in ledger order; Chapter 5 is independently eligible. No integrated Part I preview has been deployed.
+
+Appendix E manuscript drafted in manuscripts/appendix-e.html through Monte Carlo consistency, uncertainty, bias and midpoint discretization. Independent review follows. Git returned an authentication prompt when pushing the Chapter 4 validation checkpoint. Local branch history contains the validated work.
