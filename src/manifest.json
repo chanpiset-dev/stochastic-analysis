@@ -38,6 +38,12 @@
       "title": "Ordinary Differential Equations",
       "slug": "c-ordinary-differential-equations",
       "source": "appendices/c.html"
+    },
+    {
+      "letter": "D",
+      "title": "Partial Differential Equations",
+      "slug": "d-partial-differential-equations",
+      "source": "appendices/d.html"
     }
   ]
 }

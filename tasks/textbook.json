@@ -285,8 +285,9 @@
       "depends": [
         "appD-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered Appendix D with an interactive heat mode, fixed axes, time-zero selection and exact browser benchmark."
     },
     {
       "id": "appD-validate",
@@ -294,8 +295,9 @@
       "depends": [
         "appD-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full development gate passed; four-width heat decay, endpoint, squared integral, keyboard, and generic expanded math checks."
     },
     {
       "id": "ch03-manuscript",
