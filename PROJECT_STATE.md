@@ -22,3 +22,5 @@ Appendix A implementation registered at src/appendices/a.html with two interacti
 Appendix A passed the full local textbook development gate on `f928971` and is complete through its unit validation task. The audit preserves viewport results and screenshots. The next eligible manuscript is Appendix C; Chapter 1's audit is also eligible. The existing source ledger's exact Tao mappings are still open.
 
 Appendix C manuscript drafted and source locators checked. The draft is in manuscripts/appendix-c.html. Next run independent statement-level review, correct findings, implement the Picard figure, and validate. Chapter 1 audit can proceed independently once its required source is available.
+
+Appendix C independent review completed. Endpoint and uniqueness corrections are recorded in audits/appendixC-review.md. The next task is the Picard iteration figure, manifest registration and exact browser benchmarks.

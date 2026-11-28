@@ -109,8 +109,9 @@
       "depends": [
         "appC-manuscript"
       ],
-      "status": "pending",
-      "description": "Statement-level adversarial review and source verification"
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "audits/appendixC-review.md; independent review and corrected manuscript"
     },
     {
       "id": "appC-implement",
