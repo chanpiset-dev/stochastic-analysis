@@ -20,8 +20,8 @@ with sync_playwright() as p:
         assert page.locator('#setops-value').inner_text()=='Intersection'
         page.locator('#rationals').fill('10')
         assert page.locator('#rationals-plot circle').count()==11
-        page.locator('#extension').fill('4')
-        assert page.locator('#extension-value').inner_text()=='Complete measure'
+        page.locator('#extension-step').fill('4')
+        assert page.locator('#extension-step-value').inner_text()=='Complete measure'
         page.locator('#pushforward').fill('25')
         assert '0.5000' in page.locator('#pushforward-value').inner_text()
         page.locator('main details').first.evaluate('(e)=>e.open=true')
