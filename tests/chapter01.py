@@ -15,6 +15,8 @@ with sync_playwright() as p:
         assert '{1, 2}' in page.locator('#selected-event').inner_text()
         assert page.locator('#roadmap').count()==0
         assert page.locator('main input[type=range]').count()==page.locator('.parameter-value').count()
+        assert page.locator('.figure-control input[type=range]').count()==page.locator('.parameter-value').count()
+        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
         page.locator('#cantor').fill('4')
         assert page.locator('#cantor-plot rect').count()==16
         page.locator('#threshold').fill('1')
