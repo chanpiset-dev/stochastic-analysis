@@ -12,3 +12,6 @@ Author: UM Chanpiset. English, advanced undergraduate and graduate. Six parts, 3
 
 ## Academic typography and design
 Use LaTeX for every mathematical variable, including single letters in prose and captions. Use type-first numbered headings, stable anchors, distinct restrained definition/theorem/example/remark boxes, and unboxed narrative. Center standalone display math; place equation tags at the right edge independently of the expression. Left-align compact enumerated axioms with concise semantic labels. Use static side-by-side diagrams for categorical comparisons; reserve interaction for meaningful exploration. Number and explain figures. Verify desktop/mobile layout, expanded proofs, math errors and all figure controls before approval.
+
+## Scientific figure and semantic notation requirements
+Never convert isolated letters in prose to math using blanket replacements. Review articles, mathematical context, captions and nested delimiters. Use sliders for ordered parameters with visible current values; use buttons for categorical selections. Every plot must identify quantities, scales and colors directly. Retain only figures with a clear pedagogical purpose. Avoid duplicating sidebar navigation. Test interactive state and mathematical labels at mobile and desktop widths.

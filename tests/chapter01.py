@@ -8,8 +8,13 @@ with sync_playwright() as p:
         errors=[]
         page.on('pageerror',lambda e:errors.append(str(e)))
         page.goto((r/'docs/chapters/01-measure-theory/index.html').as_uri())
-        page.locator('#blocks').select_option('8')
+        page.locator('#blocks').fill('3')
         assert page.locator('#block-count').inner_text()=='256 measurable events'
+        assert page.locator('#partition button').count()==8
+        page.locator('#partition button').nth(1).click()
+        assert '{1, 2}' in page.locator('#selected-event').inner_text()
+        assert page.locator('#roadmap').count()==0
+        assert page.locator('main input[type=range]').count()==page.locator('.parameter-value').count()
         page.locator('#cantor').fill('4')
         assert page.locator('#cantor-plot rect').count()==16
         page.locator('#threshold').fill('1')
