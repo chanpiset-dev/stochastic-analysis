@@ -1,5 +1,5 @@
 # Chapter 2 — Lebesgue integration: proposed manuscript plan
-Status: planning only; implementation requires author approval.
+Status: implementation authorized as part of approved Part I batch; mathematical and technical gates remain mandatory.
 
 Prerequisites: Chapter 1 measures, continuity, measurable maps, simple approximation, extension and pi-lambda lemma.
 1. Nonnegative simple integrals: canonical representation, common refinement, independence, monotonicity, additivity; convention 0 times infinity = 0.

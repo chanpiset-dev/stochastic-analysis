@@ -1,5 +1,5 @@
 # Part I integrated batch plan — Chapters 2–6
-Status: proposed, no implementation authorization. Chapter 1 prerequisite; close its open academic issues before relying on affected results.
+Status: author approved 2026-11-28 14:34 UTC; implementation authorized within batch. Chapter 1 prerequisite; close its open academic issues before relying on affected results.
 ## Chapter 2: Lebesgue integration
 Use plans/chapter02.md. Simple integral well-definedness by refinement; supremum definition; MCT without circularity; additivity; Fatou; signed integral, L1, DCT (measurable limit); Riemann comparison; product measure for sigma-finite spaces, sections, Tonelli, Fubini; pushforward integral. Figures CH02-F01–07 as existing plan. Benchmarks x² integral 1/3, shrinking spike integral 1, triangle area 1/2. 
 ## Chapter 3: Probability spaces and random variables
