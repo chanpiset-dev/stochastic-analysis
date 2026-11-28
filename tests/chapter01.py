@@ -16,6 +16,17 @@ with sync_playwright() as p:
         assert '1.000' in page.locator('#threshold-value').inner_text()
         page.locator('#dyadic').fill('4')
         assert page.locator('#simple-plot rect').count()==16
+        page.locator('#setops').fill('2')
+        assert page.locator('#setops-value').inner_text()=='Intersection'
+        page.locator('#rationals').fill('10')
+        assert page.locator('#rationals-plot circle').count()==11
+        page.locator('#extension').fill('4')
+        assert page.locator('#extension-value').inner_text()=='Complete measure'
+        page.locator('#pushforward').fill('25')
+        assert '0.5000' in page.locator('#pushforward-value').inner_text()
+        page.locator('main details').first.evaluate('(e)=>e.open=true')
+        page.locator('main .inline-math').first.scroll_into_view_if_needed()
+        page.locator('main .inline-math mjx-container').first.wait_for(timeout=20000)
         assert not errors, errors
         page.close()
     browser.close()
