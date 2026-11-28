@@ -1,16 +1,30 @@
 # Source ledger
 
-Chapter 1 references the author-provided preliminary edition of Terence Tao, *An Introduction to Measure Theory*, AMS GSM 126 (2011): https://terrytao.wordpress.com/wp-content/uploads/2012/12/gsm-126-tao5-measure-book.pdf . Printed section start pages checked against the contents. Exact result-number correspondence is not claimed without direct inspection.
+## Chapter 1 — Measure theory
 
-| Chapter 1 results | Source section / printed start page | Classification | Verification |
-|---|---|---|---|
-| 1.1–1.5, 1.14–1.16 | §1.4, p.79 | Standard abstract measure theory; independently proved | Section location verified; individual result mapping pending |
-| 1.6–1.9 | §1.7, p.179 | Outer measure and extension; independently proved | Section location verified; ring formulation is our own |
-| 1.10–1.13, 1.19 | §1.2, p.17; §1.4, p.79; §1.7, p.179 | Euclidean measure and completion; independently proved | Section locations verified |
-| 1.17 | §1.3, p.46; §1.4, p.79 | Simple approximation; independently proved on abstract spaces | Section locations verified |
-| 1.18 | §2.3, p.232 | Probability context; independently proved pushforward | Section location verified; exact correspondence pending |
+Inspected the author-supplied PDF of Terence Tao, *An Introduction to Measure Theory*, preliminary version of AMS GSM 126. SHA-256: `64498329b65eea0145b3dec77ace89bc9f34df82ed4f35dd7c467125c2a3dfec`. Locators below use printed pages. The textbook proofs are independently written.
 
-Earlier chapters: retain separate source audits in audits/. No source text reproduced.
+| Chapter result | Tao locator | Correspondence |
+|---|---|---|
+| 1.1 | Def. 1.4.12, p. 85, proof of Lem. 1.2.13, p. 33 | Independently proved countable set identities underlying the closure discussion. |
+| 1.2 | Def. 1.4.14 and Ex. 1.4.13, p. 86 | Same generation by intersection. |
+| 1.3 | Def. 1.4.16 and Ex. 1.4.14, p. 87 | Euclidean Borel generators. Our countable rational half-open box formulation is proved explicitly. |
+| 1.4 | Exs. 1.4.20 and 1.4.23(i), pp. 91, 93 | Standard measure properties. |
+| 1.5 | Ex. 1.4.23(ii–iii), p. 93, Ex. 1.2.11, p. 37 | Abstract continuity and Euclidean companion. Decreasing continuity requires finite initial measure. |
+| 1.6 | Def. 1.7.1, p. 180, proof of Thm. 1.7.8, pp. 185–187 | Related cover construction. Our covering-cost proposition separates the outer-measure axioms from the premeasure application. |
+| 1.7 | Def. 1.7.2, Ex. 1.7.1 and Thm. 1.7.3, pp. 181–183, Rem. 1.7.5, p. 184 | Same splitting criterion and complete extension. |
+| 1.8 | Def. 1.7.7 and Thm. 1.7.8, pp. 185–187, Ex. 1.7.7, p. 187 | Tao starts from a Boolean algebra. Our countably covering ring extension and finite-cover uniqueness are established independently. |
+| 1.9 | Lem. 1.7.14, p. 200 | Related monotone-class theorem for a Boolean algebra. Our pi–lambda statement and proof are separate. |
+| 1.10 | Lems. 1.2.6 and 1.2.9, pp. 25, 28, Ex. 1.7.5, p. 185 | Euclidean volume and premeasure counterpart. Our half-open grid and compact approximation proof is independent. |
+| 1.11 | Ex. 1.2.23, p. 42, Thm. 1.7.8, p. 185 | Related characterization of completed Lebesgue measure and general extension input. Chapter 1 constructs the Borel restriction first. |
+| 1.12 | Def. 1.4.31 and Ex. 1.4.26, p. 94 | Completion and its sandwich description. |
+| 1.13 | Prop. 1.2.18, pp. 44–45 | Same rational-translation nonmeasurability argument. |
+| 1.14 | Def. 1.4.32 and Ex. 1.4.29, p. 95 | Measurable-function definition and generator criterion. |
+| 1.15 | Ex. 1.4.29, pp. 95–96 | Algebraic operations and countable limit closure, with our explicit extended-real convention. |
+| 1.16 | Ex. 1.4.30, p. 96 | Finite partition case of the atomic-space characterization. |
+| 1.17 | Lem. 1.3.9, pp. 57–60, Ex. 1.4.29, pp. 95–96 | Simple approximation and abstract extension. Our explicit capped dyadic sequence is independently derived. |
+| 1.18 | Ex. 1.4.38, p. 103, §2.3, p. 232 | Same pushforward formula in the change-of-variables exercise. §2.3 supplies probability context. |
+| 1.19 | Ex. 1.4.27, p. 94, and Ex. 1.7.2, p. 181 | Completion and outer-measure compatibility. Our proof identifies the box-ring construction using Borel envelopes. |
 
 ## Appendix A — Real analysis
 

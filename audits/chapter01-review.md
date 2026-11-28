@@ -22,3 +22,9 @@ The independent review examined all 19 mathematical results. No false main theor
 An independent scratch-browser pass exercised the existing controls on Chromium at 1280, 768, 390 and 320 pixels. Checked the rational display, binary partition, nested intervals, construction stages, Cantor interval count, sublevel threshold and keyboard endpoints, the 1/64 dyadic approximation bound and half-open markers, and square-map pushforward values. The six static Venn masks were inspected.
 
 The author-provided Tao preliminary PDF host and its file-host variant return proxy HTTP 403 from the cloud environment. The author's versioned errata repository verifies bibliographic information, but no direct PDF inspection or exact theorem-level correspondence was possible. This review therefore remains open at the primary-source gate.
+
+## Closure of the primary-source gate
+
+The uploaded PDF identifies itself as Tao's preliminary version of *An Introduction to Measure Theory*. Its SHA-256 and printed-page locators for all 19 results are recorded in SOURCE_LEDGER.md. An independent reviewer inspected the same file, checked the hypotheses and separated direct matches from related presentations. In particular, the ring-based extension, pi–lambda uniqueness proof, half-open box premeasure and Borel-envelope argument are independently proved adaptations. The source's exercise on pushforwards is on printed page 103. The probability section on page 232 provides context.
+
+No mathematical correction was required by the source comparison. The Chapter 1 references now describe the result-level audit. The primary-source gate is closed.

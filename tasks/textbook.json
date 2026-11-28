@@ -150,9 +150,9 @@
       "depends": [
         "ch01-manuscript"
       ],
-      "status": "blocked",
+      "status": "complete",
       "description": "Statement-level adversarial review and source verification",
-      "evidence": "Independent proof review recorded in audits/chapter01-review.md; author-linked Tao preliminary edition PDF and file-host variant return HTTP 403; exact source mapping remains open"
+      "evidence": "Attached Tao preliminary PDF inspected independently; printed-page and claim-level mappings in SOURCE_LEDGER.md and audits/chapter01-review.md."
     },
     {
       "id": "ch01-implement",
@@ -160,8 +160,9 @@
       "depends": [
         "ch01-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Source findings reflected in src/chapters/01.html; existing figures, proof corrections and anchors retained."
     },
     {
       "id": "ch01-validate",
