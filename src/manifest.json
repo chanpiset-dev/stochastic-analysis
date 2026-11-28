@@ -14,5 +14,12 @@
       "slug": "19-heat-equation"
     }
   ],
-  "appendices": []
+  "appendices": [
+    {
+      "letter": "A",
+      "title": "Real Analysis",
+      "slug": "a-real-analysis",
+      "source": "appendices/a.html"
+    }
+  ]
 }

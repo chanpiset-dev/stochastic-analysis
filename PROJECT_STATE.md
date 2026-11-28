@@ -16,3 +16,5 @@ Infrastructure closure: GitHub validation 46158115445 and preview artifact 46158
 Appendix A manuscript checkpoint: `manuscripts/appendix-a.html` contains the original proofs of real completeness, metric compactness criteria, Euclidean compactness and uniform completeness, with tail bounds and worked examples. Versioned references inspected and recorded in SOURCE_LEDGER.md. Independent mathematical review is the next gate. The manuscript is not registered in the published manifest at this checkpoint.
 
 Appendix A review complete. The independent reviewer found no substantive proof defects and identified four minor exposition corrections, which are recorded in audits/appendixA-review.md. Next implement and validate the figures and register Appendix A in the manifest.
+
+Appendix A implementation registered at src/appendices/a.html with two interactive figures and an exact benchmark suite at tests/appendixA.py. The benchmark suite passed at all four required widths. Run the full development gate before completing appA-validate.
