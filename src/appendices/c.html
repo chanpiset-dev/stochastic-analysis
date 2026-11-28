@@ -45,6 +45,18 @@
 0\le e^t-p_n(t)\le \frac{e\,t^{n+1}}{(n+1)!}.\tag{C.5}\]</div>
 <p>The remainder identity follows by integration by parts, reducing the integral at index <span class="inline-math">\(n\ge1\)</span> to the one at index <span class="inline-math">\(n-1\)</span> minus <span class="inline-math">\(t^n/n!\)</span>. At index zero the integral is <span class="inline-math">\(e^t-1\)</span>. The bound then follows by replacing <span class="inline-math">\(e^s\)</span> by <span class="inline-math">\(e\)</span> in the integral. At <span class="inline-math">\(t=1\)</span> the first three approximations are <span class="inline-math">\(1,2,5/2\)</span>.</p>
 </div>
+
+<figure id="figure-c1">
+<h3>Figure C.1 — Picard iterates for the exponential solution</h3>
+<div class="figure-control">
+<label for="c-picard-index">Iteration index <span class="inline-math">\(n\)</span></label>
+<input id="c-picard-index" type="range" min="0" max="10" value="0" step="1">
+<output id="c-picard-index-value" class="parameter-value" for="c-picard-index">0</output>
+</div>
+<svg id="c-picard-plot" role="img" aria-label="Picard polynomial and exact exponential from time zero to one" viewBox="0 0 480 240" width="480"></svg>
+<output id="c-picard-result" for="c-picard-index">Approximation at time 1: 1.000000000</output>
+<figcaption>The blue curve is the exact solution <span class="inline-math">\(e^t\)</span>. The dashed orange curve is the polynomial after the selected number of Picard iterations. At time <span class="inline-math">\(1\)</span>, successive iterates add terms <span class="inline-math">\(1/k!\)</span> and the gap obeys Equation C.5.</figcaption>
+</figure>
 </section>
 <section id="stability">
 <h2>C.3 Stability by Grönwall's inequality</h2>
@@ -98,3 +110,4 @@
 <h2>C.6 References</h2>
 <p>Jiří Lebl, <cite>Basic Analysis I: Introduction to Real Analysis</cite>, version 6.3, <a href="https://github.com/jirilebl/ra/blob/v6.3/ch-metric.tex#L3399">Fixed point theorem and Picard's theorem again</a>. That treatment states the contraction principle and proves local existence for scalar equations. Lebl's <cite>Notes on Diffy Qs</cite> also states a <a href="https://github.com/jirilebl/diffyqs/blob/f8ff206f7d991840dc9b5f9b1f5c7c606c48776f/ch-systems.tex#L487">systems version under continuous state derivatives</a>. The proof here uses the state Lipschitz condition directly.</p>
 </section>
+<script defer src="../../assets/appendix-c.js"></script>

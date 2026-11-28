@@ -24,3 +24,5 @@ Appendix A passed the full local textbook development gate on `f928971` and is c
 Appendix C manuscript drafted and source locators checked. The draft is in manuscripts/appendix-c.html. Next run independent statement-level review, correct findings, implement the Picard figure, and validate. Chapter 1 audit can proceed independently once its required source is available.
 
 Appendix C independent review completed. Endpoint and uniqueness corrections are recorded in audits/appendixC-review.md. The next task is the Picard iteration figure, manifest registration and exact browser benchmarks.
+
+Appendix C is registered and its exact Picard approximation and keyboard tests passed at four widths. Full gate pending. A cross-reference defect identified during Chapter 1 review was fixed with a statement-type collision fixture and preserved Appendix A anchors. Chapter 1's selected Tao edition is still inaccessible from this environment. A separate independent review identified local proof exposition and prerequisite issues that can be corrected while source access remains open.

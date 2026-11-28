@@ -20,6 +20,12 @@
       "title": "Real Analysis",
       "slug": "a-real-analysis",
       "source": "appendices/a.html"
+    },
+    {
+      "letter": "C",
+      "title": "Ordinary Differential Equations",
+      "slug": "c-ordinary-differential-equations",
+      "source": "appendices/c.html"
     }
   ]
 }
