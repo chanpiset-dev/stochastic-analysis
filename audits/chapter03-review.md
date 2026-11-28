@@ -1,3 +1,5 @@
 # Chapter 3 independent mathematical review
 
 The independent reviewer checked results 3.1–3.12. The quantile existence and uniqueness, successive pi–lambda extension, Gaussian projection and singular Gram-factor comparison were mathematically sound. Corrections specify measurable variables in Markov's inequality, joint measurability and finite-valued integrands for factorization, equality of the product and Euclidean Borel sigma-algebras, composition of elementary linear volume factors, and the orthogonal matrix relation for padded factors. The source ledger identifies the exact Tao and pinned mathlib references.
+
+The full local textbook development gate passed on the implemented Chapter 3 sources. Exact dice outcomes and Gaussian covariance readouts passed at 1280, 768, 390 and 320 pixels, including collinearity in the singular case and keyboard control. The generic suite passed expanded-math and viewport checks. Six generated cross-page references were verified against their anchors. Browser JSON and desktop/mobile covariance captures accompany this audit.

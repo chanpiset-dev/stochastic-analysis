@@ -336,8 +336,9 @@
       "depends": [
         "ch03-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full development gate passed; four-width exact dice, covariance, singular geometry and keyboard tests plus expanded math. See audits/chapter03-review.md."
     },
     {
       "id": "ch04-manuscript",

@@ -60,3 +60,5 @@ Chapter 3 drafted through Gaussian existence and uniqueness including singular c
 Chapter 3 independent review is complete, including the singular Gaussian proof. Next implement joint and marginal distributions and the covariance transformation figure.
 
 Chapter 3 implementation is registered with joint/marginal and Gaussian covariance figures. The four-width figure suite passed after scoping redraws to the plot SVG so MathJax label rendering cannot redirect updates. Full development validation is running. GitHub validation and PR artifact workflows succeeded on Chapter 2 checkpoint c3acf4a and Appendix D checkpoint 5461f9b.
+
+Chapter 3 completed local development validation and unlocked Chapter 4. The audit preserves four-width probability and covariance checks, expanded math, and cross-page anchor evidence.
