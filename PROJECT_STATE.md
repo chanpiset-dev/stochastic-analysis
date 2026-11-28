@@ -66,3 +66,5 @@ Chapter 3 completed local development validation and unlocked Chapter 4. The aud
 Chapter 4 manuscript drafted in manuscripts/chapter04.html, including the strong law for integrable variables and a tightness-based proof of the independent CLT. Independent review is next.
 
 Chapter 4 independent review complete. The next eligible task is implementing the coupled sequence, mean variance, and binomial-to-normal figures.
+
+Chapter 4 is registered with coupled dyadic indicators, seeded Bernoulli averages and exact standardized binomial masses. Targeted numerical and keyboard checks passed at four widths; full gate running.

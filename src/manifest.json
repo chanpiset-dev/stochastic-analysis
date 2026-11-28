@@ -20,6 +20,12 @@
       "source": "chapters/03.html"
     },
     {
+      "number": 4,
+      "title": "Modes of Convergence",
+      "slug": "04-modes-of-convergence",
+      "source": "chapters/04.html"
+    },
+    {
       "number": 19,
       "title": "Brownian Motion and the Heat Equation",
       "source": "chapters/19.html",

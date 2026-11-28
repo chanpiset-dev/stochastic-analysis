@@ -367,8 +367,9 @@
       "depends": [
         "ch04-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered Chapter 4, with three figures and four-width exact benchmarks for dyadic probabilities, seeded averages, and binomial masses."
     },
     {
       "id": "ch04-validate",
