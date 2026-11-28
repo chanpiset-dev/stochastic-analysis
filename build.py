@@ -2,9 +2,9 @@ from pathlib import Path
 import json, shutil, html,re
 from bs4 import BeautifulSoup
 r=Path(__file__).resolve().parent; out=r/'docs';out.mkdir(exist_ok=True);shutil.copytree(r/'assets',out/'assets',dirs_exist_ok=True)
-m=json.loads((r/'src/manifest.json').read_text());template=(r/'src/templates/chapter.html').read_text();index=[];links=[]
+m=json.loads((r/'src/manifest.json').read_text());template=(r/'src/templates/chapter.html').read_text();index=[];links={}
 for c in m['chapters']:
- slug=c['slug'];url=f'chapters/{slug}/index.html';links.append(f'<a href="{url}">Chapter {c["number"]}: {html.escape(c["title"])}</a>');s=BeautifulSoup((r/'src'/c['source']).read_text(),'html.parser');nav=[]
+ slug=c['slug'];url=f'chapters/{slug}/index.html';links[c['number']]=f'<a href="{url}">Chapter {c["number"]}: {html.escape(c["title"])}</a>';s=BeautifulSoup((r/'src'/c['source']).read_text(),'html.parser');nav=[]
  for sec in s.select('section[id]'):
   title=sec.h2.get_text(' ',strip=True);nav.append(f'<a href="#{sec["id"]}">{html.escape(title)}</a>');index.append(dict(title=title,url=url+'#'+sec['id'],text=sec.get_text(' ',strip=True)))
  for el in s.select('.theorem h3,.display-math'):
@@ -14,7 +14,7 @@ for c in m['chapters']:
  targets={e['id'] for e in s.select('[id]')}
  for text in list(s.find_all(string=True)):
   if text.parent.name in ('a','script','style','h3') or text.parent.get('class',[]) and any('math' in x for x in text.parent['class']):continue
-  raw=str(text);pattern=r'\b(Equation|Theorem|Lemma|Proposition|Corollary|Result)\s+(19\.\d+)\b'
+  raw=str(text);pattern=r'\b(Equation|Theorem|Lemma|Proposition|Corollary|Result)\s+(\d+\.\d+)\b'
   def link(m):
    key=('eq-' if m[1]=='Equation' else 'result-')+m[2].replace('.','-')
    return f'<a href="#{key}">{m[0]}</a>' if key in targets else m[0]
@@ -27,6 +27,6 @@ rows=[];n=0
 for title,chapters in parts:
  rows.append('<section><h2>'+title+'</h2><ol>')
  for name in chapters:
-  n+=1;rows.append(f'<li value="{n}">'+(links[0] if n==19 else html.escape(name)+' <small>Planned</small>')+'</li>')
+  n+=1;rows.append(f'<li value="{n}">'+(links[n] if n in links else html.escape(name)+' <small>Planned</small>')+'</li>')
  rows.append('</ol></section>')
-(out/'index.html').write_text('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Stochastic Analysis</title><link rel="stylesheet" href="assets/style.css"><main style="max-width:760px;margin:40px auto;padding:20px"><h1>Stochastic Analysis</h1><p>UM Chanpiset</p><p>From Measure Theory to Brownian Motion, Differential Equations and Applications</p><p>Chapter 19 available; all other chapters planned.</p>'+''.join(rows)+'<h2>Appendices (planned)</h2><p>Real analysis · Functional analysis · ODEs · PDEs · Numerical analysis · Advanced Brownian motion · Notation · Reproducibility</p></main></html>')
+(out/'index.html').write_text('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Stochastic Analysis</title><link rel="stylesheet" href="assets/style.css"><main style="max-width:760px;margin:40px auto;padding:20px"><h1>Stochastic Analysis</h1><p>UM Chanpiset</p><p>From Measure Theory to Brownian Motion, Differential Equations and Applications</p><p>Published chapters are linked below.</p>'+''.join(rows)+'<h2>Appendices (planned)</h2><p>Real analysis · Functional analysis · ODEs · PDEs · Numerical analysis · Advanced Brownian motion · Notation · Reproducibility</p></main></html>')

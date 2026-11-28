@@ -1,0 +1,10 @@
+document.addEventListener('DOMContentLoaded',()=>{
+const by=id=>document.getElementById(id);
+function rect(x,y,w,h,fill){return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+fill+'"/>'}
+function bind(id,draw){const e=by(id);if(!e)return;const update=()=>draw(Number(e.value));e.addEventListener('input',update);e.addEventListener('change',update);update()}
+bind('blocks',k=>{by('partition').innerHTML=Array.from({length:8},(_,i)=>rect(10+38*i,15,32,30,['#236b9b','#a7482a','#47836b','#74689b','#a37c40','#64748b','#468a90','#9b5668'][Math.floor(i*k/8)])).join('');by('block-count').textContent=2**k+' measurable events'});
+bind('continuity',n=>{let a=1-1/(n+1),b=1/n;by('continuity-plot').innerHTML=rect(10,10,300,15,'#ddd')+rect(10,10,300*a,15,'#236b9b')+rect(10,40,300,15,'#ddd')+rect(10,40,300*b,15,'#a7482a');by('continuity-value').textContent='Increasing: '+a.toFixed(3)+'; decreasing: '+b.toFixed(3)});
+bind('cantor',n=>{let a=[0],w=1;for(let i=0;i<n;i++){w/=3;a=a.flatMap(x=>[x,x+2*w])}by('cantor-plot').innerHTML=a.map(x=>rect(10+300*x,10,300*w,15,'#236b9b')).join('');by('cantor-value').textContent=a.length+' intervals; total length '+(2/3)**n});
+bind('threshold',a=>{let t=Math.sqrt(a);by('preimage').innerHTML=rect(10,25,300,4,'#aaa')+rect(160-150*t,17,300*t,20,'#236b9b');by('threshold-value').textContent='Preimage: ['+(-t).toFixed(3)+', '+t.toFixed(3)+']'});
+bind('dyadic',n=>{let k=2**n;let s='';for(let j=0;j<k;j++){let a=Math.sqrt(j/k),b=Math.sqrt((j+1)/k);s+=rect(10+300*a,160-150*j/k,300*(b-a),150*j/k,'#8ebbd2')}let p=Array.from({length:101},(_,i)=>(10+3*i)+','+(160-150*(i/100)**2)).join(' ');by('simple-plot').innerHTML=s+'<polyline points="'+p+'" fill="none" stroke="#a7482a" stroke-width="2"/>';by('dyadic-value').textContent='Error below '+1/k+' (endpoint x=1 has exact value 1)'});
+});

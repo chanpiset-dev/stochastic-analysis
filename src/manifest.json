@@ -2,6 +2,12 @@
   "author": "UM Chanpiset",
   "chapters": [
     {
+      "number": 1,
+      "title": "Measure Theory",
+      "source": "chapters/01.html",
+      "slug": "01-measure-theory"
+    },
+    {
       "number": 19,
       "title": "Brownian Motion and the Heat Equation",
       "source": "chapters/19.html",
