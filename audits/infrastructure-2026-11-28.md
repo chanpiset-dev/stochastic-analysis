@@ -10,3 +10,7 @@ Baseline: `0ed5597081bcf7839a0c65a81d538961e5b03c2f`, feature/chapter-01, draft 
 - The previous PR preview upload succeeded at `87c0382` ([run 46155761218](https://github.com/chanpiset-dev/stochastic-analysis/actions/runs/46155761218)). The upload workflow produces a build artifact. The hosted preview returned a proxy 403 here, and the prior artifact run does not establish the hosted deployment revision.
 
 The checkpoint requires remote CI verification. There is no new academic manuscript or milestone deployment in this checkpoint.
+
+## Remote validation
+
+Both runs succeeded on infrastructure commit `20a24cbfa4f78e77644e1d3228223f57761b4a54`: [Textbook validation 46158115445](https://github.com/chanpiset-dev/stochastic-analysis/actions/runs/46158115445) and [PR preview artifact 46158115405](https://github.com/chanpiset-dev/stochastic-analysis/actions/runs/46158115405). The validation workflow invokes the same development gate tested locally.

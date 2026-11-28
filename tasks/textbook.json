@@ -48,8 +48,8 @@
     {
       "id": "infrastructure",
       "depends": [],
-      "status": "running",
-      "evidence": "audits/infrastructure-2026-11-28.md; local development gate passed; remote CI verification pending",
+      "status": "complete",
+      "evidence": "audits/infrastructure-2026-11-28.md; local development gate and CI run 46158115445 passed on 20a24cbfa4f78e77644e1d3228223f57761b4a54",
       "description": "Resolve CI failure 46155761182; implement appendix manifest/build/navigation support and validate scheduler"
     },
     {
