@@ -47,3 +47,17 @@ Source inspected: Jiří Lebl, *Basic Analysis I: Introduction to Real Analysis*
 | C.3–C.4 | Lebl, *Basic Analysis I*, v6.3, [Picard's theorem](https://github.com/jirilebl/ra/blob/v6.3/ch-metric.tex#L3497). Lebl, *Notes on Diffy Qs*, [systems theorem](https://github.com/jirilebl/diffyqs/blob/f8ff206f7d991840dc9b5f9b1f5c7c606c48776f/ch-systems.tex#L487), result `sys:picardthm`. | Inspected the scalar state-Lipschitz statement and the systems statement under continuous partial derivatives. The appendix supplies an independent proof for vector fields with a direct Lipschitz assumption and explicit step bounds. |
 | C.5 and C.9 | [Scalar examples](https://github.com/jirilebl/ra/blob/v6.3/ch-metric.tex#L3524) | The two initial value problems match the inspected examples. Picard polynomials and their error formula are independently derived. |
 | C.6–C.8 | Integrating factor and compact-tail continuation arguments in the manuscript | Original proofs. No external theorem-number or page correspondence claimed. |
+
+## Chapter 2 — Lebesgue integration
+
+The locators refer to the same inspected Tao preliminary PDF and use printed pages.
+
+| Chapter results | Tao locator | Correspondence |
+|---|---|---|
+| 2.1–2.3 | Lem. 1.3.4, pp. 51–52. Def. 1.4.35, p. 98, Ex. 1.4.34, p. 99, Def. 1.4.37, p. 100 | Same common refinement and supremum construction. Chapter 2 uses only finite-valued simple minorants. |
+| 2.4–2.6 | Thm. 1.4.44, p. 107, and Cor. 1.4.47, p. 110 | Monotone convergence and Fatou. Nonnegative additivity and countable summation follow here from monotone convergence. |
+| 2.7–2.9 | Def. 1.4.39, p. 104, and Thm. 1.4.49, p. 111 | Absolute integrability and dominated convergence. The manuscript explicitly handles measurable representatives in a possibly incomplete space. |
+| 2.10 | Ex. 1.3.17, p. 66 | Riemann comparison, here proved using measurable step bounds and completeness. |
+| 2.11–2.13 | Ex. 1.7.18, p. 194, Prop. 1.7.11, pp. 197–198, Thm. 1.7.15, pp. 200–201, Cor. 1.7.19, p. 203 | Product sigma-algebra and Tonelli on the product sigma-algebra before completion. The manuscript constructs product measure directly by section integration. |
+| 2.14 | Thm. 1.7.21, pp. 204–205; Ex. 1.7.23, p. 205 | Signed Fubini and the need for absolute integrability. Chapter 2 states the product-measurable case and proves the counting-measure counterexample independently. |
+| 2.15 | Ex. 1.4.38(ii), p. 103 | Change of measure by pushforward. The independently written proof treats the nonnegative case and the integrability equivalence. |

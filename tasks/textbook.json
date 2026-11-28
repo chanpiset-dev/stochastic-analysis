@@ -181,8 +181,9 @@
         "infrastructure",
         "ch01-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original manuscript at manuscripts/chapter02.html follows plans/chapter02.md; inspected Tao source locators in SOURCE_LEDGER.md."
     },
     {
       "id": "ch02-review",
