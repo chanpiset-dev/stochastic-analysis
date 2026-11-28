@@ -306,8 +306,9 @@
         "infrastructure",
         "ch02-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original Chapter 3 manuscript in manuscripts/chapter03.html, covering the Part I plan; inspected versioned locators in SOURCE_LEDGER.md."
     },
     {
       "id": "ch03-review",

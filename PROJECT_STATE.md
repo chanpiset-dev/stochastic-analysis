@@ -54,3 +54,5 @@ Appendix D manuscript drafted with heat, Poisson, uniqueness and Fourier proofs 
 Appendix D review is complete. Next register the appendix, implement the sinusoidal heat-mode figure and run the full development gate.
 
 Appendix D is registered and passed the full local development gate with four-width heat-mode benchmarks. Chapter 3 is next in ledger order.
+
+Chapter 3 drafted through Gaussian existence and uniqueness including singular covariance. Source crosswalk recorded. Independent review and figures follow.
