@@ -1,13 +1,14 @@
 from pathlib import Path
 from playwright.sync_api import sync_playwright
+from browser import launch, serve
 r=Path(__file__).resolve().parents[1]
-with sync_playwright() as p:
-    browser=p.chromium.launch(args=['--no-sandbox'])
+with serve(r / "docs") as url, sync_playwright() as p:
+    browser=launch(p)
     for width in (1280,390,320):
         page=browser.new_page(viewport={'width':width,'height':900})
         errors=[]
         page.on('pageerror',lambda e:errors.append(str(e)))
-        page.goto((r/'docs/chapters/01-measure-theory/index.html').as_uri())
+        page.goto(url + "/chapters/01-measure-theory/index.html")
         page.locator('#blocks').fill('3')
         assert page.locator('#block-count').inner_text()=='256 measurable events'
         assert page.locator('#partition button').count()==8

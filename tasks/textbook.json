@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "branch": "feature/chapter-01",
-  "authorization": "Infrastructure approved; full textbook execution starts only upon explicit author launch in Codex",
+  "authorization": "Full textbook execution explicitly authorized by the author on 2026-11-28 through final integrated preview",
   "chapters": [
     1,
     2,
@@ -48,7 +48,8 @@
     {
       "id": "infrastructure",
       "depends": [],
-      "status": "ready",
+      "status": "running",
+      "evidence": "audits/infrastructure-2026-11-28.md; local development gate passed; remote CI verification pending",
       "description": "Resolve CI failure 46155761182; implement appendix manifest/build/navigation support and validate scheduler"
     },
     {

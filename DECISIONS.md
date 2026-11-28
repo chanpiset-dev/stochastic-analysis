@@ -5,3 +5,5 @@ Retained decisions: English; advanced undergraduate/graduate; author on book tit
 2026-11-28 14:34 UTC: Author explicitly approved Part I implementation through integrated preview, including proof reviews and Chapter 1 dependency remediation. Retain existing development branch and production boundary.
 
 2026-11-28 14:47 UTC: Author requested full-textbook infrastructure upgrade only, no chapter implementation in this chat. Full execution launch in Codex authorizes expanded scope and replaces routine part approvals; production approval remains separate. Retain previous Part I authorization and plans.
+
+2026-11-28: Author explicitly launched all 30 chapters and appendices A–H through final integrated preview on feature/chapter-01, replacing routine chapter and part approvals. Preserve the final author review and production boundary.

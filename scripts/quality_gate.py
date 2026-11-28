@@ -65,6 +65,7 @@ def main():
     for x in manifest.get("appendices",[]):
         run(sys.executable,f"tests/appendix{x['letter']}.py")
     run(sys.executable,"tests/all_chapters.py")
+    run(sys.executable,"tests/appendix_infrastructure.py")
     print("Technical checks passed; consult academic and deployment gates.")
 if __name__=="__main__":
     main()
