@@ -23,6 +23,9 @@ with sync_playwright() as p:
         assert '1.000' in page.locator('#threshold-value').inner_text()
         page.locator('#dyadic').fill('4')
         assert page.locator('#simple-plot rect').count()==16
+        assert page.locator('#simple-plot .step-segment').count()==16
+        assert page.locator('#simple-plot .included').count()==17
+        assert page.locator('#simple-plot .excluded').count()==16
         assert page.locator('.venn-panel > svg').count()==6
         assert page.locator('#setops').count()==0
         page.locator('#continuity').fill('4')
