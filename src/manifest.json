@@ -28,6 +28,12 @@
       "source": "appendices/a.html"
     },
     {
+      "letter": "B",
+      "title": "Functional Analysis",
+      "slug": "b-functional-analysis",
+      "source": "appendices/b.html"
+    },
+    {
       "letter": "C",
       "title": "Ordinary Differential Equations",
       "slug": "c-ordinary-differential-equations",

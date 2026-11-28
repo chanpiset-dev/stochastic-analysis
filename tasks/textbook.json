@@ -243,8 +243,9 @@
       "depends": [
         "appB-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered Appendix B, assets/appendix-b.js, and four-width figure benchmark test."
     },
     {
       "id": "appB-validate",
