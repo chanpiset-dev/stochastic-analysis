@@ -84,7 +84,7 @@ Cross-checked against mathlib source pinned to revision 02a839bc624a28155c9f37ed
 
 | Results | Inspected source locator | Correspondence |
 |---|---|---|
-| 3.1–3.3 | Tao preliminary PDF, Def. 2.3.1, p. 232, Ex. 1.4.38, p. 103, Thm. 1.7.9 and CDF discussion, pp. 188–190 | Probability, pushforward integration and Lebesgue–Stieltjes construction. Chapter 3 constructs probability laws directly with a generalized inverse. |
-| 3.4–3.6 | Tao preliminary PDF, Ex. 1.4.36(vi), p. 101 | Markov's inequality; Chebyshev follows by applying it to the squared deviation. Covariance algebra is derived independently. |
+| 3.1–3.3 | Tao preliminary PDF, Def. 2.3.1, p. 232, Ex. 1.4.38, p. 103, Thm. 1.7.9 and CDF discussion, pp. 188–192 | Probability, pushforward integration and Lebesgue–Stieltjes construction. Chapter 3 constructs probability laws directly with a generalized inverse. |
+| 3.4–3.6 | Tao preliminary PDF, Ex. 1.4.36(vi), p. 100 | Markov's inequality; Chebyshev follows by applying it to the squared deviation. Covariance algebra is derived independently. |
 | 3.7–3.9 | [mathlib `IndepSets.indep`](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Independence/Basic.lean#L487); Tao preliminary PDF, Prop. 1.7.11 and Thm. 1.7.21 | Generator extension and factorization context. The finite-family proof uses successive lambda-system extensions. |
 | 3.10–3.12 | [mathlib `stdGaussian_map`, `multivariateGaussian` and `covarianceBilin_multivariateGaussian`](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Distributions/Gaussian/Multivariate.lean#L125) | Verified orthogonal invariance, Gaussian construction and covariance expressions, including positive semidefinite matrices. The manuscript proves uniqueness by comparing Gram factors. |

@@ -326,8 +326,9 @@
       "depends": [
         "ch03-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered Chapter 3 with exact dice joint/marginal figure and covariance contour, including singular settings. Figure-specific four-width checks passed."
     },
     {
       "id": "ch03-validate",

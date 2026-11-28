@@ -14,6 +14,12 @@
       "source": "chapters/02.html"
     },
     {
+      "number": 3,
+      "title": "Probability Spaces and Random Variables",
+      "slug": "03-probability-spaces",
+      "source": "chapters/03.html"
+    },
+    {
       "number": 19,
       "title": "Brownian Motion and the Heat Equation",
       "source": "chapters/19.html",
