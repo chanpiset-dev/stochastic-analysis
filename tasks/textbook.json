@@ -58,8 +58,9 @@
       "depends": [
         "infrastructure"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "manuscripts/appendix-a.html; SOURCE_LEDGER.md; prerequisite infrastructure CI 46158115445"
     },
     {
       "id": "appA-review",

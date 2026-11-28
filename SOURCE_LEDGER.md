@@ -11,3 +11,16 @@ Chapter 1 references the author-provided preliminary edition of Terence Tao, *An
 | 1.18 | §2.3, p.232 | Probability context; independently proved pushforward | Section location verified; exact correspondence pending |
 
 Earlier chapters: retain separate source audits in audits/. No source text reproduced.
+
+## Appendix A — Real analysis
+
+Source inspected: Jiří Lebl, *Basic Analysis I: Introduction to Real Analysis*, version 6.3, source release commit `00f5a8635cfba0d908cd95da53068572f30687b1`. The revision and source line locators identify the inspected statements without assuming identical numbering across editions.
+
+| Appendix results | Versioned source locator | Verification and proof classification |
+|---|---|---|
+| A.1–A.2 | [Sequences and convergence](https://github.com/jirilebl/ra/blob/v6.3/ch-metric.tex#L1522), including `mslimisunique` | Metric definitions, uniqueness and convergence-implies-Cauchy verified. Original proofs. |
+| A.3–A.4 | [Limit superior and inferior](https://github.com/jirilebl/ra/blob/v6.3/ch-seq-ser.tex#L1764), `subseqlimsupinf:thm` and `liminfsupconv:prop` | Bounded case and subsequential limits verified. Original tail construction. |
+| A.5 | [Cauchy criterion](https://github.com/jirilebl/ra/blob/v6.3/ch-seq-ser.tex#L2803-L2805) | Real Cauchy completeness verified. Original proof using a convergent subsequence. |
+| A.7–A.9 | [Completeness and compactness](https://github.com/jirilebl/ra/blob/v6.3/ch-metric.tex#L1949), `mscompactisseqcpt` and the Heine–Borel result | Open-cover and sequential equivalence and Euclidean criterion verified. Total boundedness equivalence supplied by original proof with finite covers. |
+| A.10–A.11 | [Pointwise and uniform convergence](https://github.com/jirilebl/ra/blob/v6.3/ch-seq-funcs.tex#L339) and [Interchange of limits](https://github.com/jirilebl/ra/blob/v6.3/ch-seq-funcs.tex#L536) | Uniform Cauchy criterion and preservation of continuity verified. Original proofs. |
+| A.6 and A.12 | Finite geometric sum and powers on a compact interval | Examples independently derived and checked algebraically. |

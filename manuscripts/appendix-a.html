@@ -1,0 +1,119 @@
+<h1>Real Analysis</h1>
+<p>Approximating a path or a function creates two separate questions. Do the approximations converge to an object in the space under consideration? Can a bound on the approximation error be used at every point at once? Completeness answers the first question for Cauchy sequences. Uniform convergence makes the second question precise.</p>
+
+<section id="sequences">
+<h2>A.1 Sequences and tail bounds</h2>
+<div class="definition">
+<h3>Definition A.1 — Limits and Cauchy sequences</h3>
+<p>Let <span class="inline-math">\((X,d)\)</span> be a metric space, and let <span class="inline-math">\((x_n)_{n\ge 1}\)</span> be a sequence in <span class="inline-math">\(X\)</span>. It converges to <span class="inline-math">\(x\in X\)</span> if for every <span class="inline-math">\(\varepsilon&gt;0\)</span> there is an integer <span class="inline-math">\(N\ge 1\)</span> such that <span class="inline-math">\(d(x_n,x)&lt;\varepsilon\)</span> for all <span class="inline-math">\(n\ge N\)</span>. It is Cauchy if for every <span class="inline-math">\(\varepsilon&gt;0\)</span> there is an integer <span class="inline-math">\(N\ge 1\)</span> such that <span class="inline-math">\(d(x_m,x_n)&lt;\varepsilon\)</span> whenever <span class="inline-math">\(m,n\ge N\)</span>. The space is complete if every Cauchy sequence in it converges to a point of <span class="inline-math">\(X\)</span>.</p>
+</div>
+<div class="theorem">
+<h3>Proposition A.2 — Uniqueness and the Cauchy condition</h3>
+<p>In a metric space, a sequence has at most one limit, and every convergent sequence is Cauchy.</p>
+<details><summary>Proof</summary>
+<p>If <span class="inline-math">\(x_n\to x\)</span> and <span class="inline-math">\(x_n\to y\)</span>, then <span class="inline-math">\(d(x,y)\le d(x,x_n)+d(x_n,y)\)</span> for every <span class="inline-math">\(n\)</span>. Passing to the limit gives <span class="inline-math">\(d(x,y)=0\)</span>, hence <span class="inline-math">\(x=y\)</span>. For convergence to <span class="inline-math">\(x\)</span>, choose <span class="inline-math">\(N\)</span> so that <span class="inline-math">\(d(x_n,x)&lt;\varepsilon/2\)</span> for <span class="inline-math">\(n\ge N\)</span>. Then <span class="inline-math">\(d(x_m,x_n)\le d(x_m,x)+d(x,x_n)&lt;\varepsilon\)</span> for <span class="inline-math">\(m,n\ge N\)</span>.</p>
+</details>
+</div>
+<div class="definition">
+<h3>Definition A.3 — Limit inferior and limit superior</h3>
+<p>For a real sequence <span class="inline-math">\((a_n)_{n\ge 1}\)</span>, form its tail bounds <span class="inline-math">\(\ell_n=\inf_{k\ge n}a_k\)</span> and <span class="inline-math">\(u_n=\sup_{k\ge n}a_k\)</span> in <span class="inline-math">\([-\infty,\infty]\)</span>. Its limit inferior and limit superior are</p>
+<div class="display-math">\[\liminf_{n\to\infty}a_n=\sup_{n\ge 1}\ell_n,\qquad
+\limsup_{n\to\infty}a_n=\inf_{n\ge 1}u_n.\tag{A.1}\]</div>
+</div>
+<p>Deleting an initial term from a tail can only raise its infimum and lower its supremum. Also <span class="inline-math">\(\ell_m\le u_n\)</span> for all <span class="inline-math">\(m,n\)</span>, because both tails contain the term indexed by <span class="inline-math">\(\max(m,n)\)</span>. Taking the outer supremum and infimum in Equation A.1 therefore orders the two limits.</p>
+<div class="theorem">
+<h3>Theorem A.4 — A bounded sequence is controlled by its tail bounds</h3>
+<p>For a bounded real sequence, each of its limit inferior and limit superior is the limit of a subsequence. The sequence converges exactly when the two bounds agree, and then their common value is its limit.</p>
+<details><summary>Proof</summary>
+<p>Write <span class="inline-math">\(U=\inf_nu_n\)</span>. For each <span class="inline-math">\(j\ge1\)</span>, choose <span class="inline-math">\(n_j\)</span> with <span class="inline-math">\(u_{n_j}&lt;U+1/j\)</span>, increasing it if necessary to exceed the previously chosen subsequence index. By the definition of supremum there is <span class="inline-math">\(k_j\ge n_j\)</span> with <span class="inline-math">\(a_{k_j}&gt;u_{n_j}-1/j\)</span>. Thus <span class="inline-math">\(U-1/j&lt;a_{k_j}&lt;U+1/j\)</span> and the indices strictly increase. Applying the same argument to <span class="inline-math">\((-a_n)\)</span> gives the subsequence for the limit inferior. If the bounds agree at <span class="inline-math">\(L\)</span>, for each <span class="inline-math">\(\varepsilon&gt;0\)</span> some tail has infimum above <span class="inline-math">\(L-\varepsilon\)</span> and some tail has supremum below <span class="inline-math">\(L+\varepsilon\)</span>. Their intersection is another tail and all its terms satisfy both inequalities. If <span class="inline-math">\(a_n\to L\)</span>, for each <span class="inline-math">\(\varepsilon&gt;0\)</span> all sufficiently late tails are contained in <span class="inline-math">\([L-\varepsilon,L+\varepsilon]\)</span>. Both tail limits lie in this interval, so they both equal <span class="inline-math">\(L\)</span>.</p>
+</details>
+</div>
+<div class="theorem">
+<h3>Theorem A.5 — Completeness of the real line</h3>
+<p>With distance <span class="inline-math">\(|x-y|\)</span>, the real numbers form a complete metric space.</p>
+<details><summary>Proof</summary>
+<p>Let <span class="inline-math">\((a_n)\)</span> be a real Cauchy sequence. For some <span class="inline-math">\(N\)</span>, the tail lies within distance <span class="inline-math">\(1\)</span> of <span class="inline-math">\(a_N\)</span>. The tail is bounded, and adjoining finitely many earlier terms preserves boundedness. Theorem A.4 supplies a subsequence <span class="inline-math">\(a_{k_j}\to L\)</span>. Given <span class="inline-math">\(\varepsilon&gt;0\)</span>, choose <span class="inline-math">\(M\)</span> so that all pairs of terms with indices at least <span class="inline-math">\(M\)</span> have distance less than <span class="inline-math">\(\varepsilon/2\)</span>. Choose <span class="inline-math">\(j\)</span> with <span class="inline-math">\(k_j\ge M\)</span> and <span class="inline-math">\(|a_{k_j}-L|&lt;\varepsilon/2\)</span>. For every <span class="inline-math">\(n\ge M\)</span>,</p>
+<div class="display-math">\[|a_n-L|\le |a_n-a_{k_j}|+|a_{k_j}-L|&lt;\varepsilon.\tag{A.2}\]</div>
+<p>This proves convergence in <span class="inline-math">\(\mathbb R\)</span>. The real least-upper-bound property enters through the tail bounds in Theorem A.4.</p>
+</details>
+</div>
+<div class="example">
+<h3>Example A.6 — A geometric Cauchy estimate</h3>
+<p>Let <span class="inline-math">\(s_n=\sum_{k=1}^n 2^{-k}\)</span> with <span class="inline-math">\(s_0=0\)</span>. Subtracting one half of the finite sum from itself gives <span class="inline-math">\(s_n=1-2^{-n}\)</span>, including <span class="inline-math">\(n=0\)</span>. For <span class="inline-math">\(m\ge n\)</span>,</p>
+<div class="display-math">\[0\le s_m-s_n=2^{-n}-2^{-m}\le 2^{-n},\qquad 1-s_n=2^{-n}.\tag{A.3}\]</div>
+<p>The same number bounds the distance from <span class="inline-math">\(s_n\)</span> to every later partial sum and gives its exact error relative to the limit.</p>
+</div>
+</section>
+
+<section id="compactness">
+<h2>A.2 Compactness in metric spaces</h2>
+<div class="definition">
+<h3>Definition A.7 — Compactness and total boundedness</h3>
+<p>A subset <span class="inline-math">\(K\)</span> of a metric space <span class="inline-math">\((X,d)\)</span> is compact if every family of relatively open subsets of <span class="inline-math">\(K\)</span> whose union contains <span class="inline-math">\(K\)</span> has a finite subfamily whose union contains <span class="inline-math">\(K\)</span>. It is sequentially compact if every sequence in <span class="inline-math">\(K\)</span> has a subsequence converging to an element of <span class="inline-math">\(K\)</span>. It is totally bounded if, for each <span class="inline-math">\(r&gt;0\)</span>, finitely many balls <span class="inline-math">\(B_K(x,r)=\{y\in K:d(x,y)&lt;r\}\)</span> with centers <span class="inline-math">\(x\in K\)</span> cover it.</p>
+</div>
+<div class="theorem">
+<h3>Theorem A.8 — Three compactness criteria</h3>
+<p>For a subset <span class="inline-math">\(K\)</span> of a metric space the following are equivalent. Completeness in the third condition uses the restricted metric.</p>
+<ol>
+<li><span class="inline-math">\(K\)</span> is compact.</li>
+<li><span class="inline-math">\(K\)</span> is sequentially compact.</li>
+<li><span class="inline-math">\(K\)</span> is complete and totally bounded.</li>
+</ol>
+<details><summary>Proof</summary>
+<p><strong>Compact implies sequentially compact.</strong> Suppose a sequence in <span class="inline-math">\(K\)</span> has no subsequence converging to a point of <span class="inline-math">\(K\)</span>. For each <span class="inline-math">\(x\in K\)</span> there must be a ball about <span class="inline-math">\(x\)</span> containing only finitely many sequence indices. Otherwise balls of radii <span class="inline-math">\(1/j\)</span> about <span class="inline-math">\(x\)</span> would allow a recursive choice of strictly increasing indices and give a subsequence converging to <span class="inline-math">\(x\)</span>. These balls cover <span class="inline-math">\(K\)</span>. A finite subcover would contain only finitely many indices in total, which is impossible.</p>
+<p><strong>Sequentially compact implies complete and totally bounded.</strong> A Cauchy sequence in <span class="inline-math">\(K\)</span> has a subsequence converging in <span class="inline-math">\(K\)</span>. The triangle argument in Equation A.2, with distance in place of absolute value, shows that the whole sequence has the same limit. If there is no finite cover by balls of radius <span class="inline-math">\(r&gt;0\)</span>, recursively choose each new point outside the balls of radius <span class="inline-math">\(r\)</span> centered at all previous choices. The points have pairwise distances at least <span class="inline-math">\(r\)</span>. No subsequence can converge by Proposition A.2.</p>
+<p><strong>Complete and totally bounded implies sequentially compact.</strong> Cover <span class="inline-math">\(K\)</span> by finitely many balls of radius <span class="inline-math">\(2^{-1}\)</span>. At least one ball contains infinitely many indices of the sequence. Within that infinite set of indices, repeat using a finite cover by balls of radius <span class="inline-math">\(2^{-2}\)</span>, and continue with radii <span class="inline-math">\(2^{-j}\)</span>. This yields nested infinite index sets <span class="inline-math">\(I_j\)</span>. Choose strictly increasing <span class="inline-math">\(k_j\in I_j\)</span>. For <span class="inline-math">\(p,q\ge j\)</span>, both <span class="inline-math">\(k_p\)</span> and <span class="inline-math">\(k_q\)</span> lie in <span class="inline-math">\(I_j\)</span>, so their points lie in a common ball of radius <span class="inline-math">\(2^{-j}\)</span>. The distance is less than <span class="inline-math">\(2^{1-j}\)</span>. The subsequence is Cauchy and completeness supplies its limit in <span class="inline-math">\(K\)</span>.</p>
+<p><strong>Sequentially compact implies compact.</strong> Fix an open cover of nonempty <span class="inline-math">\(K\)</span>. There is a radius <span class="inline-math">\(\delta&gt;0\)</span> for which every ball <span class="inline-math">\(B_K(x,\delta)\)</span> lies in some member of the cover. If no such radius exists, choose <span class="inline-math">\(x_n\in K\)</span> with <span class="inline-math">\(B_K(x_n,1/n)\)</span> contained in no member. Some subsequence converges to <span class="inline-math">\(x\in K\)</span>. Choose a cover member containing <span class="inline-math">\(x\)</span> and a radius <span class="inline-math">\(r&gt;0\)</span> whose ball about <span class="inline-math">\(x\)</span> lies in that member. Eventually <span class="inline-math">\(d(x_{n_j},x)+1/n_j&lt;r\)</span>, contradicting the choice of <span class="inline-math">\(x_{n_j}\)</span>. Total boundedness, already proved from sequential compactness, now supplies finitely many balls of radius <span class="inline-math">\(\delta\)</span>. Choose one cover member containing each ball. The chosen members cover <span class="inline-math">\(K\)</span>. The empty set satisfies all three conditions directly.</p>
+</details>
+</div>
+<div class="theorem">
+<h3>Corollary A.9 — Euclidean compactness</h3>
+<p>Let <span class="inline-math">\(d\ge1\)</span> be an integer. A subset of <span class="inline-math">\(\mathbb R^d\)</span> with the Euclidean metric is compact exactly when it is closed and bounded.</p>
+<details><summary>Proof</summary>
+<p>The empty set is closed, bounded and compact. If a nonempty set is closed and bounded, every sequence in it has bounded coordinate sequences. Successively extract a convergent subsequence in each of the finitely many coordinates using Theorem A.4. The final subsequence converges in Euclidean distance to the vector of coordinate limits, since the squared distance is a finite sum of squares tending to zero. Closedness puts this vector in the set, so Theorem A.8 gives compactness.</p>
+<p>For the converse, take a compact set <span class="inline-math">\(K\)</span>. If <span class="inline-math">\(x\)</span> belongs to its closure, choose <span class="inline-math">\(x_n\in K\)</span> with <span class="inline-math">\(|x_n-x|&lt;1/n\)</span>. Sequential compactness supplies a subsequence with limit in <span class="inline-math">\(K\)</span>, which equals <span class="inline-math">\(x\)</span> by Proposition A.2. Thus <span class="inline-math">\(K\)</span> is closed. A finite cover by unit balls exists by total boundedness. The triangle inequality bounds all distances to the origin by one plus the largest norm of the finitely many centers, proving boundedness.</p>
+</details>
+</div>
+<p>The requirement that the subsequential limit belongs to the set matters. The sequence <span class="inline-math">\(1/(n+1)\)</span> lies in <span class="inline-math">\((0,1)\)</span>, and every subsequence converges to <span class="inline-math">\(0\)</span>. The interval is bounded but fails the compactness criterion.</p>
+</section>
+
+<section id="uniform">
+<h2>A.3 Uniform convergence and completeness of functions</h2>
+<div class="definition">
+<h3>Definition A.10 — Pointwise and uniform limits</h3>
+<p>Let <span class="inline-math">\(S\)</span> be a nonempty set and let <span class="inline-math">\(f_n,f:S\to\mathbb R\)</span>. Pointwise convergence means that for every <span class="inline-math">\(x\in S\)</span> and <span class="inline-math">\(\varepsilon&gt;0\)</span> there is <span class="inline-math">\(N\)</span> such that <span class="inline-math">\(|f_n(x)-f(x)|&lt;\varepsilon\)</span> for <span class="inline-math">\(n\ge N\)</span>. Uniform convergence means that the same <span class="inline-math">\(N\)</span> can be chosen for all <span class="inline-math">\(x\in S\)</span>, for each <span class="inline-math">\(\varepsilon&gt;0\)</span>. On the space <span class="inline-math">\(B(S)\)</span> of bounded functions define <span class="inline-math">\(\|g\|_\infty=\sup_{x\in S}|g(x)|\)</span> and <span class="inline-math">\(d_\infty(f,g)=\|f-g\|_\infty\)</span>. This is a metric by the pointwise triangle inequality, and convergence in it is uniform convergence. In the implication from uniform convergence to metric convergence one can apply the uniform bound at <span class="inline-math">\(\varepsilon/2\)</span> before taking the supremum.</p>
+</div>
+<div class="theorem">
+<h3>Theorem A.11 — Uniformly Cauchy sequences of functions</h3>
+<p>For any nonempty set <span class="inline-math">\(S\)</span>, the metric space <span class="inline-math">\((B(S),d_\infty)\)</span> is complete. If <span class="inline-math">\(S\)</span> is a metric space, every uniform limit of continuous real functions on <span class="inline-math">\(S\)</span> is continuous.</p>
+<details><summary>Proof</summary>
+<p>Suppose <span class="inline-math">\((f_n)\)</span> is Cauchy in <span class="inline-math">\(B(S)\)</span>. For each <span class="inline-math">\(x\in S\)</span>, the inequality <span class="inline-math">\(|f_n(x)-f_m(x)|\le d_\infty(f_n,f_m)\)</span> gives a real Cauchy sequence. Define <span class="inline-math">\(f(x)=\lim_n f_n(x)\)</span> using Theorem A.5. For each <span class="inline-math">\(\varepsilon&gt;0\)</span> choose <span class="inline-math">\(N\)</span> such that <span class="inline-math">\(d_\infty(f_n,f_m)&lt;\varepsilon/2\)</span> for <span class="inline-math">\(m,n\ge N\)</span>. Hold <span class="inline-math">\(n\ge N\)</span> and <span class="inline-math">\(x\in S\)</span> fixed and pass to the limit in <span class="inline-math">\(m\)</span> to obtain</p>
+<div class="display-math">\[|f_n(x)-f(x)|\le\varepsilon/2.\tag{A.4}\]</div>
+<p>For <span class="inline-math">\(\varepsilon=1\)</span> and <span class="inline-math">\(n=N\)</span>, this bounds <span class="inline-math">\(|f(x)|\)</span> by <span class="inline-math">\(\|f_N\|_\infty+1/2\)</span> on <span class="inline-math">\(S\)</span>. Now <span class="inline-math">\(f\in B(S)\)</span> and Equation A.4 proves convergence in <span class="inline-math">\(d_\infty\)</span>.</p>
+<p>For continuity, let <span class="inline-math">\(f_n\to f\)</span> uniformly and fix <span class="inline-math">\(x\in S\)</span> and <span class="inline-math">\(\varepsilon&gt;0\)</span>. Choose <span class="inline-math">\(n\)</span> with <span class="inline-math">\(|f_n(y)-f(y)|&lt;\varepsilon/3\)</span> for every <span class="inline-math">\(y\in S\)</span>. Continuity of <span class="inline-math">\(f_n\)</span> gives <span class="inline-math">\(\delta&gt;0\)</span> so that <span class="inline-math">\(d(x,y)&lt;\delta\)</span> implies <span class="inline-math">\(|f_n(x)-f_n(y)|&lt;\varepsilon/3\)</span>. For these <span class="inline-math">\(y\)</span>,</p>
+<div class="display-math">\[|f(x)-f(y)|\le |f(x)-f_n(x)|+|f_n(x)-f_n(y)|+|f_n(y)-f(y)|&lt;\varepsilon.\tag{A.5}\]</div>
+<p>This gives continuity at each point.</p>
+</details>
+</div>
+<div class="example">
+<h3>Example A.12 — The effect of changing the domain</h3>
+<p>On <span class="inline-math">\([0,1]\)</span> the continuous functions <span class="inline-math">\(f_n(x)=x^n\)</span>, <span class="inline-math">\(n\ge1\)</span>, tend to zero at every <span class="inline-math">\(x&lt;1\)</span> and equal one at <span class="inline-math">\(x=1\)</span>. Their limit is discontinuous, so convergence fails to be uniform by Theorem A.11. For <span class="inline-math">\(0\le r&lt;1\)</span>, the same functions on <span class="inline-math">\([0,r]\)</span> converge uniformly to zero because the supremum of their error there equals <span class="inline-math">\(r^n\)</span>.</p>
+</div>
+</section>
+
+<section id="takeaways">
+<h2>A.4 Takeaways and check</h2>
+<ul>
+<li>Completeness turns a pairwise tail estimate into existence of a limit in the working space.</li>
+<li>Total boundedness extracts a Cauchy subsequence. Completeness then gives a limit within the set.</li>
+<li>A uniform estimate allows one approximation index to work over the entire domain.</li>
+</ul>
+<details><summary>Check the geometric bound</summary>
+<p>For the sequence in Example A.6, what is the smallest nonnegative integer <span class="inline-math">\(n\)</span> for which the error is strictly less than <span class="inline-math">\(1/64\)</span>? Since <span class="inline-math">\(2^{-6}=1/64\)</span> exactly, the smallest choice is <span class="inline-math">\(n=7\)</span>.</p>
+</details>
+</section>
+
+<section id="references">
+<h2>A.5 Reference</h2>
+<p>Jiří Lebl, <cite>Basic Analysis I: Introduction to Real Analysis</cite>, version 6.3, sections on limit superior and inferior, Cauchy sequences, completeness and compactness, and uniform convergence. The <a href="https://github.com/jirilebl/ra/tree/v6.3">versioned source</a> gives a parallel development. See the project source ledger for statement-level correspondence.</p>
+</section>
