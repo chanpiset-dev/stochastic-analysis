@@ -18,3 +18,6 @@ Never convert isolated letters in prose to math using blanket replacements. Revi
 
 ### Editorial benchmark implementation
 Use the heat-equation exposition's editorial CSS and scientific controls as a reference: reading width 748px, serif body 18px/1.76, compact sans-serif figure titles and controls, muted explanatory captions, plot frames, restrained semantic academic blocks, and optional model details. Group label, slider and current value in one responsive control row. Do not claim visual parity without rendered browser inspection.
+
+### Formal mathematical exposition
+Definitions must specify domains, codomains, quantified conditions and defining formulas where applicable. Theorems must state hypotheses and conclusions explicitly. Integrate formulas into proofs at the step where they are used; do not append symbolic summaries as a substitute for reasoning. For constructive results give the actual construction, verify admissibility, and prove convergence or other claimed properties. Provide concise interpretation and concrete examples after formal statements where appropriate.

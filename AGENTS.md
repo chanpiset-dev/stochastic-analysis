@@ -6,3 +6,6 @@ Use LaTeX for every mathematical variable, including single letters in prose and
 
 ## Scientific figure and semantic notation requirements
 Never convert isolated letters in prose to math using blanket replacements. Review articles, mathematical context, captions and nested delimiters. Use sliders for ordered parameters with visible current values; use buttons for categorical selections. Every plot must identify quantities, scales and colors directly. Retain only figures with a clear pedagogical purpose. Avoid duplicating sidebar navigation. Test interactive state and mathematical labels at mobile and desktop widths.
+
+### Formal mathematical exposition
+Definitions must specify domains, codomains, quantified conditions and defining formulas where applicable. Theorems must state hypotheses and conclusions explicitly. Integrate formulas into proofs at the step where they are used; do not append symbolic summaries as a substitute for reasoning. For constructive results give the actual construction, verify admissibility, and prove convergence or other claimed properties. Provide concise interpretation and concrete examples after formal statements where appropriate.
