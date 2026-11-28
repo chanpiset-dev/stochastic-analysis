@@ -27,3 +27,6 @@ Place formal definitions before dependent examples. Restate the minimal local da
 
 ### Authorship and final audit
 Display UM Chanpiset on the book title page only, not chapter content or chapter browser titles. Retain author metadata. Verify sequential statement numbering, valid section nesting, local cross-reference targets, and mathematical hypotheses before release. Do not claim exact reference correspondence or browser validation without evidence.
+
+## Release gate and chapter planning
+Each chapter requires a dependency-ordered manuscript plan approved before implementation, a statement-by-statement proof review (including infinities, null sets and boundary cases), and a source ledger that distinguishes verified theorem correspondence from section-level references. Use separate figure tests with exact mathematical benchmarks; record full expanded-math checks separately from smoke tests. For simple-function graphs use half-open endpoint markers and subtle fading fills; reserve explicit area emphasis for integration. Record actual CI and preview run IDs, and distinguish generated local-browser checks from hosted and physical-device checks. Author approval is required before production merge.
