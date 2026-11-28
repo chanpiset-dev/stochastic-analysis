@@ -129,8 +129,9 @@
       "depends": [
         "appC-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full development gate passed on 062e120; four-width math and Picard benchmarks; audits/appendixC-review.md"
     },
     {
       "id": "ch01-manuscript",

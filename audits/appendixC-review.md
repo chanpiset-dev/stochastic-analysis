@@ -13,3 +13,7 @@ Baseline `25a8278`. Independent reviewer examined the hypotheses, proofs, endpoi
 | C.9 | Smoothness on compact rectangles and divergence at the right endpoint verified. | Retained. |
 
 Source correspondence is recorded in SOURCE_LEDGER.md.
+
+## Technical validation
+
+The full textbook development gate passed locally on `062e120` with Python 3.12, Node 22 and system Chromium. The Picard browser checks exercised the initial iterate, exact endpoints for indices one and two, the tenth-iterate remainder bound, and keyboard input at 1280, 768, 390 and 320 pixels. The generic suite rendered all expanded formulas and checked page errors, overflow, duplicate IDs, input labels and local anchors at all four sizes. See appendixC-browser-results.json and the desktop and mobile figure captures.
