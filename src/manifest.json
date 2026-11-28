@@ -8,6 +8,12 @@
       "slug": "01-measure-theory"
     },
     {
+      "number": 2,
+      "title": "Lebesgue Integration",
+      "slug": "02-lebesgue-integration",
+      "source": "chapters/02.html"
+    },
+    {
       "number": 19,
       "title": "Brownian Motion and the Heat Equation",
       "source": "chapters/19.html",

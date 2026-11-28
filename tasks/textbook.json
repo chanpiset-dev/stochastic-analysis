@@ -201,8 +201,9 @@
       "depends": [
         "ch02-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered Chapter 2 with original proofs and seven figures, assets/chapter02.js and tests/chapter02.py."
     },
     {
       "id": "ch02-validate",
@@ -210,8 +211,9 @@
       "depends": [
         "ch02-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full textbook development gate passed; exact figure benchmarks, keyboard and generic expanded-math checks at all four widths. Evidence in audits/chapter02-review.md and chapter02-browser-results.json."
     },
     {
       "id": "appB-manuscript",

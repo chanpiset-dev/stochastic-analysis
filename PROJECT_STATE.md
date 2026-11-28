@@ -38,3 +38,5 @@ Chapter 1 completed its full local development gate after the source update. All
 Chapter 2 manuscript is drafted in manuscripts/chapter02.html with exact printed source locators. Independent review and the seven planned figures are next.
 
 Chapter 2 independent review is complete. Proof precision edits and source evidence are recorded in audits/chapter02-review.md. The next eligible task is Chapter 2 implementation and figures.
+
+Chapter 2 is registered and complete through the local development gate. Seven figures and exact area/section benchmarks passed at 1280, 768, 390 and 320 pixels. Source, mathematical and technical evidence is in audits/chapter02-review.md and SOURCE_LEDGER.md. Appendix B is next in ledger order. No part milestone is ready for deployment.
