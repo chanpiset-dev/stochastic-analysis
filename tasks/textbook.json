@@ -316,8 +316,9 @@
       "depends": [
         "ch03-manuscript"
       ],
-      "status": "pending",
-      "description": "Statement-level adversarial review and source verification"
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent proof review, fixes and validated source scope in audits/chapter03-review.md and SOURCE_LEDGER.md."
     },
     {
       "id": "ch03-implement",

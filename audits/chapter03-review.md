@@ -1,0 +1,3 @@
+# Chapter 3 independent mathematical review
+
+The independent reviewer checked results 3.1–3.12. The quantile existence and uniqueness, successive pi–lambda extension, Gaussian projection and singular Gram-factor comparison were mathematically sound. Corrections specify measurable variables in Markov's inequality, joint measurability and finite-valued integrands for factorization, equality of the product and Euclidean Borel sigma-algebras, composition of elementary linear volume factors, and the orthogonal matrix relation for padded factors. The source ledger identifies the exact Tao and pinned mathlib references.

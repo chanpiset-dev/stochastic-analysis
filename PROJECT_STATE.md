@@ -56,3 +56,5 @@ Appendix D review is complete. Next register the appendix, implement the sinusoi
 Appendix D is registered and passed the full local development gate with four-width heat-mode benchmarks. Chapter 3 is next in ledger order.
 
 Chapter 3 drafted through Gaussian existence and uniqueness including singular covariance. Source crosswalk recorded. Independent review and figures follow.
+
+Chapter 3 independent review is complete, including the singular Gaussian proof. Next implement joint and marginal distributions and the covariance transformation figure.
