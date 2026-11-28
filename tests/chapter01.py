@@ -22,11 +22,12 @@ with sync_playwright() as p:
         assert page.locator('#rationals-plot circle').count()==11
         page.locator('#extension-step').fill('4')
         assert page.locator('#extension-step-value').inner_text()=='Complete measure'
-        page.locator('#pushforward').fill('25')
-        assert '0.5000' in page.locator('#pushforward-value').inner_text()
+        page.locator('#pushforward-threshold').fill('25')
+        assert '0.5000' in page.locator('#pushforward-threshold-value').inner_text()
         page.locator('main details').first.evaluate('(e)=>e.open=true')
         page.locator('main .inline-math').first.scroll_into_view_if_needed()
         page.locator('main .inline-math mjx-container').first.wait_for(timeout=20000)
+        assert page.evaluate("""() => {const ids=[...document.querySelectorAll('[id]')].map(e=>e.id);return ids.length===new Set(ids).size}"""), 'Duplicate DOM IDs'
         assert not errors, errors
         page.close()
     browser.close()
