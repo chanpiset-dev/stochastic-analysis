@@ -139,8 +139,9 @@
         "infrastructure",
         "appA-validate"
       ],
-      "status": "pending",
-      "description": "Audit and remediate existing manuscript"
+      "status": "complete",
+      "description": "Audit and remediate existing manuscript",
+      "evidence": "Existing manuscript independently audited and refined; audits/chapter01-review.md"
     },
     {
       "id": "ch01-review",
@@ -148,8 +149,9 @@
       "depends": [
         "ch01-manuscript"
       ],
-      "status": "pending",
-      "description": "Statement-level adversarial review and source verification"
+      "status": "blocked",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent proof review recorded in audits/chapter01-review.md; author-linked Tao preliminary edition PDF and file-host variant return HTTP 403; exact source mapping remains open"
     },
     {
       "id": "ch01-implement",
