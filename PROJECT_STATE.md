@@ -48,3 +48,5 @@ Appendix B independent review complete through B.8. Next implement the two norm 
 Appendix B is registered with integral norm and orthogonal projection figures. The full development gate is running.
 
 Appendix B passed the full development gate, with orthogonality, Pythagorean and integral-norm checks at four widths. Appendix D is next.
+
+Appendix D manuscript drafted with heat, Poisson, uniqueness and Fourier proofs and verified source locators.

@@ -265,8 +265,9 @@
         "appA-validate",
         "ch02-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original Appendix D proofs in manuscripts/appendix-d.html. Inspected source locators are in SOURCE_LEDGER.md."
     },
     {
       "id": "appD-review",
