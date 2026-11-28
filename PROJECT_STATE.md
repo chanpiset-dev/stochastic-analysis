@@ -46,3 +46,5 @@ Appendix B manuscript complete through drafting, with pinned reference locators 
 Appendix B independent review complete through B.8. Next implement the two norm and projection figures and run the development gate.
 
 Appendix B is registered with integral norm and orthogonal projection figures. The full development gate is running.
+
+Appendix B passed the full development gate, with orthogonality, Pythagorean and integral-norm checks at four widths. Appendix D is next.

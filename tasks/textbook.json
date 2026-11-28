@@ -253,8 +253,9 @@
       "depends": [
         "appB-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full development gate passed, including four-width norm and projection benchmarks plus expanded-math checks. See audits/appendixB-review.md."
     },
     {
       "id": "appD-manuscript",
