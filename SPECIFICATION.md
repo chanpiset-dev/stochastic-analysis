@@ -9,3 +9,6 @@ Author: UM Chanpiset. English, advanced undergraduate and graduate. Six parts, 3
 - Source ledger: source, page/theorem, claim, proof classification, verification status.
 - Test numerical accuracy, expanded math, viewport overflow, controls, screenshots, accessibility and hosted deployment separately.
 - No remaining chapters until approval.
+
+## Academic typography and design
+Use LaTeX for every mathematical variable, including single letters in prose and captions. Use type-first numbered headings, stable anchors, distinct restrained definition/theorem/example/remark boxes, and unboxed narrative. Center standalone display math; place equation tags at the right edge independently of the expression. Left-align compact enumerated axioms with concise semantic labels. Use static side-by-side diagrams for categorical comparisons; reserve interaction for meaningful exploration. Number and explain figures. Verify desktop/mobile layout, expanded proofs, math errors and all figure controls before approval.

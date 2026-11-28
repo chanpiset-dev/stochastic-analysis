@@ -8,7 +8,7 @@ for c in m['chapters']:
  for sec in s.select('section[id]'):
   title=sec.h2.get_text(' ',strip=True);nav.append(f'<a href="#{sec["id"]}">{html.escape(title)}</a>');index.append(dict(title=title,url=url+'#'+sec['id'],text=sec.get_text(' ',strip=True)))
  for el in s.select('.theorem h3,.display-math'):
-  match=re.search(r'\\tag\{([\d.]+)\}',el.get_text()) if 'display-math' in el.get('class',[]) else re.match(r'([\d.]+)',el.get_text(strip=True));
+  match=re.search(r'\\tag\{([\d.]+)\}',el.get_text()) if 'display-math' in el.get('class',[]) else re.match(r'(?:Theorem |Proposition |Lemma |Corollary )?([\d.]+)',el.get_text(strip=True));
   if match:
    key=('eq-' if el.name!='h3' else 'result-')+match[1].replace('.','-');el['id']=key;index.append(dict(title=('Equation ' if key.startswith('eq') else 'Result ')+match[1],url=url+'#'+key,text=el.get_text(' ',strip=True)))
  targets={e['id'] for e in s.select('[id]')}
