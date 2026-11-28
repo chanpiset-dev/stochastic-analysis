@@ -357,8 +357,9 @@
       "depends": [
         "ch04-manuscript"
       ],
-      "status": "pending",
-      "description": "Statement-level adversarial review and source verification"
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent review and precision corrections in audits/chapter04-review.md."
     },
     {
       "id": "ch04-implement",

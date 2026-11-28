@@ -64,3 +64,5 @@ Chapter 3 implementation is registered with joint/marginal and Gaussian covarian
 Chapter 3 completed local development validation and unlocked Chapter 4. The audit preserves four-width probability and covariance checks, expanded math, and cross-page anchor evidence.
 
 Chapter 4 manuscript drafted in manuscripts/chapter04.html, including the strong law for integrable variables and a tightness-based proof of the independent CLT. Independent review is next.
+
+Chapter 4 independent review complete. The next eligible task is implementing the coupled sequence, mean variance, and binomial-to-normal figures.
