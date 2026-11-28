@@ -99,8 +99,9 @@
         "infrastructure",
         "appA-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "manuscripts/appendix-c.html; inspected versioned source references recorded in SOURCE_LEDGER.md"
     },
     {
       "id": "appC-review",

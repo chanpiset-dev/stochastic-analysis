@@ -1,0 +1,99 @@
+<h1>Ordinary Differential Equations</h1>
+<p>This appendix treats deterministic initial value problems. The integral form lets us construct a solution by iteration in a complete space of continuous paths. A distance estimate then controls the effect of changing the initial state or the equation.</p>
+<section id="fixed-point">
+<h2>C.1 Contractions and successive approximation</h2>
+<p>We use the completeness criterion and uniform Cauchy theorem from <a href="../../appendices/a-real-analysis/index.html">Appendix A</a>. In this appendix, <span class="inline-math">\(|x|\)</span> denotes the Euclidean norm of a vector <span class="inline-math">\(x\in\mathbb R^d\)</span>.</p>
+<div class="definition">
+<h3>Definition C.1 — Contractions and fixed points</h3>
+<p>On a metric space <span class="inline-math">\((X,d_X)\)</span>, a map <span class="inline-math">\(T:X\to X\)</span> is a contraction if there is <span class="inline-math">\(0\le q&lt;1\)</span> with <span class="inline-math">\(d_X(Tx,Ty)\le qd_X(x,y)\)</span> for all <span class="inline-math">\(x,y\in X\)</span>. A fixed point is an element <span class="inline-math">\(x_*\in X\)</span> satisfying <span class="inline-math">\(Tx_*=x_*\)</span>.</p>
+</div>
+<div class="theorem">
+<h3>Theorem C.2 — Contraction mapping principle</h3>
+<p>If <span class="inline-math">\((X,d_X)\)</span> is nonempty and complete and <span class="inline-math">\(T:X\to X\)</span> is a contraction with constant <span class="inline-math">\(q\)</span>, it has exactly one fixed point <span class="inline-math">\(x_*\)</span>. For each starting point <span class="inline-math">\(x_0\in X\)</span>, the sequence <span class="inline-math">\(x_{n+1}=Tx_n\)</span> satisfies</p>
+<div class="display-math">\[d_X(x_n,x_*)\le \frac{q^n}{1-q}d_X(x_0,x_1),\qquad n\ge0.\tag{C.1}\]</div>
+<p>The convention <span class="inline-math">\(q^0=1\)</span> includes <span class="inline-math">\(q=0\)</span>.</p>
+<details><summary>Proof</summary>
+<p>Applying the contraction estimate inductively gives <span class="inline-math">\(d_X(x_j,x_{j+1})\le q^j d_X(x_0,x_1)\)</span>. For <span class="inline-math">\(m&gt;n\)</span> the triangle inequality and the geometric sum give</p>
+<div class="display-math">\[d_X(x_n,x_m)\le \sum_{j=n}^{m-1}d_X(x_j,x_{j+1})
+\le \frac{q^n}{1-q}d_X(x_0,x_1).\tag{C.2}\]</div>
+<p>The bound tends to zero as <span class="inline-math">\(n\to\infty\)</span>. Completeness gives <span class="inline-math">\(x_n\to x_*\)</span> in <span class="inline-math">\(X\)</span>, and continuity of distance allows <span class="inline-math">\(m\to\infty\)</span> in Equation C.2. Also <span class="inline-math">\(d_X(Tx_*,x_{n+1})\le qd_X(x_*,x_n)\to0\)</span>. The sequence <span class="inline-math">\(x_{n+1}\)</span> thus converges to both <span class="inline-math">\(Tx_*\)</span> and <span class="inline-math">\(x_*\)</span>, so these points coincide by Proposition A.2. For any other fixed point <span class="inline-math">\(y\)</span>, <span class="inline-math">\((1-q)d_X(x_*,y)\le0\)</span>, hence <span class="inline-math">\(y=x_*\)</span>.</p>
+</details>
+</div>
+</section>
+<section id="local-solutions">
+<h2>C.2 Local solutions and Picard iteration</h2>
+<div class="definition">
+<h3>Definition C.3 — Initial value problem</h3>
+<p>Let <span class="inline-math">\(d\ge1\)</span> be an integer, <span class="inline-math">\(D\subseteq\mathbb R\times\mathbb R^d\)</span> be open, <span class="inline-math">\(F:D\to\mathbb R^d\)</span> be continuous and <span class="inline-math">\((t_0,x_0)\in D\)</span>. A solution on an interval <span class="inline-math">\(I\)</span> containing <span class="inline-math">\(t_0\)</span> is a continuously differentiable map <span class="inline-math">\(x:I\to\mathbb R^d\)</span> with graph in <span class="inline-math">\(D\)</span>, satisfying <span class="inline-math">\(x(t_0)=x_0\)</span> and <span class="inline-math">\(x'(t)=F(t,x(t))\)</span> for all <span class="inline-math">\(t\in I\)</span>, with one-sided derivatives at any included endpoints. The same problem can be written</p>
+<div class="display-math">\[x(t)=x_0+\int_{t_0}^{t} F(s,x(s))\,ds,\qquad t\in I.\tag{C.3}\]</div>
+<p>Integration uses the componentwise Riemann integral and the usual orientation if <span class="inline-math">\(t&lt;t_0\)</span>. The fundamental theorem of calculus proves the equivalence: integrating a differentiable solution gives Equation C.3, and a continuous path satisfying Equation C.3 is continuously differentiable with the required derivative.</p>
+</div>
+<div class="theorem">
+<h3>Theorem C.4 — Local existence and uniqueness</h3>
+<p>Suppose the rectangle <span class="inline-math">\(R=[t_0-a,t_0+a]\times\overline B(x_0,b)\)</span> is contained in <span class="inline-math">\(D\)</span> for some <span class="inline-math">\(a,b&gt;0\)</span>. Suppose <span class="inline-math">\(|F(t,u)-F(t,v)|\le L|u-v|\)</span> for every common time and pair of states in <span class="inline-math">\(R\)</span>, for a finite <span class="inline-math">\(L\ge0\)</span>. Set <span class="inline-math">\(M=\sup_R|F|\)</span>. If <span class="inline-math">\(0&lt;h\le a\)</span>, <span class="inline-math">\(hM\le b\)</span>, and <span class="inline-math">\(hL&lt;1\)</span>, there is a unique solution on <span class="inline-math">\([t_0-h,t_0+h]\)</span> among paths taking values in <span class="inline-math">\(\overline B(x_0,b)\)</span>. It is the uniform limit of the Picard iterates starting from the constant path <span class="inline-math">\(x_0\)</span>.</p>
+<details><summary>Proof</summary>
+<p>The rectangle is compact by Corollary A.9, so the continuous function <span class="inline-math">\(|F|\)</span> is bounded on it. Indeed, each point has a neighborhood where the norm is bounded by its value at that point plus one, and finitely many of these neighborhoods cover the rectangle. Let <span class="inline-math">\(J=[t_0-h,t_0+h]\)</span> and let <span class="inline-math">\(X\)</span> be the space of continuous paths from <span class="inline-math">\(J\)</span> into <span class="inline-math">\(\overline B(x_0,b)\)</span> with distance <span class="inline-math">\(d_\infty(u,v)=\sup_{t\in J}|u(t)-v(t)|\)</span>. The constant path shows that <span class="inline-math">\(X\)</span> is nonempty. A Cauchy sequence in <span class="inline-math">\(X\)</span> is Cauchy in each coordinate in the uniform metric. Theorem A.11 gives continuous limits in each coordinate. There are finitely many coordinates, so the paths converge uniformly in Euclidean distance to their vector of coordinate limits. The closed ball contains each point of the limit path, proving completeness.</p>
+<p>Define <span class="inline-math">\(Tu\)</span> by the right side of Equation C.3 with <span class="inline-math">\(u\)</span> in the integrand. The integral norm inequality follows by applying the triangle inequality to each Riemann sum and taking its limit. The bound <span class="inline-math">\(|Tu(t)-x_0|\le hM\le b\)</span> and continuity of the integral show <span class="inline-math">\(T:X\to X\)</span>. Moreover</p>
+<div class="display-math">\[d_\infty(Tu,Tv)\le hL\,d_\infty(u,v).\tag{C.4}\]</div>
+<p>Theorem C.2 gives the asserted limit and uniqueness there. Definition C.3 identifies the fixed point as a solution. Any two solutions through the initial point agree on a possibly smaller interval, since continuity puts both paths in the state ball near <span class="inline-math">\(t_0\)</span>.</p>
+</details>
+</div>
+<div class="example">
+<h3>Example C.5 — Picard iterates for exponential growth</h3>
+<p>For <span class="inline-math">\(F(t,x)=x\)</span> and <span class="inline-math">\(x(0)=1\)</span>, write <span class="inline-math">\(p_0(t)=1\)</span> and <span class="inline-math">\(p_{n+1}(t)=1+\int_0^t p_n(s)\,ds\)</span>. If <span class="inline-math">\(p_n(t)=\sum_{k=0}^{n}t^k/k!\)</span>, integrating the finite sum gives the same formula at index <span class="inline-math">\(n+1\)</span>. The exact solution is <span class="inline-math">\(e^t\)</span>, since it satisfies the equation and initial condition. For <span class="inline-math">\(0\le t\le1\)</span>, the exponential remainder satisfies</p>
+<div class="display-math">\[e^t-p_n(t)=\frac{1}{n!}\int_0^t e^s(t-s)^n\,ds,\qquad
+0\le e^t-p_n(t)\le \frac{e\,t^{n+1}}{(n+1)!}.\tag{C.5}\]</div>
+<p>The remainder identity follows by integration by parts, reducing the integral at index <span class="inline-math">\(n\ge1\)</span> to the one at index <span class="inline-math">\(n-1\)</span> minus <span class="inline-math">\(t^n/n!\)</span>. At index zero the integral is <span class="inline-math">\(e^t-1\)</span>. The bound then follows by replacing <span class="inline-math">\(e^s\)</span> by <span class="inline-math">\(e\)</span> in the integral. At <span class="inline-math">\(t=1\)</span> the first three approximations are <span class="inline-math">\(1,2,5/2\)</span>.</p>
+</div>
+</section>
+<section id="stability">
+<h2>C.3 Stability by Grönwall's inequality</h2>
+<div class="theorem">
+<h3>Theorem C.6 — Integral Grönwall inequality</h3>
+<p>Let <span class="inline-math">\(a\le b\)</span>. Suppose <span class="inline-math">\(u,\beta:[a,b]\to[0,\infty)\)</span> are continuous and <span class="inline-math">\(A\ge0\)</span> satisfies <span class="inline-math">\(u(t)\le A+\int_a^t\beta(s)u(s)\,ds\)</span> for all <span class="inline-math">\(t\in[a,b]\)</span>. Then</p>
+<div class="display-math">\[u(t)\le A\exp\!\left(\int_a^t\beta(s)\,ds\right).\tag{C.6}\]</div>
+<details><summary>Proof</summary>
+<p>Set <span class="inline-math">\(v(t)=A+\int_a^t\beta(s)u(s)\,ds\)</span> and <span class="inline-math">\(B(t)=\int_a^t\beta(s)\,ds\)</span>. Since <span class="inline-math">\(u\le v\)</span> and <span class="inline-math">\(\beta\ge0\)</span>, differentiation gives <span class="inline-math">\((e^{-B}v)'=e^{-B}\beta(u-v)\le0\)</span>. Consequently <span class="inline-math">\(e^{-B(t)}v(t)\le v(a)=A\)</span>, and <span class="inline-math">\(u(t)\le v(t)\)</span> proves the result. This also covers <span class="inline-math">\(A=0\)</span> without division by <span class="inline-math">\(v\)</span>.</p>
+</details>
+</div>
+<div class="theorem">
+<h3>Corollary C.7 — Stability for a common time interval</h3>
+<p>Let <span class="inline-math">\(x\)</span> and <span class="inline-math">\(y\)</span> solve <span class="inline-math">\(x'=F(t,x)\)</span> and <span class="inline-math">\(y'=G(t,y)\)</span> on <span class="inline-math">\([a,b]\)</span>. Suppose both fields are defined at both paths, <span class="inline-math">\(|F(t,x(t))-F(t,y(t))|\le L|x(t)-y(t)|\)</span> with <span class="inline-math">\(L\ge0\)</span>, and <span class="inline-math">\(|F(t,y(t))-G(t,y(t))|\le\eta\)</span> with <span class="inline-math">\(\eta\ge0\)</span>. Then</p>
+<div class="display-math">\[|x(t)-y(t)|\le \bigl(|x(a)-y(a)|+\eta(b-a)\bigr)e^{L(t-a)}.\tag{C.7}\]</div>
+<details><summary>Proof</summary>
+<p>Subtract the integral equations. At each time in the integral, add and subtract <span class="inline-math">\(F(s,y(s))\)</span> and apply the two hypotheses. The resulting inequality is <span class="inline-math">\(|x(t)-y(t)|\le |x(a)-y(a)|+\eta(t-a)+L\int_a^t|x(s)-y(s)|\,ds\)</span>. Bound <span class="inline-math">\(t-a\)</span> by <span class="inline-math">\(b-a\)</span> and apply Theorem C.6 with the constant function <span class="inline-math">\(\beta=L\)</span>.</p>
+</details>
+</div>
+</section>
+<section id="continuation">
+<h2>C.4 Continuation and finite endpoints</h2>
+<div class="theorem">
+<h3>Theorem C.8 — Continuation inside the equation domain</h3>
+<p>Let <span class="inline-math">\(D\subseteq\mathbb R\times\mathbb R^d\)</span> be open and let <span class="inline-math">\(F:D\to\mathbb R^d\)</span> be continuous. Assume every point of <span class="inline-math">\(D\)</span> lies at the center of a closed time-state rectangle contained in <span class="inline-math">\(D\)</span> on which the state Lipschitz condition of Theorem C.4 holds. Given initial data in <span class="inline-math">\(D\)</span>, there is a unique solution on a maximal open interval <span class="inline-math">\((\alpha,\omega)\)</span> containing the initial time. If <span class="inline-math">\(\omega&lt;\infty\)</span>, its graph near <span class="inline-math">\(\omega\)</span> is not contained in any compact subset of <span class="inline-math">\(D\)</span>. The analogous statement holds at a finite left endpoint.</p>
+<details><summary>Proof</summary>
+<p>Theorem C.4 supplies a solution near the initial time. If two solutions share the initial data on intersecting intervals, the set of times in the intersection where they agree is nonempty and closed by continuity. At each common graph point their paths remain in a local rectangle for nearby times. Local uniqueness from Theorem C.4 makes the agreement set relatively open. The intersection is an interval, hence connected, and the two solutions agree throughout. Taking the union of all open intervals of existence gives an open interval, since they all contain the initial time. Agreement on overlaps defines one solution on the union, which is maximal by construction.</p>
+<p>Suppose <span class="inline-math">\(\omega&lt;\infty\)</span> and the graph for <span class="inline-math">\(\tau\le t&lt;\omega\)</span> lies in a compact <span class="inline-math">\(K\subseteq D\)</span>. The continuity of <span class="inline-math">\(F\)</span> bounds <span class="inline-math">\(|F|\le M\)</span> on <span class="inline-math">\(K\)</span>. For <span class="inline-math">\(s,t\)</span> on this tail the integral equation gives <span class="inline-math">\(|x(t)-x(s)|\le M|t-s|\)</span>. In particular any sequence of times tending to <span class="inline-math">\(\omega\)</span> gives a Cauchy sequence of states with a Euclidean limit <span class="inline-math">\(x_*\)</span>, and the same estimate shows <span class="inline-math">\(x(t)\to x_*\)</span> along the entire tail. The graph limit <span class="inline-math">\((\omega,x_*)\)</span> belongs to <span class="inline-math">\(K\)</span> by closedness. Continuity allows the integral equation to extend to <span class="inline-math">\(t=\omega\)</span>; the left derivative there equals <span class="inline-math">\(F(\omega,x_*)\)</span> by the fundamental theorem of calculus. A local solution through <span class="inline-math">\((\omega,x_*)\)</span> extends the path to the right. Joining at the common state gives a differentiable solution because the one-sided derivatives both equal <span class="inline-math">\(F(\omega,x_*)\)</span>, contradicting maximality.</p>
+<p>For a left endpoint apply the right-endpoint argument to the time-reversed field <span class="inline-math">\((t,x)\mapsto-F(-t,x)\)</span>, which has the same continuity and local Lipschitz properties on the reflected domain.</p>
+</details>
+</div>
+<div class="example">
+<h3>Example C.9 — Blow-up despite a smooth field</h3>
+<p>For <span class="inline-math">\(x'=x^2\)</span> and <span class="inline-math">\(x(0)=1\)</span>, the function <span class="inline-math">\(x(t)=1/(1-t)\)</span> is a solution on <span class="inline-math">\((-\infty,1)\)</span>, as differentiation verifies. The field has a finite state Lipschitz constant on every bounded rectangle, since <span class="inline-math">\(|u^2-v^2|\le (|u|+|v|)|u-v|\)</span>. No solution through the data extends across time <span class="inline-math">\(1\)</span>, because it agrees with this function before that time and the function diverges. The graph leaves every compact set near the finite endpoint.</p>
+</div>
+</section>
+<section id="takeaways">
+<h2>C.5 Takeaways and check</h2>
+<ul>
+<li>A short time interval controls both the displacement of Picard iterates and the contraction factor.</li>
+<li>Gronwall's inequality makes a bound on the field difference into a bound on solution separation.</li>
+<li>A finite endpoint can arise from an unbounded trajectory or from approaching the boundary of the domain.</li>
+</ul>
+<details><summary>Check the contraction factor</summary>
+<p>If <span class="inline-math">\(L=4\)</span>, a half-width of <span class="inline-math">\(1/4\)</span> gives <span class="inline-math">\(hL=1\)</span> and does not give a strict contraction. A half-width of <span class="inline-math">\(1/8\)</span> gives <span class="inline-math">\(hL=1/2\)</span>. The rectangle inclusion and displacement condition <span class="inline-math">\(hM\le b\)</span> must also hold.</p>
+</details>
+</section>
+
+<section id="references">
+<h2>C.6 References</h2>
+<p>Jiří Lebl, <cite>Basic Analysis I: Introduction to Real Analysis</cite>, version 6.3, <a href="https://github.com/jirilebl/ra/blob/v6.3/ch-metric.tex#L3399">Fixed point theorem and Picard's theorem again</a>. That treatment states the contraction principle and proves local existence for scalar equations. Lebl's <cite>Notes on Diffy Qs</cite> also states a <a href="https://github.com/jirilebl/diffyqs/blob/f8ff206f7d991840dc9b5f9b1f5c7c606c48776f/ch-systems.tex#L487">systems version under continuous state derivatives</a>. The proof here uses the state Lipschitz condition directly.</p>
+</section>
