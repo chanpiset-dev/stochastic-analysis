@@ -1,0 +1,31 @@
+name: Textbook validation
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install beautifulsoup4 playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: python build.py
+      - run: node tests/numerical_test.js
+      - run: python tests/generated.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: validation-audits
+          path: audits/
