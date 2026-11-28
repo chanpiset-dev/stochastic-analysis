@@ -17,7 +17,7 @@ Place formal definitions before dependent examples. Restate the minimal local da
 Display UM Chanpiset on the book title page only, not chapter content or chapter browser titles. Retain author metadata. Verify sequential statement numbering, valid section nesting, local cross-reference targets, and mathematical hypotheses before release. Do not claim exact reference correspondence or browser validation without evidence.
 
 ## Batch workflow
-Read MASTER_PROMPT.md, PROJECT_STATE.md, DECISIONS.md, DESIGN_SYSTEM.md, QUALITY_GATES.md and SESSION_RECOVERY.md. Batch plan approval replaces individual chapter plan approvals within its explicit scope. Until approval, planning only. Record evidence and state at every checkpoint. No production merge without separate explicit approval.
+Read MASTER_PROMPT.md, PROJECT_STATE.md, DECISIONS.md, DESIGN_SYSTEM.md, QUALITY_GATES.md and SESSION_RECOVERY.md. Explicit launch of the full-textbook Codex workflow replaces routine chapter and part approvals within that scope. Until launch, newly expanded scope is planning only. Record evidence and state at every checkpoint. No production merge without separate explicit approval.
 
 ## Autonomous execution
-Follow AUTONOMOUS_PROTOCOL.md and CODEX_EXECUTION.md. Use tasks/part01.json as the dependency ledger; run scripts/quality_gate.py. Checkpoint actual evidence and never mark blocked tasks complete.
+Follow AUTONOMOUS_PROTOCOL.md and CODEX_EXECUTION.md. Use tasks/textbook.json as the dependency ledger; run scripts/quality_gate.py. Checkpoint actual evidence and never mark blocked tasks complete.

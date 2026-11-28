@@ -1,0 +1,1600 @@
+{
+  "schema": 1,
+  "branch": "feature/chapter-01",
+  "authorization": "Infrastructure approved; full textbook execution starts only upon explicit author launch in Codex",
+  "chapters": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "appendices": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+  ],
+  "tasks": [
+    {
+      "id": "infrastructure",
+      "depends": [],
+      "status": "ready",
+      "description": "Resolve CI failure 46155761182; implement appendix manifest/build/navigation support and validate scheduler"
+    },
+    {
+      "id": "appA-manuscript",
+      "unit": "A",
+      "depends": [
+        "infrastructure"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "appA-review",
+      "unit": "A",
+      "depends": [
+        "appA-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "appA-implement",
+      "unit": "A",
+      "depends": [
+        "appA-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "appA-validate",
+      "unit": "A",
+      "depends": [
+        "appA-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "appC-manuscript",
+      "unit": "C",
+      "depends": [
+        "infrastructure",
+        "appA-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "appC-review",
+      "unit": "C",
+      "depends": [
+        "appC-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "appC-implement",
+      "unit": "C",
+      "depends": [
+        "appC-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "appC-validate",
+      "unit": "C",
+      "depends": [
+        "appC-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch01-manuscript",
+      "unit": "1",
+      "depends": [
+        "infrastructure",
+        "appA-validate"
+      ],
+      "status": "pending",
+      "description": "Audit and remediate existing manuscript"
+    },
+    {
+      "id": "ch01-review",
+      "unit": "1",
+      "depends": [
+        "ch01-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch01-implement",
+      "unit": "1",
+      "depends": [
+        "ch01-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch01-validate",
+      "unit": "1",
+      "depends": [
+        "ch01-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch02-manuscript",
+      "unit": "2",
+      "depends": [
+        "infrastructure",
+        "ch01-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch02-review",
+      "unit": "2",
+      "depends": [
+        "ch02-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch02-implement",
+      "unit": "2",
+      "depends": [
+        "ch02-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch02-validate",
+      "unit": "2",
+      "depends": [
+        "ch02-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "appB-manuscript",
+      "unit": "B",
+      "depends": [
+        "infrastructure",
+        "ch02-validate",
+        "appA-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "appB-review",
+      "unit": "B",
+      "depends": [
+        "appB-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "appB-implement",
+      "unit": "B",
+      "depends": [
+        "appB-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "appB-validate",
+      "unit": "B",
+      "depends": [
+        "appB-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "appD-manuscript",
+      "unit": "D",
+      "depends": [
+        "infrastructure",
+        "appA-validate",
+        "ch02-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "appD-review",
+      "unit": "D",
+      "depends": [
+        "appD-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "appD-implement",
+      "unit": "D",
+      "depends": [
+        "appD-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "appD-validate",
+      "unit": "D",
+      "depends": [
+        "appD-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch03-manuscript",
+      "unit": "3",
+      "depends": [
+        "infrastructure",
+        "ch02-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch03-review",
+      "unit": "3",
+      "depends": [
+        "ch03-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch03-implement",
+      "unit": "3",
+      "depends": [
+        "ch03-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch03-validate",
+      "unit": "3",
+      "depends": [
+        "ch03-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch04-manuscript",
+      "unit": "4",
+      "depends": [
+        "infrastructure",
+        "ch03-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch04-review",
+      "unit": "4",
+      "depends": [
+        "ch04-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch04-implement",
+      "unit": "4",
+      "depends": [
+        "ch04-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch04-validate",
+      "unit": "4",
+      "depends": [
+        "ch04-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "appE-manuscript",
+      "unit": "E",
+      "depends": [
+        "infrastructure",
+        "ch03-validate",
+        "ch04-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "appE-review",
+      "unit": "E",
+      "depends": [
+        "appE-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "appE-implement",
+      "unit": "E",
+      "depends": [
+        "appE-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "appE-validate",
+      "unit": "E",
+      "depends": [
+        "appE-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch05-manuscript",
+      "unit": "5",
+      "depends": [
+        "infrastructure",
+        "ch03-validate",
+        "ch04-validate",
+        "appB-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch05-review",
+      "unit": "5",
+      "depends": [
+        "ch05-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch05-implement",
+      "unit": "5",
+      "depends": [
+        "ch05-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch05-validate",
+      "unit": "5",
+      "depends": [
+        "ch05-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch06-manuscript",
+      "unit": "6",
+      "depends": [
+        "infrastructure",
+        "ch04-validate",
+        "ch05-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch06-review",
+      "unit": "6",
+      "depends": [
+        "ch06-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch06-implement",
+      "unit": "6",
+      "depends": [
+        "ch06-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch06-validate",
+      "unit": "6",
+      "depends": [
+        "ch06-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch07-manuscript",
+      "unit": "7",
+      "depends": [
+        "infrastructure",
+        "ch06-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch07-review",
+      "unit": "7",
+      "depends": [
+        "ch07-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch07-implement",
+      "unit": "7",
+      "depends": [
+        "ch07-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch07-validate",
+      "unit": "7",
+      "depends": [
+        "ch07-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch08-manuscript",
+      "unit": "8",
+      "depends": [
+        "infrastructure",
+        "ch07-validate",
+        "appA-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch08-review",
+      "unit": "8",
+      "depends": [
+        "ch08-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch08-implement",
+      "unit": "8",
+      "depends": [
+        "ch08-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch08-validate",
+      "unit": "8",
+      "depends": [
+        "ch08-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch09-manuscript",
+      "unit": "9",
+      "depends": [
+        "infrastructure",
+        "ch08-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch09-review",
+      "unit": "9",
+      "depends": [
+        "ch09-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch09-implement",
+      "unit": "9",
+      "depends": [
+        "ch09-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch09-validate",
+      "unit": "9",
+      "depends": [
+        "ch09-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch10-manuscript",
+      "unit": "10",
+      "depends": [
+        "infrastructure",
+        "ch08-validate",
+        "ch09-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch10-review",
+      "unit": "10",
+      "depends": [
+        "ch10-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch10-implement",
+      "unit": "10",
+      "depends": [
+        "ch10-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch10-validate",
+      "unit": "10",
+      "depends": [
+        "ch10-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch11-manuscript",
+      "unit": "11",
+      "depends": [
+        "infrastructure",
+        "ch06-validate",
+        "ch10-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch11-review",
+      "unit": "11",
+      "depends": [
+        "ch11-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch11-implement",
+      "unit": "11",
+      "depends": [
+        "ch11-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch11-validate",
+      "unit": "11",
+      "depends": [
+        "ch11-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch12-manuscript",
+      "unit": "12",
+      "depends": [
+        "infrastructure",
+        "appB-validate",
+        "ch11-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch12-review",
+      "unit": "12",
+      "depends": [
+        "ch12-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch12-implement",
+      "unit": "12",
+      "depends": [
+        "ch12-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch12-validate",
+      "unit": "12",
+      "depends": [
+        "ch12-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch13-manuscript",
+      "unit": "13",
+      "depends": [
+        "infrastructure",
+        "ch12-validate",
+        "ch09-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch13-review",
+      "unit": "13",
+      "depends": [
+        "ch13-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch13-implement",
+      "unit": "13",
+      "depends": [
+        "ch13-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch13-validate",
+      "unit": "13",
+      "depends": [
+        "ch13-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch14-manuscript",
+      "unit": "14",
+      "depends": [
+        "infrastructure",
+        "ch13-validate",
+        "appC-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch14-review",
+      "unit": "14",
+      "depends": [
+        "ch14-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch14-implement",
+      "unit": "14",
+      "depends": [
+        "ch14-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch14-validate",
+      "unit": "14",
+      "depends": [
+        "ch14-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch15-manuscript",
+      "unit": "15",
+      "depends": [
+        "infrastructure",
+        "ch14-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch15-review",
+      "unit": "15",
+      "depends": [
+        "ch15-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch15-implement",
+      "unit": "15",
+      "depends": [
+        "ch15-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch15-validate",
+      "unit": "15",
+      "depends": [
+        "ch15-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch16-manuscript",
+      "unit": "16",
+      "depends": [
+        "infrastructure",
+        "ch15-validate",
+        "appE-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch16-review",
+      "unit": "16",
+      "depends": [
+        "ch16-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch16-implement",
+      "unit": "16",
+      "depends": [
+        "ch16-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch16-validate",
+      "unit": "16",
+      "depends": [
+        "ch16-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch17-manuscript",
+      "unit": "17",
+      "depends": [
+        "infrastructure",
+        "ch13-validate",
+        "ch14-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch17-review",
+      "unit": "17",
+      "depends": [
+        "ch17-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch17-implement",
+      "unit": "17",
+      "depends": [
+        "ch17-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch17-validate",
+      "unit": "17",
+      "depends": [
+        "ch17-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch18-manuscript",
+      "unit": "18",
+      "depends": [
+        "infrastructure",
+        "ch14-validate",
+        "ch10-validate",
+        "appB-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch18-review",
+      "unit": "18",
+      "depends": [
+        "ch18-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch18-implement",
+      "unit": "18",
+      "depends": [
+        "ch18-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch18-validate",
+      "unit": "18",
+      "depends": [
+        "ch18-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch19-manuscript",
+      "unit": "19",
+      "depends": [
+        "infrastructure",
+        "ch18-validate",
+        "appD-validate"
+      ],
+      "status": "pending",
+      "description": "Audit and remediate existing manuscript"
+    },
+    {
+      "id": "ch19-review",
+      "unit": "19",
+      "depends": [
+        "ch19-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch19-implement",
+      "unit": "19",
+      "depends": [
+        "ch19-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch19-validate",
+      "unit": "19",
+      "depends": [
+        "ch19-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch20-manuscript",
+      "unit": "20",
+      "depends": [
+        "infrastructure",
+        "ch19-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch20-review",
+      "unit": "20",
+      "depends": [
+        "ch20-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch20-implement",
+      "unit": "20",
+      "depends": [
+        "ch20-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch20-validate",
+      "unit": "20",
+      "depends": [
+        "ch20-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch21-manuscript",
+      "unit": "21",
+      "depends": [
+        "infrastructure",
+        "ch20-validate",
+        "ch10-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch21-review",
+      "unit": "21",
+      "depends": [
+        "ch21-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch21-implement",
+      "unit": "21",
+      "depends": [
+        "ch21-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch21-validate",
+      "unit": "21",
+      "depends": [
+        "ch21-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch22-manuscript",
+      "unit": "22",
+      "depends": [
+        "infrastructure",
+        "ch21-validate",
+        "ch13-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch22-review",
+      "unit": "22",
+      "depends": [
+        "ch22-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch22-implement",
+      "unit": "22",
+      "depends": [
+        "ch22-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch22-validate",
+      "unit": "22",
+      "depends": [
+        "ch22-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch23-manuscript",
+      "unit": "23",
+      "depends": [
+        "infrastructure",
+        "ch20-validate",
+        "ch16-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch23-review",
+      "unit": "23",
+      "depends": [
+        "ch23-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch23-implement",
+      "unit": "23",
+      "depends": [
+        "ch23-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch23-validate",
+      "unit": "23",
+      "depends": [
+        "ch23-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch24-manuscript",
+      "unit": "24",
+      "depends": [
+        "infrastructure",
+        "ch23-validate",
+        "ch21-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch24-review",
+      "unit": "24",
+      "depends": [
+        "ch24-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch24-implement",
+      "unit": "24",
+      "depends": [
+        "ch24-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch24-validate",
+      "unit": "24",
+      "depends": [
+        "ch24-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch25-manuscript",
+      "unit": "25",
+      "depends": [
+        "infrastructure",
+        "ch14-validate",
+        "ch20-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch25-review",
+      "unit": "25",
+      "depends": [
+        "ch25-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch25-implement",
+      "unit": "25",
+      "depends": [
+        "ch25-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch25-validate",
+      "unit": "25",
+      "depends": [
+        "ch25-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch26-manuscript",
+      "unit": "26",
+      "depends": [
+        "infrastructure",
+        "ch25-validate",
+        "ch22-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch26-review",
+      "unit": "26",
+      "depends": [
+        "ch26-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch26-implement",
+      "unit": "26",
+      "depends": [
+        "ch26-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch26-validate",
+      "unit": "26",
+      "depends": [
+        "ch26-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch27-manuscript",
+      "unit": "27",
+      "depends": [
+        "infrastructure",
+        "ch15-validate",
+        "ch17-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch27-review",
+      "unit": "27",
+      "depends": [
+        "ch27-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch27-implement",
+      "unit": "27",
+      "depends": [
+        "ch27-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch27-validate",
+      "unit": "27",
+      "depends": [
+        "ch27-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch28-manuscript",
+      "unit": "28",
+      "depends": [
+        "infrastructure",
+        "ch27-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch28-review",
+      "unit": "28",
+      "depends": [
+        "ch28-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch28-implement",
+      "unit": "28",
+      "depends": [
+        "ch28-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch28-validate",
+      "unit": "28",
+      "depends": [
+        "ch28-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch29-manuscript",
+      "unit": "29",
+      "depends": [
+        "infrastructure",
+        "ch28-validate",
+        "ch22-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch29-review",
+      "unit": "29",
+      "depends": [
+        "ch29-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch29-implement",
+      "unit": "29",
+      "depends": [
+        "ch29-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch29-validate",
+      "unit": "29",
+      "depends": [
+        "ch29-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch30-manuscript",
+      "unit": "30",
+      "depends": [
+        "infrastructure",
+        "ch29-validate",
+        "ch16-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch30-review",
+      "unit": "30",
+      "depends": [
+        "ch30-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch30-implement",
+      "unit": "30",
+      "depends": [
+        "ch30-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch30-validate",
+      "unit": "30",
+      "depends": [
+        "ch30-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "appF-manuscript",
+      "unit": "F",
+      "depends": [
+        "infrastructure",
+        "ch11-validate",
+        "ch13-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "appF-review",
+      "unit": "F",
+      "depends": [
+        "appF-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "appF-implement",
+      "unit": "F",
+      "depends": [
+        "appF-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "appF-validate",
+      "unit": "F",
+      "depends": [
+        "appF-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "appG-manuscript",
+      "unit": "G",
+      "depends": [
+        "infrastructure",
+        "ch30-validate",
+        "ch26-validate",
+        "appF-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "appG-review",
+      "unit": "G",
+      "depends": [
+        "appG-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "appG-implement",
+      "unit": "G",
+      "depends": [
+        "appG-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "appG-validate",
+      "unit": "G",
+      "depends": [
+        "appG-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "appH-manuscript",
+      "unit": "H",
+      "depends": [
+        "infrastructure",
+        "ch30-validate",
+        "ch26-validate",
+        "appE-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "appH-review",
+      "unit": "H",
+      "depends": [
+        "appH-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "appH-implement",
+      "unit": "H",
+      "depends": [
+        "appH-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "appH-validate",
+      "unit": "H",
+      "depends": [
+        "appH-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "part1-preview",
+      "depends": [
+        "ch01-validate",
+        "ch02-validate",
+        "ch03-validate",
+        "ch04-validate",
+        "ch05-validate",
+        "ch06-validate"
+      ],
+      "status": "pending",
+      "description": "Integrated academic audit, CI and verified preview; continue without approval"
+    },
+    {
+      "id": "part2-preview",
+      "depends": [
+        "ch07-validate",
+        "ch08-validate",
+        "ch09-validate",
+        "ch10-validate",
+        "ch11-validate"
+      ],
+      "status": "pending",
+      "description": "Integrated academic audit, CI and verified preview; continue without approval"
+    },
+    {
+      "id": "part3-preview",
+      "depends": [
+        "ch12-validate",
+        "ch13-validate",
+        "ch14-validate",
+        "ch15-validate",
+        "ch16-validate",
+        "ch17-validate"
+      ],
+      "status": "pending",
+      "description": "Integrated academic audit, CI and verified preview; continue without approval"
+    },
+    {
+      "id": "part4-preview",
+      "depends": [
+        "ch18-validate",
+        "ch19-validate",
+        "ch20-validate",
+        "ch21-validate",
+        "ch22-validate"
+      ],
+      "status": "pending",
+      "description": "Integrated academic audit, CI and verified preview; continue without approval"
+    },
+    {
+      "id": "part5-preview",
+      "depends": [
+        "ch23-validate",
+        "ch24-validate",
+        "ch25-validate",
+        "ch26-validate"
+      ],
+      "status": "pending",
+      "description": "Integrated academic audit, CI and verified preview; continue without approval"
+    },
+    {
+      "id": "part6-preview",
+      "depends": [
+        "ch27-validate",
+        "ch28-validate",
+        "ch29-validate",
+        "ch30-validate"
+      ],
+      "status": "pending",
+      "description": "Integrated academic audit, CI and verified preview; continue without approval"
+    },
+    {
+      "id": "global-review",
+      "depends": [
+        "part1-preview",
+        "part2-preview",
+        "part3-preview",
+        "part4-preview",
+        "part5-preview",
+        "part6-preview",
+        "appA-validate",
+        "appC-validate",
+        "appB-validate",
+        "appD-validate",
+        "appE-validate",
+        "appF-validate",
+        "appG-validate",
+        "appH-validate"
+      ],
+      "status": "pending",
+      "description": "Global statement dependencies, bibliography, notation, accessibility and full regression audit"
+    },
+    {
+      "id": "final-preview",
+      "depends": [
+        "global-review"
+      ],
+      "status": "pending",
+      "description": "Full textbook technical integration and verified preview"
+    },
+    {
+      "id": "author-review",
+      "depends": [
+        "final-preview"
+      ],
+      "status": "pending",
+      "description": "Stop for final author publication review; never merge"
+    }
+  ]
+}
