@@ -13,3 +13,9 @@ Manuscript baseline: `0f8beec`. The independent reviewer inspected the numbered 
 | A.12 | No defect found. The endpoint limit and the uniform bound on each smaller interval are valid. | Retained. |
 
 Source correspondence is recorded in SOURCE_LEDGER.md. This review is independent critical review, with no claim of formal certification.
+
+## Technical validation
+
+The full textbook development gate passed locally on implementation commit `f928971` with Python 3.12, Node 22 and system Chromium. It includes the 31 numerical regressions, Chapter 19 generated tests, Chapter 1 controls, Appendix A exact numerical and keyboard checks, the generic expanded-math suite and the synthetic appendix fixture.
+
+Appendix A's generic checks passed at 1280, 768, 390 and 320 pixels with no page errors, math errors, broken local links, repeated IDs, unnamed inputs, author attribution in the chapter, or page overflow. See appendixA-browser-results.json. Rendered power-figure evidence is stored at 1280 and 390 pixels. Hosted and physical-device checks remain part of integration.

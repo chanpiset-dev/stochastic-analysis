@@ -18,3 +18,5 @@ Appendix A manuscript checkpoint: `manuscripts/appendix-a.html` contains the ori
 Appendix A review complete. The independent reviewer found no substantive proof defects and identified four minor exposition corrections, which are recorded in audits/appendixA-review.md. Next implement and validate the figures and register Appendix A in the manifest.
 
 Appendix A implementation registered at src/appendices/a.html with two interactive figures and an exact benchmark suite at tests/appendixA.py. The benchmark suite passed at all four required widths. Run the full development gate before completing appA-validate.
+
+Appendix A passed the full local textbook development gate on `f928971` and is complete through its unit validation task. The audit preserves viewport results and screenshots. The next eligible manuscript is Appendix C; Chapter 1's audit is also eligible. The existing source ledger's exact Tao mappings are still open.

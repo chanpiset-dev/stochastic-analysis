@@ -88,8 +88,9 @@
       "depends": [
         "appA-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full development gate passed on f928971; audits/appendixA-review.md, appendixA-browser-results.json and four-width exact figure checks"
     },
     {
       "id": "appC-manuscript",
