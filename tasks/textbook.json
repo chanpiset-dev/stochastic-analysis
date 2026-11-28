@@ -191,8 +191,9 @@
       "depends": [
         "ch02-manuscript"
       ],
-      "status": "pending",
-      "description": "Statement-level adversarial review and source verification"
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent statement-level review and corrections in audits/chapter02-review.md; exact source locators in SOURCE_LEDGER.md."
     },
     {
       "id": "ch02-implement",

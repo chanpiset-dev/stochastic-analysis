@@ -36,3 +36,5 @@ The author supplied the preliminary Tao PDF. The independent source audit and pr
 Chapter 1 completed its full local development gate after the source update. All 31 numerical regressions, browser controls, expanded math and appendix fixture passed. The ledger now admits the Chapter 2 manuscript.
 
 Chapter 2 manuscript is drafted in manuscripts/chapter02.html with exact printed source locators. Independent review and the seven planned figures are next.
+
+Chapter 2 independent review is complete. Proof precision edits and source evidence are recorded in audits/chapter02-review.md. The next eligible task is Chapter 2 implementation and figures.
