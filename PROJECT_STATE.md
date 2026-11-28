@@ -42,3 +42,5 @@ Chapter 2 independent review is complete. Proof precision edits and source evide
 Chapter 2 is registered and complete through the local development gate. Seven figures and exact area/section benchmarks passed at 1280, 768, 390 and 320 pixels. Source, mathematical and technical evidence is in audits/chapter02-review.md and SOURCE_LEDGER.md. Appendix B is next in ledger order. No part milestone is ready for deployment.
 
 Appendix B manuscript complete through drafting, with pinned reference locators and complete proofs independent of Radon–Nikodym.
+
+Appendix B independent review complete through B.8. Next implement the two norm and projection figures and run the development gate.

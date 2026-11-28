@@ -233,8 +233,9 @@
       "depends": [
         "appB-manuscript"
       ],
-      "status": "pending",
-      "description": "Statement-level adversarial review and source verification"
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent review in audits/appendixB-review.md; requested precision corrections made."
     },
     {
       "id": "appB-implement",
