@@ -68,8 +68,9 @@
       "depends": [
         "appA-manuscript"
       ],
-      "status": "pending",
-      "description": "Statement-level adversarial review and source verification"
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "audits/appendixA-review.md; independent reviewer and corrected manuscript; SOURCE_LEDGER.md"
     },
     {
       "id": "appA-implement",
