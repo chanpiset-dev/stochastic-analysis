@@ -23,7 +23,7 @@ with sync_playwright() as p:
         assert '1.000' in page.locator('#threshold-value').inner_text()
         page.locator('#dyadic').fill('4')
         assert page.locator('#simple-plot rect').count()==16
-        assert page.locator('.venn-panel svg').count()==6
+        assert page.locator('.venn-panel > svg').count()==6
         assert page.locator('#setops').count()==0
         page.locator('#continuity').fill('4')
         assert '0.800' in page.locator('#continuity-value').inner_text()
