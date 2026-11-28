@@ -399,8 +399,9 @@
       "depends": [
         "appE-manuscript"
       ],
-      "status": "pending",
-      "description": "Statement-level adversarial review and source verification"
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent proof review and clarifications in audits/appendixE-review.md."
     },
     {
       "id": "appE-implement",
