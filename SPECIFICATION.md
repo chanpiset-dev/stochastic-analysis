@@ -21,3 +21,6 @@ Use the heat-equation exposition's editorial CSS and scientific controls as a re
 
 ### Formal mathematical exposition
 Definitions must specify domains, codomains, quantified conditions and defining formulas where applicable. Theorems must state hypotheses and conclusions explicitly. Integrate formulas into proofs at the step where they are used; do not append symbolic summaries as a substitute for reasoning. For constructive results give the actual construction, verify admissibility, and prove convergence or other claimed properties. Provide concise interpretation and concrete examples after formal statements where appropriate.
+
+### Pedagogical coherence
+Place formal definitions before dependent examples. Restate the minimal local data (space, sigma-algebra, function, measure) in examples; show explicit preimages or calculations. Prove connecting results, especially finite partition measurability before simple functions. Use short mathematical transitions and preserve stable cross-reference identifiers. Audit each section for forward dependencies, examples, proof completeness and notation.
