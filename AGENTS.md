@@ -12,3 +12,6 @@ Definitions must specify domains, codomains, quantified conditions and defining 
 
 ### Pedagogical coherence
 Place formal definitions before dependent examples. Restate the minimal local data (space, sigma-algebra, function, measure) in examples; show explicit preimages or calculations. Prove connecting results, especially finite partition measurability before simple functions. Use short mathematical transitions and preserve stable cross-reference identifiers. Audit each section for forward dependencies, examples, proof completeness and notation.
+
+### Authorship and final audit
+Display UM Chanpiset on the book title page only, not chapter content or chapter browser titles. Retain author metadata. Verify sequential statement numbering, valid section nesting, local cross-reference targets, and mathematical hypotheses before release. Do not claim exact reference correspondence or browser validation without evidence.

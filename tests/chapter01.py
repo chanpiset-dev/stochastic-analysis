@@ -41,6 +41,10 @@ with sync_playwright() as p:
         page.locator('main .inline-math mjx-container').first.wait_for(timeout=20000)
         assert page.evaluate("""() => {const ids=[...document.querySelectorAll('[id]')].map(e=>e.id);return ids.length===new Set(ids).size}"""), 'Duplicate DOM IDs'
         assert not errors, errors
+        assert 'UM Chanpiset' not in page.locator('main').inner_text()
+        assert 'UM Chanpiset' not in page.title()
+        assert page.evaluate("""() => [...document.querySelectorAll('main a[href^="#"]')].every(a=>document.getElementById(a.hash.slice(1)))""")
+        assert page.evaluate("""() => [...document.querySelectorAll('main .theorem h3')].every(h=>h.closest('section'))""")
         page.close()
     browser.close()
 print('Chapter 1 interactive smoke checks passed')
