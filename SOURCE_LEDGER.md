@@ -61,3 +61,13 @@ The locators refer to the same inspected Tao preliminary PDF and use printed pag
 | 2.11–2.13 | Ex. 1.7.18, p. 194, Prop. 1.7.11, pp. 197–198, Thm. 1.7.15, pp. 200–201, Cor. 1.7.19, p. 203 | Product sigma-algebra and Tonelli on the product sigma-algebra before completion. The manuscript constructs product measure directly by section integration. |
 | 2.14 | Thm. 1.7.21, pp. 204–205; Ex. 1.7.23, p. 205 | Signed Fubini and the need for absolute integrability. Chapter 2 states the product-measurable case and proves the counting-measure counterexample independently. |
 | 2.15 | Ex. 1.4.38(ii), p. 103 | Change of measure by pushforward. The independently written proof treats the nonnegative case and the integrability equivalence. |
+
+## Appendix B — Functional analysis
+
+Cross-checked against mathlib source pinned to revision 02a839bc624a28155c9f37ede1e7945c955633f4. These are source correspondences to the mathematical claims, with original proofs in the appendix. No Lean certification of the manuscript is claimed.
+
+| Results | Inspected source locator | Scope |
+|---|---|---|
+| B.1–B.4 | [MeanInequalities.lean](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/MeasureTheory/Integral/MeanInequalities.lean#L202) \`lintegral_mul_le_Lp_mul_Lq\` and \`lintegral_Lp_add_le\`. [Complete.lean](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/MeasureTheory/Function/LpSpace/Complete.lean#L387) \`Lp.instCompleteSpace\`. Tao preliminary PDF, pp. 69–70, also describes the quotient and the real-norm completeness question at exponent one. | Verified finite Hölder and Minkowski counterparts and completeness. The appendix directly proves real-valued results and also treats the endpoint inequalities separately. |
+| B.5–B.7 | [Projection/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean#L164) \`starProjection_inner_eq_zero\` and \`starProjection_minimal\`. | Verified orthogonality and minimum distance. Bilinear identities are derived independently. |
+| B.8 | [Dual.lean](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Analysis/InnerProductSpace/Dual.lean#L133) \`InnerProductSpace.toDual\`. | Verified Fréchet–Riesz as an isometric representation. Our real-valued specialization proceeds directly from projection onto the kernel. |
