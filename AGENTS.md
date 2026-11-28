@@ -15,3 +15,6 @@ Place formal definitions before dependent examples. Restate the minimal local da
 
 ### Authorship and final audit
 Display UM Chanpiset on the book title page only, not chapter content or chapter browser titles. Retain author metadata. Verify sequential statement numbering, valid section nesting, local cross-reference targets, and mathematical hypotheses before release. Do not claim exact reference correspondence or browser validation without evidence.
+
+## Batch workflow
+Read MASTER_PROMPT.md, PROJECT_STATE.md, DECISIONS.md, DESIGN_SYSTEM.md, QUALITY_GATES.md and SESSION_RECOVERY.md. Batch plan approval replaces individual chapter plan approvals within its explicit scope. Until approval, planning only. Record evidence and state at every checkpoint. No production merge without separate explicit approval.

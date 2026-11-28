@@ -1,0 +1,6 @@
+# Project state
+As of 2026-11-28. Active branch feature/chapter-01; draft PR #2. Baseline before workflow documentation: b0b2e347af782832c5be813a738729e521a35405. Production main must remain untouched.
+Implemented: Chapter 1 and Chapter 19; not final publication approval. Chapter 1 expanded proof revision 052608856dd80aa1c98240c4362fc689948703f5 passed CI 46153102897 and preview 46153111213. Later documentation commit b0b2e34 has no verified CI result recorded here. Preview https://chanpiset-dev.github.io/stochastic-analysis-preview/.
+Open: exact theorem-level Chapter 1 reference mapping, independent mathematical review, full expanded-proof math checks, hosted browser and physical Safari checks. Node action deprecation warnings nonblocking. Do not mark these closed without evidence.
+Active milestone: Part I, chapters 2–6, plan only. Await explicit batch implementation approval. No new chapter source changes authorized.
+On resume: inspect branch head and actual logs; reconcile this record with repository; read plans/part01.md and plans/chapter02.md. Record task status (planned, authorized, drafting, reviewed, implemented, validated, previewed, approved), commit IDs, test evidence, blockers, next action and approval scope at each checkpoint. Do not infer approval from passing CI.

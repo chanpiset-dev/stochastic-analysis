@@ -1,0 +1,8 @@
+# Quality gates
+G0 authorization: approved batch scope, dependencies, source availability, branch and production boundary.
+G1 manuscript: numbered statements, explicit domains/hypotheses, complete proofs, examples/counterexamples, notation and cross-chapter dependencies. Check null sets, infinities, limiting cases, circularity and every theorem's prerequisites.
+G2 critical review: independent reviewer or explicitly separate adversarial pass; record statement-level findings and resolutions. Source ledger records edition, page/result, claim, proof classification and verification status; unverified exact mappings remain open. No claim of formal certification from AI review.
+G3 implementation: reuse approved templates and design; stable IDs, no duplicate IDs, correct local/global anchors, author only on title page, no chapter implementation outside approval.
+G4 tests: python build.py; node tests/numerical_test.js; python tests/generated.py; python tests/chapter01.py and new chapter-specific tests. Check all expanded proofs for MathJax errors, desktop 1280/768 and mobile 390/320 overflow, keyboard/accessibility, each control and exact numerical benchmarks, deterministic reset, regression. Record actual commands, commit, results and screenshots; smoke tests not exhaustive. Hosted browser and physical device checks separately.
+G5 integration: verify actual CI logs and preview deployment, cross-chapter references, notation and dependency consistency. Record blockers; no pass for unexecuted checks. 
+G6 author review: integrated part preview, concise change summary and open issues. No merge without explicit approval. A failed mandatory gate blocks publication, not planning or remediation. 
