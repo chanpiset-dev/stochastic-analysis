@@ -88,3 +88,12 @@ Cross-checked against mathlib source pinned to revision 02a839bc624a28155c9f37ed
 | 3.4–3.6 | Tao preliminary PDF, Ex. 1.4.36(vi), p. 100 | Markov's inequality; Chebyshev follows by applying it to the squared deviation. Covariance algebra is derived independently. |
 | 3.7–3.9 | [mathlib `IndepSets.indep`](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Independence/Basic.lean#L487); Tao preliminary PDF, Prop. 1.7.11 and Thm. 1.7.21 | Generator extension and factorization context. The finite-family proof uses successive lambda-system extensions. |
 | 3.10–3.12 | [mathlib `stdGaussian_map`, `multivariateGaussian` and `covarianceBilin_multivariateGaussian`](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Distributions/Gaussian/Multivariate.lean#L125) | Verified orthogonal invariance, Gaussian construction and covariance expressions, including positive semidefinite matrices. The manuscript proves uniqueness by comparing Gram factors. |
+
+## Chapter 4 — Modes of convergence
+
+| Results | Inspected source locator | Correspondence |
+|---|---|---|
+| 4.1–4.4 | Tao preliminary PDF, §1.5, pp. 114–131, Ex. 1.5.19, p. 131, Ex. 1.4.44, p. 109 | Convergence modes, CDF criterion and Borel–Cantelli summability. The independent-events converse and subsequence argument are proved in the manuscript. |
+| 4.5–4.6 | Tao preliminary PDF, Def. 1.5.11, p. 126, and Thm. 1.5.13, p. 128 | Uniform integrability and mean convergence; Chapter 4 specializes to probability spaces. |
+| 4.7–4.8 | [mathlib \`strong_law_ae_real\`](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/StrongLaw.lean#L598) | The inspected law assumes pairwise independence and identical distributions. The chapter proves the mutual independence case using the maximal bound, truncation and summation by parts. |
+| 4.9–4.11 | [mathlib \`tendstoInDistribution_inv_sqrt_mul_sum\`](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/CentralLimitTheorem.lean#L89), [normal characteristic function](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Distributions/Gaussian/Real.lean#L483) | Verified the centered unit-variance CLT and Gaussian characteristic function. The manuscript directly proves the tight-subsequence and uniqueness steps it uses. |

@@ -347,8 +347,9 @@
         "infrastructure",
         "ch03-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original Chapter 4 proofs in manuscripts/chapter04.html through the integrable strong law and finite-variance CLT, with inspected source locators in SOURCE_LEDGER.md."
     },
     {
       "id": "ch04-review",
