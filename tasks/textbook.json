@@ -170,8 +170,9 @@
       "depends": [
         "ch01-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full textbook development gate passed after source reference update at 3ca2405, including 31 numerical checks, Chapter 1 figures and keyboard at four widths, expanded math, and appendix regression."
     },
     {
       "id": "ch02-manuscript",

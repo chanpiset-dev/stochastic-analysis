@@ -32,3 +32,5 @@ Chapter 1 manuscript audit and targeted proof clarifications are recorded in aud
 Appendix A remote validation and PR artifact runs 46158817922 (validation) and 46158817893 (artifact) succeeded on `ff2800d`. Appendix C completed the local full development gate on `062e120` with independent proof review, exact Picard benchmarks, and preserved browser evidence. No part milestone is ready for deployment. Once every currently eligible technical check finishes, the only ledger blocker is `ch01-review`. Plans for Chapter 2 and dependent units require this primary-source gate.
 
 The author supplied the preliminary Tao PDF. The independent source audit and printed-page crosswalk close Chapter 1's academic verification gate. The manuscript now references the completed crosswalk. The PDF remains outside the repository.
+
+Chapter 1 completed its full local development gate after the source update. All 31 numerical regressions, browser controls, expanded math and appendix fixture passed. The ledger now admits the Chapter 2 manuscript.
