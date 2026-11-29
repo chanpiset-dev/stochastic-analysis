@@ -194,3 +194,5 @@ Chapter 18 is registered. Gaussian convolution quadrature, composition and keybo
 Chapter 15 passed the full local development gate. Chapter 16 is eligible.
 
 Chapter 16 drafted through strong Euler and Milstein rates, a weak Euler rate, stability and the exact OU kernel benchmark.
+
+Chapter 16 independent mathematical review complete.

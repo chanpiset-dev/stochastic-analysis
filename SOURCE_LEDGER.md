@@ -183,3 +183,7 @@ The predictable integral, martingale and product formula ingredients are documen
 ## Chapter 18 — Markov semigroups
 
 The manuscript uses the independent Brownian increment input documented in Chapters 8 and 10, the Gaussian covariance characterization of Chapter 3, and the Itô and pathwise uniqueness estimates in Chapters 13–14. It derives kernel measurability, the restart property, the stated sufficient Feller conditions, generator inclusion and Dynkin's identity from those results. The convolution example follows from addition of independent Gaussian vectors.
+
+## Chapter 16 — Numerical SDEs
+
+The isometry, Itô formula and stopped moment input are documented in Chapters 12–14. The exact OU solution is in Chapter 15, and Appendix E develops coupling and exact-error benchmarks. The Euler, Milstein, weak-order and stability arguments are original derivations from those inputs. The weak estimate explicitly assumes bounded propagated derivatives of the test and does not assert that property for arbitrary tests.
