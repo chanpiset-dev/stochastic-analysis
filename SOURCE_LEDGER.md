@@ -179,3 +179,7 @@ The covariance characterization and square roots of positive semidefinite matric
 ## Chapter 17 — Measure changes
 
 The predictable integral, martingale and product formula ingredients are documented in Chapters 6, 12 and 13. Brownian increment and covariance sources are identified in Chapters 8 and 10. Novikov's sufficient condition is proved by scaling and Hölder, Girsanov by the exponential characteristic martingale, the Cameron–Martin dichotomy by a density and dyadic energy argument, and the Stratonovich identity by Chapter 13's increment estimate.
+
+## Chapter 18 — Markov semigroups
+
+The manuscript uses the independent Brownian increment input documented in Chapters 8 and 10, the Gaussian covariance characterization of Chapter 3, and the Itô and pathwise uniqueness estimates in Chapters 13–14. It derives kernel measurability, the restart property, the stated sufficient Feller conditions, generator inclusion and Dynkin's identity from those results. The convolution example follows from addition of independent Gaussian vectors.

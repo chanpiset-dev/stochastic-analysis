@@ -186,3 +186,5 @@ Appendix F passed the full local development gate.
 Chapter 17 is registered. Likelihood quadrature and four-width figure checks passed. Full development gate running.
 
 Chapter 18 drafted through transition kernels, the Feller property, generators and bounded-stop Dynkin identity.
+
+Chapter 18 independent mathematical review complete. The convolution figure is next.
