@@ -106,3 +106,5 @@ Chapter 7 is registered. Targeted browser checks passed exact interpolated varia
 Chapter 7 passed the full local development gate. The next eligible manuscript is Chapter 8, the construction of Brownian motion.
 
 Chapter 8 manuscript is drafted in manuscripts/chapter08.html, including extension, continuity, Wiener measure, dyadic refinement, bridge, and functional convergence for symmetric walks. Independent review follows.
+
+Chapter 8 independent review complete. Next register and validate the midpoint construction figure and covariance checks.
