@@ -1,0 +1,6 @@
+# Separate adversarial self-review
+28: strict separation follows from closest point of compact simplex to closed gain subspace; coordinate directions establish strict positivity. Kernel perturbations characterize constant expectations exactly. Existing proof valid but dependent on Chapter 27; now explicit.
+29: local identity was not a global replication result. Added square-integrable discounted gain extension using conditional expectation, Gaussian moments, stopped isometry and monotone convergence. Brownian filtration and deterministic initial value explicit. Does not establish bounded-integrand admissibility or general market completeness.
+30: explicit stopped increment proves conditional martingale identity; deterministic initial constant cannot repair orthogonality. Tie readout distinguishes both optimal actions. No continuous-time stopping theorem claimed.
+Figures: enriched existing readouts, not a full visual redesign. External exact references and independent human certification remain open. Full development gate not rerun; historical loopback blocker remains. No GitHub writes. Ledger identical to input.
+Fresh logs in this directory: build, structure-only, baseline numerical, three chapter scripts, expanded-proof MathJax. All returned zero; build/structure/MathJax rerun after final manuscript edits.

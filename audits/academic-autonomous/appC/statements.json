@@ -1,0 +1,110 @@
+{
+  "source": "src/appendices/c.html",
+  "sha256": "e2b46d075d30c1bacafe52af06ce7647fbf3655c96023999321d438cf3c232f8",
+  "statements": [
+    {
+      "locator": "Definition C.1 \u2014 Contractions and fixed points",
+      "section": "fixed-point",
+      "line": 7,
+      "statement": [
+        "On a metric space \\((X,d_X)\\) , a map \\(T:X\\to X\\) is a contraction if there is \\(0\\le q<1\\) with \\(d_X(Tx,Ty)\\le qd_X(x,y)\\) for all \\(x,y\\in X\\) . A fixed point is an element \\(x_*\\in X\\) satisfying \\(Tx_*=x_*\\) ."
+      ]
+    },
+    {
+      "locator": "Theorem C.2 \u2014 Contraction mapping principle",
+      "section": "fixed-point",
+      "line": 11,
+      "statement": [
+        "If \\((X,d_X)\\) is nonempty and complete and \\(T:X\\to X\\) is a contraction with constant \\(q\\) , it has exactly one fixed point \\(x_*\\) . For each starting point \\(x_0\\in X\\) , the sequence \\(x_{n+1}=Tx_n\\) satisfies",
+        "\\[d_X(x_n,x_*)\\le \\frac{q^n}{1-q}d_X(x_0,x_1),\\qquad n\\ge0.\\tag{C.1}\\]",
+        "The convention \\(q^0=1\\) includes \\(q=0\\) ."
+      ]
+    },
+    {
+      "locator": "Definition C.3 \u2014 Initial value problem",
+      "section": "local-solutions",
+      "line": 26,
+      "statement": [
+        "Let \\(d\\ge1\\) be an integer, \\(D\\subseteq\\mathbb R\\times\\mathbb R^d\\) be open, \\(F:D\\to\\mathbb R^d\\) be continuous and \\((t_0,x_0)\\in D\\) . A solution on a nondegenerate interval \\(I\\) containing \\(t_0\\) is a continuously differentiable map \\(x:I\\to\\mathbb R^d\\) with graph in \\(D\\) , satisfying \\(x(t_0)=x_0\\) and \\(x'(t)=F(t,x(t))\\) for all \\(t\\in I\\) , with one-sided derivatives at any included endpoints. The same problem can be written",
+        "\\[x(t)=x_0+\\int_{t_0}^{t} F(s,x(s))\\,ds,\\qquad t\\in I.\\tag{C.3}\\]",
+        "Integration uses the componentwise Riemann integral and the usual orientation if \\(t<t_0\\) . The fundamental theorem of calculus proves the equivalence: integrating a differentiable solution gives Equation C.3, and a continuous path satisfying Equation C.3 is continuously differentiable with the required derivative."
+      ]
+    },
+    {
+      "locator": "Theorem C.4 \u2014 Local existence and uniqueness",
+      "section": "local-solutions",
+      "line": 32,
+      "statement": [
+        "Suppose the rectangle \\(R=[t_0-a,t_0+a]\\times\\overline B(x_0,b)\\) is contained in \\(D\\) for some \\(a,b>0\\) . Suppose \\(|F(t,u)-F(t,v)|\\le L|u-v|\\) for every common time and pair of states in \\(R\\) , for a finite \\(L\\ge0\\) . Set \\(M=\\sup_R|F|\\) . If \\(0<h\\le a\\) , \\(hM\\le b\\) , and \\(hL<1\\) , there is a unique solution on \\([t_0-h,t_0+h]\\) among paths taking values in \\(\\overline B(x_0,b)\\) . It is the uniform limit of the Picard iterates starting from the constant path \\(x_0\\) ."
+      ]
+    },
+    {
+      "locator": "Example C.5 \u2014 Picard iterates for exponential growth",
+      "section": "local-solutions",
+      "line": 42,
+      "statement": [
+        "For \\(F(t,x)=x\\) and \\(x(0)=1\\) , write \\(p_0(t)=1\\) and \\(p_{n+1}(t)=1+\\int_0^t p_n(s)\\,ds\\) . If \\(p_n(t)=\\sum_{k=0}^{n}t^k/k!\\) , integrating the finite sum gives the same formula at index \\(n+1\\) . The exact solution is \\(e^t\\) . It satisfies the equation and initial condition, and any solution obeys \\((e^{-t}x(t))'=0\\) . Therefore \\(e^{-t}x(t)=1\\) throughout its interval. For \\(0\\le t\\le1\\) , the exponential remainder satisfies",
+        "\\[e^t-p_n(t)=\\frac{1}{n!}\\int_0^t e^s(t-s)^n\\,ds,\\qquad\n0\\le e^t-p_n(t)\\le \\frac{e\\,t^{n+1}}{(n+1)!}.\\tag{C.5}\\]",
+        "The remainder identity follows by integration by parts, reducing the integral at index \\(n\\ge1\\) to the one at index \\(n-1\\) minus \\(t^n/n!\\) . At index zero the integral is \\(e^t-1\\) . The bound then follows by replacing \\(e^s\\) by \\(e\\) in the integral. At \\(t=1\\) the first three approximations are \\(1,2,5/2\\) ."
+      ]
+    },
+    {
+      "locator": "Figure C.1 \u2014 Picard iterates for the exponential solution",
+      "section": "local-solutions",
+      "line": 50,
+      "statement": [
+        "Iteration index \\(n\\) 0",
+        "The blue curve is the exact solution \\(e^t\\) . The dashed orange curve is the polynomial after the selected number of Picard iterations. At time \\(1\\) , successive iterates add terms \\(1/k!\\) . The readout compares the gap with the bound \\(e/(n+1)!\\) from Equation C.5."
+      ]
+    },
+    {
+      "locator": "Theorem C.6 \u2014 Integral Gr\u00f6nwall inequality",
+      "section": "stability",
+      "line": 64,
+      "statement": [
+        "Let \\(a\\le b\\) . Suppose \\(u,\\beta:[a,b]\\to[0,\\infty)\\) are continuous and \\(A\\ge0\\) satisfies \\(u(t)\\le A+\\int_a^t\\beta(s)u(s)\\,ds\\) for all \\(t\\in[a,b]\\) . Then",
+        "\\[u(t)\\le A\\exp\\!\\left(\\int_a^t\\beta(s)\\,ds\\right).\\tag{C.6}\\]"
+      ]
+    },
+    {
+      "locator": "Corollary C.7 \u2014 Stability for a common time interval",
+      "section": "stability",
+      "line": 72,
+      "statement": [
+        "Let \\(x\\) and \\(y\\) solve \\(x'=F(t,x)\\) and \\(y'=G(t,y)\\) on \\([a,b]\\) . Suppose \\(F\\) is defined at both paths and \\(G\\) at the second path, \\(|F(t,x(t))-F(t,y(t))|\\le L|x(t)-y(t)|\\) with \\(L\\ge0\\) , and \\(|F(t,y(t))-G(t,y(t))|\\le\\eta\\) with \\(\\eta\\ge0\\) . Then",
+        "\\[|x(t)-y(t)|\\le \\bigl(|x(a)-y(a)|+\\eta(b-a)\\bigr)e^{L(t-a)}.\\tag{C.7}\\]"
+      ]
+    },
+    {
+      "locator": "Theorem C.8 \u2014 Continuation inside the equation domain",
+      "section": "continuation",
+      "line": 83,
+      "statement": [
+        "Let \\(D\\subseteq\\mathbb R\\times\\mathbb R^d\\) be open and let \\(F:D\\to\\mathbb R^d\\) be continuous. Assume every point of \\(D\\) lies at the center of a closed time-state rectangle contained in \\(D\\) on which the state Lipschitz condition of Theorem C.4 holds. Given initial data in \\(D\\) , there is a unique solution on a maximal open interval \\((\\alpha,\\omega)\\) containing the initial time. If \\(\\omega<\\infty\\) , for every compact \\(K\\subseteq D\\) and every \\(\\tau\\in(\\alpha,\\omega)\\) there is a time \\(t\\in[\\tau,\\omega)\\) with \\((t,x(t))\\notin K\\) . The analogous statement holds at a finite left endpoint."
+      ]
+    },
+    {
+      "locator": "Example C.9 \u2014 Blow-up despite a smooth field",
+      "section": "continuation",
+      "line": 92,
+      "statement": [
+        "For \\(x'=x^2\\) and \\(x(0)=1\\) , the function \\(x(t)=1/(1-t)\\) is a solution on \\((-\\infty,1)\\) , as differentiation verifies. The field has a finite state Lipschitz constant on every bounded rectangle, since \\(|u^2-v^2|\\le (|u|+|v|)|u-v|\\) . No solution through the data extends across time \\(1\\) , because it agrees with this function before that time and the function diverges. The graph leaves every compact set near the finite endpoint."
+      ]
+    },
+    {
+      "section": "fixed-point",
+      "line": 5,
+      "statement": "We use the completeness criterion and uniform Cauchy theorem from Appendix A . In this appendix, \\(|x|\\) denotes the Euclidean norm of a vector \\(x\\in\\mathbb R^d\\) ."
+    },
+    {
+      "section": "continuation",
+      "line": 95,
+      "statement": "A bounded solution can also have a finite endpoint. On \\(D=(-\\infty,1)\\times\\mathbb R\\) , the equation \\(x'=0\\) with \\(x(0)=0\\) has the constant solution on \\((-\\infty,1)\\) . The time-state pair approaches \\((1,0)\\notin D\\) ."
+    },
+    {
+      "section": "references",
+      "line": 111,
+      "statement": "Ji\u0159\u00ed Lebl, Basic Analysis I: Introduction to Real Analysis , version 6.3, Fixed point theorem and Picard's theorem again . That treatment states the contraction principle and proves local existence for scalar equations. Lebl's Notes on Diffy Qs also states a systems version under continuous state derivatives . The proof here uses the state Lipschitz condition directly."
+    }
+  ]
+}

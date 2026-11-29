@@ -1,0 +1,139 @@
+{
+  "unit": "appA",
+  "source": "src/appendices/a.html",
+  "sha256": "9da96d027394bbd72fc26fc2470d58a26d2ae512e7cffe9ed3af6b568697d1ad",
+  "statements": [
+    {
+      "locator": "result-A-1",
+      "section": "sequences",
+      "line": 8,
+      "statement": [
+        "Let \\((X,d)\\) be a metric space with distance function \\(d:X\\times X\\to[0,\\infty)\\) , and let \\((x_n)_{n\\ge 1}\\) be a sequence in \\(X\\) . It converges to \\(x\\in X\\) if for every \\(\\varepsilon>0\\) there is an integer \\(N\\ge 1\\) such that \\(d(x_n,x)<\\varepsilon\\) for all \\(n\\ge N\\) . It is Cauchy if for every \\(\\varepsilon>0\\) there is an integer \\(N\\ge 1\\) such that \\(d(x_m,x_n)<\\varepsilon\\) whenever \\(m,n\\ge N\\) . The space is complete if every Cauchy sequence in it converges to a point of \\(X\\) ."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Proposition A.2 \u2014 Uniqueness and the Cauchy condition",
+      "section": "sequences",
+      "line": 12,
+      "statement": [
+        "In a metric space, a sequence has at most one limit, and every convergent sequence is Cauchy."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "result-A-3",
+      "section": "sequences",
+      "line": 19,
+      "statement": [
+        "For a real sequence \\((a_n)_{n\\ge 1}\\) , form its tail bounds \\(\\ell_n=\\inf_{k\\ge n}a_k\\) and \\(u_n=\\sup_{k\\ge n}a_k\\) in \\([-\\infty,\\infty]\\) . Its limit inferior and limit superior are",
+        "\\[\\liminf_{n\\to\\infty}a_n=\\sup_{n\\ge 1}\\ell_n,\\qquad\n\\limsup_{n\\to\\infty}a_n=\\inf_{n\\ge 1}u_n.\\tag{A.1}\\]"
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem A.4 \u2014 A bounded sequence is controlled by its tail bounds",
+      "section": "sequences",
+      "line": 26,
+      "statement": [
+        "For a bounded real sequence, each of its limit inferior and limit superior is the limit of a subsequence. The sequence converges exactly when the two bounds agree, and then their common value is its limit."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem A.5 \u2014 Completeness of the real line",
+      "section": "sequences",
+      "line": 33,
+      "statement": [
+        "With distance \\(|x-y|\\) , the real numbers form a complete metric space."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "result-A-6",
+      "section": "sequences",
+      "line": 42,
+      "statement": [
+        "Let \\(s_n=\\sum_{k=1}^n 2^{-k}\\) with \\(s_0=0\\) . Subtracting one half of the finite sum from itself gives \\(s_n=1-2^{-n}\\) , including \\(n=0\\) . For \\(m\\ge n\\) ,",
+        "\\[0\\le s_m-s_n=2^{-n}-2^{-m}\\le 2^{-n},\\qquad 1-s_n=2^{-n}.\\tag{A.3}\\]",
+        "The same number bounds the distance from \\(s_n\\) to every later partial sum and gives its exact error relative to the limit."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Figure A.1 \u2014 Geometric partial sums and their limit",
+      "section": "sequences",
+      "line": 49,
+      "statement": [
+        "Final partial-sum index \\(n\\) 3",
+        "Blue markers show the partial sums through the selected index. The dashed line shows the limit \\(1\\) . The vertical guide at the selected index marks the gap to the limit. By Equation A.3 it equals \\(2^{-n}\\) . For large indices the gap is smaller than a screen pixel, so use the exact readout."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "result-A-7",
+      "section": "compactness",
+      "line": 64,
+      "statement": [
+        "A subset \\(K\\) of a metric space \\((X,d)\\) is compact if every family of relatively open subsets of \\(K\\) whose union contains \\(K\\) has a finite subfamily whose union contains \\(K\\) . It is sequentially compact if every sequence in \\(K\\) has a subsequence converging to an element of \\(K\\) . It is totally bounded if, for each \\(r>0\\) , finitely many balls \\(B_K(x,r)=\\{y\\in K:d(x,y)<r\\}\\) with centers \\(x\\in K\\) cover it."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem A.8 \u2014 Three compactness criteria",
+      "section": "compactness",
+      "line": 68,
+      "statement": [
+        "For a subset \\(K\\) of a metric space the following are equivalent. Completeness in the third condition uses the restricted metric.",
+        "\\(K\\) is compact. \\(K\\) is sequentially compact. \\(K\\) is complete and totally bounded."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Corollary A.9 \u2014 Euclidean compactness",
+      "section": "compactness",
+      "line": 83,
+      "statement": [
+        "Let \\(d\\ge1\\) be an integer. A subset of \\(\\mathbb R^d\\) with distance \\(\\|x-y\\|_2=(\\sum_{i=1}^d|x_i-y_i|^2)^{1/2}\\) is compact exactly when it is closed and bounded."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "result-A-10",
+      "section": "uniform",
+      "line": 96,
+      "statement": [
+        "Let \\(S\\) be a nonempty set and let \\(f_n,f:S\\to\\mathbb R\\) . Pointwise convergence means that for every \\(x\\in S\\) and \\(\\varepsilon>0\\) there is \\(N\\) such that \\(|f_n(x)-f(x)|<\\varepsilon\\) for \\(n\\ge N\\) . Uniform convergence means that the same \\(N\\) can be chosen for all \\(x\\in S\\) , for each \\(\\varepsilon>0\\) . On the space \\(B(S)\\) of bounded functions define \\(\\|g\\|_\\infty=\\sup_{x\\in S}|g(x)|\\) and \\(d_\\infty(f,g)=\\|f-g\\|_\\infty\\) . This is a metric by the pointwise triangle inequality, and convergence in it is uniform convergence. In the implication from uniform convergence to metric convergence one can apply the uniform bound at \\(\\varepsilon/2\\) before taking the supremum."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem A.11 \u2014 Uniformly Cauchy sequences of functions",
+      "section": "uniform",
+      "line": 100,
+      "statement": [
+        "For any nonempty set \\(S\\) , the metric space \\((B(S),d_\\infty)\\) is complete. If \\((S,d)\\) is a metric space, every uniform limit of continuous real functions on \\(S\\) is continuous."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "result-A-12",
+      "section": "uniform",
+      "line": 112,
+      "statement": [
+        "On \\([0,1]\\) the continuous functions \\(f_n(x)=x^n\\) , \\(n\\ge1\\) , tend to zero at every \\(x<1\\) and equal one at \\(x=1\\) . Their limit is discontinuous, so convergence fails to be uniform by Theorem A.11. For \\(0\\le r<1\\) , the same functions on \\([0,r]\\) converge uniformly to zero because the supremum of their error there equals \\(r^n\\) ."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Figure A.2 \u2014 The same powers on two intervals",
+      "section": "uniform",
+      "line": 117,
+      "statement": [
+        "Power \\(n\\) 2",
+        "Both panels use the same scales. On the left, the blue curve approaches the pointwise limit shown by the orange segment and the endpoint marker. The vertical gap to that limit has supremum \\(1\\) because \\(x^n\\) approaches \\(1\\) as \\(x\\) approaches \\(1\\) from below. On the right, the orange line shows the zero limit on \\([0,1/2]\\) , and the largest gap is \\(2^{-n}\\) ."
+      ],
+      "verdict": "sound after recorded clarifications"
+    }
+  ]
+}

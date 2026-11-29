@@ -200,3 +200,19 @@ The isometry, Itô formula and stopped moment input are documented in Chapters 1
 ## Chapter 27 — Abstract market models
 
 The finite-state theorem is proved here by Euclidean projection onto the subspace of terminal gains and separation from the probability simplex. The continuous example uses the geometric diffusion of Chapter 15, the constant Brownian drift change of Chapter 17, and the step-integral construction established in Chapter 12. Its equivalence and no-arbitrage result is restricted to the stated bounded gain class.
+
+## Chapter 23 — offline completion
+Original derivations from Chapter 14 (global Lipschitz SDE and moment estimates), Chapter 18 (Markov semigroup), Chapter 20 (current), and Chapter 15 (OU solution). The cutoff and synchronous coupling arguments are proved in the chapter. Exact external edition/page mappings remain open; no external source verification claimed.
+
+## Offline Chapters 28–30
+Original proofs: 28.2 uses Chapter 27 finite-state separation; 29.1 uses Gaussian convolution and localized Itô verification (Chapters 11, 15, 22, 27); 29.2 uses Itô; 30.1 uses conditional expectation and finite stopping; 30.3 uses the multidimensional Itô isometry. External edition/page mappings not independently verified; no external exact citation claimed.
+
+## Offline autonomous audit, first batch
+
+The audit reconstructed the revised proofs against their in-book prerequisites. Existing external locators retain their historical status. The audit workspace contains no external reference volumes for a fresh edition- and page-level check. The new Corollary 3.13 derives independence of jointly Gaussian blocks from Corollary 3.9 and Theorem 3.12. The open-interval comparison in Appendix A derives total boundedness from Theorem A.8 and Corollary A.9. The unbounded stopping example in Chapter 6 uses independent fair tosses and Theorem 6.5. All three additions are original in-book arguments.
+
+The Brownian foundations audit uses the new Corollary 3.13 in the dyadic-refinement and bridge arguments of Chapter 8. Its truncated fourth-moment computation uses Proposition 3.11. The first-passage infinite-mean argument uses Equation 10.1 and Tonelli. The grid occupation limit uses continuous paths and no occupation time at fixed boundary levels. These proofs were verified against the in-book inputs. External locators for Chapters 7–11 retain their historical status pending fresh inspection of the cited editions.
+
+Chapter 12 now proves the local stopping identity used by Chapters 13 and 14. The proof compares cutoff integrals using Proposition 12.6. Appendix C’s remainder benchmark uses the in-book integral Taylor remainder. The new Chapter 17 pathwise likelihood statement follows from the Chapter 12 isometry and limits of step-integral functions on continuous path space. Chapter 18’s conditional-expectation step uses Theorem 18.1 and Fubini. Existing external locators retain their historical status.
+
+The later offline revisions were reconstructed against the preserved in-book proofs. The Chapter 2 diagonal example uses its measurable-section definitions. Chapter 22’s weighted kernel measurability uses Theorem 18.1 and bounded convergence. Chapter 25’s conditional transform uniqueness uses the Bernstein argument in Appendix F and the absorption step uses bounded sampling and conditional Fatou. Chapter 29’s integrable supremum follows from Chapter 11. Exact edition and page mapping remains open for references absent from the offline workspace.

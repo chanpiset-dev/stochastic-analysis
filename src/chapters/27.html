@@ -28,7 +28,7 @@
 <div class="figure-control"><label for="ch27-time">Time in quarter units</label><input id="ch27-time" type="range" min="0" max="4" step="1" value="0"><output class="parameter-value" for="ch27-time">0.00</output></div>
 <div class="figure-control"><label for="ch27-rate">Account rate</label><input id="ch27-rate" type="range" min="0" max="0.5" step="0.05" value="0.25"><output class="parameter-value" for="ch27-rate">0.25</output></div>
 <svg viewBox="0 0 420 248" width="420" role="img" aria-label="Blue reference expectation, orange discounted expectation, and gray discounted quartiles"></svg><output data-reading></output>
-<figcaption>Under the reference measure, blue shows the expectation before discounting. Orange divides that expectation by the deterministic account value. The thin gray curves bound the middle half of the discounted lognormal law at each positive time.</figcaption></figure>
+<figcaption>Under the reference measure, blue shows the expectation before discounting. Orange divides that expectation by the deterministic account value. The thin gray curves mark the 25th and 75th percentiles of the discounted reference law at each positive time. At time zero they coincide at the initial value. The reference drift is \(0.25\), the volatility is \(0.5\), and the initial value is \(1\). The account rate is the adjustable discount parameter.</figcaption></figure>
 </section>
 
 <script defer src="../../assets/chapter27.js"></script>

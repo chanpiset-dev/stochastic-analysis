@@ -51,9 +51,12 @@
             curve(t => picard(t, index), orange, '7 4', 'Selected Picard iterate')
         );
         const endpoint = picard(1, index);
+        let remainderBound = Math.E;
+        for (let k = 2; k <= index + 1; k += 1) remainderBound /= k;
         document.getElementById('c-picard-result').textContent =
             'Approximation at time 1: ' + endpoint.toFixed(9) +
-            ' · Error: ' + (Math.E - endpoint).toExponential(3);
+            ' · Error: ' + (Math.E - endpoint).toExponential(3) +
+            ' · Error bound: ' + remainderBound.toExponential(3);
     }
 
     input.addEventListener('input', draw);

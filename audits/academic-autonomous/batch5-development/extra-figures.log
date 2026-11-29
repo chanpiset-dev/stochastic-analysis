@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/workspace/work/batch5-stage/tests/batch24_extra.py", line 2, in <module>
+    from scipy.integrate import quad
+ModuleNotFoundError: No module named 'scipy'

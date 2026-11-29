@@ -1,0 +1,5 @@
+Structure checks passed; mathematical review remains separate.
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python build.py
++ node tests/numerical_test.js
+31/31 checks passed
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/generated.py

@@ -1,0 +1,83 @@
+{
+  "source": "src/chapters/07.html",
+  "sha256": "75090c585bc86c1547198bd9b8ccb454da73300c619d9dccdb7e071e8f82f3b0",
+  "statements": [
+    {
+      "locator": "Definition 7.1 \u2014 Simple symmetric walk",
+      "line": 4,
+      "section": "walk-law",
+      "statement": [
+        "Let \\((\\xi_j)_{j\\ge1}\\) be independent signs, each taking \\(-1\\) and \\(1\\) with probability \\(1/2\\) . Set \\(S_0=0\\) and \\(S_k=\\sum_{j=1}^k\\xi_j\\) . Independent signs can be realized on the uniform half-open interval \\([0,1)\\) by taking successive binary digits from half-open dyadic partitions: every specified prefix of length \\(r\\) selects a single interval of length \\(2^{-r}\\) . Summing over unspecified digits gives independence for arbitrary finite sets of indices."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Proposition 7.2 \u2014 Discrete mass, covariance and increments",
+      "line": 5,
+      "section": "walk-law",
+      "statement": [
+        "For integers \\(0\\le a\\le b\\) , the increment \\(S_b-S_a\\) has the law of \\(S_{b-a}\\) , and increments over disjoint index blocks are independent. For \\(k\\ge0\\) ,",
+        "\\[\\mathbb P(S_k=2j-k)=2^{-k}\\binom{k}{j}\\quad(0\\le j\\le k),\\qquad\n\\mathbb ES_k=0,\\quad \\mathbb E[S_aS_b]=a.\\tag{7.1}\\]"
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Definition 7.3 \u2014 Linearly interpolated scaling",
+      "line": 11,
+      "section": "scaling",
+      "statement": [
+        "For an integer \\(n\\ge1\\) , let \\(W_n\\) be the continuous path with \\(W_n(k/n)=S_k/\\sqrt n\\) for \\(k\\ge0\\) , linear between successive grid points. At time \\(t\\ge0\\) put \\(k=\\lfloor nt\\rfloor\\) and \\(r=nt-k\\) . Then",
+        "\\[W_n(t)=\\frac{S_k+r\\xi_{k+1}}{\\sqrt n},\\qquad\n\\mathbb E W_n(t)^2=\\frac{k+r^2}{n}.\\tag{7.2}\\]",
+        "The variance formula follows from independence and unit sign variance. It equals \\(t\\) on the grid and differs from \\(t\\) by \\((r-r^2)/n\\le1/(4n)\\) at other times."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem 7.4 \u2014 Finite-dimensional Gaussian limits",
+      "line": 15,
+      "section": "scaling",
+      "statement": [
+        "Fix distinct times \\(0<t_1<\\cdots<t_d\\) , and put \\(t_0=0\\) . The vector \\((W_n(t_1),\\ldots,W_n(t_d))\\) converges against bounded continuous tests to the vector of partial sums of independent centered normal variables with variances \\(t_i-t_{i-1}\\) . The limit has covariance entries \\(\\min(t_i,t_j)\\) ."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Figure 7.1 \u2014 Diffusive scaling on a fixed time interval",
+      "line": 17,
+      "section": "scaling",
+      "statement": [
+        "Steps per unit time 16",
+        "Time in hundredths of a unit 0.00",
+        "The blue line uses a fixed seeded sequence of signs. Each successive vertex is divided by the square root of the chosen step rate. The orange point marks the selected time, and the variance readout evaluates Equation 7.2 for the law of all fair sign paths. The variance deficit from \\(t\\) is \\(r(1-r)/n\\) . It is zero at grid times and largest halfway between them."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Definition 7.5 \u2014 Tightness in path space",
+      "line": 24,
+      "section": "tightness",
+      "statement": [
+        "Write \\(C[0,1]\\) for real continuous functions on the unit interval, with distance given by the uniform norm. A family of probability laws on its uniform-metric Borel sigma-algebra is tight if for each \\(\\varepsilon>0\\) one compact subset has probability at least \\(1-\\varepsilon\\) under every law in the family."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Lemma 7.6 \u2014 Fourth moments of interpolated increments",
+      "line": 25,
+      "section": "tightness",
+      "statement": [
+        "For \\(0\\le s\\le t\\le1\\) , one has \\(\\mathbb E|W_n(t)-W_n(s)|^4\\le3(t-s)^2\\) , uniformly in \\(n\\) ."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem 7.7 \u2014 Tightness of the scaled walk laws",
+      "line": 27,
+      "section": "tightness",
+      "statement": [
+        "The laws of \\(W_n\\) restricted to \\([0,1]\\) are tight in \\(C[0,1]\\) ."
+      ],
+      "verdict": "sound after recorded clarifications"
+    }
+  ]
+}

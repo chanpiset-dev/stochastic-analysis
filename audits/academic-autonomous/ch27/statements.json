@@ -1,0 +1,86 @@
+{
+  "source": "src/chapters/27.html",
+  "sha256": "e96ecea905c5737785b116abe0bf46176db9fc350835619711e64b14a4b795c4",
+  "statements": [
+    {
+      "locator": "Definition 27.1 \u2014 Num\u00e9raire and gain",
+      "section": "discounting",
+      "line": 3,
+      "statement": [
+        "On a finite sequence of dates \\(0,\\ldots,N\\) with filtration \\((\\mathcal F_k)\\), let \\(C_k\\) be the finite strictly positive adapted value of a unit of account and \\(S_k\\) an adapted vector of asset values. Define \\(D_k=S_k/C_k\\) coordinatewise. For a finite real \\(\\mathcal F_{k-1}\\)-measurable vector \\(H_k\\), the discounted gain from zero initial wealth at date \\(N\\) is \\(G_N=\\sum_{k=1}^N H_k\\cdot(D_k-D_{k-1})\\)."
+      ]
+    },
+    {
+      "locator": "Definition 27.2 \u2014 Arbitrage in a gain class",
+      "section": "discounting",
+      "line": 5,
+      "statement": [
+        "A zero-initial gain \\(G_N\\) is an arbitrage if \\(G_N\\ge0\\) almost surely and \\(\\mathbb P(G_N>0)>0\\). No arbitrage means that no gain in the specified class meets both conditions."
+      ]
+    },
+    {
+      "locator": "Theorem 27.3 \u2014 Finite-state martingale measures",
+      "section": "finite",
+      "line": 10,
+      "statement": [
+        "In a finite-state model where every state has positive probability, allow all predictable holdings. There is no arbitrage if and only if an equivalent probability measure makes the discounted price vector a martingale."
+      ]
+    },
+    {
+      "locator": "Proposition 27.4 \u2014 No arbitrage for bounded integrands",
+      "section": "continuous",
+      "line": 21,
+      "statement": [
+        "In this model, the class of zero-initial discounted gains \\(G_T=\\int_0^T H_t\\,dD_t\\) for bounded predictable \\(H\\) contains no arbitrage."
+      ]
+    },
+    {
+      "locator": "Takeaway",
+      "section": "continuous",
+      "line": 26,
+      "statement": [
+        "Discounting expresses values in units of the account process. A martingale measure imposes a conditional identity for these discounted values."
+      ]
+    },
+    {
+      "locator": "Figure 27.1 \u2014 Reference distribution after discounting",
+      "section": "continuous",
+      "line": 27,
+      "statement": [
+        "Time in quarter units 0.00",
+        "Account rate 0.25",
+        "Under the reference measure, blue shows the expectation before discounting. Orange divides that expectation by the deterministic account value. The thin gray curves mark the 25th and 75th percentiles of the discounted reference law at each positive time. At time zero they coincide at the initial value. The reference drift is \\(0.25\\), the volatility is \\(0.5\\), and the initial value is \\(1\\). The account rate is the adjustable discount parameter."
+      ]
+    },
+    {
+      "section": "discounting",
+      "line": 4,
+      "statement": "At each date the holdings for the next increment are chosen using the preceding information. The coefficient of the unit of account is chosen to make the portfolio's pre- and post-rebalancing discounted values equal. Thus the change between dates is exactly \\(H_k\\cdot(D_k-D_{k-1})\\), since the discounted unit of account is constant at 1. The defining sum expresses self-financing in this abstract frictionless model."
+    },
+    {
+      "section": "discounting",
+      "line": 6,
+      "statement": "For example, a single discounted increment that is always nonnegative and is sometimes positive is itself an arbitrage in the class that includes the unit holding across that increment. Nonnegativity of the asset value has no such implication, since the gain is the change from the initial value."
+    },
+    {
+      "section": "continuous",
+      "line": 18,
+      "statement": "Fix \\(T<\\infty\\), \\(r,\\mu\\in\\mathbb R\\), \\(\\sigma>0\\), and \\(s_0>0\\). Let \\(C_t=e^{rt}\\) and let \\(S\\) solve \\(dS_t=\\mu S_t\\,dt+\\sigma S_t\\,dW_t\\) with \\(S_0=s_0\\). Chapter 15 and deterministic discounting give"
+    },
+    {
+      "section": "continuous",
+      "line": 19,
+      "statement": "\\[D_t=e^{-rt}S_t=s_0e^{(\\mu-r-\\sigma^2/2)t+\\sigma W_t}.\\tag{27.1}\\]"
+    },
+    {
+      "section": "continuous",
+      "line": 20,
+      "statement": "Set \\(\\theta=(r-\\mu)/\\sigma\\), and use the measure \\(\\mathbb Q\\) on \\(\\mathcal F_T\\) with density \\(e^{\\theta W_T-\\theta^2 T/2}\\). Chapter 17 gives equivalence and \\(\\widetilde W_t=W_t-\\theta t\\) Brownian under \\(\\mathbb Q\\). Substitution into (27.1) yields \\(D_t=s_0e^{-\\sigma^2t/2+\\sigma\\widetilde W_t}\\). Conditional Gaussian increments give \\(\\mathbb E_{\\mathbb Q}(D_t\\mid\\mathcal F_s)=D_s\\) and \\(\\mathbb E_{\\mathbb Q}D_t^2=s_0^2e^{\\sigma^2t}\\)."
+    },
+    {
+      "section": "continuous",
+      "line": 25,
+      "statement": "The proposition concerns this model and its specified gain class. The finite-state converse concerns its own gain class."
+    }
+  ]
+}

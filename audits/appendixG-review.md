@@ -1,0 +1,2 @@
+# Separate adversarial self-review — G
+Checked each target section against source and corrected heat kernel, Green kernel and quadratic variation labels to match local notation. Registry covers all 30 chapters by section; local variables and statement-specific notation intentionally excluded. It is a curated recurring-object index, not an exhaustive token inventory. Full global notation collision audit remains a final refinement obligation. No external exact reference claims.

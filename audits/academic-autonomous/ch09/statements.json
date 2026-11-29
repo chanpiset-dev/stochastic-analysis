@@ -1,0 +1,73 @@
+{
+  "source": "src/chapters/09.html",
+  "sha256": "5288f2cdedd320c2cad172bd68998795b791ed88cc9b8b0ac438ef087b70691e",
+  "statements": [
+    {
+      "locator": "Proposition 9.1 \u2014 Brownian scaling",
+      "line": 4,
+      "section": "scaling",
+      "statement": [
+        "For \\(c>0\\) , the process \\((c^{-1/2}B_{ct})_{t\\ge0}\\) has the Brownian path law."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Definition 9.2 \u2014 H\u00f6lder continuity on an interval",
+      "line": 8,
+      "section": "holder",
+      "statement": [
+        "For \\(\\alpha>0\\) , a real function \\(f\\) is H\u00f6lder of order \\(\\alpha\\) on an interval \\(I\\) if some finite \\(C\\ge0\\) satisfies \\(|f(t)-f(s)|\\le C|t-s|^\\alpha\\) for all \\(s,t\\in I\\) ."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem 9.3 \u2014 Sharp H\u00f6lder threshold",
+      "line": 9,
+      "section": "holder",
+      "statement": [
+        "Almost surely, Brownian paths are H\u00f6lder of every order \\(0<\\alpha<1/2\\) on each compact time interval. Almost surely, they are not H\u00f6lder of order \\(1/2\\) on any nondegenerate interval. Consequently they cannot be H\u00f6lder there at a higher order."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem 9.4 \u2014 Nowhere differentiability",
+      "line": 14,
+      "section": "differentiability",
+      "statement": [
+        "Almost surely the Brownian path has no finite right derivative at any nonnegative time. In particular there is no finite two-sided derivative at positive times."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem 9.5 \u2014 Squared increments on deterministic partitions",
+      "line": 18,
+      "section": "quadratic-variation",
+      "statement": [
+        "Fix \\(T>0\\) . For a deterministic partition \\(\\pi=\\{0=t_0<\\dots<t_k=T\\}\\) with mesh \\(|\\pi|=\\max_i(t_i-t_{i-1})\\) , set \\(Q_\\pi=\\sum_i(B_{t_i}-B_{t_{i-1}})^2\\) . Then",
+        "\\[\\mathbb E Q_\\pi=T,\\qquad\n\\mathbb E[(Q_\\pi-T)^2]=2\\sum_i(t_i-t_{i-1})^2\\le 2T|\\pi|.\\tag{9.1}\\]",
+        "For meshes tending to zero, the sums converge to \\(T\\) in \\(L^2\\) and probability. For each fixed deterministic sequence with summable meshes, convergence holds almost surely. The null set may depend on that sequence. The identities hold on any deterministic interval with its length in place of \\(T\\) ."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Corollary 9.6 \u2014 Infinite total variation",
+      "line": 23,
+      "section": "quadratic-variation",
+      "statement": [
+        "Almost surely, the total variation of the Brownian path is infinite on every nondegenerate time interval. Total variation is the supremum over partitions of the sum of absolute increments."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Figure 9.1 \u2014 Variation over a nested uniform partition",
+      "line": 25,
+      "section": "quadratic-variation",
+      "statement": [
+        "Elapsed time in quarter units 0.00",
+        "Partition refinement level 4",
+        "The gray trace is one fixed seeded Brownian skeleton. Blue vertices select the partition used for both variation sums. With horizon \\(T\\) and \\(n\\) equal subdivisions, Equation 9.1 gives mean \\(T\\) and variance \\(2T^2/n\\) for the squared sum. The observed squared sum can fluctuate with refinement, while the absolute sum cannot decrease along nested refinements."
+      ],
+      "verdict": "sound after recorded clarifications"
+    }
+  ]
+}

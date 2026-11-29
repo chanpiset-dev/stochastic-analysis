@@ -1,0 +1,73 @@
+{
+  "source": "src/chapters/10.html",
+  "sha256": "2ed42010bf7a967d2f9fe9d10d0e09825086dc2cf81f32c5cd2ec23c3ad0c925",
+  "statements": [
+    {
+      "locator": "Definition 10.1 \u2014 Natural filtration and Brownian future increments",
+      "line": 4,
+      "section": "filtration",
+      "statement": [
+        "The raw natural filtration is \\(\\mathcal F_t^0=\\sigma(B_s:0\\le s\\le t)\\) . Complete the underlying probability space and adjoin all its null events to every \\(\\mathcal F_t^0\\) to obtain \\(\\mathcal F_t^c\\) . The usual filtration used here is \\(\\mathcal F_t=\\bigcap_{u>t}\\mathcal F_u^c\\) . It is increasing and right-continuous by taking nested intersections. In dimension \\(d\\) , take \\(d\\) independent real Brownian coordinates. For a deterministic start \\(x\\in\\mathbb R^d\\) the process is \\(X_t=x+B_t\\) ."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Proposition 10.2 \u2014 Independence at deterministic times",
+      "line": 5,
+      "section": "filtration",
+      "statement": [
+        "For each \\(t\\ge0\\) , the continuous path \\((B_{t+s}-B_t)_{s\\ge0}\\) has the Brownian law and is independent of \\(\\mathcal F_t\\) ."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem 10.3 \u2014 Strong Markov property",
+      "line": 9,
+      "section": "strong-markov",
+      "statement": [
+        "For a stopping time \\(S\\) of the filtration in Definition 10.1, define \\(\\mathcal F_S=\\{A\\in\\mathcal F:A\\cap\\{S\\le t\\}\\in\\mathcal F_t\\text{ for all }t\\ge0\\}\\) . If \\(S\\) is finite almost surely, the path \\((B_{S+s}-B_S)_{s\\ge0}\\) has the Brownian law and is independent of \\(\\mathcal F_S\\) . For a possibly infinite \\(S\\) , the same factorization holds on events in \\(\\mathcal F_S\\) contained in \\(\\{S<\\infty\\}\\) ."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem 10.4 \u2014 Reflection principle and hitting law",
+      "line": 14,
+      "section": "reflection",
+      "statement": [
+        "In dimension one with start zero, for \\(a>0\\) put \\(\\tau_a=\\inf\\{s\\ge0:B_s=a\\}\\) , using infinity when the set is empty. For \\(t>0\\) ,",
+        "\\[\\mathbb P(\\tau_a\\le t)=\\mathbb P\\!\\left(\\max_{0\\le s\\le t}B_s\\ge a\\right)\n=2\\bigl(1-\\Phi(a/\\sqrt t)\\bigr),\\tag{10.1}\\]",
+        "where \\(\\Phi\\) is the standard normal CDF. The hitting time is finite almost surely and has density \\(a(2\\pi t^3)^{-1/2}\\exp(-a^2/(2t))\\) on positive times."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Figure 10.1 \u2014 First-passage distribution at a positive level",
+      "line": 20,
+      "section": "reflection",
+      "statement": [
+        "Level in half units 1.0",
+        "Time in twentieths of a unit 0.00",
+        "The blue curve is the reflection CDF in Equation 10.1, evaluated numerically using twice the upper normal tail. The quadrature stops at ten standard deviations. Beyond this cutoff the plot uses zero and the readout gives an upper bound. The orange point gives the chance of a first hit by the selected time. The scale starts at zero, and raising the level shifts the curve toward later times."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem 10.5 \u2014 Visits to neighborhoods",
+      "line": 27,
+      "section": "recurrence",
+      "statement": [
+        "In dimensions one and two, every nonempty open ball is visited at arbitrarily late times almost surely. In dimension one, every fixed level is revisited at arbitrarily late times. In dimensions at least three, the path eventually leaves each bounded region almost surely."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Proposition 10.6 \u2014 Points in dimensions two and higher",
+      "line": 31,
+      "section": "recurrence",
+      "statement": [
+        "In dimension \\(d\\ge2\\) , from a deterministic start different from a fixed point, the path almost surely never hits that point. From the point itself there is almost surely no return at positive time."
+      ],
+      "verdict": "sound after recorded clarifications"
+    }
+  ]
+}

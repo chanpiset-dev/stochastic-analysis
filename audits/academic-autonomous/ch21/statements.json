@@ -1,0 +1,134 @@
+{
+  "source": "src/chapters/21.html",
+  "sha256": "b95b3a9048a2d5bdb2c8ed4b5a6c9d3a871a106b5a697360f0c7dd54b65388e5",
+  "statements": [
+    {
+      "locator": "Definition 21.1 \u2014 First exit from an interval",
+      "section": "ch21-exit",
+      "line": 7,
+      "statement": [
+        "Fix real numbers \\(a<b\\), a diffusivity \\(D>0\\), and a standard one-dimensional Brownian motion \\(W\\). For \\(x\\in[a,b]\\), write \\(X_t^x=x+\\sqrt{2D}W_t\\) and \\(\\tau=\\inf\\{t\\ge0:X_t^x\\notin(a,b)\\}\\), with \\(\\inf\\varnothing=\\infty\\). At \\(x=a\\) or \\(x=b\\), \\(\\tau=0\\). For a continuous adapted path, exit from an open set by time \\(t\\) is the event that the minimum distance to its closed complement on \\([0,t]\\) is zero. A countable dense set of evaluations gives this minimum as an infimum, so the exit is a stopping time. Continuous paths ensure that \\(X_\\tau\\in\\{a,b\\}\\) on \\(\\{\\tau<\\infty\\}\\)."
+      ]
+    },
+    {
+      "locator": "Theorem 21.2 \u2014 Finite exit time",
+      "section": "ch21-exit",
+      "line": 8,
+      "statement": [
+        "For each \\(x\\in(a,b)\\), \\(\\mathbb E_x\\tau<\\infty\\). In particular, \\(\\mathbb P_x(\\tau<\\infty)=1\\)."
+      ]
+    },
+    {
+      "locator": "Theorem 21.3 \u2014 Exact harmonic measure on an interval",
+      "section": "ch21-harmonic",
+      "line": 15,
+      "statement": [
+        "For \\(a\\le x\\le b\\),",
+        "\\[\\mathbb P_x(X_\\tau=b)=\\frac{x-a}{b-a},\\qquad \\mathbb P_x(X_\\tau=a)=\\frac{b-x}{b-a}.\\tag{21.1}\\]",
+        "Consequently the unique \\(u\\in C^2((a,b))\\cap C([a,b])\\) satisfying \\(Du''=0\\) in \\((a,b)\\), \\(u(a)=g(a)\\) and \\(u(b)=g(b)\\), is",
+        "\\[u(x)=\\mathbb E_xg(X_\\tau)=\\frac{b-x}{b-a}g(a)+\\frac{x-a}{b-a}g(b).\\tag{21.2}\\]"
+      ]
+    },
+    {
+      "locator": "Example 21.4 \u2014 A detector at the right endpoint",
+      "section": "ch21-harmonic",
+      "line": 20,
+      "statement": [
+        "On \\((0,1)\\), take \\(g(0)=0\\), \\(g(1)=1\\). The reading \\(u(x)=x\\) is the probability of leaving on the right. This probability does not depend on \\(D\\); speeding up Brownian motion changes the exit time, not the side reached."
+      ]
+    },
+    {
+      "locator": "Theorem 21.5 \u2014 Poisson representation and Green occupation",
+      "section": "ch21-green",
+      "line": 26,
+      "statement": [
+        "Let \\(f:[a,b]\\to\\mathbb R\\) be continuous and \\(g:\\{a,b\\}\\to\\mathbb R\\) arbitrary. Then the function",
+        "\\[u(x)=\\frac{b-x}{b-a}g(a)+\\frac{x-a}{b-a}g(b)+\\int_a^bG_D(x,y)f(y)\\,dy\\tag{21.4}\\]",
+        "is the unique solution in \\(C^2((a,b))\\cap C([a,b])\\) of \\(-Du''=f\\) on \\((a,b)\\) with \\(u=g\\) on \\(\\{a,b\\}\\). Moreover,",
+        "\\[u(x)=\\mathbb E_x g(X_\\tau)+\\mathbb E_x\\int_0^\\tau f(X_s)\\,ds,\\qquad \\mathbb E_x\\tau=\\frac{(x-a)(b-x)}{2D}.\\tag{21.5}\\]",
+        "For every Borel set \\(A\\subset(a,b)\\), the expected occupation measure is \\(\\mathbb E_x\\int_0^\\tau\\mathbf1_A(X_s)\\,ds=\\int_A G_D(x,y)\\,dy\\)."
+      ]
+    },
+    {
+      "locator": "Theorem 21.6 \u2014 Stopped-diffusion boundary verification",
+      "section": "ch21-domains",
+      "line": 42,
+      "statement": [
+        "Let \\(\\Omega\\subset\\mathbb R^d\\) be bounded and open, and let \\(X\\) be the globally defined continuous diffusion from Chapter 20 with generator \\(L\\). For \\(x\\in\\Omega\\), let \\(\\tau_\\Omega=\\inf\\{t\\ge0:X_t\\notin\\Omega\\}\\), and assume \\(\\mathbb E_x\\tau_\\Omega<\\infty\\). Suppose \\(f\\in C(\\overline\\Omega)\\), \\(g\\in C(\\partial\\Omega)\\), and \\(u\\in C^2(\\Omega)\\cap C(\\overline\\Omega)\\) satisfies \\(Lu=-f\\) throughout \\(\\Omega\\) and \\(u=g\\) on \\(\\partial\\Omega\\). Then",
+        "\\[u(x)=\\mathbb E_x\\left[g(X_{\\tau_\\Omega})+\\int_0^{\\tau_\\Omega}f(X_s)\\,ds\\right].\\tag{21.6}\\]",
+        "If the finite-mean-exit hypothesis holds for every \\(x\\in\\Omega\\), there is at most one solution in this class for these data."
+      ]
+    },
+    {
+      "locator": "Definition 21.7 \u2014 The killed transition operator",
+      "section": "ch21-killing",
+      "line": 50,
+      "statement": [
+        "For bounded Borel \\(h:\\Omega\\to\\mathbb R\\) and \\(x\\in\\Omega\\), extend \\(h\\) by zero outside \\(\\Omega\\), and define \\(P_t^\\Omega h(x)=\\mathbb E_x[h(X_t)\\mathbf1_{\\{t<\\tau_\\Omega\\}}]\\). The extension makes the integrand well-defined even on paths that have exited. In particular \\(P_t^\\Omega\\mathbf1(x)=\\mathbb P_x(\\tau_\\Omega>t)\\le1\\): the operator is generally sub-Markovian."
+      ]
+    },
+    {
+      "locator": "Figure 21.1 \u2014 Exit side and expected exit duration",
+      "section": "ch21-killing",
+      "line": 52,
+      "statement": [
+        "Starting position \\(x\\in[0,1]\\) 0.30",
+        "Diffusivity \\(D\\) 1.00",
+        "Blue is \\(\\mathbb P_x(X_\\tau=1)=x\\); red is \\(\\mathbb E_x\\tau=x(1-x)/(2D)\\). Both axes use fixed scales: probability \\([0,1]\\), mean time \\([0,0.5]\\). Varying \\(D\\) changes the red curve, not the blue one. There are no stochastic samples in this exact benchmark."
+      ]
+    },
+    {
+      "locator": "Takeaway",
+      "section": "ch21-killing",
+      "line": 59,
+      "statement": [
+        "For Brownian exit from an interval, the harmonic measure is affine in the start point. A Poisson source accumulates through the Green kernel. In general domains, stopped It\u00f4 gives a representation of solutions under explicit hypotheses but does not automatically establish their existence."
+      ]
+    },
+    {
+      "section": "ch21-exit",
+      "line": 6,
+      "statement": "Chapter 20 evolved laws over a prescribed duration. A bounded spatial domain introduces a different clock: the first time a diffusion reaches its boundary. We first obtain complete existence, exit and occupation formulas on an interval. Only afterwards do we state conditional results for general domains; no boundary regularity theorem is silently assumed."
+    },
+    {
+      "section": "ch21-exit",
+      "line": 10,
+      "statement": "Why not infer an ordinary Dirichlet boundary condition from the whole-space equation? Hitting the boundary changes the process: its stopped path retains its endpoint, while its killed version loses mass. A reflecting process would obey a different boundary mechanism."
+    },
+    {
+      "section": "ch21-harmonic",
+      "line": 14,
+      "statement": "The generator of \\(X\\) is \\(L=D\\partial_{xx}\\). A classical function is harmonic on \\((a,b)\\) if \\(Lu=0\\). The boundary data consist of the two real numbers \\(g(a)\\) and \\(g(b)\\)."
+    },
+    {
+      "section": "ch21-green",
+      "line": 24,
+      "statement": "A source \\(f\\) adds accumulated reward before absorption. For \\(x,y\\in[a,b]\\) define the symmetric Green kernel"
+    },
+    {
+      "section": "ch21-green",
+      "line": 25,
+      "statement": "\\[G_D(x,y)=\\frac{(\\min\\{x,y\\}-a)(b-\\max\\{x,y\\})}{D(b-a)}.\\tag{21.3}\\]"
+    },
+    {
+      "section": "ch21-domains",
+      "line": 46,
+      "statement": "For example, on \\(\\Omega=(0,1)\\), the degenerate diffusion \\(b=\\sigma=0\\) never exits from an interior point. With zero source and zero boundary data, both \\(u=0\\) and \\(u(x)=x(1-x)\\) solve the equation. This shows why boundedness of the domain alone cannot replace the exit hypothesis."
+    },
+    {
+      "section": "ch21-domains",
+      "line": 46,
+      "statement": "This theorem does not assert existence of a \\(C^2\\) solution for arbitrary coefficients, domains or boundary data. The probability of reaching each boundary portion is the diffusion's harmonic measure when exit is finite; a classical boundary trace can require regularity assumptions beyond those in the theorem. Appendix D supplies the independent elliptic maximum principle for the Laplacian."
+    },
+    {
+      "section": "ch21-killing",
+      "line": 51,
+      "statement": "On a bounded interval with nondegenerate Brownian noise, for any \\(t>0\\) the Gaussian increment has positive probability of crossing a boundary before time \\(t\\), so the inequality is strict. The missing mass represents absorption. A reflecting diffusion instead remains within the domain and normally requires an additional boundary regulator (often local time) and a Neumann-type condition; no reflecting SDE or Neumann representation is constructed here. Replacing a killed process by a reflected one changes the mathematical problem."
+    },
+    {
+      "section": "ch21-killing",
+      "line": 58,
+      "statement": "Further reading: I. Karatzas and S. E. Shreve, Brownian Motion and Stochastic Calculus , 2nd ed., Springer, \u201cBrownian Motion and Partial Differential Equations,\u201d pp. 239\u2013280; L. C. Evans, Partial Differential Equations , 2nd ed., American Mathematical Society, 2010. Publisher/author bibliography is verified; exact external result mapping is not claimed. The interval formulas and hypotheses are proved above."
+    }
+  ]
+}

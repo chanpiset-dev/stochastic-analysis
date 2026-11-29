@@ -1,0 +1,140 @@
+{
+  "unit": "ch04",
+  "source": "src/chapters/04.html",
+  "sha256": "2358ff50988d18fa176506b7cb83511444ea3450c92a8d0de88958d2630d73a4",
+  "statements": [
+    {
+      "locator": "Definition 4.1 \u2014 Modes of convergence for real random variables",
+      "section": "modes",
+      "line": 4,
+      "statement": [
+        "The first three modes compare variables defined on a common probability space. Convergence in law compares their CDFs, so the variables may live on different spaces.",
+        "Almost sure convergence means \\(X_n(\\omega)\\to X(\\omega)\\) outside a measurable null set. Convergence in probability means \\(\\mathbb P(|X_n-X|>\\varepsilon)\\to0\\) for every \\(\\varepsilon>0\\) . Convergence in \\(L^p\\) , for \\(1\\le p<\\infty\\) , means \\(X_n,X\\in L^p\\) and \\(\\mathbb E[|X_n-X|^p]\\to0\\) . Convergence in law means \\(F_{X_n}(t)\\to F_X(t)\\) at every continuity point of the limiting CDF."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Proposition 4.2 \u2014 Basic implications",
+      "section": "modes",
+      "line": 9,
+      "statement": [
+        "Almost sure convergence and \\(L^p\\) convergence each imply convergence in probability, which in turn implies convergence in law."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Figure 4.1 \u2014 A dyadic sequence that converges in probability",
+      "section": "modes",
+      "line": 15,
+      "statement": [
+        "Sequence index 1",
+        "The blue interval is the set where the indicator equals one. Its left endpoint is included and its right endpoint is excluded. The orange marker gives the indicator value at the fixed outcome \\(3/8\\) . At every level there is one index where that value is one and at least one where it is zero, while the length of the selected interval tends to zero."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem 4.3 \u2014 Borel\u2013Cantelli",
+      "section": "events",
+      "line": 20,
+      "statement": [
+        "For this chapter, independence of an infinite family means independence of every finite subfamily in Definition 3.7. For events \\(E_n\\) , the event that infinitely many occur is \\(\\bigcap_N\\bigcup_{n\\ge N}E_n\\) . If \\(\\sum_n\\mathbb P(E_n)<\\infty\\) , it has probability zero. If the events are independent and this sum diverges, it has probability one."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Proposition 4.4 \u2014 Subsequence characterization",
+      "section": "events",
+      "line": 22,
+      "statement": [
+        "Convergence in probability to \\(X\\) holds exactly when every subsequence has a further subsequence converging almost surely to \\(X\\) ."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Definition 4.5 \u2014 Uniform integrability",
+      "section": "uniform-integrability",
+      "line": 25,
+      "statement": [
+        "A sequence of integrable variables is uniformly integrable if \\(\\sup_n\\mathbb E[|X_n|\\mathbf1_{\\{|X_n|>K\\}}]\\to0\\) as \\(K\\to\\infty\\) ."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem 4.6 \u2014 Uniform integrability and convergence in mean",
+      "section": "uniform-integrability",
+      "line": 26,
+      "statement": [
+        "If \\(X_n\\to X\\) in probability and every \\(X_n\\) is integrable, then convergence holds in \\(L^1\\) exactly when the sequence is uniformly integrable."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Lemma 4.7 \u2014 Maximal variance bound",
+      "section": "large-numbers",
+      "line": 30,
+      "statement": [
+        "For independent centered square-integrable \\(W_1,\\ldots,W_N\\) and partial sums \\(S_k=\\sum_{j\\le k}W_j\\) ,",
+        "\\[\\mathbb P\\!\\left(\\max_{1\\le k\\le N}|S_k|\\ge a\\right)\\le a^{-2}\\sum_{j=1}^N\\mathbb E W_j^2,\\qquad a>0.\\tag{4.2}\\]"
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem 4.8 \u2014 Strong and weak laws for integrable samples",
+      "section": "large-numbers",
+      "line": 33,
+      "statement": [
+        "For independent identically distributed real \\(X_j\\) with \\(\\mathbb E|X_1|<\\infty\\) , their averages converge almost surely and in probability to \\(m=\\mathbb E X_1\\) . If the common variance is finite, then \\(\\operatorname{Var}(n^{-1}\\sum_{j=1}^n X_j)=\\operatorname{Var}(X_1)/n\\) ."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Figure 4.2 \u2014 A fixed sample path of Bernoulli averages",
+      "section": "large-numbers",
+      "line": 34,
+      "statement": [
+        "Sample size 1",
+        "The blue path shows successive averages of a fixed seeded sequence of fair Bernoulli variables. The orange line is the exact mean. The variance in the readout is a property of the average over all samples, rather than a variance estimated from this path."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Lemma 4.9 \u2014 Bounded continuous tests and tight subsequences",
+      "section": "characteristic-functions",
+      "line": 39,
+      "statement": [
+        "If CDFs converge at the continuity points of a limiting CDF, then the integrals of all bounded continuous real functions converge. If a sequence of laws is tight, meaning that their probabilities outside \\([-R,R]\\) tend uniformly to zero as \\(R\\to\\infty\\) , each subsequence contains a further subsequence converging in law."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Lemma 4.10 \u2014 Characteristic functions distinguish laws",
+      "section": "characteristic-functions",
+      "line": 41,
+      "statement": [
+        "The characteristic function of a real variable \\(X\\) is \\(\\phi_X(t)=\\mathbb E[e^{itX}]\\) , with complex expectation defined componentwise. Equal characteristic functions imply equal laws."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem 4.11 \u2014 Central limit theorem",
+      "section": "clt",
+      "line": 50,
+      "statement": [
+        "Let \\(X_j\\) be independent identically distributed real variables with mean \\(m\\) and finite positive variance \\(\\sigma^2\\) . Then",
+        "\\[S_n=\\frac{\\sum_{j=1}^n(X_j-m)}{\\sigma\\sqrt n}\\quad\\text{converges in law to a standard normal.}\\tag{4.5}\\]",
+        "If the variance is zero, the centered sum is identically zero almost surely and the normalization in Equation 4.5 is unavailable."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Figure 4.3 \u2014 Exact standardized binomial masses and the normal density",
+      "section": "clt",
+      "line": 56,
+      "statement": [
+        "Number of summands 4",
+        "For \\(n\\) fair signs, the bar centered at \\((2k-n)/\\sqrt n\\) has width \\(2/\\sqrt n\\) and area \\(2^{-n}\\binom nk\\) , the probability of exactly \\(k\\) positive signs. The orange curve is the standard normal density. The underlying law places each bar\u2019s entire probability at its center."
+      ],
+      "verdict": "sound after recorded clarifications"
+    }
+  ]
+}

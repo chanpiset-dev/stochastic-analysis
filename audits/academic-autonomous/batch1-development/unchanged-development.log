@@ -1,0 +1,58 @@
+Structure checks passed; mathematical review remains separate.
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python build.py
++ node tests/numerical_test.js
+31/31 checks passed
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/generated.py
+[{'width': 1280, 'scroll': 1280, 'hits': 5, 'paths': 6, 'reset': True, 'errors': [], 'math': 177, 'mathErrors': 0, 'all_paths': 200, 'clamped': '50', 'final_math': 185, 'final_math_errors': 0, 'scheduler': True, 'unlabelled_inputs': 0, 'broken_local_anchors': 0}, {'width': 768, 'scroll': 768, 'hits': 5, 'paths': 6, 'reset': True, 'errors': [], 'math': 180, 'mathErrors': 0, 'all_paths': 200, 'clamped': '50', 'final_math': 192, 'final_math_errors': 0, 'scheduler': True, 'unlabelled_inputs': 0, 'broken_local_anchors': 0}, {'width': 390, 'scroll': 390, 'hits': 5, 'paths': 6, 'reset': True, 'errors': [], 'math': 180, 'mathErrors': 0, 'all_paths': 200, 'clamped': '50', 'final_math': 192, 'final_math_errors': 0, 'scheduler': True, 'unlabelled_inputs': 0, 'broken_local_anchors': 0}, {'width': 320, 'scroll': 320, 'hits': 5, 'paths': 6, 'reset': True, 'errors': [], 'math': 180, 'mathErrors': 0, 'all_paths': 200, 'clamped': '50', 'final_math': 192, 'final_math_errors': 0, 'scheduler': True, 'unlabelled_inputs': 0, 'broken_local_anchors': 0}]
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter01.py
+Chapter 1 interactive smoke checks passed
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter02.py
+Chapter 2 figures and four-width numerical and keyboard benchmarks passed
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter03.py
+Chapter 3 figures passed exact probability, covariance, singular geometry and keyboard checks at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter04.py
+Chapter 4 dyadic, seeded mean and exact binomial benchmarks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter05.py
+Chapter 5 exact cell averages, weighted tower identity and keyboard checks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter06.py
+Chapter 6 stopping, path enumeration, maximal bound and keyboard checks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter07.py
+Chapter 7 variance, interpolation, seeded path and keyboard checks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter08.py
+Chapter 8 covariance, dyadic node preservation, replay and keyboard checks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter09.py
+Chapter 9 seeded partitions, variation sums, exact moments and keyboard checks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter10.py
+Chapter 10 reflection CDF, scale law and keyboard checks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter11.py
+Chapter 11 expected occupation quadrature, counted grid time and replay passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter12.py
+Chapter 12 predictable step weights and isometry passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter13.py
+Chapter 13 exact Brownian square correction and keyboard checks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter14.py
+Chapter 14 exact coupling, moment bound and keyboard checks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter15.py
+Chapter 15 exact OU mean, variance, paths and keyboard checks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter16.py
+Chapter 16 exact OU kernel quadrature and keyboard checks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter17.py
+Chapter 17 exact drift and likelihood quadrature passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter18.py
+Chapter 18 Gaussian convolution, composition and keyboard checks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter20.py
+Chapter 20 exact OU moments, flux, Gaussian duality, keyboard and four-width tests passed
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter21.py
+Chapter 21 Green kernel, exit probabilities, mean duration, controls and four-width render passed
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter22.py
+Chapter 22 constant-potential quadrature, source limit, controls and four-width render passed
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter23.py
+Chapter 23: benchmark and four widths passed
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter24.py
+Chapter 24: benchmark and four widths passed
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter25.py
+Chapter 25: benchmark and four widths passed
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter26.py
+Chapter 26: benchmark and four widths passed
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter27.py
+Chapter 27 exact discount identity and keyboard checks passed at four widths

@@ -1,0 +1,98 @@
+{
+  "source": "src/chapters/15.html",
+  "sha256": "4a98cdaa5d4f1074caf0b1695cd7a3393a7b975da9d62fcf02c265d6157b5624",
+  "statements": [
+    {
+      "locator": "Theorem 15.1 \u2014 Linear solution and law",
+      "section": "linear",
+      "line": 5,
+      "statement": [
+        "For bounded continuous deterministic \\(a,b,c\\) on a finite interval, (15.1) is the unique strong solution. Every finite collection of its centered coordinates is jointly Gaussian."
+      ]
+    },
+    {
+      "locator": "Theorem 15.2 \u2014 OU transition and invariant law",
+      "section": "ou",
+      "line": 22,
+      "statement": [
+        "For \\(\\theta>0\\), the transition is Gaussian with moments (15.3). Its unique invariant probability law is \\(N(m,\\sigma^2/(2\\theta))\\), with variance zero interpreted as a point mass."
+      ]
+    },
+    {
+      "locator": "Figure 15.1 \u2014 Ornstein\u2013Uhlenbeck paths and laws",
+      "section": "ou",
+      "line": 26,
+      "statement": [
+        "Time in quarter units 0.00",
+        "Restoring rate 1.00",
+        "Six seeded exact skeletons start at 1.75 with target mean 0 and diffusion coefficient 1. At each time the shaded interval extends \\(1.96\\) standard deviations to either side of the orange mean, covering about \\(95\\%\\) of the one-time law whenever the variance is positive. Whole-path coverage would require the path to lie inside the bands at every time, a different event. At time zero the interval collapses to the deterministic initial value."
+      ]
+    },
+    {
+      "locator": "Theorem 15.3 \u2014 Bridge endpoint",
+      "section": "bridge",
+      "line": 36,
+      "statement": [
+        "Equation (15.4) extends continuously to \\(X_T=y\\) almost surely. Its centered path law is that of \\(W_t-(t/T)W_T\\)."
+      ]
+    },
+    {
+      "locator": "Takeaway",
+      "section": "bridge",
+      "line": 40,
+      "statement": [
+        "The integrating factor gives both the pathwise solution and the kernels that determine its Gaussian law."
+      ]
+    },
+    {
+      "section": "linear",
+      "line": 3,
+      "statement": "Let \\(W\\) be real Brownian motion, \\(X_0=x\\), and let \\(a,b,c\\) be bounded continuous deterministic coefficients on a finite interval. Consider \\(dX_t=(a(t)X_t+b(t))\\,dt+c(t)\\,dW_t\\). Put \\(A(t)=\\int_0^t a(s)\\,ds\\). The product formula with the finite-variation factor \\(e^{-A(t)}\\) gives the unique solution"
+    },
+    {
+      "section": "linear",
+      "line": 4,
+      "statement": "\\[X_t=e^{A(t)}\\left(x+\\int_0^t e^{-A(s)}b(s)\\,ds+\\int_0^t e^{-A(s)}c(s)\\,dW_s\\right).\\tag{15.1}\\]"
+    },
+    {
+      "section": "linear",
+      "line": 9,
+      "statement": "Taking \\(a=0\\), \\(b=\\mu\\), and \\(c=\\sigma\\) gives drifted Brownian motion \\(x+\\mu t+\\sigma W_t\\). Increments on disjoint intervals are independent. Over a duration \\(h\\), their mean is \\(\\mu h\\) and variance \\(\\sigma^2h\\)."
+    },
+    {
+      "section": "multiplicative",
+      "line": 13,
+      "statement": "The geometric Brownian equation \\(dX_t=\\alpha X_t\\,dt+\\beta X_t\\,dW_t\\) has globally Lipschitz coefficients. Its solution is"
+    },
+    {
+      "section": "multiplicative",
+      "line": 14,
+      "statement": "\\[ X_t=x\\exp\\big((\\alpha-\\beta^2/2)t+\\beta W_t\\big).\\tag{15.2}\\]"
+    },
+    {
+      "section": "multiplicative",
+      "line": 15,
+      "statement": "Apply It\u00f4's formula to the exponential of the drifted Brownian motion inside the parentheses. The second derivative contributes \\(\\tfrac12\\beta^2X_t\\,dt\\), yielding the prescribed drift. This argument works for \\(x=0\\) and \\(x<0\\) as well as \\(x>0\\), and Chapter 14 gives uniqueness. For \\(x\\ne0\\) the sign stays fixed and \\(\\log(|X_t/x|)\\) is normal with mean \\((\\alpha-\\beta^2/2)t\\) and variance \\(\\beta^2t\\). The Gaussian exponential moment gives \\(\\mathbb E X_t=xe^{\\alpha t}\\) and \\(\\operatorname{Var}(X_t)=x^2e^{2\\alpha t}(e^{\\beta^2t}-1)\\)."
+    },
+    {
+      "section": "ou",
+      "line": 19,
+      "statement": "For \\(dX_t=\\theta(m-X_t)\\,dt+\\sigma\\,dW_t\\) with \\(\\theta>0\\), the centered variable \\(X_t-m\\) solves the linear equation in Section 15.1. The conditional law over a duration \\(h\\), from state \\(z\\), is Gaussian with mean and variance"
+    },
+    {
+      "section": "ou",
+      "line": 20,
+      "statement": "\\[m+(z-m)e^{-\\theta h},\\qquad\n v(h)=\\frac{\\sigma^2}{2\\theta}(1-e^{-2\\theta h}).\\tag{15.3}\\]"
+    },
+    {
+      "section": "bridge",
+      "line": 34,
+      "statement": "For \\(T>0\\) and endpoints \\(x,y\\), consider \\(dX_t=(y-X_t)/(T-t)\\,dt+dW_t\\), \\(X_0=x\\), for \\(t<T\\). On each compact subinterval the integrating factor formula applies and gives"
+    },
+    {
+      "section": "bridge",
+      "line": 35,
+      "statement": "\\[ X_t=x+\\frac{t}{T}(y-x)+(T-t)\\int_0^t\\frac{dW_s}{T-s}.\\tag{15.4}\\]"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "source": "src/chapters/11.html",
+  "sha256": "0d2a9a32b2e52f1a0e4deef7f49002fb73924ba60826ac61434037f391a3897f",
+  "statements": [
+    {
+      "locator": "Proposition 11.1 \u2014 Basic Brownian martingales",
+      "line": 4,
+      "section": "martingales",
+      "statement": [
+        "For real Brownian motion and its usual filtration, the following are martingales for each fixed \\(\\lambda\\in\\mathbb R\\) :",
+        "\\[B_t,\\qquad B_t^2-t,\\qquad B_t^3-3tB_t,\\qquad\n\\exp(\\lambda B_t-\\lambda^2t/2).\\tag{11.1}\\]"
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem 11.2 \u2014 Continuous bounded sampling under domination",
+      "line": 10,
+      "section": "bounded-stopping",
+      "statement": [
+        "Suppose \\(M\\) is a continuous adapted martingale for the usual filtration and \\(\\mathbb E\\sup_{0\\le u\\le T}|M_u|<\\infty\\) for each finite \\(T\\) . Then for stopping times \\(S\\le R\\) bounded by a deterministic constant, \\(\\mathbb E[M_R\\mid\\mathcal F_S]=M_S\\) . The four processes in Equation 11.1 satisfy this domination condition."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Definition 11.3 \u2014 Occupation measure and its averages",
+      "line": 15,
+      "section": "occupation",
+      "statement": [
+        "For time \\(t\\ge0\\) and Borel set \\(A\\subseteq\\mathbb R\\) , define \\(\\Gamma_t(A)=\\int_0^t\\mathbf1_A(B_s)\\,ds\\) . It is a finite measure on each path by countable additivity of the integral. Write \\(p_s(x)=(2\\pi s)^{-1/2}e^{-x^2/(2s)}\\) for \\(s>0\\) . Tonelli gives \\(\\mathbb E\\Gamma_t(A)=\\int_0^t\\int_A p_s(x)\\,dx\\,ds\\) . For a level \\(a\\in\\mathbb R\\) and \\(\\varepsilon>0\\) , the occupation average is",
+        "\\[L_t^\\varepsilon(a)=\\frac{1}{2\\varepsilon}\\int_0^t\\mathbf1_{\\{|B_s-a|<\\varepsilon\\}}\\,ds.\\tag{11.2}\\]",
+        "Path evaluation is jointly measurable in time and outcome by the continuous path construction, so these quantities are measurable also as functions of the level."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem 11.4 \u2014 Local time at a level",
+      "line": 21,
+      "section": "occupation",
+      "statement": [
+        "For each fixed \\(t,a\\) , Equation 11.2 converges as \\(\\varepsilon\\downarrow0\\) in \\(L^2\\) to a nonnegative variable \\(L_t(a)\\) . For each fixed \\(a\\) , the time-indexed limits admit a continuous modification. Their expectations are",
+        "\\[\\mathbb E L_t(a)=\\int_0^t p_s(a)\\,ds,\\qquad \\mathbb E L_t(0)=\\sqrt{2t/\\pi}.\\tag{11.4}\\]"
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Proposition 11.5 \u2014 Occupation density at a fixed time",
+      "line": 24,
+      "section": "occupation",
+      "statement": [
+        "For fixed \\(t\\ge0\\) there is a jointly measurable nonnegative version of the spatial density \\(L_t(a)\\) for Lebesgue-almost every \\(a\\) , up to null sets in the product of outcome and space. Almost surely, this density represents the occupation measure:",
+        "\\[\\int_0^t f(B_s)\\,ds=\\int_\\mathbb R f(a)L_t(a)\\,da\\tag{11.5}\\]",
+        "for every nonnegative Borel function \\(f\\) ."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Figure 11.1 \u2014 Time spent in a band around zero",
+      "line": 29,
+      "section": "occupation",
+      "statement": [
+        "Band half-width in quarter units 0.50",
+        "Time horizon in quarter units 0.00",
+        "The orange band spans the selected levels around zero. Blue segments count grid intervals whose left endpoint lies in the band on one fixed seeded path. Their total length is a grid estimate. The expected occupation comes from numerical evaluation of Equation 11.3 for the continuous Brownian model. Dividing the observed occupation by the band width gives the corresponding grid estimate of the occupation average in Equation 11.2."
+      ],
+      "verdict": "sound after recorded clarifications"
+    }
+  ]
+}

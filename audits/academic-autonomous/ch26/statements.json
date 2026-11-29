@@ -1,0 +1,80 @@
+{
+  "source": "src/chapters/26.html",
+  "sha256": "ef0d877f013bd10d056b7ce5c71fb517f5d03b49a680a23cc667491f5ae531c8",
+  "statements": [
+    {
+      "locator": "Proposition 26.1 \u2014 Exact Gaussian transport",
+      "section": "ch26-pde",
+      "line": 2,
+      "statement": [
+        "The density (26.1) solves",
+        "\\[\\partial_t p=D\\partial_{xx}p-v\\partial_xp-kp,\\qquad p(0,x)=e^{-x^2/2}/\\sqrt{2\\pi}.\\tag{26.2}\\]"
+      ]
+    },
+    {
+      "locator": "Proposition 26.2 \u2014 Mass balance",
+      "section": "ch26-balance",
+      "line": 3,
+      "statement": [
+        "On a finite interval \\([a,b]\\), assume a classical density with continuous time derivative and two continuous spatial derivatives up to the boundary. Define \\(J=vp-Dp_x\\) and allow a continuous source \\(F\\) in (26.2). Then",
+        "\\[\\frac{d}{dt}\\int_a^b p\\,dx=J(t,a)-J(t,b)-k\\int_a^b p\\,dx+\\int_a^bF\\,dx.\\tag{26.3}\\]"
+      ]
+    },
+    {
+      "locator": "Proposition 26.3 \u2014 Gaussian injection",
+      "section": "ch26-source",
+      "line": 3,
+      "statement": [
+        "For a constant injection rate \\(A\\ge0\\) with unit Gaussian spatial profile \\(g\\), a classical whole-line solution with initial density \\(g\\) is",
+        "\\[q(t,x)=p(t,x)+A\\int_0^t p(s,x)\\,ds.\\tag{26.4}\\]",
+        "It satisfies (26.2) with added source \\(Ag(x)\\). Its total mass is \\(e^{-kt}+A(1-e^{-kt})/k\\) for \\(k>0\\), and \\(1+At\\) for \\(k=0\\)."
+      ]
+    },
+    {
+      "locator": "Figure 26.1 \u2014 Surviving mass",
+      "section": "ch26-figure",
+      "line": 3,
+      "statement": [
+        "Loss rate k",
+        "Exact analytic curve, not a Monte Carlo estimate. Horizontal axis: Time t; vertical axis: Surviving mass. The scale stays fixed when the parameter changes."
+      ]
+    },
+    {
+      "locator": "Figure 26.2 \u2014 Spatial transport",
+      "section": "ch26-figure",
+      "line": 3,
+      "statement": [
+        "Elapsed time",
+        "Surviving density with unit diffusivity, drift \\(1\\) and loss rate \\(0.5\\). The area over the whole line equals the surviving mass shown in the readout. The displayed window \\([-8,16]\\) excludes the tails."
+      ]
+    },
+    {
+      "locator": "Takeaway",
+      "section": "ch26-figure",
+      "line": 3,
+      "statement": [
+        "Advection and diffusion redistribute mass; reaction removes it. A source adds mass independently of the spatial redistribution."
+      ]
+    },
+    {
+      "section": "ch26-model",
+      "line": 1,
+      "statement": "Let \\(D>0\\), \\(v\\in\\mathbb R\\), \\(k\\ge0\\). A particle starts with independent Gaussian position of mean zero and variance one, and moves as \\(X_t=X_0+vt+\\sqrt{2D}W_t\\). A spatially uniform loss rate \\(k\\) means a lifetime independent of position and motion with survival probability \\(e^{-kt}\\). At \\(k=0\\) the lifetime is infinite. The positional density weighted by survival is"
+    },
+    {
+      "section": "ch26-model",
+      "line": 1,
+      "statement": "\\[p(t,x)=\\frac{e^{-kt}}{\\sqrt{2\\pi(1+2Dt)}}\\exp\\left(-\\frac{(x-vt)^2}{2(1+2Dt)}\\right).\\tag{26.1}\\]"
+    },
+    {
+      "section": "ch26-balance",
+      "line": 3,
+      "statement": "Absorbing boundaries prescribe zero density, not zero flux. Reflecting boundaries prescribe zero flux, not necessarily zero derivative when advection is present. Constant coefficients and independent particles neglect crowding and heterogeneous tissue; these are modeling limitations, not mathematical consequences."
+    },
+    {
+      "section": "ch26-source",
+      "line": 3,
+      "statement": "Advection shifts the center, diffusion spreads the density, and loss reduces its area. Injection can maintain mass even while individual particles disappear."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "source": "src/appendices/e.html",
+  "sha256": "c4cddd683ab5e88c9f4e9ff1f7324a6930ad239090203cd3b3475b3c15566a69",
+  "statements": [
+    {
+      "locator": "Definition E.1 \u2014 Monte Carlo estimator",
+      "section": "estimator",
+      "line": 4,
+      "statement": [
+        "Let \\((S,\\mathcal S,\\nu)\\) be a probability space and \\(g:S\\to\\mathbb R\\) measurable with \\(\\int |g|\\,d\\nu<\\infty\\) . Given independent random elements \\(U_1,U_2,\\ldots\\) with law \\(\\nu\\) , define the target \\(\\theta=\\int g\\,d\\nu\\) and the estimate \\(\\widehat\\theta_n=n^{-1}\\sum_{j=1}^n g(U_j)\\) . Independence here refers to every finite subfamily."
+      ]
+    },
+    {
+      "locator": "Theorem E.2 \u2014 Consistency, unbiasedness and variance",
+      "section": "estimator",
+      "line": 5,
+      "statement": [
+        "The estimator is unbiased and converges to \\(\\theta\\) almost surely. If \\(\\sigma^2=\\int(g-\\theta)^2\\,d\\nu<\\infty\\) , then",
+        "\\[\\operatorname{Var}(\\widehat\\theta_n)=\\frac{\\sigma^2}{n},\\qquad\n\\mathbb P(|\\widehat\\theta_n-\\theta|\\ge a)\\le\\frac{\\sigma^2}{na^2}\\quad(a>0).\\tag{E.1}\\]"
+      ]
+    },
+    {
+      "locator": "Proposition E.3 \u2014 Sample variance",
+      "section": "uncertainty",
+      "line": 12,
+      "statement": [
+        "Let \\(Y_j=g(U_j)\\) have finite second moment, and for \\(n\\ge2\\) define \\(s_n^2=(n-1)^{-1}\\sum_{j=1}^n(Y_j-\\widehat\\theta_n)^2\\) . Then \\(\\mathbb E[s_n^2]=\\sigma^2\\) and \\(s_n^2\\to\\sigma^2\\) almost surely."
+      ]
+    },
+    {
+      "locator": "Proposition E.4 \u2014 A large-sample interval",
+      "section": "uncertainty",
+      "line": 17,
+      "statement": [
+        "Under Definition E.1, assume \\(0<\\sigma^2<\\infty\\) and set \\(s_n=\\sqrt{s_n^2}\\) for \\(n\\ge2\\) . For \\(0<\\alpha<1\\) , let \\(z>0\\) satisfy \\(\\mathbb P(|Z|\\le z)=1-\\alpha\\) for a standard normal \\(Z\\) . Then the probability that the fixed target belongs to the random interval",
+        "\\[\\left[\\widehat\\theta_n-zs_n/\\sqrt n,\\ \\widehat\\theta_n+zs_n/\\sqrt n\\right]\\tag{E.3}\\]",
+        "converges to \\(1-\\alpha\\) . This assertion is asymptotic; the finite-sample bound in Equation E.1 uses the true variance."
+      ]
+    },
+    {
+      "locator": "Proposition E.5 \u2014 Bias and squared error",
+      "section": "bias",
+      "line": 23,
+      "statement": [
+        "For a square-integrable estimator \\(H\\) and a fixed real target \\(\\theta\\) ,",
+        "\\[\\mathbb E[(H-\\theta)^2]=\\operatorname{Var}(H)+(\\mathbb EH-\\theta)^2.\\tag{E.4}\\]"
+      ]
+    },
+    {
+      "locator": "Proposition E.6 \u2014 A midpoint discretization bound",
+      "section": "bias",
+      "line": 26,
+      "statement": [
+        "If \\(g:[0,1]\\to\\mathbb R\\) is Lipschitz with constant \\(L\\) , let \\(N\\ge1\\) be an integer. Define \\(g_N\\) by midpoint values on the equal half-open cells, assigning the right endpoint \\(1\\) the value of the last cell. Then",
+        "\\[\\left|\\int_0^1g_N-\\int_0^1g\\right|\\le\\frac{L}{4N}.\\tag{E.5}\\]",
+        "The Monte Carlo estimate using \\(g_N\\) with independent exact uniform samples has squared error in expectation at most \\(\\operatorname{Var}(g_N(U_1))/n+L^2/(16N^2)\\) for the original target."
+      ]
+    },
+    {
+      "locator": "Figure E.1 \u2014 Seeded Monte Carlo estimates of the uniform mean",
+      "section": "reproducibility",
+      "line": 34,
+      "statement": [
+        "Sample size \\(n\\) 1",
+        "Seed 11 29",
+        "The blue line shows the selected deterministic sample prefix. The orange line is the exact mean \\(1/2\\) . The pale band extends one theoretical standard error on either side of the mean at each sample size. Its half-width is \\(1/\\sqrt{12n}\\) under independent sampling. The band describes dispersion. The finite-sample guarantee in Equation E.1 uses wider thresholds when a positive coverage lower bound is needed."
+      ]
+    },
+    {
+      "section": "estimator",
+      "line": 9,
+      "statement": "For the identity integrand and uniform sampling on the unit interval, \\(\\theta=1/2\\) and \\(\\sigma^2=1/3-1/4=1/12\\) . Thus at \\(n=100\\) the exact standard deviation of the estimate is \\(1/\\sqrt{1200}\\) ."
+    },
+    {
+      "section": "reproducibility",
+      "line": 32,
+      "statement": "A deterministic pseudorandom generator reproduces a finite sequence from its seed and algorithm. The figure uses an unsigned 32-bit state updated by \\(s_{j+1}=(1664525s_j+1013904223)\\bmod2^{32}\\) and returns \\((s_{j+1}+1/2)/2^{32}\\) . Prefixes share the same values when the sample-size control changes. Record the algorithm, initial state, sample size, integrand, arithmetic and reported statistic to reproduce a run. The strong law is a theorem for the independent model. A fixed deterministic generator supplies an illustration and a testable implementation, with no independence claim for its outputs."
+    },
+    {
+      "section": "reproducibility",
+      "line": 33,
+      "statement": "A practical benchmark computes the integrand mean and variance by a known formula first, then checks the deterministic prefix calculations. A particular observed estimate can deviate from the target even when the implementation is correct."
+    }
+  ]
+}

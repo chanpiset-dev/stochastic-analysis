@@ -1,0 +1,76 @@
+{
+  "source": "src/chapters/13.html",
+  "sha256": "9a00792a7c2dd528ba53e3f5bad6f1c88f1e7a4f5b2cce425b25f6d6b7deea03",
+  "statements": [
+    {
+      "locator": "Definition 13.1 \u2014 It\u00f4 process",
+      "section": "ito-processes",
+      "line": 4,
+      "statement": [
+        "Let \\(B\\) be an \\(r\\) -dimensional Brownian motion with independent coordinates, with the usual filtration. A \\(d\\) -dimensional It\u00f4 process has representation",
+        "\\[X_t=X_0+\\int_0^t b_u\\,du+\\int_0^t \\sigma_u\\,dB_u,\\tag{13.1}\\]",
+        "where \\(X_0\\) is a finite \\(\\mathcal F_0\\) -measurable vector, \\(b\\) is predictable with values in \\(\\mathbb R^d\\) and \\(\\sigma\\) is a predictable \\(d\\) -by- \\(r\\) real matrix. Assume \\(\\int_0^T(|b_u|+\\|\\sigma_u\\|_{\\mathrm F}^2)\\,du<\\infty\\) almost surely for every finite \\(T\\) , where the squared Frobenius norm sums the squared entries. The last integral sums the coordinate It\u00f4 integrals of Chapter 12, giving a continuous adapted version."
+      ]
+    },
+    {
+      "locator": "Lemma 13.2 \u2014 Weighted quadratic increments",
+      "section": "ito-processes",
+      "line": 8,
+      "statement": [
+        "Suppose the coefficients in Equation 13.1 are bounded on a fixed finite interval \\([0,T]\\) . For continuous bounded adapted real \\(h\\) , any sequence of deterministic partitions of mesh tending to zero, and coordinates \\(i,j\\) ,",
+        "\\[\\sum_k h_{t_k}(X^i_{t_{k+1}}-X^i_{t_k})(X^j_{t_{k+1}}-X^j_{t_k})\n\\ \\longrightarrow\\ \\int_0^T h_u(\\sigma_u\\sigma_u^{\\mathsf T})_{ij}\\,du\n\\quad\\text{in probability}.\\tag{13.2}\\]"
+      ]
+    },
+    {
+      "locator": "Theorem 13.3 \u2014 It\u00f4's formula",
+      "section": "ito-formula",
+      "line": 18,
+      "statement": [
+        "For Equation 13.1 and a real function \\(F(t,x)\\) with continuous first time and first and second spatial derivatives, one has, simultaneously on compact time intervals almost surely,",
+        "\\[\\begin{aligned}\nF(t,X_t)-F(0,X_0)={}&\\int_0^t\\left(F_t(u,X_u)+\\nabla F(u,X_u)\\cdot b_u\n+\\tfrac12\\sum_{i,j}\\partial_{ij}F(u,X_u)(\\sigma_u\\sigma_u^{\\mathsf T})_{ij}\\right)du\\\\\n&+\\int_0^t \\nabla F(u,X_u)^{\\mathsf T}\\sigma_u\\,dB_u .\n\\end{aligned}\\tag{13.4}\\]",
+        "In the last integral the transpose treats the spatial gradient as a row."
+      ]
+    },
+    {
+      "locator": "Corollary 13.4 \u2014 Product and exponential rules",
+      "section": "consequences",
+      "line": 28,
+      "statement": [
+        "For two coordinates \\(X^i,X^j\\) the product formula is",
+        "\\[X_t^iX_t^j-X_0^iX_0^j\n=\\int_0^t X_u^i\\,dX_u^j+\\int_0^t X_u^j\\,dX_u^i+\n\\int_0^t(\\sigma_u\\sigma_u^{\\mathsf T})_{ij}\\,du.\\tag{13.5}\\]",
+        "Here an integral against an It\u00f4 process denotes its drift integral plus its stochastic integral. For a scalar It\u00f4 process, the exponential satisfies",
+        "\\[e^{X_t}-e^{X_0}\n=\\int_0^t e^{X_u}(b_u+\\tfrac12|\\sigma_u|^2)\\,du+\n\\int_0^t e^{X_u}\\sigma_u\\,dB_u.\\tag{13.6}\\]"
+      ]
+    },
+    {
+      "locator": "Figure 13.1 \u2014 The correction in the Brownian square",
+      "section": "consequences",
+      "line": 38,
+      "statement": [
+        "Time in quarter units 0.00",
+        "Partition refinement level 4",
+        "On one seeded Brownian skeleton, the blue curve shows \\(B_t^2-t\\) and the orange curve shows twice the left-weighted increment sum at the selected partition points. At the horizon, the difference between the blue value and the orange sum equals the sum of squared increments minus elapsed time. Over all Brownian paths its root mean square equals \\(T\\sqrt{2/n}\\) for horizon \\(T\\) and \\(n\\) equal subdivisions by Equation 9.1."
+      ]
+    },
+    {
+      "locator": "Theorem 13.5 \u2014 Absolute value and local time",
+      "section": "tanaka",
+      "line": 45,
+      "statement": [
+        "For a fixed real level \\(a\\) and real Brownian motion,",
+        "\\[|B_t-a|-|B_0-a|=\\int_0^t\\operatorname{sgn}(B_u-a)\\,dB_u+L_t(a),\\tag{13.7}\\]",
+        "simultaneously in time almost surely, where \\(\\operatorname{sgn}(0)=0\\) and \\(L_t(a)\\) is the continuous fixed-level version from Chapter 11."
+      ]
+    },
+    {
+      "section": "ito-processes",
+      "line": 7,
+      "statement": "For a square-integrable row integrand, the variance of the sum over Brownian coordinates is the integral of the squared row length. On a common grid, terms from different intervals have zero mixed expectation by earlier conditioning. On a common interval distinct coordinate increments have zero mixed moment conditional on its left endpoint. This proves the row isometry for steps, and density and the scalar extension prove it in general."
+    },
+    {
+      "section": "consequences",
+      "line": 37,
+      "statement": "In particular, for real Brownian motion starting at zero, \\(B_t^2-t=2\\int_0^t B_u\\,dB_u\\) . Over a finite partition the exact telescoping identity uses the sum of squared increments in place of \\(t\\) . Equation 9.1 explains why the difference converges to zero in mean square for deterministic fine meshes."
+    }
+  ]
+}

@@ -35,9 +35,9 @@ def build(root=ROOT):
                 href = "#" + section["id"]
                 nav.append(f'<a href="{html.escape(href, quote=True)}">{html.escape(title)}</a>')
                 index.append(dict(title=title, url=url + href, text=section.get_text(" ", strip=True)))
-            for element in source.select(".theorem h3,.definition h3,.example h3,.remark h3,.display-math"):
+            for element in source.select(".theorem h3,.definition h3,.example h3,.remark h3,.display-math,.math-block"):
                 text = element.get_text(strip=True)
-                if "display-math" in element.get("class", []):
+                if {"display-math", "math-block"} & set(element.get("class", [])):
                     match = re.search(r"\\tag\{(" + NUMBER + r")\}", text)
                     if not match:
                         continue
@@ -53,6 +53,8 @@ def build(root=ROOT):
                 references[unit, kind, number] = anchor
                 if kind in RESULT_TYPES:
                     references.setdefault((unit, "Result", number), anchor)
+                    if unit == "19" and number == "19.2" and text.startswith("19.2–19.3"):
+                        references[(unit, "Result", "19.3")] = anchor
                 index.append(dict(title=f"{kind} {number}", url=url + "#" + anchor, text=text))
             anchors = [element["id"] for element in source.select("[id]")]
             if len(anchors) != len(set(anchors)):
@@ -66,7 +68,7 @@ def build(root=ROOT):
     for unit, (url, label, title, source, nav) in pages.items():
         for node in list(source.find_all(string=True)):
             if node.find_parent(["a", "script", "style", "h2", "h3"]) or node.find_parent(
-                class_=lambda value: value in {"inline-math", "display-math"}
+                class_=lambda value: value in {"inline-math", "display-math", "math-block"}
             ):
                 continue
 

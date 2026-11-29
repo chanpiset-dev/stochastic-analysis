@@ -51,7 +51,7 @@
             node('circle', {cx: x(elapsed), cy: y(secondValue), r: 4, fill: orange})
         );
         figure.querySelector('output[for="ch14-time"]').textContent = elapsed.toFixed(2);
-        figure.querySelector('output[for="ch14-rate"]').textContent = a.toFixed(2);
+        figure.querySelector('output[for="ch14-rate"]').textContent = a.toFixed(3);
         Object.assign(reading.dataset, {first: firstValue, second: secondValue, moment, bound});
         reading.textContent = 'Path separation: ' + (firstValue - secondValue).toFixed(4) +
             ' · Blue second moment: ' + moment.toFixed(4) + ' · Bound: ' + bound.toFixed(4);

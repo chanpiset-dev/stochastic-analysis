@@ -1,0 +1,60 @@
+{
+  "source": "src/chapters/28.html",
+  "sha256": "f09364d221150614c524082bd6f565904f55b6a254db3c0bb684d1f80d77e5b1",
+  "statements": [
+    {
+      "locator": "Definition 28.1 \u2014 Replication and completeness",
+      "section": "linear-pricing",
+      "line": 2,
+      "statement": [
+        "A claim \\(g\\in\\mathbb R^m\\) is replicable if \\(Ah=g\\) for some \\(h\\). The model is complete if every claim is replicable."
+      ]
+    },
+    {
+      "locator": "Theorem 28.2 \u2014 Linear pricing and completeness",
+      "section": "linear-pricing",
+      "line": 3,
+      "statement": [
+        "Assume no arbitrage in the one-period model, including the constant asset. Then there exists \\(q\\in(0,\\infty)^m\\) with \\(A^\\top q=p\\) and \\(\\mathbf1^\\top q=1\\). Every replicable claim has the unique replication cost \\(q^\\top g\\). Completeness is equivalent to uniqueness of this strictly positive vector."
+      ]
+    },
+    {
+      "locator": "Example 28.3 \u2014 Two states",
+      "section": "linear-pricing",
+      "line": 5,
+      "statement": [
+        "Take \\(A=\\begin{pmatrix}1&1\\\\1&3\\end{pmatrix}\\), \\(p=(1,2)^\\top\\), and \\(g=(0,k)^\\top\\) with \\(k\\in[0,4]\\). Then \\(q=(1/2,1/2)^\\top\\), \\(h=(-k/2,k/2)^\\top\\), and \\(p^\\top h=k/2\\). The determinant is 2, so every two-state claim is attainable."
+      ]
+    },
+    {
+      "locator": "Figure 28.1 \u2014 Target and replicated payoff",
+      "section": "linear-pricing",
+      "line": 6,
+      "statement": [
+        "Second-state target 0",
+        "The blue target and dashed orange reconstructed bars have equal heights in each state. The cost readout is \\(k/2\\) for second-state target \\(k\\). The residual is the maximum absolute component of \\(Ah-g\\)."
+      ]
+    },
+    {
+      "locator": "Example 28.4 \u2014 Three states",
+      "section": "incomplete",
+      "line": 7,
+      "statement": [
+        "Let the columns be \\((1,1,1)^\\top\\) and \\((1,2,3)^\\top\\), with prices 1 and 2. All positive martingale vectors have the form \\((a,1-2a,a)^\\top\\), \\(0<a<1/2\\). The middle-state indicator is not affine in the second column, hence not replicable. Its expectations equal \\(1-2a\\). As \\(a\\) ranges over \\((0,1/2)\\), those expectations cover precisely \\((0,1)\\). The endpoints correspond to probability vectors that are not strictly positive. In general, a claim has constant expectation over all strictly positive pricing vectors if and only if it is replicable: constancy implies \\(v^\\top g=0\\) for every \\(v\\in\\ker A^\\top\\), by the small perturbations in Theorem 28.2; hence \\(g\\in(\\ker A^\\top)^\\perp=\\operatorname{range}A\\). This is a mathematical failure of uniqueness, not a contradiction to no arbitrage."
+      ]
+    },
+    {
+      "locator": "Takeaway",
+      "section": "incomplete",
+      "line": 7,
+      "statement": [
+        "Completeness concerns the range of a payoff matrix; uniqueness concerns the kernel of its transpose."
+      ]
+    },
+    {
+      "section": "linear-pricing",
+      "line": 1,
+      "statement": "Continue the discounted model of Chapter 27 . Let there be \\(m\\) states, each of positive probability, and \\(n\\) assets. Their terminal discounted payoffs form the columns of \\(A\\in\\mathbb R^{m\\times n}\\), with initial values \\(p\\in\\mathbb R^n\\). Assume one column is the constant vector \\(\\mathbf1\\) with price 1. Holdings \\(h\\in\\mathbb R^n\\) have payoff \\(Ah\\) and cost \\(p^\\top h\\)."
+    }
+  ]
+}

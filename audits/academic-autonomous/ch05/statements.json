@@ -1,0 +1,96 @@
+{
+  "unit": "ch05",
+  "source": "src/chapters/05.html",
+  "sha256": "dab88e21e75ba92220d89781011f67f749bc20224a9297b478b4115b442a45c5",
+  "statements": [
+    {
+      "locator": "Theorem 5.1 \u2014 Radon\u2013Nikodym theorem",
+      "section": "radon-nikodym",
+      "line": 4,
+      "statement": [
+        "Let \\(\\mu,\\nu\\) be sigma-finite positive measures on \\((S,\\mathcal S)\\) with \\(\\nu\\ll\\mu\\) , meaning every measurable \\(\\mu\\) -null set is \\(\\nu\\) -null. There is a nonnegative measurable function \\(h\\) , finite almost everywhere for \\(\\mu\\) , unique up to \\(\\mu\\) -almost-everywhere equality, with",
+        "\\[\\nu(A)=\\int_A h\\,d\\mu\\qquad(A\\in\\mathcal S).\\tag{5.1}\\]"
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem 5.2 \u2014 Existence and characterization",
+      "section": "definition",
+      "line": 13,
+      "statement": [
+        "On \\((\\Omega,\\mathcal F,\\mathbb P)\\) , let \\(\\mathcal G\\subseteq\\mathcal F\\) be a sigma-algebra and \\(X\\) an integrable real random variable. The conditional expectation \\(\\mathbb E[X\\mid\\mathcal G]\\) is the almost-everywhere unique integrable \\(\\mathcal G\\) -measurable variable \\(Y\\) such that",
+        "\\[\\int_A Y\\,d\\mathbb P=\\int_A X\\,d\\mathbb P\\qquad(A\\in\\mathcal G).\\tag{5.2}\\]"
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Proposition 5.3 \u2014 Linearity, order and the tower rule",
+      "section": "definition",
+      "line": 17,
+      "statement": [
+        "Conditional expectation is linear and preserves order. If \\(\\mathcal H\\subseteq\\mathcal G\\) , then",
+        "\\[\\mathbb E[\\mathbb E[X\\mid\\mathcal G]\\mid\\mathcal H]=\\mathbb E[X\\mid\\mathcal H].\\tag{5.3}\\]"
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Proposition 5.4 \u2014 Taking out a measurable factor",
+      "section": "definition",
+      "line": 20,
+      "statement": [
+        "Let \\(X\\) be integrable. For bounded real \\(\\mathcal G\\) -measurable \\(V\\) , one has \\(\\mathbb E[VX\\mid\\mathcal G]=V\\mathbb E[X\\mid\\mathcal G]\\) . The same identity holds if \\(V\\) is any real \\(\\mathcal G\\) -measurable variable and \\(VX\\) is integrable."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem 5.5 \u2014 Conditional Jensen inequality",
+      "section": "jensen",
+      "line": 24,
+      "statement": [
+        "If \\(\\phi:\\mathbb R\\to\\mathbb R\\) is convex and both \\(X\\) and \\(\\phi(X)\\) are integrable, then \\(\\phi(\\mathbb E[X\\mid\\mathcal G])\\le\\mathbb E[\\phi(X)\\mid\\mathcal G]\\) almost everywhere."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Definition 5.6 \u2014 Conditional independence",
+      "section": "jensen",
+      "line": 26,
+      "statement": [
+        "Two sigma-algebras \\(\\mathcal A,\\mathcal B\\subseteq\\mathcal F\\) are conditionally independent given \\(\\mathcal G\\) if for every \\(A\\in\\mathcal A,B\\in\\mathcal B\\) ,",
+        "\\[\\mathbb E[\\mathbf1_{A\\cap B}\\mid\\mathcal G]=\n\\mathbb E[\\mathbf1_A\\mid\\mathcal G]\\mathbb E[\\mathbf1_B\\mid\\mathcal G]\\quad\\text{almost everywhere}.\\tag{5.4}\\]",
+        "This is equivalent to the product identity for one bounded real \\(\\mathcal A\\) -measurable variable and one bounded real \\(\\mathcal B\\) -measurable variable. Indeed, expand simple variables by linearity and approximate bounded variables uniformly by simple ones. Conditional expectations preserve uniform error bounds by order and the fact that a constant satisfies its own integral test. The converse uses indicators."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Figure 5.1 \u2014 Weighted means across nested partitions",
+      "section": "models",
+      "line": 32,
+      "statement": [
+        "Information available Individual outcomes Consecutive pairs No distinction",
+        "Gray bars show the values \\(0,2,4,8\\) with respective probabilities \\(1/10,2/10,3/10,4/10\\) , indicated by their widths. Blue segments show weighted conditional means. The two pairs have probabilities \\(3/10\\) and \\(7/10\\) and conditional means \\(4/3\\) and \\(44/7\\) . Weighting the means by those probabilities gives \\(24/5\\) , as in the tower identity."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Proposition 5.7 \u2014 A formula using a joint density",
+      "section": "models",
+      "line": 36,
+      "statement": [
+        "Suppose \\((U,V)\\) is a real random vector with a nonnegative Borel density \\(p(u,v)\\) with respect to two-dimensional Borel Lebesgue measure, and \\(g(V)\\) is integrable for a Borel real \\(g\\) . Write \\(q(u)=\\int p(u,v)\\,dv\\) . A version of the conditional expectation given \\(\\sigma(U)\\) is \\(a(U)\\) , where",
+        "\\[a(u)=\\frac{\\int g(v)p(u,v)\\,dv}{q(u)}\\tag{5.5}\\]",
+        "where the denominator is positive and finite and the numerator is absolutely convergent, and zero elsewhere."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Definition 5.8 \u2014 Filtration and adaptedness",
+      "section": "models",
+      "line": 41,
+      "statement": [
+        "A filtration indexed by an ordered time set is an increasing family \\((\\mathcal F_t)\\) of sub-sigma-algebras of \\(\\mathcal F\\) : \\(\\mathcal F_s\\subseteq\\mathcal F_t\\) for \\(s\\le t\\) . A family \\((X_t)\\) is adapted if \\(X_t\\) is \\(\\mathcal F_t\\) -measurable for every \\(t\\) . Adaptedness at each time alone does not assert joint measurability in time and outcome."
+      ],
+      "verdict": "sound after recorded clarifications"
+    }
+  ]
+}

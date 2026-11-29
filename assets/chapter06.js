@@ -41,9 +41,9 @@
         return node('text', {x: px, y: py, fill: ink, 'font-size': 14, 'text-anchor': anchor}, text);
     }
 
-    function pathLine(points, color) {
+    function pathLine(points, color, attributes = {}) {
         return node('polyline', {points: points.map((value, time) => [x(time), y(value)].join(',')).join(' '),
-            fill: 'none', stroke: color, 'stroke-width': 2.5});
+            fill: 'none', stroke: color, 'stroke-width': 2.5, ...attributes});
     }
 
     function draw() {
@@ -67,7 +67,7 @@
             label(x(12), 225, '12'),
             label(x(6), 246, 'Step'),
             pathLine(visible, blue),
-            pathLine(stopped, orange),
+            pathLine(stopped, orange, {'stroke-dasharray': '6 4'}),
             node('circle', {cx: x(stop), cy: y(stopped[stop]), r: 4, fill: orange, 'data-stop': stop})
         );
         figure.querySelector('output[for="ch06-horizon"]').textContent = horizon;

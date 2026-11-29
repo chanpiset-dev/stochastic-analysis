@@ -6,7 +6,15 @@ function label(x,y,s){return '<text x="'+x+'" y="'+y+'" font-size="10" fill="#26
 bind('blocks',level=>{let k=2**level,chosen=new Set([0]),p=by('partition');p.replaceChildren();const refresh=()=>{let selected=[];for(let i=0;i<k;i++){p.children[i].setAttribute('aria-pressed',chosen.has(i));if(chosen.has(i))for(let j=0;j<8/k;j++)selected.push(i*8/k+j+1)}by('selected-event').textContent='Selected set: {'+selected.join(', ')+'}'};for(let i=0;i<k;i++){let b=document.createElement('button');b.type='button';b.textContent=Array.from({length:8/k},(_,j)=>i*8/k+j+1).join(' · ');b.setAttribute('aria-label','Block '+(i+1)+': '+b.textContent);b.onclick=()=>{chosen.has(i)?chosen.delete(i):chosen.add(i);refresh()};p.append(b)}by('block-count').textContent=2**k+' measurable events';refresh()});
 bind('continuity',n=>{let a=1-1/(n+1),b=1/n;by('continuity-plot').innerHTML=label(10,12,'Increasing interval: '+a.toFixed(3))+rect(10,20,300,14,'#ddd')+rect(10,20,300*a,14,'#236b9b')+label(10,76,'Decreasing interval: '+b.toFixed(3))+rect(10,84,300,14,'#ddd')+rect(10,84,300*b,14,'#a7482a')+ticks(48)+ticks(112);by('continuity-value').textContent='Increasing: '+a.toFixed(3)+'; decreasing: '+b.toFixed(3)});
 bind('cantor',n=>{let a=[0],w=1;for(let i=0;i<n;i++){w/=3;a=a.flatMap(x=>[x,x+2*w])}by('cantor-plot').innerHTML=a.map(x=>rect(10+300*x,10,300*w,15,'#236b9b')).join('');by('cantor-value').textContent=a.length+' intervals; total length '+(2/3)**n});
-bind('threshold',a=>{let t=Math.sqrt(a);by('preimage').innerHTML=rect(10,25,300,4,'#aaa')+rect(160-150*t,17,300*t,20,'#236b9b');by('threshold-value').textContent='Preimage: ['+(-t).toFixed(3)+', '+t.toFixed(3)+']'});
+bind('threshold', threshold => {
+    const edge = Math.sqrt(threshold);
+    const highlight = threshold === 0
+        ? '<circle cx="160" cy="27" r="4" fill="#236b9b"/>'
+        : rect(160 - 150 * edge, 17, 300 * edge, 20, '#236b9b');
+    by('preimage').innerHTML = rect(10, 25, 300, 4, '#aaa') + highlight;
+    by('threshold-value').textContent =
+        'Preimage: [' + (-edge).toFixed(3) + ', ' + edge.toFixed(3) + ']';
+});
 bind('dyadic',n=>{
  const k=2**n,X=x=>48+272*x,Y=y=>200-174*y,blue='#236b9b';
  let shade='',segments='',markers='';

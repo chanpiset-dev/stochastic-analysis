@@ -23,7 +23,7 @@
         return node('line', {x1, y1, x2, y2, stroke, ...extra});
     }
 
-    function exactExpectedOccupation(a, t) {
+    function expectedOccupation(a, t) {
         if (t === 0) return 0;
         const z = a / Math.sqrt(t);
         const twiceTail = twiceStandardNormalTail(z);
@@ -35,7 +35,7 @@
         const a = Number(band.value) / 4;
         const t = Number(horizon.value) / 4;
         const n = t * gridCount;
-        const expected = exactExpectedOccupation(a, t);
+        const expected = expectedOccupation(a, t);
         svg.replaceChildren(
             node('rect', {x: x(0), y: y(a), width: x(1) - x(0), height: y(-a) - y(a), fill: orange, opacity: 0.14}),
             line(x(0), y(0), x(1), y(0), muted),
@@ -61,9 +61,11 @@
         figure.querySelector('output[for="ch11-horizon"]').textContent = t.toFixed(2);
         const reading = figure.querySelector('[data-reading]');
         reading.dataset.expected = expected;
-        reading.dataset.observed = occupied / gridCount;
+        const observed = occupied / gridCount;
+        reading.dataset.observed = observed;
         reading.textContent = 'Expected occupation: ' + expected.toFixed(6) +
-            ' · Seeded grid estimate: ' + (occupied / gridCount).toFixed(6);
+            ' · Seeded grid estimate: ' + observed.toFixed(6) +
+            ' · Grid occupation per unit width: ' + (observed / (2 * a)).toFixed(6);
     }
     band.addEventListener('input', draw);
     horizon.addEventListener('input', draw);

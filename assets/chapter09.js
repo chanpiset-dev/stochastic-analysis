@@ -68,7 +68,8 @@
         output.dataset.expected = end;
         output.dataset.variance = 2 * end ** 2 / divisions;
         output.textContent = 'Squared sum: ' + squared.toFixed(4) +
-            ' · Expected: ' + end.toFixed(2) + ' · Absolute sum: ' + absolute.toFixed(4);
+            ' · Expected: ' + end.toFixed(2) + ' · Theoretical variance: ' +
+            Number(output.dataset.variance).toPrecision(4) + ' · Absolute sum: ' + absolute.toFixed(4);
     }
 
     mesh.addEventListener('input', draw);

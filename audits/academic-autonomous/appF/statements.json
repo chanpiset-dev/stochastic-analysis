@@ -1,0 +1,90 @@
+{
+  "source": "src/appendices/f.html",
+  "sha256": "9edf559fdd5101ba5e5c23afa0045a824da03409d3c4f21c8ddab86b30c704d4",
+  "statements": [
+    {
+      "locator": "Figure F.1 \u2014 Positive occupation distribution",
+      "section": "occupation",
+      "line": 24,
+      "statement": [
+        "Threshold in hundredths 0.00",
+        "The blue curve gives the probability that Brownian motion spends at most the selected fraction of its time above zero. The curve is symmetric in the sense that the probabilities below \\(u\\) and above \\(1-u\\) coincide."
+      ]
+    },
+    {
+      "section": "local-time",
+      "line": 3,
+      "statement": "Let \\(B\\) be one-dimensional standard Brownian motion started at zero. We use the occupation density normalization from Chapter 11, in which the local time at level \\(a\\) is the fixed-level limit of"
+    },
+    {
+      "section": "local-time",
+      "line": 4,
+      "statement": "\\[\\frac{1}{2\\varepsilon}\\int_0^t\\mathbf 1_{\\{|B_s-a|<\\varepsilon\\}}\\,ds.\\]"
+    },
+    {
+      "section": "local-time",
+      "line": 5,
+      "statement": "For a fixed level this converges in \\(L^2\\) and has a continuous increasing version in time. At fixed time, the occupation formula identifies \\(\\int_0^t g(B_s)\\,ds=\\int_{\\mathbb R}g(a)L_t^a\\,da\\) for bounded Borel \\(g\\), using the measurable density version in Chapter 11. Tanaka's identity in Chapter 13 adds \\(L_t^a\\) to the stochastic integral for \\(|B_t-a|-|B_0-a|\\). In the positive-part identity the local time coefficient is \\(1/2\\), since \\(u^+=(|u|+u)/2\\). A deterministic level has zero occupation time almost surely by Tonelli and the Gaussian densities for \\(s>0\\). The stochastic integral with integrand \\(\\mathbf1_{\\{B_s=a\\}}\\) therefore vanishes by the isometry, so the choice of derivative at the level does not affect Tanaka's integral. The arcsine laws below use Brownian increments, scaling and reflection, plus It\u00f4's formula for the occupation law."
+    },
+    {
+      "section": "zeros",
+      "line": 9,
+      "statement": "Fix \\(T>0\\), and define \\(G_T=\\max\\{t\\le T:B_t=0\\}\\). Let \\(H_T\\) be the first time when the maximum on \\([0,T]\\) is attained. These quantities are measurable by continuity and rational approximation: a zero in a closed subinterval is equivalent to the minimum of \\(|B|\\) there being zero, and \\(H_T\\le s\\) is equivalent to equality of the maxima on \\([0,s]\\) and \\([0,T]\\)."
+    },
+    {
+      "section": "zeros",
+      "line": 10,
+      "statement": "For \\(0<s<T\\), condition on \\(\\mathcal F_s\\). Since \\(\\mathbb P(B_s=0)=0\\), the event \\(G_T\\le s\\) is survival without a hit of zero by a Brownian motion started at \\(B_s\\) for duration \\(T-s\\). By reflection its conditional probability is \\(\\mathbb P(\\sqrt{T-s}|Z|\\le |B_s|\\mid B_s)\\) with a standard normal \\(Z\\) independent of \\(B_s\\). Endpoints of the normal inequality have conditional probability zero. Thus with independent standard normals \\(U,V\\),"
+    },
+    {
+      "section": "zeros",
+      "line": 11,
+      "statement": "\\[\\mathbb P(G_T\\le s)=\\mathbb P\\!\\left(\\sqrt{T-s}|V|\\le\\sqrt{s}|U|\\right)=\\frac{2}{\\pi}\\arcsin\\sqrt{s/T}.\\tag{F.1}\\]"
+    },
+    {
+      "section": "zeros",
+      "line": 12,
+      "statement": "For the final equality, put \\(a=\\sqrt{s/(T-s)}\\). By symmetry the probability is four times the integral of the joint normal density over \\(x\\ge0,\\ 0\\le y\\le ax\\). For fixed \\(x>0\\), substitute \\(y=xz\\), then apply Tonelli. This gives \\((2/\\pi)\\int_0^a\\int_0^\\infty x e^{-(1+z^2)x^2/2}\\,dx\\,dz=(2/\\pi)\\arctan a\\), equal to the displayed expression."
+    },
+    {
+      "section": "zeros",
+      "line": 13,
+      "statement": "For \\(H_T\\), the event is that the future maximum increment over \\([s,T]\\) is at most \\(M_s-B_s\\), where \\(M_s=\\max_{t\\le s}B_t\\). The future increment is independent of the past and has the law \\(\\sqrt{T-s}|V|\\) by reflection. Reversing the increments up to \\(s\\), the process \\(B_s-B_{s-u}\\) for \\(0\\le u\\le s\\) has Brownian law by Gaussian disjoint increments and continuity. Thus \\(M_s-B_s\\) has the law of the maximum of its negative, which is \\(\\sqrt{s}|U|\\) by symmetry and reflection. The same comparison proves (F.1) for \\(H_T\\). For both times the limits of (F.1) at \\(0\\) and \\(T\\) exclude endpoint atoms. The maximizer is unique almost surely. If two times attain it, there is a rational \\(s\\) strictly between them. The past drawdown and future maximum increment would then be equal, an event of probability zero since the latter has a continuous law and is independent of the past."
+    },
+    {
+      "section": "occupation",
+      "line": 17,
+      "statement": "Let \\(A_t=\\int_0^t\\mathbf1_{\\{B_s>0\\}}ds\\). Fix \\(q\\ge0\\) and write \\(k(x)=1+q\\mathbf1_{\\{x>0\\}}\\). Let \\(u\\) be the bounded \\(C^1\\) function obtained by solving \\(\\tfrac12u''-ku=-1\\) separately on each open half-line. Put \\(c=\\sqrt{1+q}\\). The bounded forms are \\(u(x)=1+(u(0)-1)e^{\\sqrt2 x}\\) for \\(x\\le0\\), and \\(u(x)=c^{-2}+(u(0)-c^{-2})e^{-\\sqrt2 c x}\\) for \\(x\\ge0\\). Matching first derivatives gives \\(u(0)-1=-c(u(0)-c^{-2})\\), hence \\(u(0)=1/c\\). Both first and piecewise second derivatives are bounded."
+    },
+    {
+      "section": "occupation",
+      "line": 18,
+      "statement": "It\u00f4's formula applies with this piecewise second derivative. For a proof, smooth \\(u\\) by convolution with a compactly supported smooth approximate identity. The functions and first derivatives converge uniformly, since they are bounded and uniformly continuous. The smoothed second derivatives are uniformly bounded and converge away from zero because \\(u'\\) is continuous at zero and absolutely continuous with bounded piecewise derivative. In the \\(dt\\) integral convergence follows from dominated convergence and zero occupation of the level; in the stochastic integral it follows from the isometry. This proves the formula at each deterministic time, and the continuous versions then give simultaneous equality."
+    },
+    {
+      "section": "occupation",
+      "line": 19,
+      "statement": "The product with the finite-variation factor \\(e^{-\\int_0^t k(B_s)ds}\\) has drift \\(-e^{-\\int_0^t k(B_s)ds}\\,dt\\). The bounded integrand in its martingale term gives expectation zero. Taking expectations, then letting \\(t\\to\\infty\\) by boundedness of \\(u\\) and \\(k\\ge1\\), yields"
+    },
+    {
+      "section": "occupation",
+      "line": 20,
+      "statement": "\\[\\frac{1}{\\sqrt{1+q}}=u(0)=\\int_0^\\infty e^{-t}\\mathbb E(e^{-q A_t})\\,dt.\\tag{F.2}\\]"
+    },
+    {
+      "section": "occupation",
+      "line": 21,
+      "statement": "Brownian scaling gives \\(A_t\\) the law of \\(tA_1\\). Tonelli in (F.2) gives \\(\\mathbb E[1/(1+qA_1)]=(1+q)^{-1/2}\\). If \\(J=\\sin^2\\Theta\\) for \\(\\Theta\\) uniform on \\([0,\\pi/2]\\), substitution \\(z=\\tan\\Theta\\) gives"
+    },
+    {
+      "section": "occupation",
+      "line": 22,
+      "statement": "\\[\\mathbb E\\frac1{1+qJ}=\\frac2\\pi\\int_0^\\infty\\frac{dz}{1+(1+q)z^2}=\\frac1{\\sqrt{1+q}}.\\]"
+    },
+    {
+      "section": "occupation",
+      "line": 23,
+      "statement": "For \\(0\\le q<1\\) the geometric series converges uniformly in the state in \\([0,1]\\), so both sides have series with coefficients given by moments. Equality on this interval identifies all moments. For a continuous \\(f\\) on \\([0,1]\\), its Bernstein polynomial at \\(x\\) is \\(\\mathbb E[f(S_n/n)]\\), where \\(S_n\\) is binomial with parameters \\(n,x\\). Uniform continuity bounds the error on \\(|S_n/n-x|<\\delta\\), and Chebyshev bounds the remaining contribution by \\(2\\|f\\|_\\infty/(4n\\delta^2)\\). The approximation is uniform, so the moment identities give equality against continuous tests. Approximating closed-set indicators by continuous functions of distance then gives equality of laws. Rescaling proves that \\(A_T\\) too has the CDF (F.1), with density \\(1/(\\pi\\sqrt{s(T-s)})\\) for \\(0<s<T\\) and no endpoint atoms. The density is symmetric about \\(T/2\\), giving expected occupation \\(T/2\\). Its integrable divergence at the endpoints describes frequent values close to zero or \\(T\\)."
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# Start here
+Upload this instruction ZIP and your latest cumulative textbook ZIP to Codex (or use the existing local textbook workspace). Extract instructions separately, then paste LAUNCH_PROMPT.md. The master prompt directs Codex to install a copy under academic-audit/ without overwriting newer progress. The progress JSON is an inventory seed, not a completed audit. No GitHub changes are authorized. This package was tailored to the uploaded Pass 2A manifest, recovery records and quality gate. It contains instructions, not revised manuscripts or executed textbook tests.

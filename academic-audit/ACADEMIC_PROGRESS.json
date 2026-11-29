@@ -1,0 +1,2485 @@
+{
+  "schema_version": 1,
+  "baseline_archive_sha256": "8b54b3a1169dd5f1914813ced6de1058a3a8ab36230dd54e3a5a7932ac5d5fec",
+  "note": "Historical evidence kept at its recorded revision. Pending dimensions require review against current source and dependencies.",
+  "protected_hashes": {
+    "tasks/part01.json": "ce6a8bd8c6acd051598165981547db7735684c9a6f9c3b436c07c9cab969e8c8",
+    "tasks/textbook.json": "231ff790870633b8deea82c814b567abbbf281ab7749c734b5f447f44b024060",
+    "scripts/quality_gate.py": "e8158fa0440342cd943b2cabcb92c266672424c59f8e28707f276db9875cd99a",
+    "tests/batch24_mathjax.py": "10cc38ebdc7c53e85e24eec48c0407113b7389417c8d5dd9bd42ba1597696bfe",
+    "tests/appendixF.py": "07d00f6b580fe3cd03d4d1814a81f05a74e03b65e3642f0e4dcdeb8691cdf3b7",
+    "tests/offline_figure.py": "c745b7c9adcf936e9161e14fe45d0972e4460cb4e461c4bbe6c10dde11fff042",
+    "tests/chapter15.py": "ea1c509e561994b26d12d10498c89d3213ea4d260ad28b898aad4acc9714d6fa",
+    "tests/global_academic.py": "c43e4065d472a1ec532de95ccf0d80a3fc2966500d79721dba91053b8282cbf4",
+    "tests/chapter30.py": "80dd4f11622fb263f2c82bb21a32054d4c3078afc2f157e3661e595eedff9647",
+    "tests/chapter12.py": "29faa73c61ab90515e9c72c715bbe8bd369c25f82bbcda60c492c6ef260ecaa8",
+    "tests/chapter23.py": "303931bfd223fe6d522d1db523418256424e1b069e9df93f8c009262481efc7c",
+    "tests/generated.py": "6a8c5c80b0f37437c43040983389c1b5b5e05be0accb008782d18dbeaffc41a3",
+    "tests/chapter07.py": "70f6be65288e79acabcd88ccd6c9c448897ed9882d14e4f4d6e161c0f0da5024",
+    "tests/chapter29.py": "0a18ba0a65815790ff1193712a68a69e82f768d5e61eccc66f8635b9f5522909",
+    "tests/chapter16.py": "438efc3c49326167674cacf6789aa924a4737c5cbbda2f6f4b2921ecf4258ffb",
+    "tests/appendixH.py": "d29726da8614b5290fb1cf9c2d0d8a8613d6ca588b93dccc8e84f8cef9e667c6",
+    "tests/chapter11.py": "2f59749a1791e88130fa10dc5d3413b1c1ad13d05dcc4edaea1faef082333294",
+    "tests/chapter01.py": "cd575d503ab5041030c8d81c1a7880926bfed7c427f0f842b26acc7e4a8d7bb4",
+    "tests/appendixA.py": "e98203e74968b2f506092fdcdb794be6849234a2cf0223db4b06f47ff58ccf1b",
+    "tests/all_chapters.py": "77d767d7b56c4034f0343ca62f48845dbc0b7d594ff71d541c71ed169027c92e",
+    "tests/chapter18.py": "04400aecf2c2599399b6d298de359086050a87b3f09d86413e6e345a3782d6cf",
+    "tests/chapter24.py": "700c548ea396e77543141064f3e6d3866543c9a072f8a3ba82b918052d8c3abd",
+    "tests/chapter22.py": "e2e6e773e4968d31650a83d9abc57accf15400db41f65182f338e80225c6a54a",
+    "tests/appendix_infrastructure.py": "f1774f92de17111365419c2237f836e502899dead6a1efb3267638d7eac3b4da",
+    "tests/browser.py": "9624c7da1438f5ccf3b24be2a2664357b5ff6c41f24e2a8869e3768af08b0ed6",
+    "tests/chapter02.py": "a5c8cafe9130ade6b844a8d161205add3971f4313464e0e267f9f16664f89f36",
+    "tests/chapter28.py": "cb5cefc707afa922fa6032b6f07845e8535b3b255cf6468ea3e9aa90427b1991",
+    "tests/chapter20.py": "e20b87baa4fefb336f9a01f24f3f0b65e1f6f9d3d665fbfe3c540c159d40fee8",
+    "tests/chapter08.py": "a102e879e672fe55d4c7f4faacaa914c4167e2fa867ec60aaddc17a18438a87a",
+    "tests/test_embedded.py": "2f03e95aaccc172b3d4a0e4e07461f37c6cdf9017d9cb8155ef9b381290e6cbd",
+    "tests/batch20_22_mathjax.py": "fedfa8d01e7baab08a25e5bdf1d5a5ffc93fa2f19a97ab664ddff42f4bbb16ef",
+    "tests/finance_mathjax.py": "bf8cb3a58e2a07c100611045f38c16f605a0f6923db247591f3a85be42ee19ba",
+    "tests/chapter04.py": "fab70a06bcc088b0e87d8c9f0415f2c40244296f770442a6e3677e5218ff01ee",
+    "tests/chapter27.py": "719851fc724298a23bf593e552959cd6db6ca2c3de38b9af824e740175cede05",
+    "tests/chapter23_mathjax.py": "dd890f15f1ef9c23955c83641541d826ef0825c3266746bf3799e060b5f1361d",
+    "tests/numerical_test.js": "7b306bb0c43457b93e0f5dd7882c5b2913aae94368d406024d9ae18f1b2cc69b",
+    "tests/chapter06.py": "5320fe5bff287d961e432c4c7251ddc713e9b2ced83ffc81cb5e10a1fd216ed8",
+    "tests/chapter13.py": "8d8d74a0db84be9b63d33933c4f11dc9d3af3026cb571deeb7e6242a9771c966",
+    "tests/appendixE.py": "309c4fb0f76df4f5ff4015d123d8ffe8aa484ce824866d891e46dbcf14f08aba",
+    "tests/appendixC.py": "01a32d727b8d054053c5237340bc758e7080eb1272d8cfb1da5d749acf4bbfe4",
+    "tests/chapter09.py": "a0a68879d43504fc9851046c8655407ad58c16737a997b8cc709d7e83ca5eae7",
+    "tests/chapter10.py": "70387834a73149f7f3c26ea0c88b323172975c8bab3a3d7b44a14f80d5471146",
+    "tests/chapter05.py": "558a632063a74e6df85ca7ce4f37f3bb857397cb845a7984aa3abc5a29042d89",
+    "tests/trajectory_test.py": "29ad29880d50c90ee683c305a67a4155f3777bdc01269c5f92fee2b5137112e9",
+    "tests/chapter26.py": "cce9adbd4d92ec0fd68d8f7b5ff8382974ed281aa7050196a721d25347bce218",
+    "tests/deep_review_mathjax.py": "c441993f294e244ff0e6d3748a892d10a4cde56d43ab768367d2e25c733286dc",
+    "tests/batch20_22_structure.py": "187c5e2d9325220eadcd6ae071b93e96ffc261289d70d169e03526e3f1a0ac76",
+    "tests/appendixG.py": "2af87db485b563fa56861876eb7077b376590e1949999bdd2e8c6db41090d7d0",
+    "tests/chapter25.py": "a27d424832ff2d1376ca3245a50045443f0b340f8b488dee0d17a7d52e04da90",
+    "tests/chapter03.py": "613a381a9e008a0be41b7261b10fb7e99ec10a8d1fcf2e459a1a60f417c96c42",
+    "tests/appendixB.py": "8df39359a099ca6957f359b474142d12efae2fd6e7bc3e3e046b6b6318f8328a",
+    "tests/chapter14.py": "900060df915d38a04dec43e8464cdd851addf53453a9091e13c9ab9489bdbb84",
+    "tests/batch24_extra.py": "00e5c7cae8b6e7e0b5de92070d596ae571688726524a70356e15c4e3896deb0b",
+    "tests/chapter17.py": "4512f813c23200963b03381c854fdeb40cfefea029cfdbebea739bfef6c920df",
+    "tests/chapter21.py": "9980415ac791fa73ebceefeaa4ddbc6bf55a4b970581d7a3fd604a797ed8ba4f",
+    "tests/appendixD.py": "327cc7a6504fbcf64dbcb921150f86fc50d0e82761e8cf27be4a0782c2837a95",
+    "scripts/next_task.py": "ac3dd302ba7c5ca4e0cc7ac6012cb717b483558dca106df0c6386090fc34cd15"
+  },
+  "units": [
+    {
+      "id": "ch01",
+      "title": "Measure Theory",
+      "source": "src/chapters/01.html",
+      "baseline_sha256": "2a04d7c870f242be058442a9b0b0674bec8a6709fff7c10b822188654c5b0842",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "pending",
+        "adversarial": "passed",
+        "technical": "pending",
+        "external_mapping": "pending"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch01/ADVERSARIAL.md",
+          "sha256": "dfb3a3e75d541d8b26ae94bee91d45235e4dc5d34d5d48d9eb8ea8d6f0d7cb5b"
+        },
+        {
+          "path": "audits/academic-autonomous/ch01/REVIEW.md",
+          "sha256": "8c28a7ed815e503e385a25d6d5497fa94aa8fed1b4eb1d194bb803abbeb7f635"
+        },
+        {
+          "path": "audits/academic-autonomous/ch01/final-browser.json",
+          "sha256": "a257c8c35c7d7fc5e9eec61b06203745474b9cb23bde30035b3f5acb71861b8a"
+        },
+        {
+          "path": "audits/academic-autonomous/ch01/final-browser.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "audits/academic-autonomous/ch01/final-expanded-math.json",
+          "sha256": "4ebb7ac80a41ae17f734a9fb07b91366d55eaefd76d24a6f8bb23bfebcf56936"
+        },
+        {
+          "path": "audits/academic-autonomous/ch01/final-expanded-math.log",
+          "sha256": "9543a5934673bd6bda23e2be3b1ec57a39b568fbefdea049814bd05be6ba169f"
+        },
+        {
+          "path": "audits/academic-autonomous/ch01/statements.json",
+          "sha256": "9c76227f24f258f1c90a2083897734a8470bc43df7630a786b4d75a0ead2d537"
+        }
+      ],
+      "blockers": [],
+      "historical_candidate": "audits/pass2a/",
+      "dependencies": [
+        "appA"
+      ],
+      "reconciliation": "Formal box and adversarial spot checks recorded in Pass 2A. Full prose, figures and statement-level mapping remain open. Local unchanged browser command returned 0 against the baseline.",
+      "recovered_source_sha256": "98a2877e27a5fb864b999a05ec05a298b7f9fec1c3b944aa594f220372b5e505"
+    },
+    {
+      "id": "ch02",
+      "title": "Lebesgue Integration",
+      "source": "src/chapters/02.html",
+      "baseline_sha256": "d5198c38f489e244b19525e909f9cbf929ff947a839f8ef5addd3efda0c2dc1c",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "pending",
+        "adversarial": "passed",
+        "technical": "pending",
+        "external_mapping": "pending"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch02/ADVERSARIAL.md",
+          "sha256": "1db40b9ebed4b35014305da637402778003a91b576efec01acefc5df56a72c2c"
+        },
+        {
+          "path": "audits/academic-autonomous/ch02/REVIEW.md",
+          "sha256": "590f6fc1829446f07cd5731fe1e0d4ac61f48041277a66fffa85c7feb6ad6584"
+        },
+        {
+          "path": "audits/academic-autonomous/ch02/final-browser.json",
+          "sha256": "a5308a3fd5ad16a6e50fc0d2c2044e5de14be131716575bd7d395b41a85cc633"
+        },
+        {
+          "path": "audits/academic-autonomous/ch02/final-browser.log",
+          "sha256": "1539e9158a90362bb78495a3e7c0cbba6d08bfd21ae7c206cd2a00f1d9ba798d"
+        },
+        {
+          "path": "audits/academic-autonomous/ch02/final-expanded-math.json",
+          "sha256": "2d1545fdfb1a0b3828d0ffd552bc73bb3b55e20aff819691215272c6766ca7cc"
+        },
+        {
+          "path": "audits/academic-autonomous/ch02/final-expanded-math.log",
+          "sha256": "1b573ac6c5ec711c2fc90020fe15fc7c4831798b443f63478326858a97c4d8d7"
+        },
+        {
+          "path": "audits/academic-autonomous/ch02/statements.json",
+          "sha256": "d0d0c7ede527656982d0a94d59be3b32c50d435efddb9f3bc8f20256bd866c4a"
+        }
+      ],
+      "blockers": [],
+      "historical_candidate": "audits/pass2a/",
+      "dependencies": [
+        "ch01"
+      ],
+      "reconciliation": "Formal box and adversarial spot checks recorded in Pass 2A. Full prose, figures and statement-level mapping remain open. Local unchanged browser command returned 0 against the baseline.",
+      "recovered_source_sha256": "a3b2b6399ae24095494e72b8190382dd3fed8fd3f14a4ff303dbc9d0d80470e3"
+    },
+    {
+      "id": "ch03",
+      "title": "Probability Spaces and Random Variables",
+      "source": "src/chapters/03.html",
+      "baseline_sha256": "001b862b16644044ccf8544acf77185acbac703efdd594a195f176f2d6ca40c9",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "in_progress",
+        "adversarial": "passed",
+        "technical": "in_progress",
+        "external_mapping": "blocked"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch03/ADVERSARIAL.md",
+          "sha256": "20032c203f8bc8c0604fd1f2ba0be9124e6ae996f0cdc7fe3a8321ece79c962c"
+        },
+        {
+          "path": "audits/academic-autonomous/ch03/REVIEW.md",
+          "sha256": "73eca6d03d7f78f23fcdcf53c373dce48884ac12a27cb5e4a09c8b7c2925c8db"
+        },
+        {
+          "path": "audits/academic-autonomous/ch03/final-browser.json",
+          "sha256": "3c3e7bc7a2bec6c62dccb5bc449beb1b7118a466b9e18e60c1bb86a4144a7227"
+        },
+        {
+          "path": "audits/academic-autonomous/ch03/final-browser.log",
+          "sha256": "4d0b6f494904f987d53aa96294a6eb36f70ba31f9c3c2e7f366107a503fca456"
+        },
+        {
+          "path": "audits/academic-autonomous/ch03/final-build.json",
+          "sha256": "c640df444b3b06861be06ec009df697aadc33923a7e99644c85f5ea75006325e"
+        },
+        {
+          "path": "audits/academic-autonomous/ch03/final-build.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "audits/academic-autonomous/ch03/final-expanded-figures.json",
+          "sha256": "ac762a02ca6eba6de7fe6104e8fe9b5f6d1897afb007dcaac29637471bf0af1b"
+        },
+        {
+          "path": "audits/academic-autonomous/ch03/final-expanded-figures.log",
+          "sha256": "bcae7d690b4e4bea061544b5f89d1d519f70554819125c2d0c4fb06cf454a630"
+        },
+        {
+          "path": "audits/academic-autonomous/ch03/js.json",
+          "sha256": "8d1069f0e1f45948925db61aa3e73c539693d7a822325f7bcd55a30cb530be69"
+        },
+        {
+          "path": "audits/academic-autonomous/ch03/js.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "audits/academic-autonomous/ch03/legacy-browser.json",
+          "sha256": "dfe938a696d2788e1750e24b9e615aaf85f570a945e23b997f28d6a498b3fa63"
+        },
+        {
+          "path": "audits/academic-autonomous/ch03/legacy-browser.log",
+          "sha256": "4d0b6f494904f987d53aa96294a6eb36f70ba31f9c3c2e7f366107a503fca456"
+        },
+        {
+          "path": "audits/academic-autonomous/ch03/statements.json",
+          "sha256": "b296feb375c6fa029f2088b9cf0d5a268d6597d3581a6b0455816b7c20e01319"
+        },
+        {
+          "path": "audits/academic-autonomous/ch03/supplemental-retry.json",
+          "sha256": "d6d293a098aeec0910a6f9f34ba5bc4ab67f17a87c3f35777334fe524c6eca0c"
+        },
+        {
+          "path": "audits/academic-autonomous/ch03/supplemental-retry.log",
+          "sha256": "42be96339202d2157742388250bb61fe87b7456ed67f51ffa0e8bcfd5fcb140a"
+        },
+        {
+          "path": "audits/academic-autonomous/ch03/supplemental.json",
+          "sha256": "44d6273fdd43ea17a84f01b54a7663c93557f93fe2e871c36442f3a86aa74ace"
+        },
+        {
+          "path": "audits/academic-autonomous/ch03/supplemental.log",
+          "sha256": "39e20c733fffc6bc5ad2f8c66f00ac05bfcf2be636e4e0f6c2cfdbb065ac2caa"
+        }
+      ],
+      "blockers": [
+        "Exact external source copies are absent from the offline workspace. Historical mappings retained.",
+        "Current-source tests/chapter03.py evidence is in_progress.",
+        "Current-source four-width expanded-math and figure evidence is in_progress."
+      ],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch02"
+      ],
+      "input_hashes": {
+        "src/chapters/03.html": "b46ac890d8508835f854c9037223f0fb4fcb833a4c1cac4b9e09cd4f15ac49d1",
+        "assets/chapter03.js": "ddf5cc490e0d4abbb113b5b430cd3eccfdbd1e299d96181d3900025e6bcf724a",
+        "tests/chapter03.py": "613a381a9e008a0be41b7261b10fb7e99ec10a8d1fcf2e459a1a60f417c96c42"
+      },
+      "dependency_hashes": {
+        "ch02": "d5198c38f489e244b19525e909f9cbf929ff947a839f8ef5addd3efda0c2dc1c"
+      },
+      "recovered_source_sha256": "b46ac890d8508835f854c9037223f0fb4fcb833a4c1cac4b9e09cd4f15ac49d1"
+    },
+    {
+      "id": "ch04",
+      "title": "Modes of Convergence",
+      "source": "src/chapters/04.html",
+      "baseline_sha256": "3427901b5867cee20abfac405fe5e65663b84fca92e0782f961df17e9ae869a1",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "in_progress",
+        "adversarial": "passed",
+        "technical": "passed",
+        "external_mapping": "blocked"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch04/ADVERSARIAL.md",
+          "sha256": "81ef71299a718c11e59d95e4e5d26ef7995798081d77e889ee22a2e22ae5cd85"
+        },
+        {
+          "path": "audits/academic-autonomous/ch04/REVIEW.md",
+          "sha256": "dabf9242532fc9ac67130f9a5d385bea8d25808081c905ac884c583b583a9c47"
+        },
+        {
+          "path": "audits/academic-autonomous/ch04/expanded-math.json",
+          "sha256": "6371c373a8d3a5947a5e0f152fbded3f684774eda4675bb8492c14b84658e2ad"
+        },
+        {
+          "path": "audits/academic-autonomous/ch04/expanded-math.log",
+          "sha256": "5918293d71d44deecb0f4e0d0d7dad90541c91fa73ebc4d99e92ee7b5cc29e24"
+        },
+        {
+          "path": "audits/academic-autonomous/ch04/final-expanded-figures.json",
+          "sha256": "4fbe9afa005c53949583c6e8d8d66afe9f3fe07771649cc29db7f33efd6f12ca"
+        },
+        {
+          "path": "audits/academic-autonomous/ch04/final-expanded-figures.log",
+          "sha256": "c1953d51969d938da91d5fcd26825e5bac7c007fdbb233d1adb647208cf235c3"
+        },
+        {
+          "path": "audits/academic-autonomous/ch04/statements.json",
+          "sha256": "727ed64fd40bb1b1539b97617c9220343b5442b30efcd3c7d5fed898320cfe36"
+        },
+        {
+          "path": "audits/academic-autonomous/ch04/unchanged-browser.json",
+          "sha256": "bf35de9b419852abadd766de497052e5d610fe83d51bc3d3a208441de370069f"
+        },
+        {
+          "path": "audits/academic-autonomous/ch04/unchanged-browser.log",
+          "sha256": "55f21a45feff5d55d792354acd24d107af9d52435ba5c446445d02f4d4430d34"
+        }
+      ],
+      "blockers": [
+        "Exact external source copies are absent from the offline workspace. Historical mappings retained.",
+        "Current-source four-width expanded-math and figure evidence is in_progress."
+      ],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch03"
+      ],
+      "input_hashes": {
+        "src/chapters/04.html": "2358ff50988d18fa176506b7cb83511444ea3450c92a8d0de88958d2630d73a4",
+        "assets/chapter04.js": "7451355ff9ed39f53e6a15d27593f9c5a37146874a786a252734b4914cd9817d",
+        "tests/chapter04.py": "fab70a06bcc088b0e87d8c9f0415f2c40244296f770442a6e3677e5218ff01ee"
+      },
+      "dependency_hashes": {
+        "ch03": "b46ac890d8508835f854c9037223f0fb4fcb833a4c1cac4b9e09cd4f15ac49d1"
+      },
+      "recovered_source_sha256": "2358ff50988d18fa176506b7cb83511444ea3450c92a8d0de88958d2630d73a4"
+    },
+    {
+      "id": "ch05",
+      "title": "Conditional Expectation",
+      "source": "src/chapters/05.html",
+      "baseline_sha256": "f212fa64b30a108ec57be65531ac070a11dbfc21c0341433750200add8ca9239",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "passed",
+        "adversarial": "passed",
+        "technical": "in_progress",
+        "external_mapping": "blocked"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch05/ADVERSARIAL.md",
+          "sha256": "85b50ea0ec150d02dfa599c701be267298c30c8ba6e97ac9dc6ae317eb7659d5"
+        },
+        {
+          "path": "audits/academic-autonomous/ch05/REVIEW.md",
+          "sha256": "312fa504dd1b07b7828456da7b3a0eb0ed3dc5740fd3204868d52e78adf38674"
+        },
+        {
+          "path": "audits/academic-autonomous/ch05/expanded-math.json",
+          "sha256": "31ef7231c46e19eb34965a0817d461ae6b2d4a292ec4c81528de47f04cd78171"
+        },
+        {
+          "path": "audits/academic-autonomous/ch05/expanded-math.log",
+          "sha256": "062581dc3f6961c2f95d355394117277799784a438dd3e97d28c2417758cbaa4"
+        },
+        {
+          "path": "audits/academic-autonomous/ch05/final-browser.json",
+          "sha256": "bfdad25f3f78a3f7f4d604f0bd70a5660a348bd9fdec06afbd0597d845e5a7f3"
+        },
+        {
+          "path": "audits/academic-autonomous/ch05/final-browser.log",
+          "sha256": "d3544abe7b15df3d9d27c378ea2179471e6775f4f49d91413bae1f3a599b5780"
+        },
+        {
+          "path": "audits/academic-autonomous/ch05/final-expanded-math.json",
+          "sha256": "94071025fc22325d3c9179fd49b918882f09b3e09090c2e49d74b3790fad2da5"
+        },
+        {
+          "path": "audits/academic-autonomous/ch05/final-expanded-math.log",
+          "sha256": "062581dc3f6961c2f95d355394117277799784a438dd3e97d28c2417758cbaa4"
+        },
+        {
+          "path": "audits/academic-autonomous/ch05/statements.json",
+          "sha256": "2d1426208f9e83c9988936014229ab41c9780c6cc3c8a317e510620a5fb3a5ea"
+        },
+        {
+          "path": "audits/academic-autonomous/ch05/unchanged-browser.json",
+          "sha256": "994050ce6bb1f7a734f17300c681c9e8d85d4b4b8b771ff8a6a819627cde29e9"
+        },
+        {
+          "path": "audits/academic-autonomous/ch05/unchanged-browser.log",
+          "sha256": "d3544abe7b15df3d9d27c378ea2179471e6775f4f49d91413bae1f3a599b5780"
+        }
+      ],
+      "blockers": [
+        "Exact external source copies are absent from the offline workspace. Historical mappings retained.",
+        "Current-source tests/chapter05.py evidence is in_progress."
+      ],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch03",
+        "ch04",
+        "appB"
+      ],
+      "input_hashes": {
+        "src/chapters/05.html": "dab88e21e75ba92220d89781011f67f749bc20224a9297b478b4115b442a45c5",
+        "assets/chapter05.js": "0fef40d036f439868cccd7c595a57610c89061ff0f3ae10d8c9e0fcc90791c5a",
+        "tests/chapter05.py": "558a632063a74e6df85ca7ce4f37f3bb857397cb845a7984aa3abc5a29042d89"
+      },
+      "dependency_hashes": {
+        "ch03": "b46ac890d8508835f854c9037223f0fb4fcb833a4c1cac4b9e09cd4f15ac49d1",
+        "ch04": "2358ff50988d18fa176506b7cb83511444ea3450c92a8d0de88958d2630d73a4",
+        "appB": "031c580db5ee8c19189dc6514cce134140bf77ae3cd7636bed2f6bd0c5745b82"
+      },
+      "recovered_source_sha256": "dab88e21e75ba92220d89781011f67f749bc20224a9297b478b4115b442a45c5"
+    },
+    {
+      "id": "ch06",
+      "title": "Stochastic Processes and Martingales",
+      "source": "src/chapters/06.html",
+      "baseline_sha256": "21c42d8c5d855cefaa1e642195b1df0611fbfa13ea1523a3bfa389deda91c89c",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "passed",
+        "adversarial": "passed",
+        "technical": "in_progress",
+        "external_mapping": "blocked"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch06/ADVERSARIAL.md",
+          "sha256": "61453c4bb6256f5f0c4c72cb7ba3ecc445e11d39605bb67cc25043b870eb788b"
+        },
+        {
+          "path": "audits/academic-autonomous/ch06/REVIEW.md",
+          "sha256": "fc99434afe729f2f6bf61b332f164c2814d08bfb49aa05978bcc053fe7f651ad"
+        },
+        {
+          "path": "audits/academic-autonomous/ch06/expanded-math.json",
+          "sha256": "36b02d25a8625929bc75cd7405474bc0b17a8acf2208c5f07b3e2a0bc3136e0e"
+        },
+        {
+          "path": "audits/academic-autonomous/ch06/expanded-math.log",
+          "sha256": "e11790eec0f987cb611a794d3ce333dfcbf8e22b459e04c091037e348dd0f6c6"
+        },
+        {
+          "path": "audits/academic-autonomous/ch06/final-browser.json",
+          "sha256": "f83b1e18a9568fe02a3bb77ff981114b33a6a5246b849b8f053fe901244a3771"
+        },
+        {
+          "path": "audits/academic-autonomous/ch06/final-browser.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "audits/academic-autonomous/ch06/final-expanded-math.json",
+          "sha256": "869fdc60c341a36613e783db956efed51b3429f58f283f214c1b13da4fef4cf3"
+        },
+        {
+          "path": "audits/academic-autonomous/ch06/final-expanded-math.log",
+          "sha256": "e11790eec0f987cb611a794d3ce333dfcbf8e22b459e04c091037e348dd0f6c6"
+        },
+        {
+          "path": "audits/academic-autonomous/ch06/statements.json",
+          "sha256": "1ab2a1f614981f64901951751119bca3766ad6f45a80bf41d9f404c2a4d7f89d"
+        },
+        {
+          "path": "audits/academic-autonomous/ch06/unchanged-browser.json",
+          "sha256": "f9d1e3e7a4d9e26061464052f7e1314cb00e81cfff71ebe2f02b38658d795ef6"
+        },
+        {
+          "path": "audits/academic-autonomous/ch06/unchanged-browser.log",
+          "sha256": "3454ae5d8db7c76cca1e30419831d1da038b45510ad280bc5e12df54ae6e8aef"
+        }
+      ],
+      "blockers": [
+        "Exact external source copies are absent from the offline workspace. Historical mappings retained.",
+        "Current-source tests/chapter06.py evidence is in_progress."
+      ],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch04",
+        "ch05"
+      ],
+      "input_hashes": {
+        "src/chapters/06.html": "4c2a14f6c6b7b39dba500e2fe175d85563b67b0d87ec46a0476f4413c90140a2",
+        "assets/chapter06.js": "e6581aad66c61f93b5930d4e35c63b52fea8e2596a73a7fe4c2d8d034a925500",
+        "tests/chapter06.py": "5320fe5bff287d961e432c4c7251ddc713e9b2ced83ffc81cb5e10a1fd216ed8"
+      },
+      "dependency_hashes": {
+        "ch04": "2358ff50988d18fa176506b7cb83511444ea3450c92a8d0de88958d2630d73a4",
+        "ch05": "dab88e21e75ba92220d89781011f67f749bc20224a9297b478b4115b442a45c5"
+      },
+      "recovered_source_sha256": "4c2a14f6c6b7b39dba500e2fe175d85563b67b0d87ec46a0476f4413c90140a2"
+    },
+    {
+      "id": "ch07",
+      "title": "Random Walks and Diffusive Scaling",
+      "source": "src/chapters/07.html",
+      "baseline_sha256": "34fca0e57edae7026c178932d27a94e11b3bbdea2cdaac2a24f22608330306ff",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "passed",
+        "adversarial": "passed",
+        "technical": "passed",
+        "external_mapping": "blocked"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch07/ADVERSARIAL.md",
+          "sha256": "15079b4f40ff892098b228fad0920ad5c1be867d6df2d4485a09ba97ae61516a"
+        },
+        {
+          "path": "audits/academic-autonomous/ch07/REVIEW.md",
+          "sha256": "a0fd33ca36e96e740103b3c5b4d37bcd2b0395ff9f60a026ccbc726a97dfd6b1"
+        },
+        {
+          "path": "audits/academic-autonomous/ch07/browser.json",
+          "sha256": "aaf807f4d0950e93a1298fde61147f13a67b782f67e3ff39c65178d6eef268bf"
+        },
+        {
+          "path": "audits/academic-autonomous/ch07/browser.log",
+          "sha256": "53b069f284e5c6b02f3242ee890b3bd5909d3d438963fa43c2633b429cbae18c"
+        },
+        {
+          "path": "audits/academic-autonomous/ch07/final-expanded-math.json",
+          "sha256": "4e1c2766854c0aed27aaa5b6d852381f5677c8eb4ec4109de519e7f58bbe5722"
+        },
+        {
+          "path": "audits/academic-autonomous/ch07/final-expanded-math.log",
+          "sha256": "eb988debfab2acf75f957ce9699c6b6f9bfc24b4ce53ac293f768a2bafabce4b"
+        },
+        {
+          "path": "audits/academic-autonomous/ch07/statements.json",
+          "sha256": "f01047865e8e8fc6ac5caf2d1f32638ad3f7ff78d42df0748e5b7e08865c28a8"
+        }
+      ],
+      "blockers": [
+        "External source copies were unavailable for fresh inspection offline."
+      ],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch06"
+      ],
+      "input_hashes": {
+        "src/chapters/07.html": "75090c585bc86c1547198bd9b8ccb454da73300c619d9dccdb7e071e8f82f3b0",
+        "assets/chapter07.js": "1ce87220d4dae9c1e357f452b8aac3b0c259b4f024b408ea774149c5568a780c",
+        "tests/chapter07.py": "70f6be65288e79acabcd88ccd6c9c448897ed9882d14e4f4d6e161c0f0da5024"
+      },
+      "dependency_hashes": {
+        "ch06": "4c2a14f6c6b7b39dba500e2fe175d85563b67b0d87ec46a0476f4413c90140a2"
+      },
+      "recovered_source_sha256": "75090c585bc86c1547198bd9b8ccb454da73300c619d9dccdb7e071e8f82f3b0"
+    },
+    {
+      "id": "ch08",
+      "title": "Construction of Brownian Motion",
+      "source": "src/chapters/08.html",
+      "baseline_sha256": "bfd42eb63b63cb4d6a5c781382dc3bab0204cbbb6f7089fb0464aac4b5d95708",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "passed",
+        "adversarial": "passed",
+        "technical": "passed",
+        "external_mapping": "blocked"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch08/ADVERSARIAL.md",
+          "sha256": "eb33d9d2a659ca1e7aca7d42a921e25b64fabc4ff3a01e49f3f95cecf1412468"
+        },
+        {
+          "path": "audits/academic-autonomous/ch08/REVIEW.md",
+          "sha256": "0d3a47272ecdb5a6dbf5d369ccd9564085e0cf9a4b6b1bab93e7a9409e20f3ac"
+        },
+        {
+          "path": "audits/academic-autonomous/ch08/browser.json",
+          "sha256": "96352fef271e4ca048cf14eb2ca4d61d27aeea7791d4a2dc8ab885e1d78c7941"
+        },
+        {
+          "path": "audits/academic-autonomous/ch08/browser.log",
+          "sha256": "6ae90786b8ab82327484c63f7ea11e7cd18893b521ccccb9564d8dc0a41342cc"
+        },
+        {
+          "path": "audits/academic-autonomous/ch08/final-browser.json",
+          "sha256": "3fb955ebdb5283b411e743f1559e8d76971574ddd48a0d8bf5e5ef93651f8d9b"
+        },
+        {
+          "path": "audits/academic-autonomous/ch08/final-browser.log",
+          "sha256": "6ae90786b8ab82327484c63f7ea11e7cd18893b521ccccb9564d8dc0a41342cc"
+        },
+        {
+          "path": "audits/academic-autonomous/ch08/final-expanded-math.json",
+          "sha256": "a5831b8788489dfe5e1897d2b09e5a9d38d9062360db98c4793df0f6834ea548"
+        },
+        {
+          "path": "audits/academic-autonomous/ch08/final-expanded-math.log",
+          "sha256": "a8802c4842a0f128bce49d18af5189d3bc96ff822d1f702068af4f0b45602e9d"
+        },
+        {
+          "path": "audits/academic-autonomous/ch08/statements.json",
+          "sha256": "0e7bec960bbaf1f0045a5e716deb7b512444829aa2178f529fcd6b0f2f69693d"
+        }
+      ],
+      "blockers": [
+        "External source copies were unavailable for fresh inspection offline."
+      ],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch07",
+        "appA"
+      ],
+      "input_hashes": {
+        "src/chapters/08.html": "a1c9c95e987003bc78237b6c3abfb3ad7ebf7d09673d22406332af3bcd2f6ec5",
+        "assets/chapter08.js": "0457b3f9d4ab6c32e67d1fe950e73fde29b6ee3a32c56664abfe7a23e498364f",
+        "tests/chapter08.py": "a102e879e672fe55d4c7f4faacaa914c4167e2fa867ec60aaddc17a18438a87a"
+      },
+      "dependency_hashes": {
+        "ch07": "75090c585bc86c1547198bd9b8ccb454da73300c619d9dccdb7e071e8f82f3b0",
+        "appA": "9da96d027394bbd72fc26fc2470d58a26d2ae512e7cffe9ed3af6b568697d1ad"
+      },
+      "recovered_source_sha256": "a1c9c95e987003bc78237b6c3abfb3ad7ebf7d09673d22406332af3bcd2f6ec5"
+    },
+    {
+      "id": "ch09",
+      "title": "Brownian Path Regularity",
+      "source": "src/chapters/09.html",
+      "baseline_sha256": "ec636b1b4335722787eac5213ac2a2e8e66f771ac8f44034fdb61388e40864d5",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "passed",
+        "adversarial": "passed",
+        "technical": "passed",
+        "external_mapping": "blocked"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch09/ADVERSARIAL.md",
+          "sha256": "f4286fbe2fd7bf73f1c143f775d51dac7699f9c53e50385a23802448a7f20c2b"
+        },
+        {
+          "path": "audits/academic-autonomous/ch09/REVIEW.md",
+          "sha256": "18698eb00b578b257e6c8118072f4d477f8763779596e349dd33369fa9d91184"
+        },
+        {
+          "path": "audits/academic-autonomous/ch09/browser.json",
+          "sha256": "6320c399df52de2bdd8f6dfcff1125965396c09f0710df7abaafdf91b950a6e4"
+        },
+        {
+          "path": "audits/academic-autonomous/ch09/browser.log",
+          "sha256": "c0437ac9b2a7201605a4cada84be6207a4df4307003bfe73bca68cffc54c75bd"
+        },
+        {
+          "path": "audits/academic-autonomous/ch09/final-expanded-math.json",
+          "sha256": "e10049a3e6fd59645d6301a7d9bcc5afcb078ecf5cc214eebd11b1022e8390e0"
+        },
+        {
+          "path": "audits/academic-autonomous/ch09/final-expanded-math.log",
+          "sha256": "ecb4a8a02a330a5a43e7d31e094dd424064a1c29f0638dfb7b5f34027b14e19f"
+        },
+        {
+          "path": "audits/academic-autonomous/ch09/statements.json",
+          "sha256": "49670f5ee6a5da2ef72542c2a7f4abc55011e0e664f98e0fbe277f67096479fb"
+        }
+      ],
+      "blockers": [
+        "External source copies were unavailable for fresh inspection offline."
+      ],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch08"
+      ],
+      "input_hashes": {
+        "src/chapters/09.html": "5288f2cdedd320c2cad172bd68998795b791ed88cc9b8b0ac438ef087b70691e",
+        "assets/chapter09.js": "723affc86d3bee84289b4e5d096e81aff68922b7a8bcd5ab164298de8f1b64c0",
+        "tests/chapter09.py": "a0a68879d43504fc9851046c8655407ad58c16737a997b8cc709d7e83ca5eae7"
+      },
+      "dependency_hashes": {
+        "ch08": "a1c9c95e987003bc78237b6c3abfb3ad7ebf7d09673d22406332af3bcd2f6ec5"
+      },
+      "recovered_source_sha256": "5288f2cdedd320c2cad172bd68998795b791ed88cc9b8b0ac438ef087b70691e"
+    },
+    {
+      "id": "ch10",
+      "title": "Markov Properties and First Passage",
+      "source": "src/chapters/10.html",
+      "baseline_sha256": "f5d7bdef787e3f07f503c87bd6f908a27c6d11c965b6f772431b4dfcdacdb26c",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "passed",
+        "adversarial": "passed",
+        "technical": "passed",
+        "external_mapping": "blocked"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch10/ADVERSARIAL.md",
+          "sha256": "3367051d0066a5c367e0073442fa2959e9dba2fe2335d5c792a73d225cd88cdc"
+        },
+        {
+          "path": "audits/academic-autonomous/ch10/REVIEW.md",
+          "sha256": "ff824d38365d34d3ac347b122386085d3830246b2c011fea621dc24ed1f43ebb"
+        },
+        {
+          "path": "audits/academic-autonomous/ch10/browser.json",
+          "sha256": "e01bf2bcfbbe08e60693438013f5b49a04102e8a36ff98f4775c449d4414b832"
+        },
+        {
+          "path": "audits/academic-autonomous/ch10/browser.log",
+          "sha256": "48c476398b955b1acaf26241ead02cb1cfa25bc54541a710da8f019a375d2553"
+        },
+        {
+          "path": "audits/academic-autonomous/ch10/final-browser.json",
+          "sha256": "14f25fbfc7e7859cb53512c3d890d39a427e7010eb3bc282d52e88153fb58089"
+        },
+        {
+          "path": "audits/academic-autonomous/ch10/final-browser.log",
+          "sha256": "48c476398b955b1acaf26241ead02cb1cfa25bc54541a710da8f019a375d2553"
+        },
+        {
+          "path": "audits/academic-autonomous/ch10/final-expanded-math.json",
+          "sha256": "c7f1b59dfe56b2f4255c2756891e26cec4af0f2652258013731d0f1428fb652f"
+        },
+        {
+          "path": "audits/academic-autonomous/ch10/final-expanded-math.log",
+          "sha256": "e394288308d335a695e5bd9579cf442460b93a9807c93bebc0dbe148bcb858de"
+        },
+        {
+          "path": "audits/academic-autonomous/ch10/statements.json",
+          "sha256": "6343d24e19c0e43d5b236d146a3d5fb94ebf9321a36bd55a3e7d18062e7c21a4"
+        }
+      ],
+      "blockers": [
+        "External source copies were unavailable for fresh inspection offline."
+      ],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch08",
+        "ch09"
+      ],
+      "input_hashes": {
+        "src/chapters/10.html": "2ed42010bf7a967d2f9fe9d10d0e09825086dc2cf81f32c5cd2ec23c3ad0c925",
+        "assets/chapter10.js": "ceb238142eaae29589898500c2ec9918c48bee481e7d60cf194f6fa1b80b4021",
+        "tests/chapter10.py": "70387834a73149f7f3c26ea0c88b323172975c8bab3a3d7b44a14f80d5471146"
+      },
+      "dependency_hashes": {
+        "ch08": "a1c9c95e987003bc78237b6c3abfb3ad7ebf7d09673d22406332af3bcd2f6ec5",
+        "ch09": "5288f2cdedd320c2cad172bd68998795b791ed88cc9b8b0ac438ef087b70691e"
+      },
+      "recovered_source_sha256": "2ed42010bf7a967d2f9fe9d10d0e09825086dc2cf81f32c5cd2ec23c3ad0c925"
+    },
+    {
+      "id": "ch11",
+      "title": "Brownian Martingales and Occupation",
+      "source": "src/chapters/11.html",
+      "baseline_sha256": "1ddf50007212b62751d1f6ae3ff75d184e45b0947966fca535dc082b7baf6c91",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "passed",
+        "adversarial": "passed",
+        "technical": "passed",
+        "external_mapping": "blocked"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch11/ADVERSARIAL.md",
+          "sha256": "82e57983dc0dc7dabcef1a7462d6bfef968ba0fa2c39f102d2524d1d17b8cc22"
+        },
+        {
+          "path": "audits/academic-autonomous/ch11/REVIEW.md",
+          "sha256": "8e1b8ce85f6354a1e084966b97e6e3e7d7bcb6fe98ca6cc4d2f511491c0e2e8f"
+        },
+        {
+          "path": "audits/academic-autonomous/ch11/browser.json",
+          "sha256": "8a820a84a224d2bd0eb47b64c878279ee0ad59b3faf2ac860a05a5c712deeb28"
+        },
+        {
+          "path": "audits/academic-autonomous/ch11/browser.log",
+          "sha256": "d22e032b2cbd3a975767db88484dce4c30aad54f300a8c7a69fa16bf7a9b5296"
+        },
+        {
+          "path": "audits/academic-autonomous/ch11/final-expanded-math.json",
+          "sha256": "171f00149ff4822eab3e15f470934150e4ea5f7bbf4458921a2d4160660ca072"
+        },
+        {
+          "path": "audits/academic-autonomous/ch11/final-expanded-math.log",
+          "sha256": "fac69f56662801dad3fd11cd506dd5848341c18c4d3ccfbe097b4a3492172069"
+        },
+        {
+          "path": "audits/academic-autonomous/ch11/statements.json",
+          "sha256": "1651b6216c2dbe62886e47d119c0c996060b15a00edbad96d7d03da4c999bddd"
+        }
+      ],
+      "blockers": [
+        "External source copies were unavailable for fresh inspection offline."
+      ],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch06",
+        "ch10"
+      ],
+      "input_hashes": {
+        "src/chapters/11.html": "0d2a9a32b2e52f1a0e4deef7f49002fb73924ba60826ac61434037f391a3897f",
+        "assets/chapter11.js": "890fbb76d2a69ba515702d7a3f4660e857ca64856ee720592abeda34deaa8173",
+        "tests/chapter11.py": "2f59749a1791e88130fa10dc5d3413b1c1ad13d05dcc4edaea1faef082333294"
+      },
+      "dependency_hashes": {
+        "ch06": "4c2a14f6c6b7b39dba500e2fe175d85563b67b0d87ec46a0476f4413c90140a2",
+        "ch10": "2ed42010bf7a967d2f9fe9d10d0e09825086dc2cf81f32c5cd2ec23c3ad0c925"
+      },
+      "recovered_source_sha256": "0d2a9a32b2e52f1a0e4deef7f49002fb73924ba60826ac61434037f391a3897f"
+    },
+    {
+      "id": "ch12",
+      "title": "The It\u00f4 Integral",
+      "source": "src/chapters/12.html",
+      "baseline_sha256": "e4d1ccb6c10d214cb3856f9454d7fbcc7cc7149244602d77c83d80a78485a171",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "passed",
+        "adversarial": "passed",
+        "technical": "passed",
+        "external_mapping": "blocked"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch12/ADVERSARIAL.md",
+          "sha256": "7e40276a95b84e5c8d675ce9fd51920c4e14a67ed21f4282fb09774a674b66f7"
+        },
+        {
+          "path": "audits/academic-autonomous/ch12/REVIEW.md",
+          "sha256": "234706db94175c4ea0c27a52cfb1533d2654a00bf06b68050df80aaf6cfa85b4"
+        },
+        {
+          "path": "audits/academic-autonomous/ch12/browser.json",
+          "sha256": "ffc6aebfb5882fdaab24bd1a2f916bf2d0f1f3346ce9ffb56dbf30a586cd45b4"
+        },
+        {
+          "path": "audits/academic-autonomous/ch12/browser.log",
+          "sha256": "1c7f624d7bd88676c290794624b4d1576bf3dc150ccf30af00a4252f70a764bc"
+        },
+        {
+          "path": "audits/academic-autonomous/ch12/final-browser.json",
+          "sha256": "5f84bdb54d94c714891e949f01b46700c222176422cb9b91e1f586c8739d64e5"
+        },
+        {
+          "path": "audits/academic-autonomous/ch12/final-browser.log",
+          "sha256": "1c7f624d7bd88676c290794624b4d1576bf3dc150ccf30af00a4252f70a764bc"
+        },
+        {
+          "path": "audits/academic-autonomous/ch12/final-expanded-math.json",
+          "sha256": "99ddbb727fecc89c422338f1482f7c6c635ae6cba9b82fe1314db62d26b53f46"
+        },
+        {
+          "path": "audits/academic-autonomous/ch12/final-expanded-math.log",
+          "sha256": "2c7fc0bdc32335d2424fc3a74be90557d5e9b8b15f88cda2374cf6e40373926c"
+        },
+        {
+          "path": "audits/academic-autonomous/ch12/statements.json",
+          "sha256": "16050ab57ff1edaad6b8cf224dfe2c0f655911efe51ad14a0276e18e5cb16abf"
+        }
+      ],
+      "blockers": [
+        "External source copies were unavailable for fresh inspection offline."
+      ],
+      "historical_candidate": null,
+      "dependencies": [
+        "appB",
+        "ch11"
+      ],
+      "input_hashes": {
+        "src/chapters/12.html": "29a8553feb6427fc68b024d2bd3b23c595130b00016eda6b4d6de992473a12ec",
+        "assets/chapter12.js": "4ee560fea92a844bc3841dd0af6be8bdf74acf459f92e09903c33d33abd4550e",
+        "tests/chapter12.py": "29faa73c61ab90515e9c72c715bbe8bd369c25f82bbcda60c492c6ef260ecaa8"
+      },
+      "dependency_hashes": {
+        "appB": "031c580db5ee8c19189dc6514cce134140bf77ae3cd7636bed2f6bd0c5745b82",
+        "ch11": "0d2a9a32b2e52f1a0e4deef7f49002fb73924ba60826ac61434037f391a3897f"
+      },
+      "recovered_source_sha256": "29a8553feb6427fc68b024d2bd3b23c595130b00016eda6b4d6de992473a12ec"
+    },
+    {
+      "id": "ch13",
+      "title": "It\u00f4's Formula",
+      "source": "src/chapters/13.html",
+      "baseline_sha256": "28bde9d14c49aae28ce340a1005e569269d1fee1709ef706eea1489a7b9be4fe",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "passed",
+        "adversarial": "passed",
+        "technical": "passed",
+        "external_mapping": "blocked"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch13/ADVERSARIAL.md",
+          "sha256": "ecc1688b5d49a5fb19853e4a98449b1773f076cd3a5f82e6fbaa4044c466d2d8"
+        },
+        {
+          "path": "audits/academic-autonomous/ch13/REVIEW.md",
+          "sha256": "f615fedcdcf44bc8119fcf7f8b76e708267fea61d2d52ff51a7efc49128f794b"
+        },
+        {
+          "path": "audits/academic-autonomous/ch13/browser.json",
+          "sha256": "42e5307c0de618651fed582801abba52e2818a25c273f039e317f5452904a411"
+        },
+        {
+          "path": "audits/academic-autonomous/ch13/browser.log",
+          "sha256": "5eebad12f146bfa575f81b0d1d950287d78ca0dc01115c54e14d5860354a6d95"
+        },
+        {
+          "path": "audits/academic-autonomous/ch13/final-browser.json",
+          "sha256": "83b7c6cfd822f23e7e176f213eddb6409cb2373b8cf8033b4b9ee17f2feb373d"
+        },
+        {
+          "path": "audits/academic-autonomous/ch13/final-browser.log",
+          "sha256": "5eebad12f146bfa575f81b0d1d950287d78ca0dc01115c54e14d5860354a6d95"
+        },
+        {
+          "path": "audits/academic-autonomous/ch13/final-expanded-math.json",
+          "sha256": "7e46b2144b2667f10790f0cd8f41731d3565d1620ed9ba21836b8125ba523514"
+        },
+        {
+          "path": "audits/academic-autonomous/ch13/final-expanded-math.log",
+          "sha256": "d7d2d3406e7c5248af705b7e3fd439d6ed643e889d083d28bffcdc7653c537f8"
+        },
+        {
+          "path": "audits/academic-autonomous/ch13/statements.json",
+          "sha256": "471390710e1eccf5e8ccce4d1b5a230e666ad287f23ac361f4a93823e74b2ab2"
+        }
+      ],
+      "blockers": [
+        "External source copies were unavailable for fresh inspection offline."
+      ],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch12",
+        "ch09"
+      ],
+      "input_hashes": {
+        "src/chapters/13.html": "9a00792a7c2dd528ba53e3f5bad6f1c88f1e7a4f5b2cce425b25f6d6b7deea03",
+        "assets/chapter13.js": "d416746879cc5305245967ebe40d551233e16c810e3467ebdfa097c27d251b02",
+        "tests/chapter13.py": "8d8d74a0db84be9b63d33933c4f11dc9d3af3026cb571deeb7e6242a9771c966"
+      },
+      "dependency_hashes": {
+        "ch12": "29a8553feb6427fc68b024d2bd3b23c595130b00016eda6b4d6de992473a12ec",
+        "ch09": "5288f2cdedd320c2cad172bd68998795b791ed88cc9b8b0ac438ef087b70691e"
+      },
+      "recovered_source_sha256": "9a00792a7c2dd528ba53e3f5bad6f1c88f1e7a4f5b2cce425b25f6d6b7deea03"
+    },
+    {
+      "id": "ch14",
+      "title": "SDE Theory",
+      "source": "src/chapters/14.html",
+      "baseline_sha256": "5aa45dbaf6dfe3ab93163df2424cb522e4de7b553a2e4c24b4548a7818acb669",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "in_progress",
+        "adversarial": "passed",
+        "technical": "in_progress",
+        "external_mapping": "blocked"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch14/ADVERSARIAL.md",
+          "sha256": "2d4493983f8244863dddad696264aa8f13beff68af9c7cefe960195d0844ff8e"
+        },
+        {
+          "path": "audits/academic-autonomous/ch14/REVIEW.md",
+          "sha256": "57a81cab97208bdc8f2400d38cfb0e635ee0fadb8d80391635a51dd74ef2b0da"
+        },
+        {
+          "path": "audits/academic-autonomous/ch14/final-browser.json",
+          "sha256": "9f9366b2fa36c9d2fe3a0a7d27b3c4515e5647a226eeb8ca7b995e29ff64e3cc"
+        },
+        {
+          "path": "audits/academic-autonomous/ch14/final-browser.log",
+          "sha256": "869ba27ede772b4a29618c5b8eef6ee2b6bafd5573556f70e7630df151fa53c0"
+        },
+        {
+          "path": "audits/academic-autonomous/ch14/final-expanded-math.json",
+          "sha256": "57261f60794cc28f68ae447b7bb9a9b4fc05b5d3425927017160a54c1023b029"
+        },
+        {
+          "path": "audits/academic-autonomous/ch14/final-expanded-math.log",
+          "sha256": "a2a6c4eb5b32e493c743d649e2d262a2af29d28ab4b9afb0014a8b482c55f0c3"
+        },
+        {
+          "path": "audits/academic-autonomous/ch14/statements.json",
+          "sha256": "5707a0d72c38d75dca0c1f3a4ccd2b26d86c3a86dc0cc962e25f0976663f5c81"
+        }
+      ],
+      "blockers": [
+        "technical: in_progress",
+        "figures: in_progress",
+        "External source copies were unavailable for fresh inspection offline."
+      ],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch13",
+        "appC"
+      ],
+      "input_hashes": {
+        "src/chapters/14.html": "fbe4a060a87cb084b374167e4e15dfb5083c660303ca594d14f1ef1d2b2030ae",
+        "assets/chapter14.js": "42273edd5f8668452cc7d384105d3032a4d6d3eb0db5086526b3a168dabf7f46",
+        "tests/chapter14.py": "900060df915d38a04dec43e8464cdd851addf53453a9091e13c9ab9489bdbb84"
+      },
+      "dependency_hashes": {
+        "ch13": "9a00792a7c2dd528ba53e3f5bad6f1c88f1e7a4f5b2cce425b25f6d6b7deea03",
+        "appC": "e2b46d075d30c1bacafe52af06ce7647fbf3655c96023999321d438cf3c232f8"
+      },
+      "recovered_source_sha256": "fbe4a060a87cb084b374167e4e15dfb5083c660303ca594d14f1ef1d2b2030ae"
+    },
+    {
+      "id": "ch15",
+      "title": "Classical SDEs",
+      "source": "src/chapters/15.html",
+      "baseline_sha256": "9de84925beb90cc7300f8bfa36538707bb6459c55e56974a402a58cf62431cf0",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "in_progress",
+        "adversarial": "passed",
+        "technical": "in_progress",
+        "external_mapping": "blocked"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch15/ADVERSARIAL.md",
+          "sha256": "c7f4b643a3987a20b9cceca811bb1402b4acf4202a57ff6ac323304c8649b3c3"
+        },
+        {
+          "path": "audits/academic-autonomous/ch15/REVIEW.md",
+          "sha256": "00d70e2298b77d78ed99003cbd2cf1bfd787eedf91da36a48a898a8e847074c1"
+        },
+        {
+          "path": "audits/academic-autonomous/ch15/final-browser.json",
+          "sha256": "0ea07a832d142c23e6c9e2bdbd34a989d30e20911085cc8209ee6a8e7559d03a"
+        },
+        {
+          "path": "audits/academic-autonomous/ch15/final-browser.log",
+          "sha256": "207ddeca3899dc8f9a3c0198d0716c996eb7b94c2c30a86ed751388e3f42426f"
+        },
+        {
+          "path": "audits/academic-autonomous/ch15/final-expanded-math.json",
+          "sha256": "7884143d5cdc27b2c3a826b7e8464442991de26f200b337ed606d16e79d9659f"
+        },
+        {
+          "path": "audits/academic-autonomous/ch15/final-expanded-math.log",
+          "sha256": "a0b7562db87c1c1e077e8a0ccccc15994a886a7bbf63e9df69b06b50d189ca97"
+        },
+        {
+          "path": "audits/academic-autonomous/ch15/statements.json",
+          "sha256": "a8e6fd13c2235e4b957c8e82af1f5f6fbebacabcfe7bb60c5819c867cb984e4e"
+        }
+      ],
+      "blockers": [
+        "technical: in_progress",
+        "figures: in_progress",
+        "External source copies were unavailable for fresh inspection offline."
+      ],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch14"
+      ],
+      "input_hashes": {
+        "src/chapters/15.html": "4a98cdaa5d4f1074caf0b1695cd7a3393a7b975da9d62fcf02c265d6157b5624",
+        "assets/chapter15.js": "5f6c593882124665c2371c03803898193eb50395c66ade3e42270ebb75c5197f",
+        "tests/chapter15.py": "ea1c509e561994b26d12d10498c89d3213ea4d260ad28b898aad4acc9714d6fa"
+      },
+      "dependency_hashes": {
+        "ch14": "fbe4a060a87cb084b374167e4e15dfb5083c660303ca594d14f1ef1d2b2030ae"
+      },
+      "recovered_source_sha256": "4a98cdaa5d4f1074caf0b1695cd7a3393a7b975da9d62fcf02c265d6157b5624"
+    },
+    {
+      "id": "ch16",
+      "title": "Numerical SDEs",
+      "source": "src/chapters/16.html",
+      "baseline_sha256": "0153e5a310c1ef47315dcf0b9fa8d626fd49b6b534333ffd8eb7cd21e4dd6cb4",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "in_progress",
+        "adversarial": "passed",
+        "technical": "in_progress",
+        "external_mapping": "blocked"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch16/ADVERSARIAL.md",
+          "sha256": "5a66812a4cecb72b21be98666515634a0026a962a249f94b2681d243e797746c"
+        },
+        {
+          "path": "audits/academic-autonomous/ch16/REVIEW.md",
+          "sha256": "f59e601847e7d3efa29d084e4d4702b76ce54923105554d86b8418a2fd7a88a7"
+        },
+        {
+          "path": "audits/academic-autonomous/ch16/final-browser.json",
+          "sha256": "b4494817758ce8b5255f32699cfdd91051c0c5ca64bc8cf89f8bc4e84e6817be"
+        },
+        {
+          "path": "audits/academic-autonomous/ch16/final-browser.log",
+          "sha256": "243127bf5f102eaf43ba29e30d6abced2f7009a627050322bcf45e736681207f"
+        },
+        {
+          "path": "audits/academic-autonomous/ch16/final-expanded-math.json",
+          "sha256": "d0b153364381882ef3e53edd0c209a472797f0029e86c59e8ac67d28f1ea4076"
+        },
+        {
+          "path": "audits/academic-autonomous/ch16/final-expanded-math.log",
+          "sha256": "6dc8aed0a6cf1300149b359ab5d8d63bc1aeeb3928b1c72af8502d023849543a"
+        },
+        {
+          "path": "audits/academic-autonomous/ch16/statements.json",
+          "sha256": "b6b333b6d56e7aa586deda1c3f5d0da9265b154afaf4a2a5279d57f1e2eabbac"
+        }
+      ],
+      "blockers": [
+        "technical: in_progress",
+        "figures: in_progress",
+        "External source copies were unavailable for fresh inspection offline."
+      ],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch15",
+        "appE"
+      ],
+      "input_hashes": {
+        "src/chapters/16.html": "add2fa8428ae1596122d845a1a0b37cf9a7c22ba076bc9290568eab951f33e87",
+        "assets/chapter16.js": "d32d86b9891b9fc03353ea8ae04e077d0335a72c79321e22f92d8a38ba334d74",
+        "tests/chapter16.py": "438efc3c49326167674cacf6789aa924a4737c5cbbda2f6f4b2921ecf4258ffb"
+      },
+      "dependency_hashes": {
+        "ch15": "4a98cdaa5d4f1074caf0b1695cd7a3393a7b975da9d62fcf02c265d6157b5624",
+        "appE": "c4cddd683ab5e88c9f4e9ff1f7324a6930ad239090203cd3b3475b3c15566a69"
+      },
+      "recovered_source_sha256": "add2fa8428ae1596122d845a1a0b37cf9a7c22ba076bc9290568eab951f33e87"
+    },
+    {
+      "id": "ch17",
+      "title": "Measure Changes",
+      "source": "src/chapters/17.html",
+      "baseline_sha256": "4af1bae1fd2c448186ad2186d0b9f1fdadc8b003a84670cfa4f8561b87a9e2a9",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "in_progress",
+        "adversarial": "passed",
+        "technical": "in_progress",
+        "external_mapping": "blocked"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch17/ADVERSARIAL.md",
+          "sha256": "4aaab0ec7feb993e4035c36fb323b17c4ef61f04ae6d687838da582492cf4cf3"
+        },
+        {
+          "path": "audits/academic-autonomous/ch17/REVIEW.md",
+          "sha256": "f26dbff4d6661d9f2e4e296378909e414d299ff6cece27767b1ada3f99a8c4d0"
+        },
+        {
+          "path": "audits/academic-autonomous/ch17/final-browser.json",
+          "sha256": "7c946f4073beaa9b4b4f920703acc0cb41ccc1ee48e96b18b1f4bfee8d87ed24"
+        },
+        {
+          "path": "audits/academic-autonomous/ch17/final-browser.log",
+          "sha256": "5878735f3a6a756ab55556b9e402328e5a9f9b49d66c8d626813206b767e4175"
+        },
+        {
+          "path": "audits/academic-autonomous/ch17/final-expanded-math.json",
+          "sha256": "07c8ba701447a32797191e2ee7b02184b07410b3a6227985b87bb16517efb379"
+        },
+        {
+          "path": "audits/academic-autonomous/ch17/final-expanded-math.log",
+          "sha256": "99b87efa45e53348062f25312e067a07d88eeffc53ca7297c2f173bcc80a6340"
+        },
+        {
+          "path": "audits/academic-autonomous/ch17/statements.json",
+          "sha256": "eafdbc9ec8a127796d0ccc4ad4a9bdae9b1e8f6e571b09a580c2422751024d32"
+        }
+      ],
+      "blockers": [
+        "technical: in_progress",
+        "figures: in_progress",
+        "External source copies were unavailable for fresh inspection offline."
+      ],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch13",
+        "ch14"
+      ],
+      "input_hashes": {
+        "src/chapters/17.html": "d59b9bc17d12c67fc6d7d8e34f674a89b1b5abcb634075fb5d3e54f2d6619cf0",
+        "assets/chapter17.js": "f2dd2545dfc8d0990964ed00ab047f12f8be1cd944d1f86a6cc3196d245bd10c",
+        "tests/chapter17.py": "4512f813c23200963b03381c854fdeb40cfefea029cfdbebea739bfef6c920df"
+      },
+      "dependency_hashes": {
+        "ch13": "9a00792a7c2dd528ba53e3f5bad6f1c88f1e7a4f5b2cce425b25f6d6b7deea03",
+        "ch14": "fbe4a060a87cb084b374167e4e15dfb5083c660303ca594d14f1ef1d2b2030ae"
+      },
+      "recovered_source_sha256": "d59b9bc17d12c67fc6d7d8e34f674a89b1b5abcb634075fb5d3e54f2d6619cf0"
+    },
+    {
+      "id": "ch18",
+      "title": "Markov Semigroups",
+      "source": "src/chapters/18.html",
+      "baseline_sha256": "d8293b07268b13f17a1a0af7bfac82ecaf58ed3ce82f73941c7d775907c16f4e",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "in_progress",
+        "adversarial": "passed",
+        "technical": "in_progress",
+        "external_mapping": "blocked"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch18/ADVERSARIAL.md",
+          "sha256": "28d5e85655db1067e5ff61d1d709581fede164b4b7f6df66c545742035de54d9"
+        },
+        {
+          "path": "audits/academic-autonomous/ch18/REVIEW.md",
+          "sha256": "27f673cb611c7b0817ac1a3b5771120506c2f942dfe58b462a431a15ac97555b"
+        },
+        {
+          "path": "audits/academic-autonomous/ch18/final-browser.json",
+          "sha256": "8bfa3216b81caa47bc666755ae6f80e56e4a3a523227ed0c81b0aa7dac7f5901"
+        },
+        {
+          "path": "audits/academic-autonomous/ch18/final-browser.log",
+          "sha256": "5239b3628ef77acb5cee017e293f65403a0469ee25cd9919ec6e0555bbca3bba"
+        },
+        {
+          "path": "audits/academic-autonomous/ch18/final-expanded-math.json",
+          "sha256": "1aeb776d7156c8606fff1b05ca1d18e807d393852907dfce0d8ece2dd8961310"
+        },
+        {
+          "path": "audits/academic-autonomous/ch18/final-expanded-math.log",
+          "sha256": "85437475e31d8a0db1fd5b7e9967f7583122c70bb76a9ff962ba0ff81dc462ad"
+        },
+        {
+          "path": "audits/academic-autonomous/ch18/statements.json",
+          "sha256": "fc9ba8c133f2bc85b369655dfc76ec57528bc5bbd76b19297d3ffb4090cb22ff"
+        }
+      ],
+      "blockers": [
+        "technical: in_progress",
+        "figures: in_progress",
+        "External source copies were unavailable for fresh inspection offline."
+      ],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch14",
+        "ch10",
+        "appB"
+      ],
+      "input_hashes": {
+        "src/chapters/18.html": "2cf4ba3577c795f11ac3fb6b1092db2fab41f9ade75c5bb34a25d004e64f553f",
+        "assets/chapter18.js": "3c134cfa3e0b2703392840ffa88da9688bb3e0fa4fbcbbfa5937c60a3e881e16",
+        "tests/chapter18.py": "04400aecf2c2599399b6d298de359086050a87b3f09d86413e6e345a3782d6cf"
+      },
+      "dependency_hashes": {
+        "ch14": "fbe4a060a87cb084b374167e4e15dfb5083c660303ca594d14f1ef1d2b2030ae",
+        "ch10": "2ed42010bf7a967d2f9fe9d10d0e09825086dc2cf81f32c5cd2ec23c3ad0c925",
+        "appB": "031c580db5ee8c19189dc6514cce134140bf77ae3cd7636bed2f6bd0c5745b82"
+      },
+      "recovered_source_sha256": "2cf4ba3577c795f11ac3fb6b1092db2fab41f9ade75c5bb34a25d004e64f553f"
+    },
+    {
+      "id": "ch19",
+      "title": "Brownian Motion and the Heat Equation",
+      "source": "src/chapters/19.html",
+      "baseline_sha256": "f39f011596160b6e14356d1ea1e5afda67034289cff0ef606963e9c68b11414b",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "pending",
+        "adversarial": "passed",
+        "technical": "pending",
+        "external_mapping": "pending"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch19/ADVERSARIAL.md",
+          "sha256": "fe62ee75d634ca9865f5ae420541093aa9d401be8164de9ebd449d541a337715"
+        },
+        {
+          "path": "audits/academic-autonomous/ch19/REVIEW.md",
+          "sha256": "77c09db2664c11aad065eb92853a17eb75553ab4ec2a655b0ba83b589aa3d17e"
+        },
+        {
+          "path": "audits/academic-autonomous/ch19/final-browser.json",
+          "sha256": "a970cb7e98d9b40f392cc263f7806360e84db4f5d5f9a019ba18d40060dbbd73"
+        },
+        {
+          "path": "audits/academic-autonomous/ch19/final-browser.log",
+          "sha256": "266934a101fae500a5b4ebb8b30b4cde93e646f7e7b6b7bda491f98c675f4d2c"
+        },
+        {
+          "path": "audits/academic-autonomous/ch19/final-expanded-math.json",
+          "sha256": "bd1d746705df6077909ea4ee2154eea2096811605831fb02c6065809ec1ef658"
+        },
+        {
+          "path": "audits/academic-autonomous/ch19/final-expanded-math.log",
+          "sha256": "fd8e6a5cd55c798544e6f1ee969aef6d7ebf31bae8839a860e6a693292dc35d8"
+        },
+        {
+          "path": "audits/academic-autonomous/ch19/statements.json",
+          "sha256": "5f881eeebf1a62b2668f5d72b404470ad8717f9e27f3a7ef2a7282c8fe03724e"
+        }
+      ],
+      "blockers": [],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch18",
+        "appD"
+      ],
+      "recovered_source_sha256": "be83b32cadd91efe5330f6ef3647ae668eb4f13153904544ae2ad86c1ab76916"
+    },
+    {
+      "id": "ch20",
+      "title": "Kolmogorov Forward and Backward Equations",
+      "source": "src/chapters/20.html",
+      "baseline_sha256": "fd137dc695b9f63e801aa0a46e82ba65a71769bcec41d59c66f2fabad5402cab",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "pending",
+        "adversarial": "passed",
+        "technical": "blocked",
+        "external_mapping": "pending"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch20/ADVERSARIAL.md",
+          "sha256": "6912cd9e16f3ed41241398c3e606bdcf43b19a42f7abd8acee7b22e41ec389d9"
+        },
+        {
+          "path": "audits/academic-autonomous/ch20/REVIEW.md",
+          "sha256": "8153ec450d28c737cfc71347e946ce7244584577410d24d1209eb94ad881e7fb"
+        },
+        {
+          "path": "audits/academic-autonomous/ch20/final-browser.json",
+          "sha256": "14870a42871f412c16912f16706be26964f7a479b96f95fd7ed82b6a659d9202"
+        },
+        {
+          "path": "audits/academic-autonomous/ch20/final-browser.log",
+          "sha256": "424082a11ba57a5cec0fa1ec6bc8fcaf5fb66a54017d36490c9c829537be29a3"
+        },
+        {
+          "path": "audits/academic-autonomous/ch20/final-expanded-math.json",
+          "sha256": "cd3275320afc7215c917570449633624f15086d1c56ea6a0f6432adef7ef45ae"
+        },
+        {
+          "path": "audits/academic-autonomous/ch20/final-expanded-math.log",
+          "sha256": "e8902bdd4a7008fd1d0ac6de139c89b1a61027d66ee444fc935faeb0fb6e7d4a"
+        },
+        {
+          "path": "audits/academic-autonomous/ch20/statements.json",
+          "sha256": "164e2d4ae02cf313b9791f31741c43a4755ec29b375e744902588da63f35d51e"
+        }
+      ],
+      "blockers": [
+        "Final development gate: Chapter 20 figure state at viewport 768 exceeded allowed width, measuring 856 px. See unchanged-final-development.log."
+      ],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch19"
+      ],
+      "recovered_source_sha256": "12e53084e939470423f6bc03efc4850fd2dea1158f447e144908ff1cb61b95c5"
+    },
+    {
+      "id": "ch21",
+      "title": "Elliptic Boundary Problems",
+      "source": "src/chapters/21.html",
+      "baseline_sha256": "96b7f1a007e645ce8f5551686a6f30f050cb25994258e1b9d3e45591a9c83c69",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "pending",
+        "adversarial": "passed",
+        "technical": "pending",
+        "external_mapping": "pending"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch21/ADVERSARIAL.md",
+          "sha256": "03202d4c7ac0ba8c719fafb0c7759e47563ce6f3eb4679d76bb64e27f05aea4d"
+        },
+        {
+          "path": "audits/academic-autonomous/ch21/REVIEW.md",
+          "sha256": "cad4ad36722861f8514cac4232fef68b4c337110087bc8f042164b6dc27822cb"
+        },
+        {
+          "path": "audits/academic-autonomous/ch21/final-browser.json",
+          "sha256": "88e7d5b347632ffdddcf1e51ff1294721efb58303a6c05c5b943cbe5cf757611"
+        },
+        {
+          "path": "audits/academic-autonomous/ch21/final-browser.log",
+          "sha256": "cfff7f423aba4ced6043bf2ef7c3216e224302b2ca918b44bf2bc60d3c67c90c"
+        },
+        {
+          "path": "audits/academic-autonomous/ch21/final-expanded-math.json",
+          "sha256": "a2a92ea30dc296e70329f4c518343c559c7026c288f202968ac89a91f1980452"
+        },
+        {
+          "path": "audits/academic-autonomous/ch21/final-expanded-math.log",
+          "sha256": "a9a9453a4e504ea0ddc8405114ddfb2093839b3ac2093488703de6071ff819a0"
+        },
+        {
+          "path": "audits/academic-autonomous/ch21/statements.json",
+          "sha256": "9558b03f91583af2092f380845b3b08d590d6c6feb452aa22a929ac33052e9c7"
+        }
+      ],
+      "blockers": [],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch20",
+        "ch10"
+      ],
+      "recovered_source_sha256": "b95b3a9048a2d5bdb2c8ed4b5a6c9d3a871a106b5a697360f0c7dd54b65388e5"
+    },
+    {
+      "id": "ch22",
+      "title": "The Feynman\u2013Kac Formula",
+      "source": "src/chapters/22.html",
+      "baseline_sha256": "dc9a9655593ec011e933d236dbc0b1b1845c137d640f2aacb08218df95ce4988",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "pending",
+        "adversarial": "passed",
+        "technical": "pending",
+        "external_mapping": "pending"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch22/ADVERSARIAL.md",
+          "sha256": "b8c7d4a7ffb6730b20ca01ae9802659fe8293a1750e5fd4e320c4293f5f2c6f7"
+        },
+        {
+          "path": "audits/academic-autonomous/ch22/REVIEW.md",
+          "sha256": "403f9f79001e077c1786c1e5f0ae810ffb60d56eeac488c586463644883bd403"
+        },
+        {
+          "path": "audits/academic-autonomous/ch22/final-browser.json",
+          "sha256": "e3fda7ef05b24fd6ef902a72defb30b7de5d859b4a7657e6e3fef34561f36e65"
+        },
+        {
+          "path": "audits/academic-autonomous/ch22/final-browser.log",
+          "sha256": "0f0213e8da75fceafa462679b9d26e7621330890d1dbe5af42cdafeffc5ba914"
+        },
+        {
+          "path": "audits/academic-autonomous/ch22/final-expanded-math.json",
+          "sha256": "ff0a168e5b380a71e2050a49ba245943ec5fa961cbb0e8d98e88fdeea8ea8856"
+        },
+        {
+          "path": "audits/academic-autonomous/ch22/final-expanded-math.log",
+          "sha256": "07bdf71060b30f3892ec84fa2ac061bfc41eb89847f1143f828fa1d55596edaa"
+        },
+        {
+          "path": "audits/academic-autonomous/ch22/statements.json",
+          "sha256": "6f2d3aa0d7babd8c021557f3afc9fb339be6f71c25b0b07a335b9a6f3d105688"
+        }
+      ],
+      "blockers": [],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch21",
+        "ch13"
+      ],
+      "recovered_source_sha256": "4ca37beb5dc72d77e098cff66368aaf166dbbc60a843d6d75812a88b3afed392"
+    },
+    {
+      "id": "ch23",
+      "title": "Statistical Physics",
+      "source": "src/chapters/23.html",
+      "baseline_sha256": "07abae7b24eaea49cc6d009928b53a281490a7ebcd06279a53b5049cf2b76392",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "pending",
+        "adversarial": "passed",
+        "technical": "pending",
+        "external_mapping": "pending"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch23/ADVERSARIAL.md",
+          "sha256": "d938b5a8589854cb6c842e5bd3c63153233d1e45ef75b174531121c4f5d71b44"
+        },
+        {
+          "path": "audits/academic-autonomous/ch23/REVIEW.md",
+          "sha256": "f55204b27b68212389f152b97f3266319f14a9c40f74193d6e4586189d93725e"
+        },
+        {
+          "path": "audits/academic-autonomous/ch23/final-browser.json",
+          "sha256": "665576c444056d2a9a91eef7abe1d383b44589bc977722a81c246c372bacc6d7"
+        },
+        {
+          "path": "audits/academic-autonomous/ch23/final-browser.log",
+          "sha256": "538cfabd8d43d11c864a28aeb3064317e7f02c2bf4b0f528b64c72d5f5930cc3"
+        },
+        {
+          "path": "audits/academic-autonomous/ch23/final-expanded-math.json",
+          "sha256": "9bd4388c6a2d64b1ce82b58fed9b0dfa972c1df51aaac92e3e143a48c035b7fe"
+        },
+        {
+          "path": "audits/academic-autonomous/ch23/final-expanded-math.log",
+          "sha256": "687c7f0ab8e85c0befe4b56506bfd7c6dc45ae0956f0f3e421c67c59dac46380"
+        },
+        {
+          "path": "audits/academic-autonomous/ch23/statements.json",
+          "sha256": "f9e88796b0d34b75d9ffb0424ed6332002fd9638744d5ff3dfb3617665b490bd"
+        }
+      ],
+      "blockers": [],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch20",
+        "ch16"
+      ],
+      "recovered_source_sha256": "0adc57c5b8f574967a3c8a4e24f6c77994f81dbb9b27ccbbe339fcf858cfba7e"
+    },
+    {
+      "id": "ch24",
+      "title": "Random Transitions",
+      "source": "src/chapters/24.html",
+      "baseline_sha256": "6e84e315d8aa92b5a0b45e6c7e5dd7cfff7a475e9fe591143164df35660d73df",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "pending",
+        "adversarial": "passed",
+        "technical": "pending",
+        "external_mapping": "pending"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch24/ADVERSARIAL.md",
+          "sha256": "c57ebbd762bc6ce6393c86300e2a65903d79f74974df909f5963f0b7159b24c3"
+        },
+        {
+          "path": "audits/academic-autonomous/ch24/REVIEW.md",
+          "sha256": "e373430f72994b2d517861f3c8946c90e18dd916864691ba145d2fe2c075227b"
+        },
+        {
+          "path": "audits/academic-autonomous/ch24/final-browser.json",
+          "sha256": "4f5a4abb521333b6a257f49fc3d6c1d668f158496f6508fe0a0ad4fbd1bb5e5e"
+        },
+        {
+          "path": "audits/academic-autonomous/ch24/final-browser.log",
+          "sha256": "54399a099f64b03b0573ef3090277fd0248b515317b7db9bbc35cf59f6a1fb65"
+        },
+        {
+          "path": "audits/academic-autonomous/ch24/final-expanded-math.json",
+          "sha256": "74ffa0f779cfa8df049972e741875b58b845eecca6d366394bcf65f1cbee47fb"
+        },
+        {
+          "path": "audits/academic-autonomous/ch24/final-expanded-math.log",
+          "sha256": "cb5724e6224df6bdb48da782675c1c63aa34b63368eb690df0a9e6518e267cc2"
+        },
+        {
+          "path": "audits/academic-autonomous/ch24/statements.json",
+          "sha256": "bacbe10605d8cb6053be369a8d2d8355932bef806ace759b3ce894807fe945b8"
+        }
+      ],
+      "blockers": [],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch23",
+        "ch21"
+      ],
+      "recovered_source_sha256": "ec6ec90f26c04108e3f5421d8c0b0f932f7ed26349828ef28f7fcb9d669171db"
+    },
+    {
+      "id": "ch25",
+      "title": "Population Biology",
+      "source": "src/chapters/25.html",
+      "baseline_sha256": "807558569d6b1a4bf26f3ff1c21f298a1aef07abd4fb41f8acae4cf365abb605",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "pending",
+        "adversarial": "passed",
+        "technical": "pending",
+        "external_mapping": "pending"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch25/ADVERSARIAL.md",
+          "sha256": "2fe410ba879681ebdb7873d7be2107005d3e5e2ec6804834b44be094165dbe06"
+        },
+        {
+          "path": "audits/academic-autonomous/ch25/REVIEW.md",
+          "sha256": "93a3f9442574613c5710f1817cb2c37afdb111c975bcf966aef6acf73337b41d"
+        },
+        {
+          "path": "audits/academic-autonomous/ch25/final-browser.json",
+          "sha256": "49f846ffc48caa2f14a70252025763da04150d1eaa44618ed9bd78a6b24e9e60"
+        },
+        {
+          "path": "audits/academic-autonomous/ch25/final-browser.log",
+          "sha256": "b7045b064600600eac310ea5f7b68d1285c730d3a15e83c76d2a502a4d91c01b"
+        },
+        {
+          "path": "audits/academic-autonomous/ch25/final-expanded-math.json",
+          "sha256": "22e9927e50939e19c0f635877274e31a2fe3cfd89439601cb56b9e6189c4b0c6"
+        },
+        {
+          "path": "audits/academic-autonomous/ch25/final-expanded-math.log",
+          "sha256": "57d6e7a10e09630db999c6d29e9603f576ca7145f98b289a036221e040dc5f22"
+        },
+        {
+          "path": "audits/academic-autonomous/ch25/statements.json",
+          "sha256": "5906f945687071eb0a141a9daecc2be402ba1c9644ad1ae0d84150731638bddd"
+        }
+      ],
+      "blockers": [],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch14",
+        "ch20"
+      ],
+      "recovered_source_sha256": "59f1adbc17f7376dc389d4d6a241de8ec4813b151e48e72ba615f407133c24cf"
+    },
+    {
+      "id": "ch26",
+      "title": "Biological Transport",
+      "source": "src/chapters/26.html",
+      "baseline_sha256": "0585963559c85c4102a869422ae3a6aab81c931dca2f16ec269d75f825108625",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "pending",
+        "adversarial": "passed",
+        "technical": "pending",
+        "external_mapping": "pending"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch26/ADVERSARIAL.md",
+          "sha256": "bb7eb1aa8e101395cb4adf1b53edcf2eb5390854119a58a3381cfef6c52137ac"
+        },
+        {
+          "path": "audits/academic-autonomous/ch26/REVIEW.md",
+          "sha256": "8e50ba63d3bbfb8ff7b784bcd73447e572678a8cd72ed5eb1735f954e12673a5"
+        },
+        {
+          "path": "audits/academic-autonomous/ch26/final-browser.json",
+          "sha256": "0966b212ea073808c9f71b1e95a6570ef349eea3ef3c37e64f7f0396dee2ee34"
+        },
+        {
+          "path": "audits/academic-autonomous/ch26/final-browser.log",
+          "sha256": "5612ed8dd6196e88e1c551b290ed20418f83c863d493b0d9e91a9d8f7416c0ee"
+        },
+        {
+          "path": "audits/academic-autonomous/ch26/final-expanded-math.json",
+          "sha256": "e44e157d3dbba6fa3845a42a9e5d5eeb522d35a0e218bcd0bd3531e21e3c62db"
+        },
+        {
+          "path": "audits/academic-autonomous/ch26/final-expanded-math.log",
+          "sha256": "5282b7bcaad6b544ee3ed105fcafc87a3018b441e640658c9d22de042afcf2e1"
+        },
+        {
+          "path": "audits/academic-autonomous/ch26/statements.json",
+          "sha256": "2c31bbf504a0c4c532c0ffed255f7ad06192dd5f14f5e607487ce597916a76bb"
+        }
+      ],
+      "blockers": [],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch25",
+        "ch22"
+      ],
+      "recovered_source_sha256": "ef0d877f013bd10d056b7ce5c71fb517f5d03b49a680a23cc667491f5ae531c8"
+    },
+    {
+      "id": "ch27",
+      "title": "Market Models",
+      "source": "src/chapters/27.html",
+      "baseline_sha256": "9901ada2c10eaae7103d181dc3f99be835d02bf5c54bd7f1a25fff19dd376c9a",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "pending",
+        "adversarial": "passed",
+        "technical": "pending",
+        "external_mapping": "pending"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch27/ADVERSARIAL.md",
+          "sha256": "de530cb47d8203fffec539e6c5453b2377cdbfcf539623044401b3f12951b2b7"
+        },
+        {
+          "path": "audits/academic-autonomous/ch27/REVIEW.md",
+          "sha256": "f0c72a7ec08b4a54fe8132a49f6aca322f9e0c8524771978ae20773229660603"
+        },
+        {
+          "path": "audits/academic-autonomous/ch27/final-browser.json",
+          "sha256": "2fa1852535e2278fdae6f9d51e723286144bdccdd81204fbee77075199836670"
+        },
+        {
+          "path": "audits/academic-autonomous/ch27/final-browser.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "audits/academic-autonomous/ch27/final-expanded-math.json",
+          "sha256": "3bc95d64cfc55e8669c6ddbdc32dfe5dfa508a037349f7fa1342109a1b4578c8"
+        },
+        {
+          "path": "audits/academic-autonomous/ch27/final-expanded-math.log",
+          "sha256": "123edba06f013f537bcec9b1cf974dfad37840540aa02e2ae57870580f7315a5"
+        },
+        {
+          "path": "audits/academic-autonomous/ch27/statements.json",
+          "sha256": "b946ecc74671bfc8fe34b58d6bb324cdc822d951c52efd53164c3a81f395f34b"
+        }
+      ],
+      "blockers": [],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch15",
+        "ch17"
+      ],
+      "recovered_source_sha256": "e96ecea905c5737785b116abe0bf46176db9fc350835619711e64b14a4b795c4"
+    },
+    {
+      "id": "ch28",
+      "title": "Arbitrage and Replication",
+      "source": "src/chapters/28.html",
+      "baseline_sha256": "c82f9aa4080c50008cccc3b88117ff44871f4b6c86f0809457147f436e255257",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "pending",
+        "adversarial": "passed",
+        "technical": "pending",
+        "external_mapping": "pending"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch28/ADVERSARIAL.md",
+          "sha256": "bfe658a562649b56dc2ea26a6919672c62684ecba78a9de491864cc7616a65c7"
+        },
+        {
+          "path": "audits/academic-autonomous/ch28/REVIEW.md",
+          "sha256": "2e9a6e06c4f87d28190aa147c85a5bfcea8d2a76de025d81cbe057dce8e689c2"
+        },
+        {
+          "path": "audits/academic-autonomous/ch28/final-browser.json",
+          "sha256": "898d3c5dc59868afcaebce26ca9eb3bb3ec3785b9e259d8822fffc321424a543"
+        },
+        {
+          "path": "audits/academic-autonomous/ch28/final-browser.log",
+          "sha256": "0d5580dfc7fffb1993df22a64d5d8b26bc21e594099b29a3f569032cea8b6f7a"
+        },
+        {
+          "path": "audits/academic-autonomous/ch28/final-expanded-math.json",
+          "sha256": "7cbce05c3d45688a5de8d14b08e43ee597e892d090b16f3fb0501acaf49b887d"
+        },
+        {
+          "path": "audits/academic-autonomous/ch28/final-expanded-math.log",
+          "sha256": "e92f00fd766231bfc4a0401a62edebdd1971bcb75ec08d058a37cacafb247af4"
+        },
+        {
+          "path": "audits/academic-autonomous/ch28/statements.json",
+          "sha256": "8df6e61de90db62e65315024da40f218ccd963573084d3733aedb99ee42ac525"
+        }
+      ],
+      "blockers": [],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch27"
+      ],
+      "recovered_source_sha256": "f09364d221150614c524082bd6f565904f55b6a254db3c0bb684d1f80d77e5b1"
+    },
+    {
+      "id": "ch29",
+      "title": "Black\u2013Scholes Theory",
+      "source": "src/chapters/29.html",
+      "baseline_sha256": "e1d5b9b5b7c53f5b27859d4b0f4592a03fe6cecf9941d0c210bddfeae997e20a",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "pending",
+        "adversarial": "passed",
+        "technical": "pending",
+        "external_mapping": "pending"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch29/ADVERSARIAL.md",
+          "sha256": "2cfea9d4b78a8a9298ebe32ad864a84e3488cd456c07e8bde5f04b8ff0aed14e"
+        },
+        {
+          "path": "audits/academic-autonomous/ch29/REVIEW.md",
+          "sha256": "462d736025b97109bfb673bc2bdf25107f721f593b2e05cd5043f64adbe6a1cd"
+        },
+        {
+          "path": "audits/academic-autonomous/ch29/final-browser.json",
+          "sha256": "489ee051dcd6249e83d738ecc001fcee3d7ebf4411e249b8d1716438220da003"
+        },
+        {
+          "path": "audits/academic-autonomous/ch29/final-browser.log",
+          "sha256": "0d5580dfc7fffb1993df22a64d5d8b26bc21e594099b29a3f569032cea8b6f7a"
+        },
+        {
+          "path": "audits/academic-autonomous/ch29/final-expanded-math.json",
+          "sha256": "6652267eb09b1fa4093d6702b603404f68b1c68d0719bf37139b7d3a8e1d75f0"
+        },
+        {
+          "path": "audits/academic-autonomous/ch29/final-expanded-math.log",
+          "sha256": "0cfbead314fb9dd1612b5abfb4492cd32a9f6e9890febe599456ae7305ffbb1f"
+        },
+        {
+          "path": "audits/academic-autonomous/ch29/statements.json",
+          "sha256": "d34ec8529e0dd437905651585fc3acea859f7e23b79bfed979516ff3ad2b846d"
+        }
+      ],
+      "blockers": [],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch28",
+        "ch22"
+      ],
+      "recovered_source_sha256": "4c291d64e4228f4aa2d52f9e2b47fc9a1e2b27a88b04b165ef12ede4fdc4c16f"
+    },
+    {
+      "id": "ch30",
+      "title": "Advanced Pricing and Limitations",
+      "source": "src/chapters/30.html",
+      "baseline_sha256": "ea86f5afb2ec0cd27f7b700e874dc03f8c799a64ad26ea7047e773b7f1a85d09",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "pending",
+        "adversarial": "passed",
+        "technical": "pending",
+        "external_mapping": "pending"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/ch30/ADVERSARIAL.md",
+          "sha256": "e7fcf0d5e21279155702e171771051ca182d3c6e22aae661a7cd7e469cfc641f"
+        },
+        {
+          "path": "audits/academic-autonomous/ch30/REVIEW.md",
+          "sha256": "e93d077dfe96938dcc8782e6e817c1a459da029853a08ea091ff52768f8e57fa"
+        },
+        {
+          "path": "audits/academic-autonomous/ch30/final-browser.json",
+          "sha256": "89418367aa2e5cdc61866cd0fa5a5d66771dc9eb1151de9286fe34a90bec3c65"
+        },
+        {
+          "path": "audits/academic-autonomous/ch30/final-browser.log",
+          "sha256": "0d5580dfc7fffb1993df22a64d5d8b26bc21e594099b29a3f569032cea8b6f7a"
+        },
+        {
+          "path": "audits/academic-autonomous/ch30/final-expanded-math.json",
+          "sha256": "ccda54d7ab4e81de2cb154df2c371a8a392a937a04309930a6305b8fd813fb15"
+        },
+        {
+          "path": "audits/academic-autonomous/ch30/final-expanded-math.log",
+          "sha256": "e6ffcc1c2010152720b042cc9eb68ecc6982ff9c35b96832eee25ddc6271a800"
+        },
+        {
+          "path": "audits/academic-autonomous/ch30/statements.json",
+          "sha256": "fb21762db0d2e3c657b58412da4a47734d9c9045dca3193752197fee681f3a3d"
+        }
+      ],
+      "blockers": [],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch29",
+        "ch16"
+      ],
+      "recovered_source_sha256": "898ca2d5ea6d005af3ffd17250c6d75c818175bacae1a7db3bf3d37c10926e55"
+    },
+    {
+      "id": "appA",
+      "title": "Real Analysis",
+      "source": "src/appendices/a.html",
+      "baseline_sha256": "233f22e4171b8c190250141c4c75dbf9cb2e1d5854ee9ece41a54e6dbd997673",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "passed",
+        "adversarial": "passed",
+        "technical": "passed",
+        "external_mapping": "blocked"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/appA/ADVERSARIAL.md",
+          "sha256": "d07a5e55be9c3b50a8f43913b5305d612a16592ceab41da70c7866c45b43cc04"
+        },
+        {
+          "path": "audits/academic-autonomous/appA/REVIEW.md",
+          "sha256": "01b2f7c5492389c9f0c89c65872c59f733fe522e80558a8277d2c8cb39d8ea8b"
+        },
+        {
+          "path": "audits/academic-autonomous/appA/appendixA.json",
+          "sha256": "e5dee60026b1b37ddfe86bf4e51d485429e123c56d94a68db85420f545f0bad5"
+        },
+        {
+          "path": "audits/academic-autonomous/appA/appendixA.log",
+          "sha256": "d552bdd7a18ed3233f0261c4b7e921cb6f96d0b2124547b89525984d105430db"
+        },
+        {
+          "path": "audits/academic-autonomous/appA/build.json",
+          "sha256": "fda459719ef7e866f86ae4cff770f3ce5690efade7be53b73f92ca9148e2cc49"
+        },
+        {
+          "path": "audits/academic-autonomous/appA/build.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "audits/academic-autonomous/appA/final-browser.json",
+          "sha256": "a5effe0c99d042760df5a3ea1a3f1beac19a31849ad2e95547a9ca6b4f41dcb2"
+        },
+        {
+          "path": "audits/academic-autonomous/appA/final-browser.log",
+          "sha256": "d552bdd7a18ed3233f0261c4b7e921cb6f96d0b2124547b89525984d105430db"
+        },
+        {
+          "path": "audits/academic-autonomous/appA/generated.json",
+          "sha256": "69455e681473c5e7786127c938fc40be28a81a63377755d57c7827515ac8fddd"
+        },
+        {
+          "path": "audits/academic-autonomous/appA/generated.log",
+          "sha256": "e5dd0545a7a0f9bafc2c7ebd5a6a6309964d3c4012f7562e5e96884d7885e6d0"
+        },
+        {
+          "path": "audits/academic-autonomous/appA/global_academic.json",
+          "sha256": "20df58cb5496b7249338c53880d4bd4b2ea5c0bb56cb5d7476928f0fb9b012e0"
+        },
+        {
+          "path": "audits/academic-autonomous/appA/global_academic.log",
+          "sha256": "42225ba1ebba80fb8a938dd53d5653c618fe512518c8371cb46bf0ccb3f55907"
+        },
+        {
+          "path": "audits/academic-autonomous/appA/js.json",
+          "sha256": "b9d956bd64d8ce5a057c593bc1dc028568833ff1335dc70e3b15d0e75b74cbb1"
+        },
+        {
+          "path": "audits/academic-autonomous/appA/js.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "audits/academic-autonomous/appA/numerical_test.json",
+          "sha256": "ae513b9528d74e9a8b62acc1c8cf35d9c7197d6fcae3b050b452dac550045a97"
+        },
+        {
+          "path": "audits/academic-autonomous/appA/numerical_test.log",
+          "sha256": "aace05fc018a02d6762ee7b1fe16a3416bae840cce668aceacd4be2ec6169f05"
+        },
+        {
+          "path": "audits/academic-autonomous/appA/statements.json",
+          "sha256": "286e82b86d47c82b6ad989bfa41954cf8f909dfdc763502a462acd9ec3693c94"
+        },
+        {
+          "path": "audits/academic-autonomous/appA/supplemental.json",
+          "sha256": "37ab5399422eae736cf0ff7b797d25df3d45502aa27d01a38572b2760cb28ded"
+        },
+        {
+          "path": "audits/academic-autonomous/appA/supplemental.log",
+          "sha256": "cba9d052f4fd9b4557f8f60ed518d15c1eaa6c508bc3cd5cc3ed1c517395bf19"
+        }
+      ],
+      "blockers": [
+        "Exact external source copies are absent from the offline workspace. Historical mappings retained."
+      ],
+      "historical_candidate": null,
+      "dependencies": [],
+      "input_hashes": {
+        "src/appendices/a.html": "9da96d027394bbd72fc26fc2470d58a26d2ae512e7cffe9ed3af6b568697d1ad",
+        "assets/appendix-a.js": "c7ca612d1bf9c7a96b02e3620764cfc552797dab5feecd59cb40e54b5136dddc",
+        "tests/appendixA.py": "e98203e74968b2f506092fdcdb794be6849234a2cf0223db4b06f47ff58ccf1b"
+      },
+      "dependency_hashes": {},
+      "recovered_source_sha256": "9da96d027394bbd72fc26fc2470d58a26d2ae512e7cffe9ed3af6b568697d1ad"
+    },
+    {
+      "id": "appB",
+      "title": "Functional Analysis",
+      "source": "src/appendices/b.html",
+      "baseline_sha256": "404c26410dd0e0719d7ad0521c4ff0e12edce2eb3ae5f0b79821eadae6dd809c",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "in_progress",
+        "adversarial": "passed",
+        "technical": "passed",
+        "external_mapping": "blocked"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/appB/ADVERSARIAL.md",
+          "sha256": "98ea417a8ec255e2270d3739620248e02ac82039641a0337ff0e464f530594df"
+        },
+        {
+          "path": "audits/academic-autonomous/appB/REVIEW.md",
+          "sha256": "bd2289f586e35485c8ddf494122ab976ea65a4bb8ca32f3ce760a0e787618d72"
+        },
+        {
+          "path": "audits/academic-autonomous/appB/expanded-math.json",
+          "sha256": "0cb34a2ba7784c809b8c3425800122cc9d6d701b576e7deac0abd37cb9095bfa"
+        },
+        {
+          "path": "audits/academic-autonomous/appB/expanded-math.log",
+          "sha256": "23a3b53ecdc11387d5129c29c4b578009f4fcef8c96c218fd02046b58b04ce23"
+        },
+        {
+          "path": "audits/academic-autonomous/appB/final-expanded-figures.json",
+          "sha256": "dbd721ee9d4bf2bb9f7c5b9155fc34f42b1242ecb55072ba0a21d97d84a5a359"
+        },
+        {
+          "path": "audits/academic-autonomous/appB/final-expanded-figures.log",
+          "sha256": "4a8970edff6857a2ba18d9fab698def2861320ff87e84b469d55575e322aedb7"
+        },
+        {
+          "path": "audits/academic-autonomous/appB/statements.json",
+          "sha256": "7c73acdf0e5bb719b638982c196c45dd32d308bd5f67a08bf40cdcc7b8e92e9b"
+        },
+        {
+          "path": "audits/academic-autonomous/appB/unchanged-browser.json",
+          "sha256": "c3ecfe37121cc775e8d4ddcedee80e7c9437630a0475c8c5e4aea1ae249da37e"
+        },
+        {
+          "path": "audits/academic-autonomous/appB/unchanged-browser.log",
+          "sha256": "0024753b042650268799cb3e9504ae609aaf7723c3c5bc8305bb34ea94bcada4"
+        }
+      ],
+      "blockers": [
+        "Exact external source copies are absent from the offline workspace. Historical mappings retained.",
+        "Current-source four-width expanded-math and figure evidence is in_progress."
+      ],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch02",
+        "appA"
+      ],
+      "input_hashes": {
+        "src/appendices/b.html": "031c580db5ee8c19189dc6514cce134140bf77ae3cd7636bed2f6bd0c5745b82",
+        "assets/appendix-b.js": "db256bc9a97b8d85ae67813b6cadb34b27eb58505a64802e3029478538c3a3a2",
+        "tests/appendixB.py": "8df39359a099ca6957f359b474142d12efae2fd6e7bc3e3e046b6b6318f8328a"
+      },
+      "dependency_hashes": {
+        "ch02": "d5198c38f489e244b19525e909f9cbf929ff947a839f8ef5addd3efda0c2dc1c",
+        "appA": "9da96d027394bbd72fc26fc2470d58a26d2ae512e7cffe9ed3af6b568697d1ad"
+      },
+      "recovered_source_sha256": "031c580db5ee8c19189dc6514cce134140bf77ae3cd7636bed2f6bd0c5745b82"
+    },
+    {
+      "id": "appC",
+      "title": "Ordinary Differential Equations",
+      "source": "src/appendices/c.html",
+      "baseline_sha256": "a3b49fabe35fb40fe6081cd91e275465bf87ff40fdd31e6b75f6927162cc0917",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "in_progress",
+        "adversarial": "passed",
+        "technical": "in_progress",
+        "external_mapping": "blocked"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/appC/ADVERSARIAL.md",
+          "sha256": "cd5b8cfe9d9167bd339ffe6e5c357c2d08a144cc286b9754157e7b2ec922356e"
+        },
+        {
+          "path": "audits/academic-autonomous/appC/REVIEW.md",
+          "sha256": "5066677f9a5907fea33f816ccf45fe79e4646a942c2155be89f9037e2d6a1c00"
+        },
+        {
+          "path": "audits/academic-autonomous/appC/final-browser.json",
+          "sha256": "2857a41c5b905910f3d0417bf8b21b0953896a6ea12b70fa13d2f09d57f0c0a0"
+        },
+        {
+          "path": "audits/academic-autonomous/appC/final-browser.log",
+          "sha256": "2972358caea5b5f3240d136ed1ec94861fb4fc61a113ea5c716b71706457dd28"
+        },
+        {
+          "path": "audits/academic-autonomous/appC/final-expanded-math.json",
+          "sha256": "c10f51ed74049cc3f25187bed9ea54fb47c98dff99ac6d34bbdfcd6b1456ea40"
+        },
+        {
+          "path": "audits/academic-autonomous/appC/final-expanded-math.log",
+          "sha256": "6b2f746b2a5e5ccabf840f15c5157c2d6c06d05cfa2e097f85c55e6a5211fe9e"
+        },
+        {
+          "path": "audits/academic-autonomous/appC/statements.json",
+          "sha256": "6ea29c39838e8a21ccc1c5d5d15eb29e8818f9cb292e97c580153e6067f22242"
+        }
+      ],
+      "blockers": [
+        "technical: in_progress",
+        "figures: in_progress",
+        "External source copies were unavailable for fresh inspection offline."
+      ],
+      "historical_candidate": null,
+      "dependencies": [
+        "appA"
+      ],
+      "input_hashes": {
+        "src/appendices/c.html": "e2b46d075d30c1bacafe52af06ce7647fbf3655c96023999321d438cf3c232f8",
+        "assets/appendix-c.js": "ab4a7406d4936e220727cc9629e10f8b968ceddfabc433b359c6679caa0f0c28",
+        "tests/appendixC.py": "01a32d727b8d054053c5237340bc758e7080eb1272d8cfb1da5d749acf4bbfe4"
+      },
+      "dependency_hashes": {
+        "appA": "9da96d027394bbd72fc26fc2470d58a26d2ae512e7cffe9ed3af6b568697d1ad"
+      },
+      "recovered_source_sha256": "e2b46d075d30c1bacafe52af06ce7647fbf3655c96023999321d438cf3c232f8"
+    },
+    {
+      "id": "appD",
+      "title": "Partial Differential Equations",
+      "source": "src/appendices/d.html",
+      "baseline_sha256": "0cfa8181bbfcb068645184ace15f580f8da3cd0ef090f7c1a85a0ed1e02813fb",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "pending",
+        "adversarial": "passed",
+        "technical": "pending",
+        "external_mapping": "pending"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/appD/ADVERSARIAL.md",
+          "sha256": "33c56fd0bf1c8b85af12dba7f494f1755e8acaec95e825b2f73113599a0f2b70"
+        },
+        {
+          "path": "audits/academic-autonomous/appD/REVIEW.md",
+          "sha256": "feed459bdc406255308e7f82ac060cb8276f0ab277c8d35eb5190efb688ea801"
+        },
+        {
+          "path": "audits/academic-autonomous/appD/final-browser.json",
+          "sha256": "55c8996a621e0a5214beeb50b70edcdce1ec99373247fd371b49fe45893eb049"
+        },
+        {
+          "path": "audits/academic-autonomous/appD/final-browser.log",
+          "sha256": "922829bc680176f1ab7ac574db360975ad9728729fd3368a71352e79c7087db6"
+        },
+        {
+          "path": "audits/academic-autonomous/appD/final-expanded-math.json",
+          "sha256": "52ca10ef78b1924915990b4dca20b8520e872fa4e07969087e5da32711cd01b4"
+        },
+        {
+          "path": "audits/academic-autonomous/appD/final-expanded-math.log",
+          "sha256": "2dcc028af9e316c1ddd4864e7b8d29ad266cc85dc6b381cdabc5e227d5163058"
+        },
+        {
+          "path": "audits/academic-autonomous/appD/statements.json",
+          "sha256": "03252a7d068b492e564927c7b0fe078427c64b878cd346104edc48d6be5bfab3"
+        }
+      ],
+      "blockers": [],
+      "historical_candidate": null,
+      "dependencies": [
+        "appA",
+        "ch02"
+      ],
+      "recovered_source_sha256": "29540678de993a8c19a8cba05506b3af650d0d9e5202abaeb6736eeab40bb701"
+    },
+    {
+      "id": "appE",
+      "title": "Numerical Analysis and Monte Carlo",
+      "source": "src/appendices/e.html",
+      "baseline_sha256": "7615c4f085d0908ec16896e0228dfe59dc5d780d2dc714fb0223da461b7cfef1",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "in_progress",
+        "adversarial": "passed",
+        "technical": "in_progress",
+        "external_mapping": "blocked"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/appE/ADVERSARIAL.md",
+          "sha256": "15ec2506d650960967cabd496541680763894532972ebc436ce309edb8e4fec1"
+        },
+        {
+          "path": "audits/academic-autonomous/appE/REVIEW.md",
+          "sha256": "82e2934448bd4f2dbf1206e40556221b2628d51cb9fde753bc2d1d36f535c632"
+        },
+        {
+          "path": "audits/academic-autonomous/appE/final-browser.json",
+          "sha256": "8b04467bcea2fdc391a6cea1bd2a49a995499c9678700409c28d246c653a3839"
+        },
+        {
+          "path": "audits/academic-autonomous/appE/final-browser.log",
+          "sha256": "664fd9fdc3cb84efece3612ba2f98f653c7a7f1dde3e7e459cf809a47f5f387f"
+        },
+        {
+          "path": "audits/academic-autonomous/appE/final-expanded-math.json",
+          "sha256": "f2b2d09d8f96484766b742326a0408fac7b48a30703eaad86cfb7f67c33f08f8"
+        },
+        {
+          "path": "audits/academic-autonomous/appE/final-expanded-math.log",
+          "sha256": "a067119175eb5ff5625cb94ed948b7822f8b45f435855577d8c94c94ed329e20"
+        },
+        {
+          "path": "audits/academic-autonomous/appE/statements.json",
+          "sha256": "49fae81c960d2e83012e4fad8a5c70a756b8dffae9504a4c622fd12f23dd0f7d"
+        }
+      ],
+      "blockers": [
+        "technical: in_progress",
+        "figures: in_progress",
+        "External source copies were unavailable for fresh inspection offline."
+      ],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch03",
+        "ch04"
+      ],
+      "input_hashes": {
+        "src/appendices/e.html": "c4cddd683ab5e88c9f4e9ff1f7324a6930ad239090203cd3b3475b3c15566a69",
+        "assets/appendix-e.js": "652fa779dde49ecfaf58ead4d00ba4b6bae6b30bc341985a9a452c8d11b288f9",
+        "tests/appendixE.py": "309c4fb0f76df4f5ff4015d123d8ffe8aa484ce824866d891e46dbcf14f08aba"
+      },
+      "dependency_hashes": {
+        "ch03": "b46ac890d8508835f854c9037223f0fb4fcb833a4c1cac4b9e09cd4f15ac49d1",
+        "ch04": "2358ff50988d18fa176506b7cb83511444ea3450c92a8d0de88958d2630d73a4"
+      },
+      "recovered_source_sha256": "c4cddd683ab5e88c9f4e9ff1f7324a6930ad239090203cd3b3475b3c15566a69"
+    },
+    {
+      "id": "appF",
+      "title": "Advanced Brownian Motion",
+      "source": "src/appendices/f.html",
+      "baseline_sha256": "512186c5a353b9b2afe08d2f14e149a086528c3e05a10808019d468abb32cfe1",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "in_progress",
+        "adversarial": "passed",
+        "technical": "passed",
+        "external_mapping": "blocked"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/appF/ADVERSARIAL.md",
+          "sha256": "da6b884201d43b1962dca1dd0c4b91b0debd0fc2833b5b7e19ff5655d0f0a7f5"
+        },
+        {
+          "path": "audits/academic-autonomous/appF/REVIEW.md",
+          "sha256": "83da38ec3548992981fe4d440476627ca9b3daee5ee0663fdca8d543f3f7c641"
+        },
+        {
+          "path": "audits/academic-autonomous/appF/browser.json",
+          "sha256": "092bff90fe88ecff2f908875ac895bcb71b378c8f15734bd95a6c35aca5b8154"
+        },
+        {
+          "path": "audits/academic-autonomous/appF/browser.log",
+          "sha256": "8a61f2de551f566c6e3bb9a01e310fd647fc3a7c7213b497839a679c156c63cc"
+        },
+        {
+          "path": "audits/academic-autonomous/appF/final-browser.json",
+          "sha256": "2e9a2ba8cef5b95ba46c4b8fef4f061ae64cea9d82c82d20ab22aaaef209d948"
+        },
+        {
+          "path": "audits/academic-autonomous/appF/final-browser.log",
+          "sha256": "8a61f2de551f566c6e3bb9a01e310fd647fc3a7c7213b497839a679c156c63cc"
+        },
+        {
+          "path": "audits/academic-autonomous/appF/final-expanded-math.json",
+          "sha256": "634d5fd2d5a811a55f88bf2ca190cfa0f5267d04527146ecaf2cb7d135d05cb4"
+        },
+        {
+          "path": "audits/academic-autonomous/appF/final-expanded-math.log",
+          "sha256": "b739169a455521018fdff13a7cc0ecfa04c4e20e2e19e924008f7cd9677cf0a6"
+        },
+        {
+          "path": "audits/academic-autonomous/appF/statements.json",
+          "sha256": "dc535e4ac0ccdad6b70be3c84f46c8d1bab67b5c615be4d9d456d8cb37f12c56"
+        }
+      ],
+      "blockers": [
+        "figures: in_progress",
+        "External source copies were unavailable for fresh inspection offline."
+      ],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch11",
+        "ch13"
+      ],
+      "input_hashes": {
+        "src/appendices/f.html": "9edf559fdd5101ba5e5c23afa0045a824da03409d3c4f21c8ddab86b30c704d4",
+        "assets/appendixF.js": "6cb07b032ce47b54ca36972e6ebdfd5df596200d8eab50175719060f0d542ba9",
+        "tests/appendixF.py": "07d00f6b580fe3cd03d4d1814a81f05a74e03b65e3642f0e4dcdeb8691cdf3b7"
+      },
+      "dependency_hashes": {
+        "ch11": "0d2a9a32b2e52f1a0e4deef7f49002fb73924ba60826ac61434037f391a3897f",
+        "ch13": "9a00792a7c2dd528ba53e3f5bad6f1c88f1e7a4f5b2cce425b25f6d6b7deea03"
+      },
+      "recovered_source_sha256": "9edf559fdd5101ba5e5c23afa0045a824da03409d3c4f21c8ddab86b30c704d4"
+    },
+    {
+      "id": "appG",
+      "title": "Notation",
+      "source": "src/appendices/g.html",
+      "baseline_sha256": "d1a79be8d9be994d515e7632ddbd9798c58baaffce106b608912d0b2a194b4cb",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "not_applicable",
+        "adversarial": "passed",
+        "technical": "pending",
+        "external_mapping": "pending"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/appG/ADVERSARIAL.md",
+          "sha256": "9daed79cdf195e9152c40297e045400f0a7b1d02c7c852ec8dda0ba96cae4c12"
+        },
+        {
+          "path": "audits/academic-autonomous/appG/REVIEW.md",
+          "sha256": "05b10755e36490ac5adf045adcd541195b65b10cbbb37179ade076fcfe0e831d"
+        },
+        {
+          "path": "audits/academic-autonomous/appG/final-browser.json",
+          "sha256": "a7c5f9a1287e56354bbe5bcdfd82fd090c3173490edc9b9330518ad67500abbf"
+        },
+        {
+          "path": "audits/academic-autonomous/appG/final-browser.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "audits/academic-autonomous/appG/final-expanded-math.json",
+          "sha256": "a5b1cf739109c95d4a424da8ee5d42e8dce2a58c71d3e95f40e519240f7a86e1"
+        },
+        {
+          "path": "audits/academic-autonomous/appG/final-expanded-math.log",
+          "sha256": "d39ca5756592f2a366c04557d863346bfc41de59907513c85c78c9f4e99ede24"
+        },
+        {
+          "path": "audits/academic-autonomous/appG/statements.json",
+          "sha256": "fb390ec405b694924990b52a6941a62b6b7166275426e90f90b387581c183d33"
+        }
+      ],
+      "blockers": [],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch30",
+        "ch26",
+        "appF"
+      ],
+      "recovered_source_sha256": "3dc364e769699ec81d005f85ef70655f1f3db79eca469ffad1d5c398cfe2db2c"
+    },
+    {
+      "id": "appH",
+      "title": "Algorithms and Reproducibility",
+      "source": "src/appendices/h.html",
+      "baseline_sha256": "d1e70865004144e836a4e91f62fd6d036f19d08f78963aeb0ba50d33fb61190d",
+      "dimensions": {
+        "manuscript": "passed",
+        "pedagogy": "passed",
+        "figures": "pending",
+        "adversarial": "passed",
+        "technical": "pending",
+        "external_mapping": "pending"
+      },
+      "evidence": [
+        {
+          "path": "audits/academic-autonomous/appH/ADVERSARIAL.md",
+          "sha256": "0da9fc8959aed3e953e9584920471e3e05cfc8e842f5436521ca3b909584e0aa"
+        },
+        {
+          "path": "audits/academic-autonomous/appH/REVIEW.md",
+          "sha256": "e2ef0382c05aea424c2d2d4235851c183d5a87c8c93a7ffc4204ba17e1028575"
+        },
+        {
+          "path": "audits/academic-autonomous/appH/final-browser.json",
+          "sha256": "6443db52809a75b238629883521d98e38794f51e581200348574832f07271df5"
+        },
+        {
+          "path": "audits/academic-autonomous/appH/final-browser.log",
+          "sha256": "edbae1102faf2637c5460c1d7bdf83c785b614783a9979eb4d2556495d373a7a"
+        },
+        {
+          "path": "audits/academic-autonomous/appH/final-expanded-math.json",
+          "sha256": "5e257dce66b3a23103f05d666dbc329455f649bbc0de08b72faf04e8dc43d647"
+        },
+        {
+          "path": "audits/academic-autonomous/appH/final-expanded-math.log",
+          "sha256": "e3515ba227aebfd35a0595f64fb868961339d5d1f71f3377eb2afaccb26c0487"
+        },
+        {
+          "path": "audits/academic-autonomous/appH/statements.json",
+          "sha256": "26a4d0445cd760bf2b7516b8c7f880f66217d7a038ee1f55524c2fd228a1e698"
+        }
+      ],
+      "blockers": [],
+      "historical_candidate": null,
+      "dependencies": [
+        "ch30",
+        "ch26",
+        "appE"
+      ],
+      "recovered_source_sha256": "f6e51139515ac78864483c8aa5915e3c83002034f8652327df8d004a53c96669"
+    }
+  ],
+  "batch1_gate_evidence": [
+    {
+      "path": "audits/academic-autonomous/batch1-development/batch-snapshot-build.json",
+      "sha256": "a07be260fe5915046708d03998b2f7b7a91f7abdfd8aca89c40ddf46f48bc78a",
+      "exit_code": 0
+    },
+    {
+      "path": "audits/academic-autonomous/batch1-development/chapter04-syntax.json",
+      "sha256": "d6460923a07a16d0a7e753a7dd58ec595878b3558ca938202b2def22e6549b33",
+      "exit_code": 0
+    },
+    {
+      "path": "audits/academic-autonomous/batch1-development/chapter06-syntax.json",
+      "sha256": "c8278e3740d158d736019906f85ac28bf6e92f98e9da823d773f8799fb793e5f",
+      "exit_code": 0
+    },
+    {
+      "path": "audits/academic-autonomous/batch1-development/final-build.json",
+      "sha256": "aa3825136b6a5c6e41e52bce986a1cb2861abb612f70e594cea639f64a918ad9",
+      "exit_code": 0
+    },
+    {
+      "path": "audits/academic-autonomous/batch1-development/generated.json",
+      "sha256": "d560f5a11e061e784824234163d094b62a38e0695cfa8c895ba6b253dcd46b9b",
+      "exit_code": 0
+    },
+    {
+      "path": "audits/academic-autonomous/batch1-development/global_academic.json",
+      "sha256": "55230dae9bb096ebd396a31cbfc3d22bc8683b0dbcb506db6633aa4274d8bfb5",
+      "exit_code": 0
+    },
+    {
+      "path": "audits/academic-autonomous/batch1-development/integration-ledger-probe.json",
+      "sha256": "8852218b7090706727eb24101a5235673b0d2ef2ddadc04cd1df1607feb6a3e0",
+      "exit_code": 1
+    },
+    {
+      "path": "audits/academic-autonomous/batch1-development/numerical_test.json",
+      "sha256": "b1237d62f00c5c06862e9e3fc2a10d09022118a6f56fc3b5aee7785643b5c112",
+      "exit_code": 0
+    },
+    {
+      "path": "audits/academic-autonomous/batch1-development/revised-build.json",
+      "sha256": "2b8fca089bf8b8352ae7ec137238833244ba571dbfd9af2c39460e6d46ee5f64",
+      "exit_code": 0
+    },
+    {
+      "path": "audits/academic-autonomous/batch1-development/unchanged-development.json",
+      "sha256": "cb7e969cd70a6b402ef9e13ebaff1673467bc60f32676f8f9c499022391c3e47",
+      "exit_code": 124
+    }
+  ],
+  "planned_resume": [
+    "Complete any remaining Batch 1 current-source checks identified in unit blockers.",
+    "Chapter 7 is the next new manuscript unit, followed by Chapters 8\u201311. Appendix F depends on Chapter 13 and follows that prerequisite.",
+    "Review the remaining Pass 2A dimensions in Chapters 1 and 2, then run final regression after all manuscript batches."
+  ],
+  "recovery": {
+    "source_tree": "verified-final",
+    "review_status": "Recovered manuscript and source-level audits. Earlier run results are preserved with their original input hashes.",
+    "generic_render_checks": 152,
+    "development_exit": 1,
+    "integration_exit": 1,
+    "source_selection": "Latest staged source tree including the shared TeX rendering fix and Chapter 1 threshold-zero visibility fix."
+  }
+}

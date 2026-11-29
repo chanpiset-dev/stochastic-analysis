@@ -1,0 +1,50 @@
+[
+  {
+    "math": 175,
+    "mathErrors": 0,
+    "scrollWidth": 1280,
+    "chapter": 20,
+    "width": 1280,
+    "jsErrors": []
+  },
+  {
+    "math": 175,
+    "mathErrors": 0,
+    "scrollWidth": 390,
+    "chapter": 20,
+    "width": 390,
+    "jsErrors": []
+  },
+  {
+    "math": 136,
+    "mathErrors": 0,
+    "scrollWidth": 1280,
+    "chapter": 21,
+    "width": 1280,
+    "jsErrors": []
+  },
+  {
+    "math": 136,
+    "mathErrors": 0,
+    "scrollWidth": 390,
+    "chapter": 21,
+    "width": 390,
+    "jsErrors": []
+  },
+  {
+    "math": 164,
+    "mathErrors": 0,
+    "scrollWidth": 1280,
+    "chapter": 22,
+    "width": 1280,
+    "jsErrors": []
+  },
+  {
+    "math": 164,
+    "mathErrors": 0,
+    "scrollWidth": 390,
+    "chapter": 22,
+    "width": 390,
+    "jsErrors": []
+  }
+]

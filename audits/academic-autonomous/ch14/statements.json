@@ -1,0 +1,123 @@
+{
+  "source": "src/chapters/14.html",
+  "sha256": "fbe4a060a87cb084b374167e4e15dfb5083c660303ca594d14f1ef1d2b2030ae",
+  "statements": [
+    {
+      "locator": "Theorem 14.1 \u2014 Global existence",
+      "section": "picard",
+      "line": 13,
+      "statement": [
+        "Under (14.2), Equation (14.1) has a strong solution on every finite horizon \\([0,T]\\), with square-integrable supremum. The construction also works for square-integrable initial data measurable at the starting time."
+      ]
+    },
+    {
+      "locator": "Theorem 14.2 \u2014 Pathwise uniqueness",
+      "section": "moment",
+      "line": 30,
+      "statement": [
+        "Two continuous solutions driven by the same Brownian motion and starting from the same state are indistinguishable if the first estimate in (14.2) holds locally on each ball, uniformly in time."
+      ]
+    },
+    {
+      "locator": "Theorem 14.3 \u2014 Global existence by localization",
+      "section": "localization",
+      "line": 37,
+      "statement": [
+        "Uniform local Lipschitz estimates on balls and the global growth bound in (14.2) give a global strong solution."
+      ]
+    },
+    {
+      "locator": "Figure 14.1 \u2014 Coupled solutions",
+      "section": "coupling",
+      "line": 51,
+      "statement": [
+        "Time in quarter units 0.00",
+        "Restoring rate 1.00",
+        "Blue starts at 1.5 and orange at \u22121. They share each Gaussian innovation on the time grid, with noise coefficient \\(1\\). Their difference at each grid time is the initial difference times \\(e^{-at}\\). The displayed bound and second moment refer to the blue solution's law."
+      ]
+    },
+    {
+      "locator": "Takeaway",
+      "section": "coupling",
+      "line": 56,
+      "statement": [
+        "Local Lipschitz estimates control uniqueness. The moment bound controls the probability of reaching large radii."
+      ]
+    },
+    {
+      "section": "solutions",
+      "line": 3,
+      "statement": "Fix a finite horizon \\(T\\), dimensions \\(d,m\\), and Borel functions \\(b:[0,T]\\times\\mathbb R^d\\to\\mathbb R^d\\), \\(\\sigma:[0,T]\\times\\mathbb R^d\\to\\mathbb R^{d\\times m}\\). We study"
+    },
+    {
+      "section": "solutions",
+      "line": 4,
+      "statement": "\\[X_t=x+\\int_0^t b(s,X_s)\\,ds+\\int_0^t\\sigma(s,X_s)\\,dW_s.\\tag{14.1}\\]"
+    },
+    {
+      "section": "solutions",
+      "line": 5,
+      "statement": "For a strong solution the Brownian motion and its usual augmented natural filtration are given in advance. The solution is a continuous adapted process with \\(\\int_0^T(|b(s,X_s)|+\\|\\sigma(s,X_s)\\|_{\\rm HS}^2)\\,ds<\\infty\\) almost surely, satisfying (14.1) at every time on one event of probability one. A weak solution includes a choice of probability space, usual filtration, Brownian motion relative to that filtration, and solution satisfying the same adaptedness, continuity, integrability and integral identity. The Brownian increments must be independent of the past of the chosen filtration. The construction of the integral in Chapter 12 applies on these spaces because it uses this independence, usual filtration assumptions, and approximation by predictable step integrands. A continuous adapted process is predictable. The deterministic time coordinate is predictable as well, since time intervals generate its Borel sigma-algebra. The map \\(s\\mapsto(s,X_s)\\) is therefore predictable, and Borel composition gives the required integrands."
+    },
+    {
+      "section": "solutions",
+      "line": 6,
+      "statement": "Pathwise uniqueness compares two solutions on a common filtered space with the same Brownian motion and initial state and asks for indistinguishability. Uniqueness in law compares the distributions of the solution paths, potentially on different spaces. The existence proof below constructs a strong solution and establishes pathwise uniqueness."
+    },
+    {
+      "section": "picard",
+      "line": 10,
+      "statement": "Suppose that for all \\(t,x,y\\)"
+    },
+    {
+      "section": "picard",
+      "line": 11,
+      "statement": "\\[|b(t,x)-b(t,y)|+\\|\\sigma(t,x)-\\sigma(t,y)\\|_{\\rm HS}\\le L|x-y|,\\qquad\n |b(t,x)|^2+\\|\\sigma(t,x)\\|_{\\rm HS}^2\\le K(1+|x|^2).\\tag{14.2}\\]"
+    },
+    {
+      "section": "picard",
+      "line": 14,
+      "statement": "Here \\(\\|\\cdot\\|_{\\rm HS}\\) is the square root of the sum of squared matrix entries."
+    },
+    {
+      "section": "moment",
+      "line": 26,
+      "statement": "Under the growth bound in (14.2), let \\(\\tau\\) be a stopping time and let the stopped integrands be square-integrable. In particular this applies when stopping a continuous solution before leaving a ball containing \\(x\\). Set \\(f(t)=\\mathbb E\\sup_{u\\le t}|X_{u\\wedge\\tau}|^2\\). Squaring the three terms in the stopped equation and using the estimates of Section 14.2 yields"
+    },
+    {
+      "section": "moment",
+      "line": 27,
+      "statement": "\\[ f(t)\\le 3|x|^2 + C_T\\int_0^t [1+f(s)]\\,ds,\\qquad C_T=3K\\max(T,4).\\]"
+    },
+    {
+      "section": "moment",
+      "line": 28,
+      "statement": "In the integral the stopped coefficients vanish after the stop, and before it \\(X_s=X_{s\\wedge\\tau}\\). The inequality follows with \\(3T\\) on the drift term and \\(12\\) on the diffusion term. These same estimates on the full horizon give an integrable dominating squared supremum. Path continuity and dominated convergence make \\(f\\) continuous. Gr\u00f6nwall's inequality from Appendix C, applied to \\(1+f\\), gives"
+    },
+    {
+      "section": "moment",
+      "line": 29,
+      "statement": "\\[1+f(t)\\le (1+3|x|^2)e^{C_Tt}.\\tag{14.4}\\]"
+    },
+    {
+      "section": "localization",
+      "line": 44,
+      "statement": "The stopped constructions work without global growth if the coefficients are locally Lipschitz and their values at the origin are bounded on each compact time interval. These two conditions ensure that truncation satisfies (14.2) on each finite interval. Glue the projected solutions for each fixed radius across integer horizons by pathwise uniqueness. Write \\(\\tau=\\lim_R\\tau_R\\) for the increasing limit of exits. For \\(t<\\tau\\) define \\(X_t\\) using any radius with \\(t<\\tau_R\\). The stopped identities give the solution on each stopped interval, and any compact subinterval of \\([0,\\tau)\\) lies before such an exit. On \\(\\{\\tau<\\infty\\}\\), each exit attains its radius by continuity, and exits at distinct radii occur at strictly increasing times. Thus \\(\\limsup_{t\\uparrow\\tau}|X_t|=\\infty\\), which precludes a continuous extension at the explosion time \\(\\tau\\). It can be finite even for smooth coefficients: with \\(\\sigma=0\\), \\(b(t,x)=x^2\\), and \\(x>0\\), the solution is \\(X_t=x/(1-tx)\\) up to \\(1/x\\), by direct differentiation and local uniqueness. Its exits occur at \\(1/x-1/R\\) for \\(R>x\\)."
+    },
+    {
+      "section": "coupling",
+      "line": 48,
+      "statement": "Consider \\(dX_t=-aX_t\\,dt+\\eta\\,dW_t\\) with \\(a>0\\), and two deterministic starting values \\(x,y\\). Synchronous coupling means using the same \\(W\\) for both. The difference has no noise and solves \\(D'_t=-aD_t\\), so \\(D_t=e^{-at}(x-y)\\). Multiplication by \\(e^{at}\\) in It\u00f4's product formula gives \\(X_t=e^{-at}x+\\eta\\int_0^t e^{-a(t-s)}\\,dW_s\\). The integral has mean zero, and the isometry gives"
+    },
+    {
+      "section": "coupling",
+      "line": 49,
+      "statement": "\\[\\mathbb E|X_t|^2=e^{-2at}x^2+\\eta^2\\frac{1-e^{-2at}}{2a}\\le \\max\\!\\left(x^2,\\frac{\\eta^2}{2a}\\right).\\tag{14.5}\\]"
+    },
+    {
+      "section": "coupling",
+      "line": 50,
+      "statement": "This exact moment bound is specific to linear restoring drift. The general bound (14.4) was derived without an explicit solution. For a grid step \\(h\\), the formula gives a multiplier \\(e^{-ah}\\) and a centered Gaussian innovation of variance \\(\\eta^2(1-e^{-2ah})/(2a)\\). A deterministic step approximation of the exponential kernel yields Gaussian sums of independent increments. Convergence in \\(L^2\\) by the isometry gives convergence of their characteristic functions, hence the stated Gaussian law. Innovations on disjoint intervals are independent since the Brownian increments on those intervals are independent, and the same innovation is used for both solutions."
+    }
+  ]
+}

@@ -69,13 +69,13 @@
     },
     {
       "number": 12,
-      "title": "The It\u00f4 Integral",
+      "title": "The Itô Integral",
       "slug": "12-stochastic-integration",
       "source": "chapters/12.html"
     },
     {
       "number": 13,
-      "title": "It\u00f4's Formula",
+      "title": "Itô's Formula",
       "slug": "13-ito-formula",
       "source": "chapters/13.html"
     },
@@ -116,10 +116,70 @@
       "slug": "19-heat-equation"
     },
     {
+      "number": 20,
+      "title": "Kolmogorov Forward and Backward Equations",
+      "slug": "20-kolmogorov-equations",
+      "source": "chapters/20.html"
+    },
+    {
+      "number": 21,
+      "title": "Elliptic Boundary Problems",
+      "slug": "21-elliptic-boundary",
+      "source": "chapters/21.html"
+    },
+    {
+      "number": 22,
+      "title": "The Feynman–Kac Formula",
+      "slug": "22-feynman-kac",
+      "source": "chapters/22.html"
+    },
+    {
+      "number": 23,
+      "title": "Statistical Physics",
+      "slug": "23-statistical-physics",
+      "source": "chapters/23.html"
+    },
+    {
+      "number": 24,
+      "title": "Random Transitions",
+      "slug": "24-random-transitions",
+      "source": "chapters/24.html"
+    },
+    {
+      "number": 25,
+      "title": "Population Biology",
+      "slug": "25-population-biology",
+      "source": "chapters/25.html"
+    },
+    {
+      "number": 26,
+      "title": "Biological Transport",
+      "slug": "26-biological-transport",
+      "source": "chapters/26.html"
+    },
+    {
       "number": 27,
       "title": "Market Models",
       "slug": "27-market-models",
       "source": "chapters/27.html"
+    },
+    {
+      "number": 28,
+      "title": "Arbitrage and Replication",
+      "slug": "28-arbitrage-and-replication",
+      "source": "chapters/28.html"
+    },
+    {
+      "number": 29,
+      "title": "Black–Scholes Theory",
+      "slug": "29-black-scholes-theory",
+      "source": "chapters/29.html"
+    },
+    {
+      "number": 30,
+      "title": "Advanced Pricing and Limitations",
+      "slug": "30-advanced-pricing-and-limitations",
+      "source": "chapters/30.html"
     }
   ],
   "appendices": [
@@ -158,6 +218,18 @@
       "title": "Advanced Brownian Motion",
       "slug": "f-advanced-brownian-motion",
       "source": "appendices/f.html"
+    },
+    {
+      "letter": "G",
+      "title": "Notation",
+      "slug": "g-notation",
+      "source": "appendices/g.html"
+    },
+    {
+      "letter": "H",
+      "title": "Algorithms and Reproducibility",
+      "slug": "h-algorithms-and-reproducibility",
+      "source": "appendices/h.html"
     }
   ]
 }

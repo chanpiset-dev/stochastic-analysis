@@ -75,8 +75,11 @@
         reading.dataset.left = left;
         reading.dataset.squared = square;
         reading.dataset.corrected = corrected;
+        const rms = (q / 4) * Math.sqrt(2 / 2 ** level);
+        reading.dataset.rms = rms;
         reading.textContent = 'Corrected square: ' + corrected.toFixed(4) +
-            ' · Weighted sum: ' + left.toFixed(4) + ' · Squared-increment sum: ' + square.toFixed(4);
+            ' · Weighted sum: ' + left.toFixed(4) + ' · Squared-increment sum: ' + square.toFixed(4) +
+            ' · Model RMS gap: ' + rms.toFixed(4);
     }
     horizon.addEventListener('input', draw);
     refinement.addEventListener('input', draw);

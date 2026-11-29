@@ -1,0 +1,83 @@
+{
+  "source": "src/chapters/17.html",
+  "sha256": "d59b9bc17d12c67fc6d7d8e34f674a89b1b5abcb634075fb5d3e54f2d6619cf0",
+  "statements": [
+    {
+      "locator": "Theorem 17.1 \u2014 Novikov's sufficient condition",
+      "section": "exponential",
+      "line": 6,
+      "statement": [
+        "If \\(\\mathbb E_{\\mathbb P}e^{A_T/2}<\\infty\\), then \\(Z(1)\\) is a martingale and \\(\\mathbb E_{\\mathbb P} Z_T(1)=1\\)."
+      ]
+    },
+    {
+      "locator": "Theorem 17.2 \u2014 Girsanov change of drift",
+      "section": "girsanov",
+      "line": 17,
+      "statement": [
+        "If \\(Z(1)\\) is a martingale, the measure with density \\(Z_T(1)\\) is equivalent to \\(\\mathbb P\\), and \\(\\widetilde W\\) in (17.2) is Brownian in the given filtration under the new measure."
+      ]
+    },
+    {
+      "locator": "Theorem 17.3 \u2014 Cameron\u2013Martin dichotomy",
+      "section": "cameron-martin",
+      "line": 28,
+      "statement": [
+        "A continuous deterministic shift starting at zero gives equivalence of Brownian path laws exactly when it is the integral of a deterministic square-integrable derivative. The density in that case is (17.3). Otherwise the laws are singular."
+      ]
+    },
+    {
+      "locator": "Figure 17.1 \u2014 Brownian endpoint under a change of measure",
+      "section": "cameron-martin",
+      "line": 36,
+      "statement": [
+        "Time in quarter units 0.00",
+        "Drift under the new measure 1.00",
+        "For positive time the blue density is the reference law. The orange density multiplies it by the exponential likelihood, moving the mean and preserving the variance. Each density integrates to one over the real line. The plot displays the interval \\([-5,5]\\). At time zero both laws are the point mass shown at zero."
+      ]
+    },
+    {
+      "locator": "Takeaway",
+      "section": "stratonovich",
+      "line": 47,
+      "statement": [
+        "The stochastic exponential supplies the measure density. The Stratonovich correction follows separately from the covariation in trapezoidal sums."
+      ]
+    },
+    {
+      "section": "exponential",
+      "line": 3,
+      "statement": "Fix a finite horizon \\(T\\) and an \\(m\\)-dimensional Brownian motion \\(W\\) relative to a usual filtration under \\(\\mathbb P\\). Let \\(\\theta\\) be predictable with \\(A_T=\\int_0^T|\\theta_s|^2ds<\\infty\\) almost surely. Put \\(M_t=\\int_0^t\\theta_s\\cdot dW_s\\) and, for real \\(c\\), define"
+    },
+    {
+      "section": "exponential",
+      "line": 4,
+      "statement": "\\[Z_t(c)=\\exp(cM_t-c^2A_t/2).\\tag{17.1}\\]"
+    },
+    {
+      "section": "exponential",
+      "line": 5,
+      "statement": "It\u00f4's formula gives \\(dZ_t(c)=c Z_t(c)\\theta_t\\cdot dW_t\\); the drift from the square of the martingale part cancels the time-integrated correction. These are positive local martingales. For example, stop when the quadratic integral \\(c^2\\int_0^t Z_s(c)^2|\\theta_s|^2ds\\) reaches an integer, or at \\(T\\), to obtain square-integrable martingales. They are therefore supermartingales: stop at a localizing sequence and apply conditional Fatou. In particular their expectations are at most 1."
+    },
+    {
+      "section": "cameron-martin",
+      "line": 35,
+      "statement": "For constant real \\(\\theta=a\\) in dimension one, the likelihood at time \\(t\\) is \\(e^{aW_t-a^2t/2}\\) and its expectation is exactly 1. Indeed multiplying the \\(N(0,t)\\) density at \\(z\\) by the likelihood gives the \\(N(at,t)\\) density after completing the square. At \\(t=0\\) both distributions are the point mass at zero."
+    },
+    {
+      "section": "stratonovich",
+      "line": 44,
+      "statement": "For a real continuous It\u00f4 process \\(H_t=H_0+\\int_0^t b_sds+\\int_0^t v_s\\,dW_s\\) driven by real \\(W\\), first suppose the coefficients are bounded. The Stratonovich integral against \\(W\\) is the limit in probability of deterministic-partition trapezoidal sums with integrand values \\((H_{t_i}+H_{t_{i+1}})/2\\). Subtracting the left sums leaves \\(\\tfrac12\\sum_i\\Delta H_i\\Delta W_i\\). By Lemma 13.2, applied to the pair \\((H,W)\\) with weight 1, the latter converges to \\(\\tfrac12\\int_0^t v_sds\\). The left sums converge to the It\u00f4 integral: the step values approximate the continuous predictable integrand, and for the localized process \\(\\mathbf1_{\\{|H_0|\\le R\\}}H_{s\\wedge\\tau_R}\\), with \\(\\tau_R\\) the first exit from \\((-R,R)\\), they converge in product \\(L^2\\) by dominated convergence. The original and stopped sums agree on \\(\\{|H_0|\\le R,\\ \\tau_R>t\\}\\), and the probability of this event tends to one as the stopping radius grows. Thus"
+    },
+    {
+      "section": "stratonovich",
+      "line": 45,
+      "statement": "\\[\\int_0^t H_s\\circ dW_s=\\int_0^t H_s\\,dW_s+\\frac12\\int_0^t v_sds.\\tag{17.4}\\]"
+    },
+    {
+      "section": "stratonovich",
+      "line": 46,
+      "statement": "For a scalar It\u00f4 equation with bounded \\(C^2\\) diffusion coefficient \\(\\sigma\\) and bounded drift, \\(H=\\sigma(X)\\) has bounded coefficients when the first two derivatives are bounded. By It\u00f4's formula its diffusion coefficient is \\(v=\\sigma'(X)\\sigma(X)\\). Within this It\u00f4-process class, a drift \\(b\\) in \\(dX=b(X)dt+\\sigma(X)\\circ dW\\) corresponds to It\u00f4 drift \\(b+\\sigma'\\sigma/2\\). This conversion changes the integration convention, while (17.2) changes the probability measure on the same filtered path space."
+    }
+  ]
+}

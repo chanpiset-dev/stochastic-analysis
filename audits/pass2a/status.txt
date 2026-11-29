@@ -1,0 +1,6 @@
+0 python build.py
+0 node tests/numerical_test.js
+0 python tests/global_academic.py
+0 python scripts/quality_gate.py --batch textbook --stage development --structure-only
+1 python tests/chapter01.py
+1 python tests/chapter02.py

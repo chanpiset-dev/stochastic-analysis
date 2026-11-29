@@ -1,0 +1,36 @@
+Traceback (most recent call last):
+  File "/workspace/work/pass2a-audit/academic-audit/verify_figures.py", line 112, in <module>
+    (appendix_a if unit == "appA" else chapter_3)(page)
+  File "/workspace/work/pass2a-audit/academic-audit/verify_figures.py", line 42, in chapter_3
+    possible, selected = page.locator("#ch03-dice svg").evaluate(
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/stochastic-analysis-tools/venv/lib/python3.12/site-packages/playwright/sync_api/_generated.py", line 11515, in evaluate
+    self._sync(
+  File "/workspace/scratch/stochastic-analysis-tools/venv/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 124, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "/workspace/scratch/stochastic-analysis-tools/venv/lib/python3.12/site-packages/playwright/_impl/channel_owner.py", line 387, in finish
+    raise e from None
+  File "/workspace/scratch/stochastic-analysis-tools/venv/lib/python3.12/site-packages/playwright/_impl/channel_owner.py", line 352, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/stochastic-analysis-tools/venv/lib/python3.12/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+  File "/workspace/scratch/stochastic-analysis-tools/venv/lib/python3.12/site-packages/playwright/_impl/locator.py", line 327, in evaluate
+    return await self._with_element(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/stochastic-analysis-tools/venv/lib/python3.12/site-packages/playwright/_impl/locator.py", line 162, in _with_element
+    result = await self._frame._channel.waitForSelector(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/stochastic-analysis-tools/venv/lib/python3.12/site-packages/playwright/_impl/channel_owner.py", line 398, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+playwright._impl._errors.Error: Locator.evaluate: Error: strict mode violation: locator("#ch03-dice svg") resolved to 3 elements:
+    1) <svg role="img" width="420" viewBox="0 0 420 300" aria-label="Dice probability grid with the two marginal distributions">…</svg> aka get_by_role("img", name="Dice probability grid with")
+    2) <svg role="img" width="4.525ex" height="2.262ex" focusable="false" aria-hidden="true" viewBox="0 -750 2000 1000" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">…</svg> aka locator("figcaption > span > .MathJax > svg").first
+    3) <svg role="img" width="3.394ex" height="2.262ex" focusable="false" aria-hidden="true" viewBox="0 -750 1500 1000" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">…</svg> aka locator("figcaption > span:nth-child(2) > .MathJax > svg")
+
+Call log:
+  - waiting for locator("#ch03-dice svg")
+

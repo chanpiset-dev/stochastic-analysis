@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/workspace/work/pass2a-audit/scripts/quality_gate.py", line 71, in <module>
+    main()
+  File "/workspace/work/pass2a-audit/scripts/quality_gate.py", line 37, in main
+    require(all(t["status"]=="complete" for t in tasks if t["id"] not in {"integrated-preview","final-preview","author-review"}),"Incomplete prerequisite tasks")
+  File "/workspace/work/pass2a-audit/scripts/quality_gate.py", line 7, in require
+    if not condition: raise RuntimeError(message)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Incomplete prerequisite tasks

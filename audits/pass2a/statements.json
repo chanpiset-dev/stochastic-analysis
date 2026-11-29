@@ -1,0 +1,186 @@
+[
+  {
+    "statement": "Definition 1.1 \u2014 Power set",
+    "review": "Definition read; domain and conventions checked in local context."
+  },
+  {
+    "statement": "Proposition 1.1 \u2014 De Morgan identities",
+    "review": "Elementwise equivalences; complements relative to X"
+  },
+  {
+    "statement": "Definition 1.2 \u2014 Set limits",
+    "review": "Definition read; domain and conventions checked in local context."
+  },
+  {
+    "statement": "Definition 1.3 \u2014 Sigma-algebra",
+    "review": "Definition read; domain and conventions checked in local context."
+  },
+  {
+    "statement": "Theorem 1.2 \u2014 Generated sigma-algebra",
+    "review": "Nonempty candidate family; intersection closure"
+  },
+  {
+    "statement": "Definition 1.4 \u2014 Borel sigma-algebra",
+    "review": "Definition read; domain and conventions checked in local context."
+  },
+  {
+    "statement": "Proposition 1.3 \u2014 Countable generators",
+    "review": "Countable rational basis"
+  },
+  {
+    "statement": "Definition 1.5 \u2014 Measure",
+    "review": "Definition read; domain and conventions checked in local context."
+  },
+  {
+    "statement": "Proposition 1.4 \u2014 Basic properties",
+    "review": "Disjointification; no subtraction of infinity"
+  },
+  {
+    "statement": "Theorem 1.5 \u2014 Continuity of measure",
+    "review": "Finite initial mass needed for decreasing case"
+  },
+  {
+    "statement": "Definition 1.6 \u2014 Outer measure",
+    "review": "Definition read; domain and conventions checked in local context."
+  },
+  {
+    "statement": "Proposition 1.6 \u2014 Cover construction",
+    "review": "Cost hypotheses and zero cover clarified"
+  },
+  {
+    "statement": "Definition 1.7 \u2014 Carath\u00e9odory measurability",
+    "review": "Definition read; domain and conventions checked in local context."
+  },
+  {
+    "statement": "Theorem 1.7 \u2014 Carath\u00e9odory lemma",
+    "review": "Finite splitting and countable disjointification; completeness"
+  },
+  {
+    "statement": "Definition 1.8 \u2014 Ring and premeasure",
+    "review": "Definition read; domain and conventions checked in local context."
+  },
+  {
+    "statement": "Theorem 1.8 \u2014 Extension theorem",
+    "review": "Ring covers; finite restrictions for uniqueness"
+  },
+  {
+    "statement": "Lemma 1.9 \u2014 Pi-lambda lemma",
+    "review": "Nested difference; two applications of minimality"
+  },
+  {
+    "statement": "Proposition 1.10 \u2014 Box premeasure",
+    "review": "Common grid; compact inner approximation and finite subcover"
+  },
+  {
+    "statement": "Theorem 1.11 \u2014 Lebesgue measure on Borel sets",
+    "review": "Finite cube exhaustion; dimension explicit"
+  },
+  {
+    "statement": "Definition 1.9 \u2014 Complete measure",
+    "review": "Definition read; domain and conventions checked in local context."
+  },
+  {
+    "statement": "Theorem 1.12 \u2014 Completion",
+    "review": "Sandwich bounds; no infinite subtraction"
+  },
+  {
+    "statement": "Theorem 1.13 \u2014 Vitali construction",
+    "review": "Translation invariance now derived from uniqueness"
+  },
+  {
+    "statement": "Definition 1.10 \u2014 Measurable mapping",
+    "review": "Definition read; domain and conventions checked in local context."
+  },
+  {
+    "statement": "Proposition 1.14 \u2014 Generator criterion",
+    "review": "Preimage sigma-algebra"
+  },
+  {
+    "statement": "Proposition 1.15 \u2014 Closure of measurable functions",
+    "review": "Real arithmetic versus extended-real limits"
+  },
+  {
+    "statement": "Proposition 1.16 \u2014 Measurability on a finite partition",
+    "review": "Block separation by threshold"
+  },
+  {
+    "statement": "Definition 1.11 \u2014 Simple function",
+    "review": "Definition read; domain and conventions checked in local context."
+  },
+  {
+    "statement": "Theorem 1.17 \u2014 Monotone approximation",
+    "review": "Dyadic truncation; infinity and uniform bounded case"
+  },
+  {
+    "statement": "Definition 1.12 \u2014 Probability space and pushforward",
+    "review": "Definition read; domain and conventions checked in local context."
+  },
+  {
+    "statement": "Proposition 1.18 \u2014 Pushforward measure",
+    "review": "Preimage preserves disjoint unions"
+  },
+  {
+    "statement": "Theorem 1.19 \u2014 Agreement with the outer-measure construction",
+    "review": "Finite Borel hull and exhaustion"
+  },
+  {
+    "statement": "Definition 2.1 \u2014 Simple integral",
+    "review": "Definition read; domain and conventions checked in local context."
+  },
+  {
+    "statement": "Proposition 2.2 \u2014 Refinement and simple integral rules",
+    "review": "Common refinement and zero coefficients"
+  },
+  {
+    "statement": "Definition 2.3 \u2014 Integral by simple minorants",
+    "review": "Definition read; domain and conventions checked in local context."
+  },
+  {
+    "statement": "Theorem 2.4 \u2014 Monotone convergence",
+    "review": "Simple minorant scaling; infinite integral case"
+  },
+  {
+    "statement": "Corollary 2.5 \u2014 Linearity on the nonnegative cone",
+    "review": "Monotone approximation and nonnegative sums"
+  },
+  {
+    "statement": "Theorem 2.6 \u2014 Fatou's lemma",
+    "review": "Tail infima and monotone convergence"
+  },
+  {
+    "statement": "Definition 2.7 \u2014 Signed integral and integrability",
+    "review": "Definition read; domain and conventions checked in local context."
+  },
+  {
+    "statement": "Proposition 2.8 \u2014 Null sets and the triangle inequality",
+    "review": "Measurable finite representatives clarified"
+  },
+  {
+    "statement": "Theorem 2.9 \u2014 Dominated convergence",
+    "review": "Countable measurable exceptional set and finite cancellation"
+  },
+  {
+    "statement": "Proposition 2.10 \u2014 Agreement on compact intervals",
+    "review": ""
+  },
+  {
+    "statement": "Definition 2.11 \u2014 Products and sections",
+    "review": "Definition read; domain and conventions checked in local context."
+  },
+  {
+    "statement": "Theorem 2.12 \u2014 Product measure from section integrals",
+    "review": "Finite sections then sigma-finite decomposition; zero-times-infinity explicit"
+  },
+  {
+    "statement": "Theorem 2.13 \u2014 Tonelli's theorem",
+    "review": "Simple approximation and monotone convergence"
+  },
+  {
+    "statement": "Theorem 2.14 \u2014 Integrating a signed function by sections",
+    "review": "Absolute integrability and measurable exceptional sets"
+  },
+  {
+    "statement": "Theorem 2.15 \u2014 Pushforward integral",
+    "review": "Pushforward indicator identity; domains explicit"
+  }
+]

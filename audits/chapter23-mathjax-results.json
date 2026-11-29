@@ -1,0 +1,34 @@
+[
+  {
+    "math": 74,
+    "mathErrors": 0,
+    "scrollWidth": 1280,
+    "chapter": 23,
+    "width": 1280,
+    "jsErrors": []
+  },
+  {
+    "math": 74,
+    "mathErrors": 0,
+    "scrollWidth": 768,
+    "chapter": 23,
+    "width": 768,
+    "jsErrors": []
+  },
+  {
+    "math": 74,
+    "mathErrors": 0,
+    "scrollWidth": 390,
+    "chapter": 23,
+    "width": 390,
+    "jsErrors": []
+  },
+  {
+    "math": 74,
+    "mathErrors": 0,
+    "scrollWidth": 320,
+    "chapter": 23,
+    "width": 320,
+    "jsErrors": []
+  }
+]

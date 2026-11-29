@@ -1,0 +1,102 @@
+{
+  "unit": "appB",
+  "source": "src/appendices/b.html",
+  "sha256": "031c580db5ee8c19189dc6514cce134140bf77ae3cd7636bed2f6bd0c5745b82",
+  "statements": [
+    {
+      "locator": "Definition B.1 \u2014 The spaces of integrable powers",
+      "section": "lp-spaces",
+      "line": 4,
+      "statement": [
+        "Fix a measure space \\((X,\\mathcal F,\\mu)\\) . For \\(1\\le p<\\infty\\) , the space \\(L^p(\\mu)\\) consists of equivalence classes of measurable real functions \\(f:X\\to\\mathbb R\\) with \\(\\int_X|f|^p\\,d\\mu<\\infty\\) . Equivalence means equality outside a measurable null set. Set",
+        "\\[\\|f\\|_p=\\left(\\int_X |f|^p\\,d\\mu\\right)^{1/p}.\\tag{B.1}\\]",
+        "For \\(p=\\infty\\) , use equivalence classes under the same equality relation of measurable real functions admitting a finite almost-everywhere bound, and define \\(\\|f\\|_\\infty=\\inf\\{C\\ge0:|f|\\le C\\text{ almost everywhere}\\}\\) . This infimum is itself an almost-everywhere bound: choose bounds converging to it and exclude the union of their exceptional null sets."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem B.2 \u2014 H\u00f6lder's inequality",
+      "section": "lp-spaces",
+      "line": 7,
+      "statement": [
+        "Let \\(1\\le p,q\\le\\infty\\) satisfy \\(1/p+1/q=1\\) , with \\(1/\\infty=0\\) . For \\(f\\in L^p(\\mu)\\) and \\(g\\in L^q(\\mu)\\) ,",
+        "\\[\\int_X |fg|\\,d\\mu\\le\\|f\\|_p\\|g\\|_q.\\tag{B.2}\\]"
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem B.3 \u2014 Minkowski's inequality",
+      "section": "lp-spaces",
+      "line": 10,
+      "statement": [
+        "For \\(1\\le p\\le\\infty\\) , the sum of two members of \\(L^p(\\mu)\\) is in \\(L^p(\\mu)\\) and satisfies \\(\\|f+g\\|_p\\le\\|f\\|_p+\\|g\\|_p\\) . Together with pointwise scalar multiplication, this makes \\(L^p(\\mu)\\) a normed real vector space."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem B.4 \u2014 Completeness of the real integral norms",
+      "section": "lp-completeness",
+      "line": 14,
+      "statement": [
+        "For every \\(1\\le p\\le\\infty\\) , the distance \\(d(f,g)=\\|f-g\\|_p\\) makes \\(L^p(\\mu)\\) complete."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Figure B.1 \u2014 Integral norms of the identity function",
+      "section": "lp-completeness",
+      "line": 17,
+      "statement": [
+        "Exponent 2",
+        "The blue curve shows the selected power of the identity on the unit interval. The shaded region illustrates the integral. Its exact area is the reciprocal of one plus the exponent, and the norm is the corresponding root."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Definition B.5 \u2014 Inner products and Hilbert spaces",
+      "section": "hilbert",
+      "line": 22,
+      "statement": [
+        "A real inner product on a real vector space \\(H\\) is a symmetric bilinear map \\(\\langle\\cdot,\\cdot\\rangle:H\\times H\\to\\mathbb R\\) with \\(\\langle x,x\\rangle>0\\) for \\(x\\ne0\\) . The norm is \\(\\|x\\|=\\sqrt{\\langle x,x\\rangle}\\) . A Hilbert space is complete in the associated distance. Vectors are orthogonal when their inner product vanishes."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Proposition B.6 \u2014 Inner product identities",
+      "section": "hilbert",
+      "line": 23,
+      "statement": [
+        "The inner product obeys Cauchy\u2013Schwarz and gives a norm. It also obeys the parallelogram identity."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem B.7 \u2014 Projection onto a closed subspace",
+      "section": "hilbert",
+      "line": 27,
+      "statement": [
+        "Let \\(H\\) be a real Hilbert space and \\(M\\subseteq H\\) a closed linear subspace. For every \\(x\\in H\\) there is a unique \\(z\\in M\\) minimizing \\(\\|x-z\\|\\) . It is characterized by \\(\\langle x-z,m\\rangle=0\\) for every \\(m\\in M\\) ."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Figure B.2 \u2014 Orthogonal projection onto the diagonal",
+      "section": "hilbert",
+      "line": 32,
+      "statement": [
+        "Vertical coordinate of the point 1",
+        "The input is the dark point \\((3,y)\\) . The blue point is its projection \\(((3+y)/2,(3+y)/2)\\) onto the diagonal. The orange segment is perpendicular to the diagonal and has length zero when \\(y=3\\) . The three squared lengths in the readout satisfy the Pythagorean identity."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem B.8 \u2014 Real Hilbert-space representation",
+      "section": "riesz",
+      "line": 37,
+      "statement": [
+        "For a real Hilbert space \\(H\\) and a linear functional \\(\\ell:H\\to\\mathbb R\\) satisfying \\(|\\ell(x)|\\le C\\|x\\|\\) for some finite \\(C\\ge0\\) and every \\(x\\in H\\) , there is a unique \\(v\\in H\\) with \\(\\ell(x)=\\langle x,v\\rangle\\) for all \\(x\\in H\\) . Moreover \\(\\sup_{\\|x\\|\\le1}|\\ell(x)|=\\|v\\|\\) ."
+      ],
+      "verdict": "sound after recorded clarifications"
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "source": "src/chapters/20.html",
+  "sha256": "12e53084e939470423f6bc03efc4850fd2dea1158f447e144908ff1cb61b95c5",
+  "statements": [
+    {
+      "locator": "Definition 20.1 \u2014 Evolution of laws",
+      "section": "ch20-duality",
+      "line": 7,
+      "statement": [
+        "For a Borel probability measure \\(\\mu\\), define \\(P_t^*\\mu(E)=\\int P_t(x,E)\\,\\mu(dx)\\), where \\(P_t\\) is the kernel of Chapter 18. Write \\(\\mu_t=P_t^*\\mu\\)."
+      ]
+    },
+    {
+      "locator": "Theorem 20.2 \u2014 Kernel duality",
+      "section": "ch20-duality",
+      "line": 8,
+      "statement": [
+        "For bounded Borel \\(f\\), \\(\\int f\\,d\\mu_t=\\int P_tf\\,d\\mu\\). Each \\(\\mu_t\\) is a probability measure, \\(\\mu_0=\\mu\\), and \\(P_s^*P_t^*\\mu=P_{s+t}^*\\mu\\). The curve is narrowly continuous, meaning that its integrals against bounded continuous functions are continuous in time."
+      ]
+    },
+    {
+      "locator": "Theorem 20.3 \u2014 Abstract backward equation",
+      "section": "ch20-backward",
+      "line": 14,
+      "statement": [
+        "For \\(f\\in D(A)\\), the function \\(u(t)=P_tf\\) belongs to \\(D(A)\\) at every time and is continuously differentiable in the supremum norm (right derivative at zero). It satisfies \\(u'(t)=Au(t)=P_tAf\\), \\(u(0)=f\\). It is the unique solution in the class of norm-continuously differentiable curves in \\(C_0\\) taking values in \\(D(A)\\)."
+      ]
+    },
+    {
+      "locator": "Theorem 20.4 \u2014 Classical terminal-value verification",
+      "section": "ch20-backward",
+      "line": 17,
+      "statement": [
+        "Fix \\(T>0\\) and bounded continuous \\(f\\). Suppose \\(v\\) is bounded and continuous on \\([0,T]\\times\\mathbb R^d\\), is \\(C^{1,2}\\) on \\((0,T)\\times\\mathbb R^d\\), and satisfies \\(\\partial_s v+Lv=0\\) there, with \\(v(T,x)=f(x)\\). Then \\(v(s,x)=P_{T-s}f(x)\\). In particular there is at most one such classical solution."
+      ]
+    },
+    {
+      "locator": "Theorem 20.5 \u2014 Weak forward equation",
+      "section": "ch20-forward",
+      "line": 23,
+      "statement": [
+        "For the original globally Lipschitz coefficients and any initial probability \\(\\mu\\), the curve \\(\\mu_t\\) satisfies, for every \\(\\phi\\in C_c^2(\\mathbb R^d)\\),",
+        "\\[\\int\\phi\\,d\\mu_t-\\int\\phi\\,d\\mu=\\int_0^t\\int L\\phi\\,d\\mu_r\\,dr.\\tag{20.2}\\]",
+        "The left-hand integral is continuously differentiable in time, with right derivative at zero. For \\(\\psi\\in C_c^\\infty([0,\\infty)\\times\\mathbb R^d)\\) (smooth up to zero),",
+        "\\[\\int_0^\\infty\\int(\\partial_t\\psi+L\\psi)\\,d\\mu_t\\,dt+\\int\\psi(0,x)\\,\\mu(dx)=0.\\tag{20.3}\\]"
+      ]
+    },
+    {
+      "locator": "Remark 20.6 \u2014 A law need not be a density",
+      "section": "ch20-forward",
+      "line": 25,
+      "statement": [
+        "Take \\(b=0\\), \\(\\sigma=0\\), and \\(\\mu=\\delta_0\\). Then \\(X_t=0\\) and \\(\\mu_t=\\delta_0\\) for all time. Equation (20.2) holds with \\(L=0\\), but a Lebesgue density cannot exist since a singleton has zero Lebesgue measure and probability one. The theorem establishes existence of the kernel solution, not uniqueness among all distributional solutions. The narrow initial trace is \\(\\mu_t\\to\\mu\\) as \\(t\\downarrow0\\); it does not imply pointwise or norm convergence of densities."
+      ]
+    },
+    {
+      "locator": "Definition 20.7 \u2014 Distributional adjoint",
+      "section": "ch20-adjoint",
+      "line": 29,
+      "statement": [
+        "For a locally finite nonnegative Borel measure \\(\\nu\\), define the distribution \\(L^*\\nu\\) by \\(\\langle L^*\\nu,\\phi\\rangle=\\int L\\phi\\,d\\nu\\) for \\(\\phi\\in C_c^\\infty\\). If \\(\\nu(dx)=\\rho(x)\\,dx\\), then",
+        "\\[L^*\\rho=-\\sum_i\\partial_i(b_i\\rho)+\\tfrac12\\sum_{i,j}\\partial_{ij}(a_{ij}\\rho).\\tag{20.4}\\]",
+        "Indeed, the definition of distributional differentiation gives one minus sign for the first derivative and two for the second. Compact test support removes boundary terms when the derivatives exist classically. The distributional formula also applies to locally integrable products."
+      ]
+    },
+    {
+      "locator": "Theorem 20.8 \u2014 Classical forward equation under regularity",
+      "section": "ch20-adjoint",
+      "line": 30,
+      "statement": [
+        "Suppose \\(\\mu_t(dx)=\\rho(t,x)\\,dx\\) for every \\(t>0\\), and \\(\\rho,\\partial_t\\rho,\\partial_i(b_i\\rho),\\partial_j(a_{ij}\\rho),\\partial_{ij}(a_{ij}\\rho)\\) are continuous on positive time-space, with the indicated derivatives classical. Then \\(\\partial_t\\rho=L^*\\rho\\) pointwise there."
+      ]
+    },
+    {
+      "locator": "Theorem 20.9 \u2014 Local mass balance",
+      "section": "ch20-adjoint",
+      "line": 33,
+      "statement": [
+        "Let \\(D\\) be a bounded domain with \\(C^1\\) boundary, outward unit normal \\(n\\), and assume \\(\\rho,\\partial_t\\rho,J,D_xJ\\) are jointly continuous on a neighborhood of the closed cylinder under consideration and satisfy \\(\\partial_t\\rho+\\nabla\\cdot J=0\\) there. Then",
+        "\\[\\frac{d}{dt}\\int_D\\rho(t,x)\\,dx=-\\int_{\\partial D}J(t,x)\\cdot n(x)\\,dS(x).\\tag{20.5}\\]"
+      ]
+    },
+    {
+      "locator": "Theorem 20.10 \u2014 Exact Gaussian forward solution",
+      "section": "ch20-ou",
+      "line": 43,
+      "statement": [
+        "The density in (20.6) solves \\(\\partial_t\\rho=\\theta\\partial_x((x-m)\\rho)+(\\sigma^2/2)\\partial_{xx}\\rho\\). Its mass is one. The Gaussian with mean \\(m\\) and variance \\(\\sigma^2/(2\\theta)\\) is stationary and has identically zero current."
+      ]
+    },
+    {
+      "locator": "Example 20.11 \u2014 A bounded detector",
+      "section": "ch20-ou",
+      "line": 45,
+      "statement": [
+        "For \\(f(x)=\\cos(kx)\\), the Gaussian transition from a deterministic \\(x\\) gives",
+        "\\[P_tf(x)=e^{-k^2w(t)/2}\\cos(k[m+(x-m)e^{-\\theta t}]),\\quad w(t)=\\frac{\\sigma^2}{2\\theta}(1-e^{-2\\theta t}).\\tag{20.8}\\]",
+        "For completeness, Chapter 3 supplies the standard normal density, not its characteristic function. Write \\(C(k)=\\int\\cos(kz)\\varphi(z)\\,dz\\). Differentiation under the integral is justified by \\( |z|\\varphi(z)\\in L^1\\). Using \\(\\varphi'(z)=-z\\varphi(z)\\) and integration by parts with vanishing Gaussian boundary terms gives \\(C'(k)=-kC(k)\\). Since \\(C(0)=1\\), \\(C(k)=e^{-k^2/2}\\). The sine integral vanishes by oddness. Translation and scaling now give (20.8), including the zero-variance case at time zero. To check the classical elapsed-time equation, write \\(r=e^{-\\theta t}\\), \\(h=m+(x-m)r\\), \\(B=e^{-k^2w/2}\\). Then \\(\\partial_t(B\\cos kh)=-(k^2/2)\\sigma^2r^2B\\cos kh+\\theta kr(x-m)B\\sin kh\\), which equals \\(-\\theta(x-m)\\partial_xu+(\\sigma^2/2)\\partial_{xx}u\\). At zero the expression equals \\(f\\). This example uses unbounded linear drift and a detector outside \\(C_0\\) (for every real \\(k\\)); it is verified directly rather than invoking Theorem 20.3."
+      ]
+    },
+    {
+      "locator": "Figure 20.1 \u2014 Gaussian density and probability current",
+      "section": "ch20-ou",
+      "line": 47,
+      "statement": [
+        "Elapsed time \\(t\\) 0.00",
+        "Initial mean \\(q_0\\) 2.00",
+        "Initial variance \\(v_0\\) 0.25",
+        "Play Reset time",
+        "The top panel plots evolving density, initial density, and stationary density on fixed axes. The bottom panel shows signed current \\(J\\), positive to the right. The finite display window \\([-8,8]\\) excludes Gaussian tails; no curves have been renormalized. The interval \\([-1,1]\\) mass changes at rate \\(J(-1)-J(1)\\)."
+      ]
+    },
+    {
+      "locator": "Figure 20.2 \u2014 Two sides of semigroup duality",
+      "section": "ch20-ou",
+      "line": 55,
+      "statement": [
+        "Elapsed time \\(t\\) 0.00",
+        "Detector frequency \\(k\\) 1.00",
+        "Reset time",
+        "Top: \\(P_tf\\) evaluated against initial density. Bottom: \\(f\\) evaluated against evolved density. Both expectations are exactly \\(e^{-k^2v(t)/2}\\cos(kq(t))\\). The displayed finite-window quadrature is only a diagnostic, not the proof of duality."
+      ]
+    },
+    {
+      "locator": "Takeaway",
+      "section": "ch20-ou",
+      "line": 63,
+      "statement": [
+        "The backward equation evolves a function of the starting state; the forward equation evolves a measure of possible destination states. The current identifies how drift and diffusion redistribute probability. For Brownian motion, \\(b=0,a=I\\), both differential operators reduce to \\(\\tfrac12\\Delta\\), recovering Chapter 19 with that normalization. The next chapter introduces boundary conditions that change this redistribution."
+      ]
+    },
+    {
+      "section": "ch20-duality",
+      "line": 4,
+      "statement": "Chapter 19 followed heat through Brownian motion. Here the drift can transport probability and the diffusion can spread it at a state-dependent rate. A detector with response \\(f\\) asks for the expected reading from a specified starting point; a population experiment asks where an entire initial distribution moves. These are two descriptions of the same transition kernel. The proof roadmap is: kernel duality \u2192 generator evolution \u2192 It\u00f4 identity against compact tests \u2192 distributional adjoint \u2192 classical density and flux under extra regularity."
+    },
+    {
+      "section": "ch20-duality",
+      "line": 5,
+      "statement": "Throughout, fix integers \\(d,m\\ge1\\). Let \\(b:\\mathbb R^d\\to\\mathbb R^d\\) and \\(\\sigma:\\mathbb R^d\\to\\mathbb R^{d\\times m}\\) be globally Lipschitz, and let \\(X^x\\) be the global solution of Chapter 14 driven by an \\(m\\)-dimensional Brownian motion, with \\(X_0^x=x\\). Global Lipschitz continuity implies linear growth, so the existence theorem applies. Set \\(a=\\sigma\\sigma^{\\mathsf T}\\). The differential operator on twice continuously differentiable functions is"
+    },
+    {
+      "section": "ch20-duality",
+      "line": 6,
+      "statement": "\\[Lf(x)=\\sum_i b_i(x)\\partial_i f(x)+\\tfrac12\\sum_{i,j}a_{ij}(x)\\partial_{ij}f(x).\\tag{20.1}\\]"
+    },
+    {
+      "section": "ch20-backward",
+      "line": 13,
+      "statement": "For this section's norm-generator theorem assume additionally that both coefficients are bounded, so Chapter 18 supplies a strongly continuous contraction semigroup on \\(C_0(\\mathbb R^d)\\), with generator \\(A\\) defined by the norm difference quotient."
+    },
+    {
+      "section": "ch20-backward",
+      "line": 16,
+      "statement": "The differentiability assertion recovers Chapter 18, Section 18.3; domain invariance and the uniqueness argument make the abstract evolution problem explicit. On \\(C_c^2\\), Chapter 18 identifies \\(A=L\\). This does not assert that \\(P_tf\\) is twice spatially differentiable for arbitrary coefficients. For example, the zero diffusion has \\(P_tf=f\\) and generator zero on all of \\(C_0\\); choosing \\(f(x)=|x|e^{-x^2}\\) in dimension one gives an abstract solution that is not even differentiable at zero. The following verification result uses a separate classical regularity hypothesis and does not require bounded coefficients."
+    },
+    {
+      "section": "ch20-backward",
+      "line": 19,
+      "statement": "If a bounded classical elapsed-time solution \\(w\\) satisfies \\(\\partial_t w=Lw\\) and \\(w(0,\\cdot)=f\\), then \\(v(s,x)=w(T-s,x)\\) satisfies Theorem 20.4. Hence \\(w(t,x)=P_tf(x)\\) on every finite horizon. This establishes uniqueness in that classical class, not classical regularity of the semigroup. The sign difference is a choice of clock: elapsed duration \\(t=T-s\\) increases in the backward semigroup equation, whereas calendar time \\(s\\) approaches the fixed terminal date."
+    },
+    {
+      "section": "ch20-adjoint",
+      "line": 32,
+      "statement": "Under the additional differentiability of the products needed below, define the current by \\(J_i=b_i\\rho-\\tfrac12\\sum_j\\partial_j(a_{ij}\\rho)\\). The forward equation becomes \\(\\partial_t\\rho+\\nabla\\cdot J=0\\). In particular, state-dependent diffusion differentiates the product \\(a_{ij}\\rho\\), not merely \\(\\rho\\)."
+    },
+    {
+      "section": "ch20-adjoint",
+      "line": 35,
+      "statement": "On the whole space, conservation of total probability already follows from Theorem 20.2. No decay assumption or unproved vanishing boundary integral at infinity is required. A stationary probability law satisfies \\(P_t^*\\mu=\\mu\\) for every time, and hence \\(L^*\\mu=0\\) distributionally by (20.2). We do not assert the converse without additional uniqueness or domain hypotheses."
+    },
+    {
+      "section": "ch20-ou",
+      "line": 39,
+      "statement": "Consider the one-dimensional equation \\(dX_t=-\\theta(X_t-m)\\,dt+\\sigma\\,dW_t\\), where \\(\\theta>0\\), \\(\\sigma>0\\), and the independent initial law is Gaussian with mean \\(q_0\\) and variance \\(v_0>0\\). Chapter 15 gives the linear solution and its Gaussian law. Its mean and variance are"
+    },
+    {
+      "section": "ch20-ou",
+      "line": 40,
+      "statement": "\\[q(t)=m+(q_0-m)e^{-\\theta t},\\qquad v(t)=v_0e^{-2\\theta t}+\\frac{\\sigma^2}{2\\theta}(1-e^{-2\\theta t}).\\tag{20.6}\\]"
+    },
+    {
+      "section": "ch20-ou",
+      "line": 41,
+      "statement": "The density is \\(\\rho(t,x)=(2\\pi v(t))^{-1/2}\\exp(-(x-q(t))^2/(2v(t)))\\). It exists at all times because the variance is positive. The current is"
+    },
+    {
+      "section": "ch20-ou",
+      "line": 42,
+      "statement": "\\[J(t,x)=\\left[-\\theta(x-m)+\\frac{\\sigma^2}{2v(t)}(x-q(t))\\right]\\rho(t,x).\\tag{20.7}\\]"
+    },
+    {
+      "section": "ch20-ou",
+      "line": 46,
+      "statement": "Duality now has a concrete meaning: averaging this backward detector over the initial Gaussian gives \\(e^{-k^2v(t)/2}\\cos(kq(t))\\), the same as integrating the detector against the forward Gaussian. Indeed the Gaussian characteristic function gives the extra variance \\(r^2v_0\\), and \\(w+r^2v_0=v(t)\\)."
+    },
+    {
+      "section": "ch20-ou",
+      "line": 62,
+      "statement": "Further reading: I. Karatzas and S. E. Shreve, Brownian Motion and Stochastic Calculus , 2nd ed., Springer, chapter \u201cBrownian Motion and Partial Differential Equations\u201d (publisher-verified chapter range, pp. 239\u2013280); L. C. Evans, An Introduction to Stochastic Differential Equations , American Mathematical Society (author-verified title). These are contextual references; the complete proofs above are written in this chapter, and no exact external theorem/page correspondence is claimed."
+    }
+  ]
+}

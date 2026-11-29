@@ -1,0 +1,93 @@
+{
+  "source": "src/chapters/18.html",
+  "sha256": "2cf4ba3577c795f11ac3fb6b1092db2fab41f9ade75c5bb34a25d004e64f553f",
+  "statements": [
+    {
+      "locator": "Theorem 18.1 \u2014 Deterministic-time Markov property",
+      "section": "kernels",
+      "line": 6,
+      "statement": [
+        "For bounded Borel \\(f\\), \\(\\mathbb E[f(X_{s+t}^x)\\mid\\mathcal F_s]=P_tf(X_s^x)\\). Consequently \\(P_{s+t}=P_sP_t\\)."
+      ]
+    },
+    {
+      "locator": "Theorem 18.2 \u2014 Feller property",
+      "section": "feller",
+      "line": 13,
+      "statement": [
+        "With the global Lipschitz hypotheses and bounded coefficients, \\((P_t)\\) preserves \\(C_0(\\mathbb R^d)\\) and is a strongly continuous contraction semigroup there."
+      ]
+    },
+    {
+      "locator": "Theorem 18.3 \u2014 Dynkin identity",
+      "section": "generator",
+      "line": 25,
+      "statement": [
+        "For \\(f\\in D(A)\\) and a bounded stopping time \\(\\tau\\), Equation (18.2) holds."
+      ]
+    },
+    {
+      "locator": "Figure 18.1 \u2014 Gaussian semigroup evolution",
+      "section": "gaussian",
+      "line": 35,
+      "statement": [
+        "First duration in quarter units 0.00",
+        "Second duration in quarter units 0.00",
+        "Gray is the starting Gaussian profile. Blue evolves it for the first duration. Orange adds the second duration. The dashed curve evolves gray in one step for the combined duration and coincides with orange. Each profile has total integral \\(\\sqrt{2\\pi v}\\), with initial variance \\(v=1/4\\). As it spreads, its height decreases to preserve that integral."
+      ]
+    },
+    {
+      "locator": "Takeaway",
+      "section": "gaussian",
+      "line": 40,
+      "statement": [
+        "The transition property yields a semigroup. Its generator is defined by a norm limit, with the differential formula verified on a specified domain."
+      ]
+    },
+    {
+      "section": "kernels",
+      "line": 3,
+      "statement": "Consider a time-homogeneous diffusion on \\(\\mathbb R^d\\) with globally Lipschitz coefficients \\(b,\\sigma\\) of linear growth, as in Chapter 14. Write \\(X^x\\) for its solution started at \\(x\\) and set \\(P_t(x,E)=\\mathbb P(X_t^x\\in E)\\) for Borel \\(E\\). For bounded Borel \\(f\\), set \\(P_tf(x)=\\mathbb E f(X_t^x)\\). Synchronous solutions with different deterministic initial points satisfy"
+    },
+    {
+      "section": "kernels",
+      "line": 4,
+      "statement": "\\[\\mathbb E\\sup_{u\\le T}|X_u^x-X_u^y|^2\\le C_T|x-y|^2.\\tag{18.1}\\]"
+    },
+    {
+      "section": "kernels",
+      "line": 5,
+      "statement": "To obtain this estimate, keep the initial term in the stopped difference estimate in Chapter 14, use \\(|a+b+c|^2\\le3(|a|^2+|b|^2+|c|^2)\\), and apply Gr\u00f6nwall. The global solutions have finite expected squared suprema, so the estimates apply on the full interval. Therefore \\(P_tf\\) is continuous if \\(f\\) is bounded continuous, by convergence in probability and boundedness. For closed \\(E\\), \\(1_E\\) is a decreasing limit of bounded continuous functions of distance from \\(E\\); this proves measurability of \\(P_t(\\cdot,E)\\). The measurable class is closed under complementation and disjoint countable unions and contains the closed sets, a generating intersection-stable family. Thus \\(P_t\\) is a probability kernel. Simple approximation gives Borel \\(P_tf\\) for each bounded Borel \\(f\\)."
+    },
+    {
+      "section": "feller",
+      "line": 18,
+      "statement": "Bounded continuous functions form a larger space, and pointwise convergence at time zero does not give uniform convergence there. For one-dimensional Brownian motion, let \\(f\\) have triangular peaks of height 1 at integers \\(n\\ge2\\), each supported on \\([n-n^{-3},n+n^{-3}]\\), and vanish elsewhere. This defines a bounded continuous function. At \\(x=n\\), use \\(t_n=n^{-4}\\). Brownian displacement has standard deviation \\(n^{-2}\\); the probability of landing in the \\(n\\)-th peak tends to zero since its half-width is \\(n^{-3}\\). All other peaks require displacement at least \\(1/2\\), whose probability also tends to zero. Thus \\(P_{t_n}f(n)\\to0\\) while \\(f(n)=1\\), ruling out strong continuity on \\(C_b\\) with the supremum norm."
+    },
+    {
+      "section": "generator",
+      "line": 22,
+      "statement": "For the Feller semigroup define its generator \\(A\\) on the domain of \\(f\\in C_0\\) for which \\((P_tf-f)/t\\) converges in supremum norm as \\(t\\downarrow0\\). The limit is \\(Af\\in C_0\\). For \\(f\\in C_c^2(\\mathbb R^d)\\), the candidate operator is"
+    },
+    {
+      "section": "generator",
+      "line": 23,
+      "statement": "\\[Lf=b\\cdot\\nabla f+\\tfrac12\\operatorname{tr}(\\sigma\\sigma^{\\mathsf T}D^2f).\\]"
+    },
+    {
+      "section": "generator",
+      "line": 24,
+      "statement": "It\u00f4's formula has a square-integrable martingale term because the coefficients and \\(\\nabla f\\) are bounded. Taking expectations gives \\(P_tf-f=\\int_0^t P_sLf\\,ds\\), pointwise. The function \\(Lf\\) is in \\(C_0\\) by continuity and compact support. Strong continuity bounds \\(\\|(P_tf-f)/t-Lf\\|_\\infty\\) by \\(\\sup_{s\\le t}\\|P_sLf-Lf\\|_\\infty\\to0\\). Thus \\(C_c^2\\) lies in the domain and \\(Af=Lf\\) there. This establishes a domain inclusion; the definition of the full generator domain remains the norm limit."
+    },
+    {
+      "section": "gaussian",
+      "line": 33,
+      "statement": "For Brownian motion on \\(\\mathbb R^d\\) with \\(b=0,\\sigma=I\\), the transition kernel for \\(t>0\\) has density \\(p_t(y-x)=(2\\pi t)^{-d/2}\\exp(-|y-x|^2/(2t))\\). Independent centered Gaussian increments give \\(p_s*p_t=p_{s+t}\\), since their covariances add. This identifies the densities almost everywhere, and continuity of the Gaussian densities and the convolution gives equality everywhere. At \\(s=0\\) the kernel is the point mass, acting as the identity. On \\(C_c^2\\), the generator is \\(\\tfrac12\\Delta\\)."
+    },
+    {
+      "section": "gaussian",
+      "line": 34,
+      "statement": "In dimension one, for \\(f(x)=e^{-x^2/(2v)}\\) with \\(v>0\\), write \\(f=\\sqrt{2\\pi v}\\,p_v\\). Then \\(P_tf(x)=\\sqrt{v/(v+t)}\\,e^{-x^2/(2(v+t))}\\). Each extra duration increases variance by that duration. This verifies the convolution identity on the illustrated profile and gives a closed-form benchmark for evolving it in one or two stages."
+    }
+  ]
+}

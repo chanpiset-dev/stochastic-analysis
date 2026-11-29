@@ -37,3 +37,13 @@ main figure>output{display:block;font:600 13px/1.65 var(--ui);color:var(--blue);
 main figure .figure-method{font:13px/1.65 var(--ui);color:var(--muted)}.figure-method summary{font-weight:500}
 .definition,.theorem,.example,.remark{border-radius:2px;border-top:0;border-right:0;border-bottom:0}.definition{--block-bg:#f6f9fb}.theorem{--block-bg:#faf8f4}.example{--block-bg:#f8faf8}.remark{--block-bg:#f8f9fa}
 @media(max-width:600px){.figure-control{grid-template-columns:minmax(0,1fr) 64px;gap:4px 10px}.figure-control label{grid-column:1/-1}.figure-control input{grid-column:1}.figure-control output{grid-column:2}main figure>svg{padding:3px}main>section{padding-block:28px}}
+/* Academic display equations introduced in Chapter 20: contain long TeX source
+   before MathJax hydration and long MathJax SVG after hydration. */
+.math-block{display:block;width:100%;max-width:100%;min-width:0;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain}
+.math-block mjx-container[jax="SVG"][display="true"]{max-width:none!important;min-width:max-content!important;overflow:visible!important}
+
+/* Keep long inline mathematics locally scrollable in the audited PDE chapters, including expanded proofs. */
+main:has(.batch-pde) mjx-container[jax="SVG"]:not([display="true"]){display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle}
+/* Appendix H: contain long inline formulas and pseudocode at tablet widths. */
+main:has(#replay-contract) mjx-container[jax="SVG"]:not([display="true"]){display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle}
+main:has(#replay-contract) pre{max-width:100%;overflow-x:auto;font-size:14px;line-height:1.5}

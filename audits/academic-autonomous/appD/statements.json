@@ -1,0 +1,97 @@
+{
+  "source": "src/appendices/d.html",
+  "sha256": "29540678de993a8c19a8cba05506b3af650d0d9e5202abaeb6736eeab40bb701",
+  "statements": [
+    {
+      "locator": "Definition D.1 \u2014 Classical heat and Poisson solutions",
+      "section": "classical-pde",
+      "line": 4,
+      "statement": [
+        "Let \\(\\Omega\\subseteq\\mathbb R^d\\) be a nonempty open set, \\(T>0\\) , and \\(\\kappa>0\\) . Write \\(\\Delta u=\\sum_{j=1}^d\\partial_{x_j}^2u\\) . A classical solution of the heat equation has continuous first time derivatives and continuous spatial derivatives through order two in \\((0,T)\\times\\Omega\\) , and satisfies \\(u_t=\\kappa\\Delta u\\) pointwise there. A continuous extension to \\([0,T]\\times\\overline\\Omega\\) imposes the initial data on \\(\\{0\\}\\times\\overline\\Omega\\) and the lateral data on \\([0,T]\\times\\partial\\Omega\\) . These data must coincide where the two sets meet.",
+        "A classical Poisson solution with boundary values is \\(v\\in C^2(\\Omega)\\cap C(\\overline\\Omega)\\) satisfying \\(-\\Delta v=h\\) interior and the specified values on \\(\\partial\\Omega\\) . For \\(h=0\\) the interior equation is Laplace's equation."
+      ]
+    },
+    {
+      "locator": "Proposition D.2 \u2014 A Poisson solution on an interval",
+      "section": "classical-pde",
+      "line": 5,
+      "statement": [
+        "For \\(L>0\\) , continuous \\(h:[0,L]\\to\\mathbb R\\) and boundary values \\(a,b\\in\\mathbb R\\) , the unique solution of \\(-v''=h\\) with \\(v(0)=a\\) and \\(v(L)=b\\) is",
+        "\\[v(x)=a+\\frac{x}{L}\\left(b-a+\\int_0^L(L-s)h(s)\\,ds\\right)-\\int_0^x(x-s)h(s)\\,ds.\\tag{D.1}\\]"
+      ]
+    },
+    {
+      "locator": "Proposition D.3 \u2014 A single heat mode",
+      "section": "classical-pde",
+      "line": 8,
+      "statement": [
+        "For \\(n\\ge1\\) an integer and \\(L>0\\) , the heat equation on \\((0,L)\\) with zero lateral data admits the solution",
+        "\\[u(t,x)=\\exp\\!\\left(-\\kappa(n\\pi/L)^2t\\right)\\sin(n\\pi x/L).\\tag{D.2}\\]",
+        "Its initial data are \\(\\sin(n\\pi x/L)\\) . Its squared spatial integral is \\((L/2)\\exp(-2\\kappa(n\\pi/L)^2 t)\\) ."
+      ]
+    },
+    {
+      "locator": "Figure D.1 \u2014 Decay of a single Dirichlet heat mode",
+      "section": "classical-pde",
+      "line": 12,
+      "statement": [
+        "Mode number \\(n\\) 1",
+        "Time \\(t\\) 0.00",
+        "For interval length \\(L=1\\) and diffusivity \\(\\kappa=1/\\pi^2\\) , the amplitude is \\(e^{-n^2t}\\) . The gray dashed curve is the initial mode and the blue curve is its value at the selected time. Both ends are pinned at zero. The spatial squared integral is one half of the amplitude squared."
+      ]
+    },
+    {
+      "locator": "Theorem D.4 \u2014 Elliptic maximum principle",
+      "section": "extrema",
+      "line": 19,
+      "statement": [
+        "Suppose \\(\\Omega\\) is bounded, \\(v\\in C^2(\\Omega)\\cap C(\\overline\\Omega)\\) and \\(\\Delta v\\ge0\\) in \\(\\Omega\\) . Then \\(\\max_{\\overline\\Omega}v=\\max_{\\partial\\Omega}v\\) ."
+      ]
+    },
+    {
+      "locator": "Theorem D.5 \u2014 Parabolic maximum principle",
+      "section": "extrema",
+      "line": 21,
+      "statement": [
+        "Suppose \\(\\Omega\\) is nonempty, bounded and open, \\(\\kappa>0\\) , and \\(u\\) is continuous on \\([0,T]\\times\\overline\\Omega\\) . Suppose its first time and second spatial derivatives exist in \\((0,T)\\times\\Omega\\) and \\(u_t-\\kappa\\Delta u\\le0\\) there. Then the maximum over the closed cylinder equals the maximum over the initial and lateral boundaries."
+      ]
+    },
+    {
+      "locator": "Theorem D.6 \u2014 Classical heat flow on the real line",
+      "section": "gaussian-heat",
+      "line": 26,
+      "statement": [
+        "For bounded uniformly continuous \\(f:\\mathbb R\\to\\mathbb R\\) , set, for \\(t>0\\) ,",
+        "\\[K_t(x)=(4\\pi\\kappa t)^{-1/2}e^{-x^2/(4\\kappa t)},\\qquad\nu(t,x)=\\int_{\\mathbb R}K_t(x-y)f(y)\\,dy.\\tag{D.3}\\]",
+        "Then \\(u\\) is classical for positive time and \\(u(t,\\cdot)\\) converges uniformly to \\(f\\) as \\(t\\downarrow0\\) ."
+      ]
+    },
+    {
+      "locator": "Definition D.7 \u2014 The integrable Fourier transform and the Schwartz class",
+      "section": "fourier",
+      "line": 36,
+      "statement": [
+        "A smooth complex function \\(f\\) on \\(\\mathbb R\\) belongs to the Schwartz class if \\(\\sup_x|x|^m|f^{(n)}(x)|<\\infty\\) for all nonnegative integers \\(m,n\\) . For any complex integrable function, define \\(\\widehat f(\\xi)=\\int_{\\mathbb R}e^{-i\\xi x}f(x)\\,dx\\) . Complex integrals here integrate the real and imaginary parts. Rapid decay of \\(f\\) makes both parts absolutely integrable."
+      ]
+    },
+    {
+      "locator": "Theorem D.8 \u2014 Differentiation, Gaussian transform and inversion",
+      "section": "fourier",
+      "line": 37,
+      "statement": [
+        "For Schwartz \\(f\\) , \\(\\widehat{f''}(\\xi)=-\\xi^2\\widehat f(\\xi)\\) and \\(\\widehat f\\in L^1\\) . Also \\(\\widehat K_t(\\xi)=e^{-\\kappa t\\xi^2}\\) for Equation D.3, and",
+        "\\[f(x)=\\frac1{2\\pi}\\int_{\\mathbb R} e^{i\\xi x}\\widehat f(\\xi)\\,d\\xi.\\tag{D.4}\\]"
+      ]
+    },
+    {
+      "section": "extrema",
+      "line": 23,
+      "statement": "For Poisson solutions with identical sources and boundary data, their difference and its negative satisfy Theorem D.4, so the difference is zero. The same argument with Theorem D.5 gives uniqueness for classical heat solutions on a bounded cylinder with identical initial and lateral data."
+    },
+    {
+      "section": "fourier",
+      "line": 43,
+      "statement": "For Schwartz initial data, Fubini and a translation in the inner integral show that \\(\\widehat{u(t,\\cdot)}(\\xi)=e^{-\\kappa t\\xi^2}\\widehat f(\\xi)\\) . Absolute integrability follows from \\(\\int|f|\\int K_t<\\infty\\) . The decay rate depends on the absolute frequency: frequencies with larger \\(|\\xi|\\) have faster exponential decay, as in Equation D.2."
+    }
+  ]
+}

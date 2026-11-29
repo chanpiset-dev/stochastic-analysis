@@ -1,0 +1,83 @@
+{
+  "source": "src/chapters/16.html",
+  "sha256": "add2fa8428ae1596122d845a1a0b37cf9a7c22ba076bc9290568eab951f33e87",
+  "statements": [
+    {
+      "locator": "Theorem 16.1 \u2014 Strong Euler rate",
+      "section": "euler-strong",
+      "line": 9,
+      "statement": [
+        "With globally Lipschitz coefficients of linear growth, the continuous Euler interpolation has \\(\\mathbb E\\sup_{t\\le T}|X_t-Y_t|^2\\le Ch\\) under synchronous driving for \\(h\\le1\\)."
+      ]
+    },
+    {
+      "locator": "Theorem 16.2 \u2014 Strong Milstein rate",
+      "section": "milstein",
+      "line": 18,
+      "statement": [
+        "With bounded coefficients and bounded continuous derivatives through order two, the scalar Milstein scheme satisfies \\(\\mathbb E|X_T-Y_N|^2\\le Ch^2\\) for \\(h\\le1\\)."
+      ]
+    },
+    {
+      "locator": "Theorem 16.3 \u2014 Weak Euler rate",
+      "section": "weak",
+      "line": 28,
+      "statement": [
+        "For the bounded coefficients and test functions with four bounded continuous derivatives described below, with \\(\\sup_{t\\le T}\\|P_tf\\|_{C^4}<\\infty\\), the Euler weak error for \\(f\\) is \\(O(h)\\)."
+      ]
+    },
+    {
+      "locator": "Figure 16.1 \u2014 Coupled Euler endpoint convergence",
+      "section": "stability",
+      "line": 39,
+      "statement": [
+        "Restoring rate 1.00",
+        "Grid refinement level 4",
+        "The blue curve is the exact root mean-square endpoint error from (16.2), using initial value 1, horizon 1 and shared Brownian noise. The orange dashed line has slope \\(-1\\) on the logarithmic axes and starts at the first blue value. It illustrates an error proportional to the reciprocal of the step count."
+      ]
+    },
+    {
+      "locator": "Takeaway",
+      "section": "stability",
+      "line": 44,
+      "statement": [
+        "A strong error depends on the joint construction. A weak error compares expectations under the two marginal laws."
+      ]
+    },
+    {
+      "section": "schemes",
+      "line": 3,
+      "statement": "Let \\(X\\) solve \\(dX=b(X)\\,dt+\\sigma(X)\\,dW\\) in one dimension, with deterministic \\(X_0=x\\), on \\([0,T]\\). On \\(t_k=kh\\), \\(h=T/N\\), write \\(\\Delta W_k=W_{t_{k+1}}-W_{t_k}\\). Euler\u2013Maruyama takes \\(Y_0=x\\) and"
+    },
+    {
+      "section": "schemes",
+      "line": 4,
+      "statement": "\\[Y_{k+1}=Y_k+b(Y_k)h+\\sigma(Y_k)\\Delta W_k.\\tag{16.1}\\]"
+    },
+    {
+      "section": "schemes",
+      "line": 5,
+      "statement": "For a strong error use the increments of the Brownian motion driving \\(X\\). Coupling nested grids uses the sum of fine increments as each coarse increment. The strong error considered here is root mean-square error with this joint construction. A weak error compares expectations of a specified test function and depends only on the two marginal laws."
+    },
+    {
+      "section": "milstein",
+      "line": 17,
+      "statement": "Now assume \\(b,\\sigma\\) and their derivatives through order two are bounded and continuous. Put \\(d(z)=\\sigma(z)\\sigma'(z)\\), which is bounded and Lipschitz, and let \\(L f=bf'+\\tfrac12\\sigma^2 f''\\). Milstein adds \\(d(Y_k)((\\Delta W_k)^2-h)/2\\) to (16.1). This term comes from \\(\\int_{t_k}^{t_{k+1}}(W_s-W_{t_k})\\,dW_s=((\\Delta W_k)^2-h)/2\\) by It\u00f4's formula."
+    },
+    {
+      "section": "stability",
+      "line": 35,
+      "statement": "For the Ornstein\u2013Uhlenbeck equation with restoring level zero \\(b(z)=-az,\\ \\sigma(z)=1\\), \\(a>0\\), the exact endpoint is \\(e^{-aT}x+\\int_0^T e^{-a(T-s)}dW_s\\). Euler gives \\((1-ah)^N x+\\int_0^T w_h(s)dW_s\\), where \\(w_h(s)=(1-ah)^{N-1-j}\\) when \\(jh\\le s<(j+1)h\\). The coupled error therefore has exact squared mean"
+    },
+    {
+      "section": "stability",
+      "line": 36,
+      "statement": "\\[x^2\\{(1-ah)^N-e^{-aT}\\}^2+\n\\sum_{j=0}^{N-1}\\int_{jh}^{(j+1)h}\\{(1-ah)^{N-1-j}-e^{-a(T-s)}\\}^2ds.\\tag{16.2}\\]"
+    },
+    {
+      "section": "stability",
+      "line": 38,
+      "statement": "For \\(ah\\le1/2\\), \\(\\log(1-ah)=-ah+O(h^2)\\); with at most \\(T/h\\) powers, this and the mean value theorem give a uniform \\(O(h)\\) error in the kernel and deterministic coefficient. Thus the exact benchmark is \\(O(h)\\) in root mean square, faster than the generic Euler guarantee because the diffusion is constant. Under synchronous driving the discrete separation decays exactly by \\((1-ah)^k\\) and tends to zero as \\(k\\to\\infty\\) precisely for \\(0<ah<2\\), if the starting separation is nonzero. When \\(1<ah<2\\) the separation shrinks in magnitude and reverses sign each step. For the exact process the multiplier \\(e^{-ah}\\) is positive and less than one at every positive step length. For geometric Brownian motion from a positive state the exact solution is positive, but an Euler step multiplies by \\(1+\\alpha h+\\beta\\Delta W\\); this multiplier has positive probability of being negative whenever \\(\\beta\\ne0\\). Strong or weak convergence alone supplies neither unconditional stability nor positivity at finite step size."
+    }
+  ]
+}

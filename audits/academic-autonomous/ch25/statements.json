@@ -1,0 +1,85 @@
+{
+  "source": "src/chapters/25.html",
+  "sha256": "59f1adbc17f7376dc389d4d6a241de8ec4813b151e48e72ba615f407133c24cf",
+  "statements": [
+    {
+      "locator": "Proposition 25.1 \u2014 Exact moments",
+      "section": "ch25-moments",
+      "line": 2,
+      "statement": [
+        "For (25.1),",
+        "\\[\\mathbb E X_t=xe^{rt},\\qquad \\operatorname{Var}(X_t)=x^2e^{2rt}(e^{\\sigma^2t}-1).\\tag{25.2}\\]"
+      ]
+    },
+    {
+      "locator": "Proposition 25.2 \u2014 Logistic diffusion",
+      "section": "ch25-logistic",
+      "line": 3,
+      "statement": [
+        "For \\(c>0\\), the equation \\(dY=(rY-cY^2)dt+\\sigma YdW\\) with \\(Y_0=x\\ge0\\) has a unique global nonnegative solution",
+        "\\[Y_t=\\frac{xE_t}{1+cx\\int_0^tE_sds},\\quad E_t=e^{(r-\\sigma^2/2)t+\\sigma W_t}.\\tag{25.3}\\]"
+      ]
+    },
+    {
+      "locator": "Theorem 25.3 \u2014 Critical branching law",
+      "section": "ch25-branching",
+      "line": 3,
+      "statement": [
+        "For \\(x\\ge0,c>0\\), the nonnegative absorbed diffusion \\(dZ_t=\\sqrt{2cZ_t}\\,dW_t\\), \\(Z_0=x\\), exists in law, is unique in law among nonnegative continuous solutions, and satisfies",
+        "\\[\\mathbb E_x e^{-\\lambda Z_t}=\\exp\\{-x\\lambda/(1+ct\\lambda)\\},\\quad \\mathbb P_x(Z_t=0)=e^{-x/(ct)}\\quad(t>0,\\ \\lambda\\ge0).\\tag{25.4}\\]",
+        "Its mean is \\(x\\) and variance is \\(2cxt\\)."
+      ]
+    },
+    {
+      "locator": "Figure 25.1 \u2014 Variance",
+      "section": "ch25-figure",
+      "line": 3,
+      "statement": [
+        "Noise intensity \u03c3",
+        "Exact analytic curve, not a Monte Carlo estimate. Horizontal axis: Time t; vertical axis: Variance. The scale stays fixed when the parameter changes."
+      ]
+    },
+    {
+      "locator": "Figure 25.2 \u2014 Critical branching extinction",
+      "section": "ch25-figure",
+      "line": 3,
+      "statement": [
+        "Branching intensity",
+        "Probability of absorption by time \\(t\\), with initial population \\(1\\). It starts at zero and increases both with elapsed time and with the branching intensity."
+      ]
+    },
+    {
+      "locator": "Takeaway",
+      "section": "ch25-figure",
+      "line": 3,
+      "statement": [
+        "A constant expected population does not imply survival: critical branching has an increasing atom at zero, unlike positive geometric Brownian motion."
+      ]
+    },
+    {
+      "section": "ch25-model",
+      "line": 1,
+      "statement": "Population size cannot be negative. A multiplicative noise model with initial size \\(x\\ge0\\), growth rate \\(r\\in\\mathbb R\\), and noise intensity \\(\\sigma\\ge0\\) is"
+    },
+    {
+      "section": "ch25-model",
+      "line": 1,
+      "statement": "\\[dX_t=rX_tdt+\\sigma X_tdW_t.\\tag{25.1}\\]"
+    },
+    {
+      "section": "ch25-model",
+      "line": 1,
+      "statement": "Global Lipschitz coefficients give a unique solution. The explicit exponential \\(X_t=x\\exp((r-\\sigma^2/2)t+\\sigma W_t)\\) follows by It\u00f4 and uniqueness. It stays positive for positive initial data; zero is absorbing. In particular finite-time extinction is absent in this model."
+    },
+    {
+      "section": "ch25-logistic",
+      "line": 3,
+      "statement": "Demographic branching noise instead has amplitude proportional to \\(\\sqrt X\\). Its coefficient is not locally Lipschitz at zero; existence and uniqueness cannot be inferred from the preceding argument. The following construction and extinction law make this distinction precise. This distinction prevents treating environmental noise as demographic extinction."
+    },
+    {
+      "section": "ch25-branching",
+      "line": 3,
+      "statement": "For \\(x>0\\), extinction occurs eventually with probability one even though the mean remains constant. Rare surviving populations compensate for the growing atom at zero. This theorem treats the critical case, not arbitrary growth rates."
+    }
+  ]
+}

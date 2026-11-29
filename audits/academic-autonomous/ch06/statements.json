@@ -1,0 +1,95 @@
+{
+  "unit": "ch06",
+  "source": "src/chapters/06.html",
+  "sha256": "4c2a14f6c6b7b39dba500e2fe175d85563b67b0d87ec46a0476f4413c90140a2",
+  "statements": [
+    {
+      "locator": "Definition 6.1 \u2014 Processes and stationarity",
+      "section": "processes",
+      "line": 4,
+      "statement": [
+        "A stochastic process on \\((\\Omega,\\mathcal F,\\mathbb P)\\) , indexed by a set \\(I\\) , is a family of random elements \\((X_t)_{t\\in I}\\) of a common measurable space. For any finite list of times \\(t_1,\\dots,t_k\\) , the law of \\((X_{t_1},\\dots,X_{t_k})\\) into the product sigma-algebra is a finite-dimensional distribution. If \\(I=\\mathbb N_0\\) or \\([0,\\infty)\\) , the process is strictly stationary when every such law is unchanged by every nonnegative shift in \\(I\\) . Adaptedness to a filtration is as in Definition 5.8."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Definition 6.2 \u2014 Martingales and their inequalities",
+      "section": "martingales",
+      "line": 8,
+      "statement": [
+        "A real process \\(M_t\\) is a martingale for \\((\\mathcal F_t)\\) if it is adapted, \\(\\mathbb E|M_t|<\\infty\\) for each \\(t\\) , and \\(\\mathbb E[M_t\\mid\\mathcal F_s]=M_s\\) almost surely for \\(s\\le t\\) . With the same adaptedness and integrability requirements, it is a submartingale if the conditional mean is at least \\(M_s\\) , and a supermartingale if it is at most \\(M_s\\) ."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Proposition 6.3 \u2014 One-step tests and predictable sums",
+      "section": "martingales",
+      "line": 9,
+      "statement": [
+        "In discrete time it suffices to test consecutive indices in Definition 6.2. If \\(H_k\\) is bounded and \\(\\mathcal F_{k-1}\\) -measurable for each \\(k\\ge1\\) , the process \\(G_n=\\sum_{k=1}^nH_k(M_k-M_{k-1})\\) is a martingale when \\(M\\) is a martingale. It is a submartingale when \\(M\\) is a submartingale and \\(H_k\\ge0\\) ."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Definition 6.4 \u2014 Stopping times",
+      "section": "stopping",
+      "line": 14,
+      "statement": [
+        "A discrete stopping time is a map \\(\\tau:\\Omega\\to\\mathbb N_0\\cup\\{\\infty\\}\\) with \\(\\{\\tau\\le n\\}\\in\\mathcal F_n\\) for every \\(n\\) . The same definition with \\([0,\\infty]\\) applies to nonnegative continuous time. In discrete time define \\(\\mathcal F_\\tau=\\{A\\in\\mathcal F:A\\cap\\{\\tau\\le n\\}\\in\\mathcal F_n\\ \\forall n\\}\\) ; the closure properties follow by restricting the sigma-algebra operations to each \\(\\{\\tau\\le n\\}\\) ."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem 6.5 \u2014 Stopping and bounded optional sampling",
+      "section": "stopping",
+      "line": 15,
+      "statement": [
+        "Stopping a discrete martingale at \\(\\tau\\) gives the martingale \\(M_{n\\wedge\\tau}\\) for the original filtration. The corresponding order statements hold for submartingales and supermartingales. For bounded discrete stopping times \\(S\\le T\\) ,",
+        "\\[\\mathbb E[M_T\\mid\\mathcal F_S]=M_S\\tag{6.1}\\]",
+        "in the martingale case, and the left side is at least the right side in the submartingale case. For a supermartingale the inequality reverses by applying the submartingale result to its negative."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem 6.6 \u2014 Weak and strong maximal bounds",
+      "section": "doob",
+      "line": 25,
+      "statement": [
+        "For a nonnegative discrete submartingale \\(X_0,\\dots,X_N\\) , put \\(X^*=\\max_{k\\le N}X_k\\) . For each \\(\\lambda>0\\) ,",
+        "\\[\\lambda\\mathbb P(X^*\\ge\\lambda)\\le\\mathbb E[X_N\\mathbf1_{\\{X^*\\ge\\lambda\\}}].\\tag{6.3}\\]",
+        "For \\(1<p<\\infty\\) and \\(X_N\\in L^p\\) , \\(\\|X^*\\|_p\\le \\frac{p}{p-1}\\|X_N\\|_p\\) ."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Figure 6.1 \u2014 A symmetric walk, its stop and the exact crossing probability",
+      "section": "doob",
+      "line": 33,
+      "statement": [
+        "Step horizon 0",
+        "Absolute threshold 2",
+        "The blue line follows one fixed seeded path. The dashed orange line follows the stopped walk and holds its value from the first threshold hit onward. The readout enumerates all sign paths at the selected horizon, compares the crossing probability with the bound \\(\\min(1,\\mathbb E|S_N|/a)\\) from Equation 6.3 rounded to four decimals, and computes the exact stopped mean. These exact values do not depend on the displayed seed."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem 6.7 \u2014 Upcrossing bound",
+      "section": "convergence",
+      "line": 40,
+      "statement": [
+        "Let \\(X_n\\) be an integrable discrete submartingale. For \\(a<b\\) , count completed upcrossings from at most \\(a\\) to at least \\(b\\) through time \\(N\\) by taking the first available start and finish each time. If this count is \\(U_N(a,b)\\) , then",
+        "\\[(b-a)\\mathbb E U_N(a,b)\\le \\mathbb E[(X_N-a)^+].\\tag{6.5}\\]"
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem 6.8 \u2014 Almost sure convergence and uniform integrability",
+      "section": "convergence",
+      "line": 43,
+      "statement": [
+        "If \\(\\sup_n\\mathbb E|X_n|<\\infty\\) for a discrete submartingale, then it converges almost surely to an integrable finite limit. If the family is uniformly integrable, convergence also holds in \\(L^1\\) ."
+      ],
+      "verdict": "sound after recorded clarifications"
+    }
+  ]
+}

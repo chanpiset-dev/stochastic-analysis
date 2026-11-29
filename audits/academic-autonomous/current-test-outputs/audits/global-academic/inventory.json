@@ -1,0 +1,1245 @@
+{
+  "units": [
+    {
+      "unit": "chapters/01.html",
+      "sections": 16,
+      "statements": [
+        {
+          "heading": "Proposition 1.1 \u2014 De Morgan identities",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 1.2 \u2014 Generated sigma-algebra",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 1.3 \u2014 Countable generators",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 1.4 \u2014 Basic properties",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 1.5 \u2014 Continuity of measure",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 1.6 \u2014 Cover construction",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 1.7 \u2014 Carath\u00e9odory lemma",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 1.8 \u2014 Extension theorem",
+          "proof_present": true
+        },
+        {
+          "heading": "Lemma 1.9 \u2014 Pi-lambda lemma",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 1.10 \u2014 Box premeasure",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 1.11 \u2014 Lebesgue measure on Borel sets",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 1.12 \u2014 Completion",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 1.13 \u2014 Vitali construction",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 1.14 \u2014 Generator criterion",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 1.15 \u2014 Closure of measurable functions",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 1.16 \u2014 Measurability on a finite partition",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 1.17 \u2014 Monotone approximation",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 1.18 \u2014 Pushforward measure",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 1.19 \u2014 Agreement with the outer-measure construction",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6",
+        "1.7",
+        "1.8"
+      ],
+      "links": 37
+    },
+    {
+      "unit": "chapters/02.html",
+      "sections": 8,
+      "statements": [
+        {
+          "heading": "Proposition 2.2 \u2014 Refinement and simple integral rules",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 2.4 \u2014 Monotone convergence",
+          "proof_present": true
+        },
+        {
+          "heading": "Corollary 2.5 \u2014 Linearity on the nonnegative cone",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 2.6 \u2014 Fatou's lemma",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 2.8 \u2014 Null sets and the triangle inequality",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 2.9 \u2014 Dominated convergence",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 2.10 \u2014 Agreement on compact intervals",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 2.12 \u2014 Product measure from section integrals",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 2.13 \u2014 Tonelli's theorem",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 2.14 \u2014 Integrating a signed function by sections",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 2.15 \u2014 Pushforward integral",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.6",
+        "2.7",
+        "2.8"
+      ],
+      "links": 42
+    },
+    {
+      "unit": "chapters/03.html",
+      "sections": 6,
+      "statements": [
+        {
+          "heading": "Proposition 3.2 \u2014 Expectation from the law",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 3.3 \u2014 Construction and uniqueness from a CDF",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 3.5 \u2014 Covariance under affine maps",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 3.6 \u2014 Markov and Chebyshev bounds",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 3.8 \u2014 Independence from generators",
+          "proof_present": true
+        },
+        {
+          "heading": "Corollary 3.9 \u2014 Product laws and expectations",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 3.11 \u2014 Gaussian moments and linear combinations",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 3.12 \u2014 Existence and uniqueness of a Gaussian law with given moments",
+          "proof_present": true
+        },
+        {
+          "heading": "Corollary 3.13 \u2014 Independence of jointly Gaussian blocks",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "3.1",
+        "3.2"
+      ],
+      "links": 27
+    },
+    {
+      "unit": "chapters/04.html",
+      "sections": 7,
+      "statements": [
+        {
+          "heading": "Proposition 4.2 \u2014 Basic implications",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 4.3 \u2014 Borel\u2013Cantelli",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 4.4 \u2014 Subsequence characterization",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 4.6 \u2014 Uniform integrability and convergence in mean",
+          "proof_present": true
+        },
+        {
+          "heading": "Lemma 4.7 \u2014 Maximal variance bound",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 4.8 \u2014 Strong and weak laws for integrable samples",
+          "proof_present": true
+        },
+        {
+          "heading": "Lemma 4.9 \u2014 Bounded continuous tests and tight subsequences",
+          "proof_present": true
+        },
+        {
+          "heading": "Lemma 4.10 \u2014 Characteristic functions distinguish laws",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 4.11 \u2014 Central limit theorem",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.6"
+      ],
+      "links": 31
+    },
+    {
+      "unit": "chapters/05.html",
+      "sections": 5,
+      "statements": [
+        {
+          "heading": "Theorem 5.1 \u2014 Radon\u2013Nikodym theorem",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 5.2 \u2014 Existence and characterization",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 5.3 \u2014 Linearity, order and the tower rule",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 5.4 \u2014 Taking out a measurable factor",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 5.5 \u2014 Conditional Jensen inequality",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 5.7 \u2014 A formula using a joint density",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4",
+        "5.5"
+      ],
+      "links": 18
+    },
+    {
+      "unit": "chapters/06.html",
+      "sections": 6,
+      "statements": [
+        {
+          "heading": "Proposition 6.3 \u2014 One-step tests and predictable sums",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 6.5 \u2014 Stopping and bounded optional sampling",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 6.6 \u2014 Weak and strong maximal bounds",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 6.7 \u2014 Upcrossing bound",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 6.8 \u2014 Almost sure convergence and uniform integrability",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4",
+        "6.5"
+      ],
+      "links": 19
+    },
+    {
+      "unit": "chapters/07.html",
+      "sections": 4,
+      "statements": [
+        {
+          "heading": "Proposition 7.2 \u2014 Discrete mass, covariance and increments",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 7.4 \u2014 Finite-dimensional Gaussian limits",
+          "proof_present": true
+        },
+        {
+          "heading": "Lemma 7.6 \u2014 Fourth moments of interpolated increments",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 7.7 \u2014 Tightness of the scaled walk laws",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "7.1",
+        "7.2"
+      ],
+      "links": 13
+    },
+    {
+      "unit": "chapters/08.html",
+      "sections": 6,
+      "statements": [
+        {
+          "heading": "Proposition 8.1 \u2014 Gaussian finite-dimensional distributions",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 8.2 \u2014 Euclidean cylinder extension",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 8.3 \u2014 A continuity criterion on an interval",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 8.4 \u2014 Standard Brownian motion and Wiener measure",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 8.5 \u2014 Generating dyadic Brownian values",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 8.6 \u2014 Removing a terminal value",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 8.7 \u2014 Donsker convergence for symmetric signs",
+          "proof_present": true
+        }
+      ],
+      "equations": [],
+      "links": 22
+    },
+    {
+      "unit": "chapters/09.html",
+      "sections": 5,
+      "statements": [
+        {
+          "heading": "Proposition 9.1 \u2014 Brownian scaling",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 9.3 \u2014 Sharp H\u00f6lder threshold",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 9.4 \u2014 Nowhere differentiability",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 9.5 \u2014 Squared increments on deterministic partitions",
+          "proof_present": true
+        },
+        {
+          "heading": "Corollary 9.6 \u2014 Infinite total variation",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "9.1"
+      ],
+      "links": 11
+    },
+    {
+      "unit": "chapters/10.html",
+      "sections": 5,
+      "statements": [
+        {
+          "heading": "Proposition 10.2 \u2014 Independence at deterministic times",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 10.3 \u2014 Strong Markov property",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 10.4 \u2014 Reflection principle and hitting law",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 10.5 \u2014 Visits to neighborhoods",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 10.6 \u2014 Points in dimensions two and higher",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "10.1"
+      ],
+      "links": 18
+    },
+    {
+      "unit": "chapters/11.html",
+      "sections": 4,
+      "statements": [
+        {
+          "heading": "Proposition 11.1 \u2014 Basic Brownian martingales",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 11.2 \u2014 Continuous bounded sampling under domination",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 11.4 \u2014 Local time at a level",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 11.5 \u2014 Occupation density at a fixed time",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "11.1",
+        "11.2",
+        "11.3",
+        "11.4",
+        "11.5"
+      ],
+      "links": 17
+    },
+    {
+      "unit": "chapters/12.html",
+      "sections": 5,
+      "statements": [
+        {
+          "heading": "Proposition 12.2 \u2014 Density of bounded adapted step processes",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 12.4 \u2014 It\u00f4 isometry and martingale property",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 12.5 \u2014 The square-integrable It\u00f4 integral",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 12.6 \u2014 Stopping the integral",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 12.7 \u2014 Locally square-integrable integrands",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "12.1",
+        "12.2",
+        "12.3",
+        "12.4"
+      ],
+      "links": 27
+    },
+    {
+      "unit": "chapters/13.html",
+      "sections": 5,
+      "statements": [
+        {
+          "heading": "Lemma 13.2 \u2014 Weighted quadratic increments",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 13.3 \u2014 It\u00f4's formula",
+          "proof_present": true
+        },
+        {
+          "heading": "Corollary 13.4 \u2014 Product and exponential rules",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 13.5 \u2014 Absolute value and local time",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "13.1",
+        "13.2",
+        "13.3",
+        "13.4",
+        "13.5",
+        "13.6",
+        "13.7"
+      ],
+      "links": 19
+    },
+    {
+      "unit": "chapters/14.html",
+      "sections": 5,
+      "statements": [
+        {
+          "heading": "Theorem 14.1 \u2014 Global existence",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 14.2 \u2014 Pathwise uniqueness",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 14.3 \u2014 Global existence by localization",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "14.1",
+        "14.2",
+        "14.3",
+        "14.4",
+        "14.5"
+      ],
+      "links": 7
+    },
+    {
+      "unit": "chapters/15.html",
+      "sections": 4,
+      "statements": [
+        {
+          "heading": "Theorem 15.1 \u2014 Linear solution and law",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 15.2 \u2014 OU transition and invariant law",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 15.3 \u2014 Bridge endpoint",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "15.1",
+        "15.2",
+        "15.3",
+        "15.4"
+      ],
+      "links": 6
+    },
+    {
+      "unit": "chapters/16.html",
+      "sections": 5,
+      "statements": [
+        {
+          "heading": "Theorem 16.1 \u2014 Strong Euler rate",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 16.2 \u2014 Strong Milstein rate",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 16.3 \u2014 Weak Euler rate",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "16.1",
+        "16.2"
+      ],
+      "links": 7
+    },
+    {
+      "unit": "chapters/17.html",
+      "sections": 4,
+      "statements": [
+        {
+          "heading": "Theorem 17.1 \u2014 Novikov's sufficient condition",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 17.2 \u2014 Girsanov change of drift",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 17.3 \u2014 Cameron\u2013Martin dichotomy",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "17.1",
+        "17.2",
+        "17.3",
+        "17.4"
+      ],
+      "links": 8
+    },
+    {
+      "unit": "chapters/18.html",
+      "sections": 4,
+      "statements": [
+        {
+          "heading": "Theorem 18.1 \u2014 Deterministic-time Markov property",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 18.2 \u2014 Feller property",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 18.3 \u2014 Dynkin identity",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "18.1",
+        "18.2"
+      ],
+      "links": 6
+    },
+    {
+      "unit": "chapters/19.html",
+      "sections": 12,
+      "statements": [
+        {
+          "heading": "19.1 \u00b7 Fundamental solution",
+          "proof_present": true
+        },
+        {
+          "heading": "19.2\u201319.3 \u00b7 Semigroup identity",
+          "proof_present": true
+        },
+        {
+          "heading": "19.4 \u00b7 Initial convergence",
+          "proof_present": true
+        },
+        {
+          "heading": "19.5 \u00b7 Representation",
+          "proof_present": true
+        },
+        {
+          "heading": "19.6 \u00b7 It\u00f4 verification",
+          "proof_present": true
+        },
+        {
+          "heading": "19.7 \u00b7 Scaling",
+          "proof_present": true
+        },
+        {
+          "heading": "19.8 \u00b7 Second moment",
+          "proof_present": true
+        },
+        {
+          "heading": "19.9 \u00b7 Empirical convergence",
+          "proof_present": true
+        },
+        {
+          "heading": "19.10 \u00b7 Derivative estimates",
+          "proof_present": true
+        },
+        {
+          "heading": "19.11 \u00b7 Existence and smoothing",
+          "proof_present": true
+        },
+        {
+          "heading": "19.12 \u00b7 Uniqueness",
+          "proof_present": true
+        },
+        {
+          "heading": "19.13 \u00b7 Well-posedness",
+          "proof_present": true
+        },
+        {
+          "heading": "19.14 \u00b7 Sampling error",
+          "proof_present": true
+        },
+        {
+          "heading": "19.15 \u00b7 Mass conservation",
+          "proof_present": true
+        },
+        {
+          "heading": "19.16 \u00b7 Comparison",
+          "proof_present": true
+        },
+        {
+          "heading": "19.17 \u00b7 Decay",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "19.2",
+        "19.4",
+        "19.5",
+        "19.8",
+        "19.12",
+        "19.15"
+      ],
+      "links": 18
+    },
+    {
+      "unit": "chapters/20.html",
+      "sections": 5,
+      "statements": [
+        {
+          "heading": "Theorem 20.2 \u2014 Kernel duality",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 20.3 \u2014 Abstract backward equation",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 20.4 \u2014 Classical terminal-value verification",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 20.5 \u2014 Weak forward equation",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 20.8 \u2014 Classical forward equation under regularity",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 20.9 \u2014 Local mass balance",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 20.10 \u2014 Exact Gaussian forward solution",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "20.1",
+        "20.2",
+        "20.3",
+        "20.4",
+        "20.5",
+        "20.6",
+        "20.7",
+        "20.8"
+      ],
+      "links": 10
+    },
+    {
+      "unit": "chapters/21.html",
+      "sections": 5,
+      "statements": [
+        {
+          "heading": "Theorem 21.2 \u2014 Finite exit time",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 21.3 \u2014 Exact harmonic measure on an interval",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 21.5 \u2014 Poisson representation and Green occupation",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 21.6 \u2014 Stopped-diffusion boundary verification",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "21.1",
+        "21.2",
+        "21.3",
+        "21.4",
+        "21.5",
+        "21.6"
+      ],
+      "links": 9
+    },
+    {
+      "unit": "chapters/22.html",
+      "sections": 4,
+      "statements": [
+        {
+          "heading": "Theorem 22.2 \u2014 Finite-horizon Feynman\u2013Kac verification",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 22.3 \u2014 Positivity, semigroup law and generator",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 22.4 \u2014 Stopped boundary verification",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 22.7 \u2014 Unbounded negative potentials can destroy integrability",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "22.1",
+        "22.2",
+        "22.3",
+        "22.4",
+        "22.5",
+        "22.6",
+        "22.7",
+        "22.8",
+        "22.9"
+      ],
+      "links": 13
+    },
+    {
+      "unit": "chapters/23.html",
+      "sections": 4,
+      "statements": [
+        {
+          "heading": "Proposition 23.1 \u2014 Zero-current density",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 23.2 \u2014 Gibbs invariance and reversibility",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 23.3 \u2014 Convergence under uniform convexity",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "23.1",
+        "23.2",
+        "23.3",
+        "23.4",
+        "23.5",
+        "23.6"
+      ],
+      "links": 8
+    },
+    {
+      "unit": "chapters/24.html",
+      "sections": 5,
+      "statements": [
+        {
+          "heading": "Theorem 24.1 \u2014 Scale and occupation",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 24.2 \u2014 Logarithmic escape scale",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "24.1",
+        "24.2",
+        "24.3",
+        "24.4"
+      ],
+      "links": 7
+    },
+    {
+      "unit": "chapters/25.html",
+      "sections": 5,
+      "statements": [
+        {
+          "heading": "Proposition 25.1 \u2014 Exact moments",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 25.2 \u2014 Logistic diffusion",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem 25.3 \u2014 Critical branching law",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "25.1",
+        "25.2",
+        "25.3",
+        "25.4"
+      ],
+      "links": 7
+    },
+    {
+      "unit": "chapters/26.html",
+      "sections": 5,
+      "statements": [
+        {
+          "heading": "Proposition 26.1 \u2014 Exact Gaussian transport",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 26.2 \u2014 Mass balance",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 26.3 \u2014 Gaussian injection",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "26.1",
+        "26.2",
+        "26.3",
+        "26.4"
+      ],
+      "links": 7
+    },
+    {
+      "unit": "chapters/27.html",
+      "sections": 3,
+      "statements": [
+        {
+          "heading": "Theorem 27.3 \u2014 Finite-state martingale measures",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 27.4 \u2014 No arbitrage for bounded integrands",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "27.1"
+      ],
+      "links": 6
+    },
+    {
+      "unit": "chapters/28.html",
+      "sections": 2,
+      "statements": [
+        {
+          "heading": "Theorem 28.2 \u2014 Linear pricing and completeness",
+          "proof_present": true
+        }
+      ],
+      "equations": [],
+      "links": 7
+    },
+    {
+      "unit": "chapters/29.html",
+      "sections": 2,
+      "statements": [
+        {
+          "heading": "Theorem 29.1 \u2014 Classical solution and uniqueness",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition 29.2 \u2014 Self-financing identity and terminal replication",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "29.1",
+        "29.2"
+      ],
+      "links": 7
+    },
+    {
+      "unit": "chapters/30.html",
+      "sections": 2,
+      "statements": [
+        {
+          "heading": "Theorem 30.1 \u2014 Snell envelope",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "30.1"
+      ],
+      "links": 5
+    },
+    {
+      "unit": "appendices/a.html",
+      "sections": 5,
+      "statements": [
+        {
+          "heading": "Proposition A.2 \u2014 Uniqueness and the Cauchy condition",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem A.4 \u2014 A bounded sequence is controlled by its tail bounds",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem A.5 \u2014 Completeness of the real line",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem A.8 \u2014 Three compactness criteria",
+          "proof_present": true
+        },
+        {
+          "heading": "Corollary A.9 \u2014 Euclidean compactness",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem A.11 \u2014 Uniformly Cauchy sequences of functions",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "A.1",
+        "A.2",
+        "A.3",
+        "A.4",
+        "A.5"
+      ],
+      "links": 20
+    },
+    {
+      "unit": "appendices/b.html",
+      "sections": 5,
+      "statements": [
+        {
+          "heading": "Theorem B.2 \u2014 H\u00f6lder's inequality",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem B.3 \u2014 Minkowski's inequality",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem B.4 \u2014 Completeness of the real integral norms",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition B.6 \u2014 Inner product identities",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem B.7 \u2014 Projection onto a closed subspace",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem B.8 \u2014 Real Hilbert-space representation",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "B.1",
+        "B.2",
+        "B.3",
+        "B.4",
+        "B.5"
+      ],
+      "links": 17
+    },
+    {
+      "unit": "appendices/c.html",
+      "sections": 6,
+      "statements": [
+        {
+          "heading": "Theorem C.2 \u2014 Contraction mapping principle",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem C.4 \u2014 Local existence and uniqueness",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem C.6 \u2014 Integral Gr\u00f6nwall inequality",
+          "proof_present": true
+        },
+        {
+          "heading": "Corollary C.7 \u2014 Stability for a common time interval",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem C.8 \u2014 Continuation inside the equation domain",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "C.1",
+        "C.2",
+        "C.3",
+        "C.4",
+        "C.5",
+        "C.6",
+        "C.7"
+      ],
+      "links": 24
+    },
+    {
+      "unit": "appendices/d.html",
+      "sections": 5,
+      "statements": [
+        {
+          "heading": "Proposition D.2 \u2014 A Poisson solution on an interval",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition D.3 \u2014 A single heat mode",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem D.4 \u2014 Elliptic maximum principle",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem D.5 \u2014 Parabolic maximum principle",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem D.6 \u2014 Classical heat flow on the real line",
+          "proof_present": true
+        },
+        {
+          "heading": "Theorem D.8 \u2014 Differentiation, Gaussian transform and inversion",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "D.1",
+        "D.2",
+        "D.3",
+        "D.4",
+        "D.5"
+      ],
+      "links": 16
+    },
+    {
+      "unit": "appendices/e.html",
+      "sections": 5,
+      "statements": [
+        {
+          "heading": "Theorem E.2 \u2014 Consistency, unbiasedness and variance",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition E.3 \u2014 Sample variance",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition E.4 \u2014 A large-sample interval",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition E.5 \u2014 Bias and squared error",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition E.6 \u2014 A midpoint discretization bound",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "E.1",
+        "E.2",
+        "E.3",
+        "E.4",
+        "E.5"
+      ],
+      "links": 20
+    },
+    {
+      "unit": "appendices/f.html",
+      "sections": 3,
+      "statements": [],
+      "equations": [
+        "F.1",
+        "F.2"
+      ],
+      "links": 5
+    },
+    {
+      "unit": "appendices/g.html",
+      "sections": 5,
+      "statements": [],
+      "equations": [],
+      "links": 47
+    },
+    {
+      "unit": "appendices/h.html",
+      "sections": 5,
+      "statements": [
+        {
+          "heading": "Proposition H.2 \u2014 Exact replay and open interval",
+          "proof_present": true
+        },
+        {
+          "heading": "Proposition H.3 \u2014 Separating errors",
+          "proof_present": true
+        }
+      ],
+      "equations": [
+        "H.1",
+        "H.2"
+      ],
+      "links": 12
+    }
+  ],
+  "errors": [],
+  "totals": {
+    "units": 38,
+    "statements": 186,
+    "equations": 153,
+    "links": 600
+  }
+}

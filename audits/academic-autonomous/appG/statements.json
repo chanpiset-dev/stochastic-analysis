@@ -1,0 +1,21 @@
+{
+  "source": "src/appendices/g.html",
+  "sha256": "3dc364e769699ec81d005f85ef70655f1f3db79eca469ffad1d5c398cfe2db2c",
+  "statements": [
+    {
+      "section": "registry-scope",
+      "line": 1,
+      "statement": "Symbols are scoped to their defining statements. This registry points to recurring mathematical objects, not every dummy index or temporary proof variable. A link opens the section where the object is introduced or used with its defining hypotheses. Local definitions take precedence."
+    },
+    {
+      "section": "collisions",
+      "line": 48,
+      "statement": "Never infer an object from a letter alone. The measure \\(\\mu\\) in integration may be arbitrary, while the Gibbs measure in Chapter 23 is normalized. The symbol \\(\\sigma\\) may denote a diffusion coefficient or a standard deviation; a sigma-algebra is a collection of sets, not a coefficient. The stopping time \\(\\tau\\) can be an exit time or an optimizer. In Chapter 18, \\(A\\) is the norm generator on its domain, and \\(L\\) is its differential expression on the smooth compactly supported test functions. The local time \\(L_t(a)\\), also written \\(L_t^a\\), records occupation density at a level. The letter \\(G\\) can denote a Green kernel or a heat kernel; the domain and boundary conditions distinguish them. A density requires its reference measure. The letter \\(S\\) can denote a walk, a state space or an abstract asset process. In Chapter 28, vectors and matrices are finite-dimensional; do not transfer those identities to continuous time without a theorem."
+    },
+    {
+      "section": "collisions",
+      "line": 48,
+      "statement": "Conceptual check: two formulas using \\(\\mathbb E\\) need not use the same law. Identify the probability measure before comparing them."
+    }
+  ]
+}

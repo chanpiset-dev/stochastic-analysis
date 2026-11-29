@@ -47,7 +47,9 @@
         figure.querySelector('output[for="ch10-time"]').textContent = t.toFixed(2);
         const reading = figure.querySelector('[data-reading]');
         reading.dataset.probability = p;
-        reading.textContent = 'First-passage probability: ' + p.toFixed(6);
+        const display = p === 0 && t > 0 ? '< 2e-23' :
+            p > 0 && p < 1e-6 ? p.toExponential(3) : p.toFixed(6);
+        reading.textContent = 'First-passage probability: ' + display;
     }
     barrier.addEventListener('input', draw);
     horizon.addEventListener('input', draw);

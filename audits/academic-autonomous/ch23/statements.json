@@ -1,0 +1,82 @@
+{
+  "source": "src/chapters/23.html",
+  "sha256": "0adc57c5b8f574967a3c8a4e24f6c77994f81dbb9b27ccbbe339fcf858cfba7e",
+  "statements": [
+    {
+      "locator": "Proposition 23.1 \u2014 Zero-current density",
+      "section": "ch23-gibbs",
+      "line": 2,
+      "statement": [
+        "Let \\(U\\in C^2(\\mathbb R)\\), with globally Lipschitz derivative, and assume \\(Z=\\int_{\\mathbb R}e^{-U(x)/\\theta}dx<\\infty\\). The unique normalized positive differentiable zero-current density is",
+        "\\[p_*(x)=Z^{-1}e^{-U(x)/\\theta}.\\tag{23.2}\\]",
+        "It solves the stationary forward equation in the distributional sense."
+      ]
+    },
+    {
+      "locator": "Theorem 23.2 \u2014 Gibbs invariance and reversibility",
+      "section": "ch23-gibbs",
+      "line": 2,
+      "statement": [
+        "Under Proposition 23.1, additionally assume \\(U\\in C^3(\\mathbb R)\\) and \\(U'''\\) bounded. Write \\(P_t f(x)=\\mathbb E[f(X_t^x)]\\) and \\(\\mu(dx)=p_*(x)dx\\). For every \\(t\\ge0\\), \\(\\mu P_t=\\mu\\); for bounded Borel functions \\(f,g\\),",
+        "\\[\\int fP_tg\\,d\\mu=\\int gP_tf\\,d\\mu.\\tag{23.3}\\]"
+      ]
+    },
+    {
+      "locator": "Proposition 23.3 \u2014 Convergence under uniform convexity",
+      "section": "ch23-gibbs",
+      "line": 2,
+      "statement": [
+        "Under Theorem 23.2, if \\(U''\\ge m>0\\), then for every Lipschitz function \\(f:\\mathbb R\\to\\mathbb R\\) and deterministic starting point \\(x\\),",
+        "\\[|P_tf(x)-\\mu(f)|\\le \\operatorname{Lip}(f)e^{-mt/\\gamma}\\int |x-y|\\,\\mu(dy).\\tag{23.5}\\]"
+      ]
+    },
+    {
+      "locator": "Example 23.4 \u2014 Exact invariant law",
+      "section": "ch23-ou",
+      "line": 3,
+      "statement": [
+        "For \\(U(x)=kx^2/2\\), \\(k>0\\), the integrating factor gives \\(X_t=e^{-kt/\\gamma}X_0+\\sqrt{2\\theta/\\gamma}\\int_0^te^{-k(t-s)/\\gamma}dW_s\\). If the initial law is independent of the Brownian motion and Gaussian with mean zero and variance \\(\\theta/k\\), the two independent Gaussian terms have total variance",
+        "\\[e^{-2kt/\\gamma}\\theta/k+(\\theta/k)(1-e^{-2kt/\\gamma})=\\theta/k.\\tag{23.6}\\]",
+        "This proves actual invariance in this example. For a deterministic initial point, the mean decays exponentially and the variance approaches the same limit. The Gaussian law therefore converges weakly to equilibrium."
+      ]
+    },
+    {
+      "locator": "Figure 23.1 \u2014 Relaxation toward thermal equilibrium",
+      "section": "ch23-figure",
+      "line": 3,
+      "statement": [
+        "Temperature \u03b8",
+        "Elapsed time \\(t\\)",
+        "Blue: evolving Gaussian density with initial mean \\(2\\) and variance \\(1\\). Dashed red: Gibbs density. Set \\(k=\\gamma=1\\); the exact mean is \\(2e^{-t}\\), variance \\(e^{-2t}+\\theta(1-e^{-2t})\\). Both curves use the same axes. Their total probability is one over the line, with the tails outside the display window \\([-5,5]\\). The initial Gaussian is independent of the driving Brownian motion."
+      ]
+    },
+    {
+      "locator": "Takeaway",
+      "section": "ch23-figure",
+      "line": 3,
+      "statement": [
+        "The drift restores the mean to zero while thermal noise sustains nonzero equilibrium variance."
+      ]
+    },
+    {
+      "section": "ch23-model",
+      "line": 1,
+      "statement": "Chapter 20 identifies probability current. Here temperature controls the balance between drift and diffusion. Let \\(\\theta=k_BT>0\\) denote thermal energy and \\(\\gamma>0\\) friction. In the overdamped model on the real line,"
+    },
+    {
+      "section": "ch23-model",
+      "line": 1,
+      "statement": "\\[dX_t=-U'(X_t)dt/\\gamma+\\sqrt{2\\theta/\\gamma}\\,dW_t.\\tag{23.1}\\]"
+    },
+    {
+      "section": "ch23-model",
+      "line": 1,
+      "statement": "The coefficient is the fluctuation\u2013dissipation relation, a modeling assumption. This equation is not a proof of a small-mass limit."
+    },
+    {
+      "section": "ch23-gibbs",
+      "line": 2,
+      "statement": "Reversibility is stronger than invariance: it says the stationary two-time joint law is unchanged by swapping the times. Neither property alone supplies a convergence rate."
+    }
+  ]
+}

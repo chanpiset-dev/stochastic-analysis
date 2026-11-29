@@ -1,0 +1,6 @@
+ch20 1280 expanded math, overflow, reload defaults and figure capture passed
+Traceback (most recent call last):
+  File "/workspace/work/batch4-stage/academic-audit/verify_figures.py", line 126, in <module>
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

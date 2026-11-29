@@ -1,0 +1,83 @@
+{
+  "source": "src/appendices/h.html",
+  "sha256": "f6e51139515ac78864483c8aa5915e3c83002034f8652327df8d004a53c96669",
+  "statements": [
+    {
+      "locator": "Definition H.1 \u2014 Seed contract",
+      "section": "replay-contract",
+      "line": 1,
+      "statement": [
+        "For an integer seed \\(s_0\\in\\{0,\\ldots,2^{32}-1\\}\\), define the state and output by",
+        "\\[s_{j+1}=(1664525s_j+1013904223)\\bmod 2^{32},\\qquad u_{j+1}=\\frac{s_{j+1}+1/2}{2^{32}}.\\tag{H.1}\\]",
+        "This is the contract of rng in assets/scientific.js . The first draw advances the state before returning a value. Each replay starts from the selected seed and advances in the same order. This is a deterministic pseudorandom sequence, not a proof of independent uniform sampling."
+      ]
+    },
+    {
+      "locator": "Proposition H.2 \u2014 Exact replay and open interval",
+      "section": "replay-contract",
+      "line": 2,
+      "statement": [
+        "For identical seeds and draw counts, the states and outputs coincide exactly. Every output belongs to \\((0,1)\\)."
+      ]
+    },
+    {
+      "locator": "Proposition H.3 \u2014 Separating errors",
+      "section": "error-contract",
+      "line": 13,
+      "statement": [
+        "Let \\(Y_h\\) be a square-integrable ideal discrete-model output, \\(\\theta\\in\\mathbb R\\) the target, and \\(\\widehat\\theta_{h,n}\\) the mean of \\(n\\ge1\\) independent copies. Then",
+        "\\[\\mathbb E|\\widehat\\theta_{h,n}-\\theta|^2=\\frac{\\operatorname{Var}(Y_h)}n+|\\mathbb E Y_h-\\theta|^2.\\tag{H.2}\\]"
+      ]
+    },
+    {
+      "locator": "Figure H.1 \u2014 Replay the uniform stream",
+      "section": "seed-replay",
+      "line": 14,
+      "statement": [
+        "Seed 1",
+        "Draw count 0",
+        "Blue points show the selected prefix of the deterministic stream. The dashed line is the ideal uniform mean, not a fitted value. Resetting the draw count and selecting it again reproduces the same prefix. At zero draws no sample mean exists. The readout rounds the last output and the sample mean to the displayed precision."
+      ]
+    },
+    {
+      "section": "replay-contract",
+      "line": 3,
+      "statement": "The normal transform used by the scientific library consumes two draws: \\(z=\\sqrt{-2\\log u_1}\\cos(2\\pi u_2)\\). Under ideal independent uniform inputs this has the standard normal law: the change of variables \\(r=\\sqrt{-2\\log u_1},\\theta=2\\pi u_2\\) gives joint density \\(r e^{-r^2/2}/(2\\pi)\\), and polar-to-Cartesian conversion yields the product of two standard normal densities. This distributional proof does not establish independence for the finite deterministic stream. Transcendental arithmetic may differ slightly across engines."
+    },
+    {
+      "section": "algorithms",
+      "line": 4,
+      "statement": "For a scalar SDE with coefficients \\(b,\\sigma\\), a fixed horizon \\(T>0\\) and integer \\(N\\ge1\\), set \\(h=T/N\\). The Euler algorithm in Chapter 16 has the following reference pseudocode. This describes a reproducible contract, not a claim that every existing figure uses this exact loop."
+    },
+    {
+      "section": "algorithms",
+      "line": 12,
+      "statement": "For a coupled refinement comparison, generate the fine increments first and sum consecutive pairs for the coarse increments. With ideal independent Gaussian draws, the sums are independent centered normals of variance twice the fine step, since disjoint sums use disjoint inputs. Resetting the same seed on two different grids alone does not ensure this coupling."
+    },
+    {
+      "section": "algorithms",
+      "line": 12,
+      "statement": "For Monte Carlo, record the number of paths, path order, time steps, integrand, aggregation order and seed. For deterministic quadrature, record the domain, nodes, weights and truncation. For stopping recursion, record the terminal values, transition probabilities and backward update order. See Chapter 30 for the finite recursion."
+    },
+    {
+      "section": "error-contract",
+      "line": 13,
+      "statement": "If the computed estimate differs from the ideal discrete estimate by at most \\(\\eta\\) almost surely, the triangle inequality in \\(L^2\\) bounds its root mean squared error by the square root of Equation H.2 plus \\(\\eta\\). Such an arithmetic bound must be established separately; a fixed seed is not an error bound. See Appendix E for ideal sampling uncertainty."
+    },
+    {
+      "section": "error-contract",
+      "line": 13,
+      "statement": "For a finite computed scalar \\(a\\) and finite reference \\(b\\), use \\(|a-b|\\le\\varepsilon_a+\\varepsilon_r|b|\\) with nonnegative absolute and relative tolerances chosen before the test. Reject nonfinite values explicitly. Near zero the absolute tolerance controls the comparison. For integer states use exact equality. A numerical residual is not a proof of a theorem or a global convergence rate."
+    },
+    {
+      "section": "manifest",
+      "line": 15,
+      "statement": "A reproducible numerical claim records the source revision or archive hash, algorithm and parameters, seed and generator, sample count and draw order, runtime versions, reference quantity, tolerances, command, exit status and evidence path. The archived audit records under audits/academic-autonomous/ include commands, input hashes, results and logs for the local checks. A local in-memory browser test is not a hosted navigation test or physical-device check."
+    },
+    {
+      "section": "manifest",
+      "line": 15,
+      "statement": "Conceptual check: identical replay establishes deterministic implementation behavior; independent mathematical analysis is still needed to justify the model, discretization and error estimates."
+    }
+  ]
+}

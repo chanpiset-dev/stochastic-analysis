@@ -1,0 +1,412 @@
+{
+  "source": "src/chapters/19.html",
+  "sha256": "be83b32cadd91efe5330f6ef3647ae668eb4f13153904544ae2ad86c1ab76916",
+  "statements": [
+    {
+      "locator": "Take away",
+      "section": "s1",
+      "line": 1,
+      "statement": [
+        "The variance-rate convention is \\(2D\\) , not \\(D\\) ."
+      ]
+    },
+    {
+      "locator": "19.1 \u00b7 Fundamental solution",
+      "section": "s2",
+      "line": 1,
+      "statement": [
+        "\\[G_D(t,x)=(4\\pi Dt)^{-d/2}e^{-|x|^2/(4Dt)}.\\tag{19.4}\\]"
+      ]
+    },
+    {
+      "locator": "Take away",
+      "section": "s2",
+      "line": 1,
+      "statement": [
+        "The initial point mass is a measure, not a finite density."
+      ]
+    },
+    {
+      "locator": "19.2\u201319.3 \u00b7 Semigroup identity",
+      "section": "s3",
+      "line": 1,
+      "statement": []
+    },
+    {
+      "locator": "19.4 \u00b7 Initial convergence",
+      "section": "s3",
+      "line": 1,
+      "statement": []
+    },
+    {
+      "locator": "Take away",
+      "section": "s3",
+      "line": 1,
+      "statement": [
+        "The semigroup combines successive diffusion intervals."
+      ]
+    },
+    {
+      "locator": "19.5 \u00b7 Representation",
+      "section": "s4",
+      "line": 1,
+      "statement": [
+        "\\[P_tf(x)=\\mathbb E[f(x+\\sqrt{2D}W_t)].\\tag{19.8}\\]"
+      ]
+    },
+    {
+      "locator": "19.6 \u00b7 It\u00f4 verification",
+      "section": "s4",
+      "line": 1,
+      "statement": []
+    },
+    {
+      "locator": "Take away",
+      "section": "s4",
+      "line": 1,
+      "statement": [
+        "The expectation and convolution are exactly equal."
+      ]
+    },
+    {
+      "locator": "19.7 \u00b7 Scaling",
+      "section": "s5",
+      "line": 1,
+      "statement": []
+    },
+    {
+      "locator": "Take away",
+      "section": "s5",
+      "line": 1,
+      "statement": [
+        "Spatial dilation by \\(\\lambda\\) corresponds to time dilation by \\(\\lambda^2\\) ."
+      ]
+    },
+    {
+      "locator": "19.8 \u00b7 Second moment",
+      "section": "s6",
+      "line": 1,
+      "statement": [
+        "\\[\\int |x|^2G_D(t,x)dx=2dDt,\\qquad \\ell_{\\rm rms}=\\sqrt{2dDt}.\\tag{19.12}\\]"
+      ]
+    },
+    {
+      "locator": "Take away",
+      "section": "s6",
+      "line": 1,
+      "statement": [
+        "RMS distance is a statistical length, not a sharp front."
+      ]
+    },
+    {
+      "locator": "19.9 \u00b7 Empirical convergence",
+      "section": "s7",
+      "line": 1,
+      "statement": [
+        "\\[\\frac{1}{N}\\sum_{i=1}^{N}\\varphi(X_t^i)\\to\\int\\varphi(x)G_D(t,x)dx\\quad\\text{a.s.}\\]"
+      ]
+    },
+    {
+      "locator": "Take away",
+      "section": "s7",
+      "line": 1,
+      "statement": [
+        "Empirical averages approximate expectations at fixed time."
+      ]
+    },
+    {
+      "locator": "19.10 \u00b7 Derivative estimates",
+      "section": "s8",
+      "line": 1,
+      "statement": [
+        "\\[\\|\\partial_t^k\\partial_x^\\alpha G_D(t)\\|_1\\le C t^{-k-|\\alpha|/2}.\\]"
+      ]
+    },
+    {
+      "locator": "19.11 \u00b7 Existence and smoothing",
+      "section": "s8",
+      "line": 1,
+      "statement": []
+    },
+    {
+      "locator": "19.12 \u00b7 Uniqueness",
+      "section": "s8",
+      "line": 1,
+      "statement": []
+    },
+    {
+      "locator": "19.13 \u00b7 Well-posedness",
+      "section": "s8",
+      "line": 1,
+      "statement": []
+    },
+    {
+      "locator": "Take away",
+      "section": "s8",
+      "line": 1,
+      "statement": [
+        "Smoothing holds at positive time even for nonsmooth bounded continuous initial data."
+      ]
+    },
+    {
+      "locator": "Gaussian initial profile",
+      "section": "s9",
+      "line": 1,
+      "statement": [
+        "Let \\(a>0\\).",
+        "\\[f(x)=e^{-|x|^2/(2a^2)},\\quad u(t,x)=\\left(\\frac{a^2}{a^2+2Dt}\\right)^{d/2}e^{-|x|^2/(2(a^2+2Dt))}.\\]",
+        "Gaussian convolution adds covariances and preserves mass.",
+        "In dimension one, let \\(a>0\\) and \\(f=\\mathbf1_{(-a,a)}\\).",
+        "\\[u(t,x)=\\Phi\\left(\\frac{a-x}{\\sqrt{2Dt}}\\right)-\\Phi\\left(\\frac{-a-x}{\\sqrt{2Dt}}\\right).\\]",
+        "For indicator initial data this follows from the endpoint probability. At either discontinuity the initial limit is \\(\\frac12\\) , regardless of the assigned endpoint values.",
+        "In dimension one, take \\(k\\in\\mathbb R\\).",
+        "\\[P_t\\cos(kx)=e^{-Dk^2t}\\cos(kx).\\]",
+        "The Gaussian characteristic function gives this identity; high frequencies decay faster."
+      ]
+    },
+    {
+      "locator": "Heated interval",
+      "section": "s9",
+      "line": 1,
+      "statement": [
+        "Let \\(a>0\\).",
+        "\\[f(x)=e^{-|x|^2/(2a^2)},\\quad u(t,x)=\\left(\\frac{a^2}{a^2+2Dt}\\right)^{d/2}e^{-|x|^2/(2(a^2+2Dt))}.\\]",
+        "Gaussian convolution adds covariances and preserves mass.",
+        "In dimension one, let \\(a>0\\) and \\(f=\\mathbf1_{(-a,a)}\\).",
+        "\\[u(t,x)=\\Phi\\left(\\frac{a-x}{\\sqrt{2Dt}}\\right)-\\Phi\\left(\\frac{-a-x}{\\sqrt{2Dt}}\\right).\\]",
+        "For indicator initial data this follows from the endpoint probability. At either discontinuity the initial limit is \\(\\frac12\\) , regardless of the assigned endpoint values.",
+        "In dimension one, take \\(k\\in\\mathbb R\\).",
+        "\\[P_t\\cos(kx)=e^{-Dk^2t}\\cos(kx).\\]",
+        "The Gaussian characteristic function gives this identity; high frequencies decay faster."
+      ]
+    },
+    {
+      "locator": "Fourier mode",
+      "section": "s9",
+      "line": 1,
+      "statement": [
+        "Let \\(a>0\\).",
+        "\\[f(x)=e^{-|x|^2/(2a^2)},\\quad u(t,x)=\\left(\\frac{a^2}{a^2+2Dt}\\right)^{d/2}e^{-|x|^2/(2(a^2+2Dt))}.\\]",
+        "Gaussian convolution adds covariances and preserves mass.",
+        "In dimension one, let \\(a>0\\) and \\(f=\\mathbf1_{(-a,a)}\\).",
+        "\\[u(t,x)=\\Phi\\left(\\frac{a-x}{\\sqrt{2Dt}}\\right)-\\Phi\\left(\\frac{-a-x}{\\sqrt{2Dt}}\\right).\\]",
+        "For indicator initial data this follows from the endpoint probability. At either discontinuity the initial limit is \\(\\frac12\\) , regardless of the assigned endpoint values.",
+        "In dimension one, take \\(k\\in\\mathbb R\\).",
+        "\\[P_t\\cos(kx)=e^{-Dk^2t}\\cos(kx).\\]",
+        "The Gaussian characteristic function gives this identity; high frequencies decay faster."
+      ]
+    },
+    {
+      "locator": "Take away",
+      "section": "s9",
+      "line": 1,
+      "statement": [
+        "High-frequency Fourier modes decay faster."
+      ]
+    },
+    {
+      "locator": "19.14 \u00b7 Sampling error",
+      "section": "s10",
+      "line": 1,
+      "statement": [
+        "Let \\(N\\ge1\\) be an integer, \\(t\\ge0\\), \\(f\\) bounded Borel, and \\(Z_1,\\ldots,Z_N\\) independent standard Gaussian vectors in \\(\\mathbb R^d\\). Write \\(u=P_tf(x)\\), with \\(P_0f=f\\).",
+        "\\[\\widehat u_N=\\frac{1}{N}\\sum_{i=1}^{N} f(x+\\sqrt{2Dt}Z_i),\\quad \\mathbb E|\\widehat u_N-u|^2=\\frac{\\operatorname{Var}(f(x+\\sqrt{2Dt}Z))}{N}.\\]"
+      ]
+    },
+    {
+      "locator": "Take away",
+      "section": "s10",
+      "line": 1,
+      "statement": [
+        "The estimator is unbiased; its mean-square error scales as \\(\\frac{1}{N}\\) ."
+      ]
+    },
+    {
+      "locator": "19.15 \u00b7 Mass conservation",
+      "section": "s11",
+      "line": 1,
+      "statement": []
+    },
+    {
+      "locator": "19.16 \u00b7 Comparison",
+      "section": "s11",
+      "line": 1,
+      "statement": []
+    },
+    {
+      "locator": "19.17 \u00b7 Decay",
+      "section": "s11",
+      "line": 1,
+      "statement": []
+    },
+    {
+      "locator": "Take away",
+      "section": "s11",
+      "line": 1,
+      "statement": [
+        "Mass conservation and peak decay are compatible."
+      ]
+    },
+    {
+      "locator": "Take away",
+      "section": "s12",
+      "line": 1,
+      "statement": [
+        "The heat kernel is a Gaussian probability density. Brownian motion yields the exact heat semigroup; diffusion length grows as the square root of time. Positive-time smoothing and uniqueness hold in the stated bounded classical solution class.",
+        "The Gaussian heat convention uses Appendix D . The Gaussian convolution and stochastic verification use Chapter 18 and Chapter 13 . The books below provide further reading. The whole-space proofs are developed in the text.",
+        "Lawrence C. Evans, An Introduction to Stochastic Differential Equations , version 1.2.",
+        "Peter M\u00f6rters and Yuval Peres, Brownian Motion .",
+        "Supplementary reading: Evans, Partial Differential Equations , 2nd ed.; Karatzas and Shreve, Brownian Motion and Stochastic Calculus , 2nd ed.; Folland, Real Analysis , 2nd ed."
+      ]
+    },
+    {
+      "locator": "Check your understanding",
+      "section": "s12",
+      "line": 1,
+      "statement": [
+        "The heat kernel is a Gaussian probability density. Brownian motion yields the exact heat semigroup; diffusion length grows as the square root of time. Positive-time smoothing and uniqueness hold in the stated bounded classical solution class.",
+        "The Gaussian heat convention uses Appendix D . The Gaussian convolution and stochastic verification use Chapter 18 and Chapter 13 . The books below provide further reading. The whole-space proofs are developed in the text.",
+        "Lawrence C. Evans, An Introduction to Stochastic Differential Equations , version 1.2.",
+        "Peter M\u00f6rters and Yuval Peres, Brownian Motion .",
+        "Supplementary reading: Evans, Partial Differential Equations , 2nd ed.; Karatzas and Shreve, Brownian Motion and Stochastic Calculus , 2nd ed.; Folland, Real Analysis , 2nd ed."
+      ]
+    },
+    {
+      "locator": "References",
+      "section": "s12",
+      "line": 1,
+      "statement": [
+        "The heat kernel is a Gaussian probability density. Brownian motion yields the exact heat semigroup; diffusion length grows as the square root of time. Positive-time smoothing and uniqueness hold in the stated bounded classical solution class.",
+        "The Gaussian heat convention uses Appendix D . The Gaussian convolution and stochastic verification use Chapter 18 and Chapter 13 . The books below provide further reading. The whole-space proofs are developed in the text.",
+        "Lawrence C. Evans, An Introduction to Stochastic Differential Equations , version 1.2.",
+        "Peter M\u00f6rters and Yuval Peres, Brownian Motion .",
+        "Supplementary reading: Evans, Partial Differential Equations , 2nd ed.; Karatzas and Shreve, Brownian Motion and Stochastic Calculus , 2nd ed.; Folland, Real Analysis , 2nd ed."
+      ]
+    },
+    {
+      "section": "s1",
+      "line": 1,
+      "statement": "How does random microscopic motion produce deterministic macroscopic evolution? On the whole space, diffusion provides an exact connection."
+    },
+    {
+      "section": "s1",
+      "line": 1,
+      "statement": "\\[\\partial_tu=D\\Delta u,\\qquad u(0,x)=f(x),\\quad x\\in\\mathbb R^d.\\tag{19.2}\\]"
+    },
+    {
+      "section": "s1",
+      "line": 1,
+      "statement": "Throughout, \\(D>0\\) , \\(d\\ge1\\) . A bounded classical solution is jointly continuous on \\([0,T]\\times\\mathbb R^d\\) , is \\(C^{1,2}\\) at positive times, and is bounded on the entire strip. At a local spatial maximum the Laplacian is nonpositive. For a homogeneous isotropic medium with constant thermal conductivity \\(\\kappa\\) , density \\(\\rho\\) and specific heat \\(c_p\\) , Fourier's law gives heat flux \\(-\\kappa\\nabla u\\) . Local energy conservation gives \\(\\rho c_p\\,\\partial_t u=-\\nabla\\cdot(-\\kappa\\nabla u)\\) , so \\(D=\\kappa/(\\rho c_p)\\) ."
+    },
+    {
+      "section": "s1",
+      "line": 1,
+      "statement": "A symmetric lattice walk satisfies \\(p_j^{n+1}=\\frac{p_{j-1}^n+p_{j+1}^n}{2}\\) . Dividing the difference by the time step gives a centered second difference with coefficient \\(\\frac{h^2}{2\\delta}\\) . Taking this coefficient to \\(D\\) motivates the PDE; this is formal consistency, not a convergence proof. With lattice spacing \\(h\\) , the probability measure at step \\(n\\) is \\(\\sum_j p_j^n\\delta_{jh}\\) ."
+    },
+    {
+      "section": "s2",
+      "line": 1,
+      "statement": "Mass preservation suggests \\(G=t^{-d/2}F(|x|/\\sqrt t)\\) . Substitution yields \\((Dr^{d-1}F'+r^dF/2)'=0\\) . For \\(d\\ge2\\), boundedness of the profile and its first derivative at the origin makes the integrated expression vanish there. For \\(d=1\\), smoothness of the even extension gives \\(F'(0)=0\\). Thus the integration constant vanishes and unit mass fixes the Gaussian prefactor."
+    },
+    {
+      "section": "s3",
+      "line": 1,
+      "statement": "\\[P_tf(x)=\\int G_D(t,x-y)f(y)\\,dy.\\tag{19.5}\\]"
+    },
+    {
+      "section": "s6",
+      "line": 1,
+      "statement": "For \\(d=2,D=0.5\\,\\mathrm{mm^2/s}\\) , the RMS distance at 10 seconds is \\(\\sqrt{20}\\) mm and at 40 seconds is \\(\\sqrt{80}\\) mm. This is not a propagation front."
+    },
+    {
+      "section": "s7",
+      "line": 1,
+      "statement": "Define \\(\\mu_s=\\operatorname{Law}(X_s)\\) , the exact law, not the finite empirical measure. It\u00f4 applied to a compactly supported smooth test function yields"
+    },
+    {
+      "section": "s7",
+      "line": 1,
+      "statement": "\\[\\int\\varphi\\,d\\mu_t-\\int\\varphi\\,d\\mu_0=D\\int_0^t\\int\\Delta\\varphi\\,d\\mu_s\\,ds.\\tag{19.15}\\]"
+    },
+    {
+      "section": "s7",
+      "line": 1,
+      "statement": "The stochastic integral has zero mean because its integrand is bounded. Integration by parts recovers the density equation when the density is smooth."
+    },
+    {
+      "section": "s9",
+      "line": 1,
+      "statement": "Let \\(a>0\\)."
+    },
+    {
+      "section": "s9",
+      "line": 1,
+      "statement": "\\[f(x)=e^{-|x|^2/(2a^2)},\\quad u(t,x)=\\left(\\frac{a^2}{a^2+2Dt}\\right)^{d/2}e^{-|x|^2/(2(a^2+2Dt))}.\\]"
+    },
+    {
+      "section": "s9",
+      "line": 1,
+      "statement": "Gaussian convolution adds covariances and preserves mass."
+    },
+    {
+      "section": "s9",
+      "line": 1,
+      "statement": "In dimension one, let \\(a>0\\) and \\(f=\\mathbf1_{(-a,a)}\\)."
+    },
+    {
+      "section": "s9",
+      "line": 1,
+      "statement": "\\[u(t,x)=\\Phi\\left(\\frac{a-x}{\\sqrt{2Dt}}\\right)-\\Phi\\left(\\frac{-a-x}{\\sqrt{2Dt}}\\right).\\]"
+    },
+    {
+      "section": "s9",
+      "line": 1,
+      "statement": "For indicator initial data this follows from the endpoint probability. At either discontinuity the initial limit is \\(\\frac12\\) , regardless of the assigned endpoint values."
+    },
+    {
+      "section": "s9",
+      "line": 1,
+      "statement": "In dimension one, take \\(k\\in\\mathbb R\\)."
+    },
+    {
+      "section": "s9",
+      "line": 1,
+      "statement": "\\[P_t\\cos(kx)=e^{-Dk^2t}\\cos(kx).\\]"
+    },
+    {
+      "section": "s9",
+      "line": 1,
+      "statement": "The Gaussian characteristic function gives this identity; high frequencies decay faster."
+    },
+    {
+      "section": "s10",
+      "line": 1,
+      "statement": "Direct endpoint sampling has no time discretization error. The normal confidence interval is asymptotic, not a finite-sample guarantee. At zero time the estimator is deterministic."
+    },
+    {
+      "section": "s12",
+      "line": 1,
+      "statement": "The heat kernel is a Gaussian probability density. Brownian motion yields the exact heat semigroup; diffusion length grows as the square root of time. Positive-time smoothing and uniqueness hold in the stated bounded classical solution class."
+    },
+    {
+      "section": "s12",
+      "line": 1,
+      "statement": "The Gaussian heat convention uses Appendix D . The Gaussian convolution and stochastic verification use Chapter 18 and Chapter 13 . The books below provide further reading. The whole-space proofs are developed in the text."
+    },
+    {
+      "section": "s12",
+      "line": 1,
+      "statement": "Lawrence C. Evans, An Introduction to Stochastic Differential Equations , version 1.2."
+    },
+    {
+      "section": "s12",
+      "line": 1,
+      "statement": "Peter M\u00f6rters and Yuval Peres, Brownian Motion ."
+    },
+    {
+      "section": "s12",
+      "line": 1,
+      "statement": "Supplementary reading: Evans, Partial Differential Equations , 2nd ed.; Karatzas and Shreve, Brownian Motion and Stochastic Calculus , 2nd ed.; Folland, Real Analysis , 2nd ed."
+    }
+  ]
+}

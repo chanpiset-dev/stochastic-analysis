@@ -28,7 +28,8 @@
         const mean = a * t;
         const pieces = [
             axis(x(-5), y(0), x(5), y(0)), axis(x(-5), y(0), x(-5), y(0.8)),
-            label(220, 24, 'Endpoint laws before and after weighting'),
+            label(220, 24, 'Endpoint probability densities'),
+            ...[0, 0.4, 0.8].map(density => label(22, y(density) + 4, String(density))),
             ...[-4, -2, 0, 2, 4].map(z => label(x(z), 217, String(z))),
             label(217, 240, 'Endpoint')
         ];

@@ -1,0 +1,56 @@
+{
+  "source": "src/chapters/29.html",
+  "sha256": "4c291d64e4228f4aa2d52f9e2b47fc9a1e2b27a88b04b165ef12ede4fdc4c16f",
+  "statements": [
+    {
+      "locator": "Theorem 29.1 \u2014 Classical solution and uniqueness",
+      "section": "pricing-pde",
+      "line": 2,
+      "statement": [
+        "The function",
+        "\\[u(t,s)=e^{-r(T-t)}\\mathbb E[g(s e^{(r-\\sigma^2/2)(T-t)+\\sigma\\sqrt{T-t}Z})],\\quad Z\\sim N(0,1),\\tag{29.1}\\]",
+        "is continuous up to \\(t=T\\), is \\(C^{1,2}\\) for \\(t<T,s>0\\), and solves",
+        "\\[u_t+rsu_s+\\tfrac12\\sigma^2s^2u_{ss}-ru=0,\\qquad u(T,s)=g(s).\\tag{29.2}\\]",
+        "It is unique among such solutions satisfying a uniform bound \\(|u(t,s)|\\le C'(1+s^{m'}+s^{-m'})\\) on the entire time strip for some finite \\(C',m'>0\\)."
+      ]
+    },
+    {
+      "locator": "Proposition 29.2 \u2014 Self-financing identity and terminal replication",
+      "section": "replication",
+      "line": 4,
+      "statement": [
+        "For \\(t<T\\), set \\(H_t=u_s(t,S_t)\\) and \\(B_t=e^{-rt}(u(t,S_t)-H_tS_t)\\). The value \\(V_t=H_tS_t+B_te^{rt}=u(t,S_t)\\) satisfies \\(d(e^{-rt}V_t)=H_t d(e^{-rt}S_t)\\) locally on \\([0,T)\\). In the Brownian filtration with deterministic initial value, the discounted gain extends to a square-integrable stochastic integral on \\([0,T]\\) with terminal value \\(e^{-rT}g(S_T)-u(0,S_0)\\)."
+      ]
+    },
+    {
+      "locator": "Example 29.3 \u2014 Quadratic terminal data",
+      "section": "replication",
+      "line": 5,
+      "statement": [
+        "For \\(g(s)=s^2\\), Gaussian moments give \\(u(t,s)=s^2e^{(r+\\sigma^2)(T-t)}\\). Substitution yields the exact residual \\(-(r+\\sigma^2)u+2ru+\\sigma^2u-ru=0\\)."
+      ]
+    },
+    {
+      "locator": "Figure 29.1 \u2014 Exact solution and finite-difference PDE residual",
+      "section": "replication",
+      "line": 6,
+      "statement": [
+        "Time remaining 0",
+        "Blue: solution with \\(r=0.1,\\sigma=0.4\\). Dashed orange: terminal profile. The displayed residual uses centered differences at an interior point of the analytic extension, including at zero remaining time. This numerical residual measures roundoff and finite-difference error. Direct differentiation in Example 29.3 gives the exact zero residual."
+      ]
+    },
+    {
+      "locator": "Takeaway",
+      "section": "replication",
+      "line": 6,
+      "statement": [
+        "The log transform reduces the multiplicative diffusion to a constant-coefficient heat equation; the growth class controls uniqueness."
+      ]
+    },
+    {
+      "section": "pricing-pde",
+      "line": 1,
+      "statement": "Use the model of Chapter 27 under its equivalent measure \\(\\mathbb Q\\): \\(dS_t=rS_tdt+\\sigma S_tdW_t^{\\mathbb Q}\\), with \\(S_0>0\\), \\(\\sigma>0\\), finite \\(T>0\\) and constant \\(r\\in\\mathbb R\\). Let \\(g:(0,\\infty)\\to\\mathbb R\\) be continuous and satisfy \\(|g(s)|\\le C(1+s^m+s^{-m})\\) for some \\(C,m>0\\)."
+    }
+  ]
+}

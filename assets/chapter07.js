@@ -36,7 +36,7 @@
         svg.replaceChildren(
             line(x(0), y(0), x(1), y(0), muted),
             line(x(0), y(-8), x(0), y(8), muted),
-            label(x(0), 28, 'Position divided by the square root of the step rate', 'start'),
+            label(x(0), 28, 'Scaled position', 'start'),
             label(x(0) - 8, y(8) + 5, '8', 'end'),
             label(x(0) - 8, y(0) + 5, '0', 'end'),
             label(x(0) - 8, y(-8) + 5, '−8', 'end'),
@@ -53,7 +53,10 @@
         const output = figure.querySelector('[data-reading]');
         output.dataset.variance = variance;
         output.dataset.position = value;
-        output.textContent = 'Seeded position: ' + value.toFixed(4) + ' · Exact variance: ' + variance.toFixed(6);
+        const varianceDeficit = r * (1 - r) / n;
+        output.dataset.varianceDeficit = varianceDeficit;
+        output.textContent = 'Seeded position: ' + value.toFixed(4) + ' · Theoretical variance: ' + variance.toFixed(6) +
+            ' · Variance deficit: ' + varianceDeficit.toFixed(6);
     }
     steps.addEventListener('input', draw);
     time.addEventListener('input', draw);

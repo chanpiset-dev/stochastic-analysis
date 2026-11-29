@@ -39,6 +39,10 @@
         for (const tick of [0, 3, 6, 9, 12]) {
             plot.append(label(x(tick), 201, String(tick)));
         }
+        const selected = 1 - 2 ** -index;
+        plot.append(line(x(index), y(selected), x(index), y(1), orange, {
+            'stroke-width': 2, 'data-tail-gap': 1 - selected
+        }));
         for (let k = 0; k <= index; k += 1) {
             const sum = 1 - 2 ** -k;
             const point = node('circle', {

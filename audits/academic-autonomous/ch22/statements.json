@@ -1,0 +1,129 @@
+{
+  "source": "src/chapters/22.html",
+  "sha256": "4ca37beb5dc72d77e098cff66368aaf166dbbc60a843d6d75812a88b3afed392",
+  "statements": [
+    {
+      "locator": "Definition 22.1 \u2014 Path weight",
+      "section": "ch22-setup",
+      "line": 8,
+      "statement": [
+        "For any starting time \\(s\\in[0,T]\\), initial point \\(x\\in\\mathbb R^d\\), and \\(0\\le h\\le T-s\\), define",
+        "\\[A_h^{s,x}=\\int_0^hV(s+r,X_r^x)\\,dr,\\qquad Z_h^{s,x}=\\exp(-A_h^{s,x}).\\tag{22.1}\\]",
+        "All integrals are ordinary time integrals along continuous paths. With \\(M=\\|V\\|_\\infty\\), \\(e^{-MT}\\le Z_h^{s,x}\\le e^{MT}\\); therefore each expectation below is finite."
+      ]
+    },
+    {
+      "locator": "Theorem 22.2 \u2014 Finite-horizon Feynman\u2013Kac verification",
+      "section": "ch22-setup",
+      "line": 11,
+      "statement": [
+        "Suppose \\(u\\in C([0,T]\\times\\mathbb R^d)\\cap C^{1,2}((0,T)\\times\\mathbb R^d)\\) is bounded, satisfies",
+        "\\[\\partial_su(s,x)+Lu(s,x)-V(s,x)u(s,x)+F(s,x)=0,\\quad (s,x)\\in(0,T)\\times\\mathbb R^d,\\tag{22.2}\\]",
+        "and has terminal value \\(u(T,x)=g(x)\\) for every \\(x\\in\\mathbb R^d\\). Then for all \\((s,x)\\in[0,T]\\times\\mathbb R^d\\),",
+        "\\[u(s,x)=\\mathbb E_x\\left[Z_{T-s}^{s,x}g(X_{T-s})+\\int_0^{T-s}Z_r^{s,x}F(s+r,X_r)\\,dr\\right].\\tag{22.3}\\]",
+        "In particular there is at most one bounded classical solution with these data. No existence of a classical solution is asserted."
+      ]
+    },
+    {
+      "locator": "Theorem 22.3 \u2014 Positivity, semigroup law and generator",
+      "section": "ch22-semigroup",
+      "line": 27,
+      "statement": [
+        "The family \\((Q_t)_{t\\ge0}\\) maps bounded Borel functions to bounded Borel functions, preserves nonnegativity, satisfies \\(Q_0=I\\), \\(Q_{s+t}=Q_sQ_t\\), and obeys \\(\\|Q_tf\\|_\\infty\\le e^{t\\|V^-\\|_\\infty}\\|f\\|_\\infty\\), where \\(V^-:=\\max\\{-V,0\\}\\). If, in addition, \\(b,\\sigma\\) are bounded, then \\(Q_t\\) is strongly continuous on \\(C_0(\\mathbb R^d)\\); the domain of its generator contains \\(C_c^2(\\mathbb R^d)\\), and the generator equals \\(L-V\\) on that subspace. No graph-norm core assertion is made."
+      ]
+    },
+    {
+      "locator": "Theorem 22.4 \u2014 Stopped boundary verification",
+      "section": "ch22-boundary",
+      "line": 36,
+      "statement": [
+        "Let \\(\\Omega\\subset\\mathbb R^d\\) be bounded open and \\(\\tau_\\Omega\\) its first exit. Let \\(u\\in C([0,T]\\times\\overline\\Omega)\\cap C^{1,2}((0,T)\\times\\Omega)\\) be bounded and solve (22.2) in \\((0,T)\\times\\Omega\\), where \\(V,F\\) are bounded continuous on the closed cylinder. Write \\(g_\\partial=u|_{[0,T]\\times\\partial\\Omega}\\) and \\(g_T=u(T,\\cdot)\\). For \\(s\\in[0,T]\\) and \\(x\\in\\Omega\\), let \\(h=T-s\\), \\(\\eta=\\tau_\\Omega\\wedge h\\), and \\(Z_r=\\exp(-\\int_0^rV(s+v,X_v)dv)\\). Then",
+        "\\[u(s,x)=\\mathbb E_x\\left[Z_\\eta\\,u(s+\\eta,X_\\eta)+\\int_0^\\eta Z_rF(s+r,X_r)dr\\right].\\tag{22.6}\\]",
+        "The exit value in the first term is \\(g_\\partial(s+\\tau_\\Omega,X_{\\tau_\\Omega})\\) when \\(\\tau_\\Omega<h\\), and \\(g_T(X_h)\\) when \\(\\tau_\\Omega\\ge h\\), with consistency at the corner. The solution is unique among bounded classical solutions with prescribed matching terminal and boundary data."
+      ]
+    },
+    {
+      "locator": "Example 22.5 \u2014 Constant potential on a Fourier detector",
+      "section": "ch22-exact",
+      "line": 44,
+      "statement": [
+        "For one-dimensional Brownian diffusion with generator \\(L=D\\partial_{xx}\\), \\(D>0\\), a constant potential \\(c\\in\\mathbb R\\), and \\(f(x)=\\cos(kx)\\), \\(k\\in\\mathbb R\\), the initial-value weighted semigroup is",
+        "\\[Q_tf(x)=e^{-(c+Dk^2)t}\\cos(kx).\\tag{22.7}\\]",
+        "The Gaussian Fourier identity of Chapter 19 proves the expectation formula. Direct differentiation gives \\(\\partial_tQ_tf=D\\partial_{xx}Q_tf-cQ_tf\\) and \\(Q_0f=f\\). Negative \\(c\\) can cause amplification, but boundedness still makes each fixed-horizon expectation finite. This example does not invoke the bounded-class \\(C_0\\) generator result because cosine does not vanish at infinity."
+      ]
+    },
+    {
+      "locator": "Example 22.6 \u2014 A source with constant killing",
+      "section": "ch22-exact",
+      "line": 47,
+      "statement": [
+        "Let \\(g\\equiv1\\), \\(F\\equiv\\tfrac12\\), and \\(V\\equiv c\\ge0\\) on a horizon of duration \\(h\\ge0\\). The terminal reward is \\(e^{-ch}\\) and the accumulated source is \\(\\tfrac12\\int_0^he^{-cr}dr\\). Thus the exact solution, independent of position and of the diffusion, is",
+        "\\[U_c(h)=\\begin{cases}e^{-ch}+\\dfrac{1-e^{-ch}}{2c},&c>0,\\\\1+\\dfrac h2,&c=0.\\end{cases}\\tag{22.8}\\]",
+        "The continuous limit as \\(c\\downarrow0\\) follows from \\((1-e^{-ch})/c\\to h\\); this is a useful benchmark because the apparent division by zero must not leak into numerical code."
+      ]
+    },
+    {
+      "locator": "Proposition 22.7 \u2014 Unbounded negative potentials can destroy integrability",
+      "section": "ch22-exact",
+      "line": 50,
+      "statement": [
+        "Let \\(W\\) be standard one-dimensional Brownian motion with \\(W_0=0\\), and put \\(V(x)=-x^4\\). Then for every \\(T>0\\),",
+        "\\[\\mathbb E\\exp\\left(\\int_0^T W_s^4\\,ds\\right)=\\infty.\\tag{22.9}\\]",
+        "Consequently boundedness or a separate exponential integrability condition cannot simply be dropped from Theorem 22.2."
+      ]
+    },
+    {
+      "locator": "Figure 22.1 \u2014 Terminal weight and accumulated source",
+      "section": "ch22-exact",
+      "line": 56,
+      "statement": [
+        "Remaining time \\(h\\) 2.00",
+        "Constant potential \\(c\\) 0.50",
+        "The blue line is \\(e^{-ch}\\); the amber line is \\(\\frac12\\int_0^he^{-cr}dr\\); the red line is their sum. The vertical scale is fixed at \\([0,3.2]\\) and time at \\([0,4]\\). Every curve is analytic, not Monte Carlo. Setting \\(c=0\\) tests the removable singularity in (22.8)."
+      ]
+    },
+    {
+      "locator": "Takeaway",
+      "section": "ch22-exact",
+      "line": 63,
+      "statement": [
+        "Feynman\u2013Kac uses a potential to multiply path rewards, and a source to accumulate discounted contributions. Stopped It\u00f4 verifies bounded classical solutions; further regularity is needed to turn the probabilistic expectation into a classical existence theorem."
+      ]
+    },
+    {
+      "section": "ch22-setup",
+      "line": 6,
+      "statement": "Chapter 20 related semigroups to forward and backward equations; Chapter 21 introduced stopping and boundary data. Here a path contributes with a multiplicative weight, determined by the potential it encounters, and with an accumulated source. The argument is an It\u00f4 product computation, but its localization and integrability assumptions determine which conclusions are actually valid."
+    },
+    {
+      "section": "ch22-setup",
+      "line": 7,
+      "statement": "Fix \\(T>0\\) and integers \\(d,m\\ge1\\). Let \\(b:\\mathbb R^d\\to\\mathbb R^d\\) and \\(\\sigma:\\mathbb R^d\\to\\mathbb R^{d\\times m}\\) be globally Lipschitz, and let \\(X^x\\) be the corresponding global continuous solution, driven by an \\(m\\)-dimensional Brownian motion. The generator is \\(L\\) from Equation 20.1. Throughout this section \\(V,F:[0,T]\\times\\mathbb R^d\\to\\mathbb R\\) are bounded continuous, and \\(g:\\mathbb R^d\\to\\mathbb R\\) is bounded continuous. Negative values of \\(V\\) are allowed: the boundedness, not a sign restriction, controls the exponential."
+    },
+    {
+      "section": "ch22-semigroup",
+      "line": 25,
+      "statement": "Now take a time-independent bounded continuous potential \\(V:\\mathbb R^d\\to\\mathbb R\\). For any bounded Borel \\(f\\), define the weighted transition operator"
+    },
+    {
+      "section": "ch22-semigroup",
+      "line": 26,
+      "statement": "\\[Q_tf(x)=\\mathbb E_x\\left[e^{-\\int_0^tV(X_r)\\,dr}f(X_t)\\right].\\tag{22.5}\\]"
+    },
+    {
+      "section": "ch22-semigroup",
+      "line": 32,
+      "statement": "For nonnegative \\(V\\), \\(Q_t\\mathbf1(x)\\le1\\): the weight represents loss. For negative \\(V\\), the weights can grow above one, so \\(Q_t\\) need not be a probability semigroup. It remains a positive weighted operator."
+    },
+    {
+      "section": "ch22-boundary",
+      "line": 40,
+      "statement": "Theorem 21.6 is the time-independent, zero-potential version with a suitable infinite-horizon integrability hypothesis. Here the deterministic horizon bounds the source integral, so \\(\\mathbb E\\tau_\\Omega<\\infty\\) is unnecessary. Killing and reflection remain distinct boundary models."
+    },
+    {
+      "section": "ch22-exact",
+      "line": 62,
+      "statement": "Further reading: I. Karatzas and S. E. Shreve, Brownian Motion and Stochastic Calculus , 2nd ed., Springer, \u201cBrownian Motion and Partial Differential Equations,\u201d pp. 239\u2013280; L. C. Evans, An Introduction to Stochastic Differential Equations , American Mathematical Society, 2013. The references are bibliographically verified, but exact theorem-to-page proof correspondence has not been checked."
+    }
+  ]
+}

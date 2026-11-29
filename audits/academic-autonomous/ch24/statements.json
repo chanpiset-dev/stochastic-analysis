@@ -1,0 +1,77 @@
+{
+  "source": "src/chapters/24.html",
+  "sha256": "ec6ec90f26c04108e3f5421d8c0b0f932f7ed26349828ef28f7fcb9d669171db",
+  "statements": [
+    {
+      "locator": "Theorem 24.1 \u2014 Scale and occupation",
+      "section": "ch24-exit",
+      "line": 2,
+      "statement": [
+        "Define \\(s(x)=\\int_a^x e^{U(y)/D}dy\\), \\(S=s(b)\\), and",
+        "\\[G(x,y)=\\frac{s(x\\wedge y)[S-s(x\\vee y)]}{S}.\\tag{24.1}\\]",
+        "Then",
+        "\\[\\mathbb P_x(X_\\tau=b)=s(x)/S,\\qquad \\mathbb E_x\\tau=\\int_a^bG(x,y)e^{-U(y)/D}\\,dy/D.\\tag{24.2}\\]"
+      ]
+    },
+    {
+      "locator": "Theorem 24.2 \u2014 Logarithmic escape scale",
+      "section": "ch24-asymptotic",
+      "line": 3,
+      "statement": [
+        "For \\(U(x)=(x^2-1)^2\\), start at \\(-1\\) on \\((-\\sqrt2,0)\\). Then",
+        "\\[\\lim_{D\\downarrow0}D\\log\\mathbb E_{-1}\\tau=1.\\tag{24.4}\\]"
+      ]
+    },
+    {
+      "locator": "Figure 24.1 \u2014 Mean exit time",
+      "section": "ch24-figure",
+      "line": 3,
+      "statement": [
+        "Diffusivity D",
+        "Exact analytic curve, not a Monte Carlo estimate. Horizontal axis: Starting position x; vertical axis: Mean exit time. The scale stays fixed when the parameter changes."
+      ]
+    },
+    {
+      "locator": "Figure 24.2 \u2014 Double-well escape",
+      "section": "ch24-figure",
+      "line": 3,
+      "statement": [
+        "Diffusivity",
+        "The blue curve is the potential on the escape interval. For a start at \\(-1\\), the exit-time estimate uses midpoint quadrature of the Green integral, with panels split at the starting point. Reaching either endpoint counts as escape."
+      ]
+    },
+    {
+      "locator": "Takeaway",
+      "section": "ch24-figure",
+      "line": 3,
+      "statement": [
+        "Flat potentials give algebraic exit-time scaling; a positive barrier produces exponential sensitivity to small noise."
+      ]
+    },
+    {
+      "section": "ch24-model",
+      "line": 1,
+      "statement": "On a bounded interval \\((a,b)\\), consider \\(dX=-U'(X)dt+\\sqrt{2D}\\,dW\\), with \\(D>0\\), \\(U\\in C^2([a,b])\\). Extend the drift outside the interval to a globally Lipschitz function; the stopped law is independent of this extension by pathwise uniqueness. Write \\(\\tau\\) for the first exit."
+    },
+    {
+      "section": "ch24-wells",
+      "line": 3,
+      "statement": "For \\(U(x)=(x^2-1)^2\\), the minima are at \\(\\pm1\\), separated by a barrier of height one. The exponential scale and speed factors in (24.2) encode barrier sensitivity. The following calculation resolves the small-noise escape to the barrier, rather than a complete transition to the other minimum. For \\(U=0\\), direct integration yields"
+    },
+    {
+      "section": "ch24-wells",
+      "line": 3,
+      "statement": "\\[v(x)=(x-a)(b-x)/(2D).\\tag{24.3}\\]"
+    },
+    {
+      "section": "ch24-wells",
+      "line": 3,
+      "statement": "On \\((-1,1)\\), the maximum mean exit time is \\(1/(2D)\\). The figure uses this exact benchmark rather than a noisy simulation of rare exits."
+    },
+    {
+      "section": "ch24-asymptotic",
+      "line": 3,
+      "statement": "The exponential rate is not a prefactor or a statement about the distribution of transition times. Escape through the left endpoint also counts here."
+    }
+  ]
+}

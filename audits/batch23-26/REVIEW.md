@@ -1,0 +1,6 @@
+# Separate critical review (same model, not independent certification)
+23: Checked current sign, integrating factor and Gaussian variance. Zero-current stationary density does not automatically prove semigroup invariance; explicitly distinguished, with actual invariance proved for OU. General Gibbs invariance and overdamped limit remain open.
+24: Checked Green derivative jump -s'(y), factor D and nonnegative bounded exit solution; finite exit proved before using terminal distribution. Flat benchmark correct. Double-well asymptotics and numerical double-well integral remain open.
+25: Checked Gaussian moment exponents and reciprocal finite-variation derivative. Logistic denominator prevents finite explosion. Branching construction, extinction law and branching moment remain missing; environmental variance is not a substitute.
+26: Checked Gaussian derivatives and signs of flux, source and killing. Finite-interval balance requires boundary regularity; whole-line mass obtained by normalization. Figure shows mass only, not spatial transport.
+Pedagogical review: four deterministic curves are preliminary; labels, fixed axes and parameter controls present. Need richer domain-specific figures, specific comprehension checks, source mapping and full expanded-proof visual audit. No claim of complete chapter scope or G1–G6 closure.

@@ -1,0 +1,98 @@
+[
+  {
+    "math": 59,
+    "mathErrors": 0,
+    "scrollWidth": 1280,
+    "chapter": 24,
+    "width": 1280,
+    "jsErrors": []
+  },
+  {
+    "math": 59,
+    "mathErrors": 0,
+    "scrollWidth": 768,
+    "chapter": 24,
+    "width": 768,
+    "jsErrors": []
+  },
+  {
+    "math": 59,
+    "mathErrors": 0,
+    "scrollWidth": 390,
+    "chapter": 24,
+    "width": 390,
+    "jsErrors": []
+  },
+  {
+    "math": 59,
+    "mathErrors": 0,
+    "scrollWidth": 320,
+    "chapter": 24,
+    "width": 320,
+    "jsErrors": []
+  },
+  {
+    "math": 54,
+    "mathErrors": 0,
+    "scrollWidth": 1280,
+    "chapter": 25,
+    "width": 1280,
+    "jsErrors": []
+  },
+  {
+    "math": 54,
+    "mathErrors": 0,
+    "scrollWidth": 768,
+    "chapter": 25,
+    "width": 768,
+    "jsErrors": []
+  },
+  {
+    "math": 54,
+    "mathErrors": 0,
+    "scrollWidth": 390,
+    "chapter": 25,
+    "width": 390,
+    "jsErrors": []
+  },
+  {
+    "math": 54,
+    "mathErrors": 0,
+    "scrollWidth": 320,
+    "chapter": 25,
+    "width": 320,
+    "jsErrors": []
+  },
+  {
+    "math": 37,
+    "mathErrors": 0,
+    "scrollWidth": 1280,
+    "chapter": 26,
+    "width": 1280,
+    "jsErrors": []
+  },
+  {
+    "math": 37,
+    "mathErrors": 0,
+    "scrollWidth": 768,
+    "chapter": 26,
+    "width": 768,
+    "jsErrors": []
+  },
+  {
+    "math": 37,
+    "mathErrors": 0,
+    "scrollWidth": 390,
+    "chapter": 26,
+    "width": 390,
+    "jsErrors": []
+  },
+  {
+    "math": 37,
+    "mathErrors": 0,
+    "scrollWidth": 320,
+    "chapter": 26,
+    "width": 320,
+    "jsErrors": []
+  }
+]

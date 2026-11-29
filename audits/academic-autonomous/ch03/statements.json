@@ -1,0 +1,150 @@
+{
+  "unit": "ch03",
+  "source": "src/chapters/03.html",
+  "sha256": "b46ac890d8508835f854c9037223f0fb4fcb833a4c1cac4b9e09cd4f15ac49d1",
+  "statements": [
+    {
+      "locator": "Definition 3.1 \u2014 Probability space and law",
+      "section": "laws",
+      "line": 4,
+      "statement": [
+        "A probability space is a measure space \\((\\Omega,\\mathcal F,\\mathbb P)\\) with \\(\\mathbb P(\\Omega)=1\\) . A random element of a measurable space \\((S,\\mathcal S)\\) is a measurable map from \\(\\Omega\\) to \\(S\\) . When \\(S=\\mathbb R^d\\) , we use the Borel sigma-algebra and call the map a random vector, or a real random variable when \\(d=1\\) . Its law is the probability measure \\(\\mathcal L(X)(A)=\\mathbb P(X^{-1}(A))\\) , for \\(A\\in\\mathcal S\\) ."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Proposition 3.2 \u2014 Expectation from the law",
+      "section": "laws",
+      "line": 5,
+      "statement": [
+        "For a measurable \\(g:S\\to[-\\infty,\\infty]\\) that is nonnegative or integrable under the law, write \\(\\mathbb E[g(X)]=\\int_\\Omega g(X)\\,d\\mathbb P\\) . Then",
+        "\\[\\mathbb E[g(X)]=\\int_S g\\,d\\mathcal L(X).\\tag{3.1}\\]"
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem 3.3 \u2014 Construction and uniqueness from a CDF",
+      "section": "cdf",
+      "line": 11,
+      "statement": [
+        "The cumulative distribution function of a real random variable \\(X\\) is \\(F_X(t)=\\mathbb P(X\\le t)\\) . It is nondecreasing and right continuous, with limits zero at \\(-\\infty\\) and one at \\(+\\infty\\) . Conversely, any function \\(F:\\mathbb R\\to[0,1]\\) with those properties is the CDF of exactly one Borel probability law."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Definition 3.4 \u2014 Moments",
+      "section": "moments",
+      "line": 18,
+      "statement": [
+        "The absolute moment of order \\(r>0\\) is \\(\\mathbb E[|X|^r]\\) . For square-integrable real \\(X,Y\\) , write \\(m_X=\\mathbb E[X]\\) and define \\(\\operatorname{Var}(X)=\\mathbb E[(X-m_X)^2]\\) and \\(\\operatorname{Cov}(X,Y)=\\mathbb E[(X-m_X)(Y-m_Y)]\\) . The bound \\(2|xy|\\le x^2+y^2\\) gives integrability of products, and applying it with \\(y=1\\) also proves that square-integrable variables have finite means."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Proposition 3.5 \u2014 Covariance under affine maps",
+      "section": "moments",
+      "line": 19,
+      "statement": [
+        "For a square-integrable random vector \\(X\\) with mean vector \\(m\\) and covariance matrix \\(\\Sigma_{ij}=\\operatorname{Cov}(X_i,X_j)\\) , the covariance \\(\\Sigma\\) is symmetric positive semidefinite. For a deterministic real matrix \\(A\\) and vector \\(b\\) of compatible size, \\(AX+b\\) has mean \\(Am+b\\) and covariance \\(A\\Sigma A^{\\mathsf T}\\) ."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Proposition 3.6 \u2014 Markov and Chebyshev bounds",
+      "section": "moments",
+      "line": 21,
+      "statement": [
+        "For nonnegative measurable \\(Z\\) and \\(a>0\\) , \\(\\mathbb P(Z\\ge a)\\le \\mathbb E[Z]/a\\) . For square-integrable \\(X\\) this gives \\(\\mathbb P(|X-m_X|\\ge a)\\le\\operatorname{Var}(X)/a^2\\) ."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Definition 3.7 \u2014 Independence",
+      "section": "independence",
+      "line": 24,
+      "statement": [
+        "Events \\(E_1,\\ldots,E_d\\) are independent if for every nonempty index subset \\(I\\) , \\(\\mathbb P(\\bigcap_{i\\in I}E_i)=\\prod_{i\\in I}\\mathbb P(E_i)\\) . Sigma-algebras \\(\\mathcal F_1,\\ldots,\\mathcal F_d\\subseteq\\mathcal F\\) are independent if every choice \\(E_i\\in\\mathcal F_i\\) has this property. Random elements are independent if their inverse-image sigma-algebras are independent."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem 3.8 \u2014 Independence from generators",
+      "section": "independence",
+      "line": 25,
+      "statement": [
+        "For each \\(i\\) let \\(\\mathcal P_i\\) be a family of events containing \\(\\Omega\\) , closed under finite intersections and generating \\(\\mathcal F_i\\) . If the product probability identity holds for all \\(E_i\\in\\mathcal P_i\\) , then the sigma-algebras are independent."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Corollary 3.9 \u2014 Product laws and expectations",
+      "section": "independence",
+      "line": 26,
+      "statement": [
+        "The joint law of two random elements \\(X,Y\\) is their product law exactly when they are independent. The coordinate pushforwards of the joint law are their marginal laws. If they are independent, real-valued measurable \\(g,h\\) with \\(g(X),h(Y)\\) integrable satisfy \\(\\mathbb E[g(X)h(Y)]=\\mathbb E[g(X)]\\mathbb E[h(Y)]\\) ."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Figure 3.1 \u2014 Joint and marginal probabilities for two dice",
+      "section": "independence",
+      "line": 29,
+      "statement": [
+        "Largest selected face on the first die 2",
+        "Largest selected face on the second die 2",
+        "Blue squares satisfy both cutoffs. Uncrossed gray squares are possible but fall outside the event. Crosses mark impossible outcomes when the second die copies the first. Each possible ordered outcome has probability \\(1/36\\) for independent dice and \\(1/6\\) in copy mode. Both marginals are uniform in either mode."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Definition 3.10 \u2014 Standard normals and Gaussian vectors",
+      "section": "gaussian",
+      "line": 38,
+      "statement": [
+        "A standard normal variable has probability density \\(\\varphi(z)=(2\\pi)^{-1/2}e^{-z^2/2}\\) with respect to Lebesgue measure. For normalization, put \\(J=\\int_0^\\infty e^{-x^2}\\,dx\\) . In its squared integral substitute \\(y=xs\\) for each \\(x>0\\) . Tonelli permits the change of order for the nonnegative integrand, even before finiteness of \\(J\\) is known. Integration in \\(x\\) then gives",
+        "\\[J^2=\\int_0^\\infty\\int_0^\\infty x e^{-(1+s^2)x^2}\\,dx\\,ds=\\tfrac12\\int_0^\\infty(1+s^2)^{-1}\\,ds=\\pi/4.\\]",
+        "Symmetry and a linear rescaling give \\(\\int_\\mathbb R\\varphi(z)\\,dz=1\\) . A Gaussian vector is a vector with the law of \\(m+AZ\\) , where \\(m\\) and \\(A\\) are deterministic, and the coordinates of \\(Z\\) are independent standard normals. Iterating Theorem 2.12 constructs the finite product of their laws on the coordinate probability space. Rectangular matrices and zero matrices are allowed."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Proposition 3.11 \u2014 Gaussian moments and linear combinations",
+      "section": "gaussian",
+      "line": 39,
+      "statement": [
+        "A Gaussian vector \\(m+AZ\\) has mean \\(m\\) and covariance \\(AA^{\\mathsf T}\\) . Each scalar projection has a one-dimensional Gaussian law, with a point mass if its variance is zero. If \\(A^{\\mathsf T}v=0\\) , then the variable \\(v^{\\mathsf T}(m+AZ)\\) equals \\(v^{\\mathsf T}m\\) almost surely."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Theorem 3.12 \u2014 Existence and uniqueness of a Gaussian law with given moments",
+      "section": "gaussian",
+      "line": 42,
+      "statement": [
+        "For every \\(m\\in\\mathbb R^d\\) and real symmetric positive semidefinite \\(d\\) -by- \\(d\\) matrix \\(\\Sigma\\) , there is exactly one Gaussian law with mean \\(m\\) and covariance \\(\\Sigma\\) ."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "result-3-13",
+      "section": "gaussian",
+      "line": 46,
+      "statement": [
+        "Let \\((X,Y)\\) be Gaussian, with each block of positive finite dimension. The blocks are independent exactly when the cross-covariance matrix is zero."
+      ],
+      "verdict": "sound after recorded clarifications"
+    },
+    {
+      "locator": "Figure 3.2 \u2014 An affine image of the Gaussian unit contour",
+      "section": "gaussian",
+      "line": 49,
+      "statement": [
+        "Coefficient \\(b\\) of the first normal 1",
+        "Second independent normal Included Omitted",
+        "Second normal\u2019s scale \\(\\sigma\\) 1",
+        "The plot shows the image of the unit circle under the map giving \\((Z_1,bZ_1+\\sigma Z_2)\\) . The blue ellipse appears when \\(\\sigma>0\\) . The law has full plane support because the linear map is invertible and the input density is positive everywhere. At \\(\\sigma=0\\) , the orange segment lies along the support line \\(y=bx\\) . Every open interval of first coordinates has positive normal probability, so the full line is the support."
+      ],
+      "verdict": "sound after recorded clarifications"
+    }
+  ]
+}

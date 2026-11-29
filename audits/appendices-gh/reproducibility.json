@@ -1,0 +1,32 @@
+{
+  "baseline_sha256": "7834266425644f4203f73b2c087443e090de56c5cee3f0164c2b2702b1ead897",
+  "ledger_sha256": "231ff790870633b8deea82c814b567abbbf281ab7749c734b5f447f44b024060",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "node": "v22.16.0",
+  "playwright": "1.57.0",
+  "generator": "scientific.js rng, LCG modulo 2^32",
+  "seeds": [
+    0,
+    1,
+    10
+  ],
+  "draw_count": 32,
+  "comparison": "exact binary64 equality against Python integer oracle",
+  "widths": [
+    1280,
+    768,
+    390,
+    320
+  ],
+  "commands": {
+    "python build.py": 0,
+    "python tests/appendixG.py": 0,
+    "python scripts/quality_gate.py --batch textbook --stage development --structure-only": 0,
+    "node tests/numerical_test.js": 0,
+    "node --check assets/appendix-h.js": 0,
+    "python tests/appendixH.py": 0
+  },
+  "full_gate": "not rerun; historical loopback blocker remains",
+  "evidence": "audits/appendices-gh"
+}

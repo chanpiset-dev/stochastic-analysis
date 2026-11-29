@@ -62,7 +62,7 @@
         c.line(outcome, 0, outcome, 1, orange, {'stroke-dasharray': '4 3'});
         svg.append(node('circle', {cx: c.x(outcome), cy: c.y(Number(included)), r: 4, fill: orange}));
         output.dataset.included = Number(included);
-        return 'Support probability: 1/' + bins + ' · Indicator at 3/8: ' + Number(included);
+        return 'Interval probability: 1/' + bins + ' · Indicator at 3/8: ' + Number(included);
     });
 
     const random = rng(20261129);

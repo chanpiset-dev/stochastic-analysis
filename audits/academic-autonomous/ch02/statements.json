@@ -1,0 +1,238 @@
+{
+  "source": "src/chapters/02.html",
+  "sha256": "a3b2b6399ae24095494e72b8190382dd3fed8fd3f14a4ff303dbc9d0d80470e3",
+  "statements": [
+    {
+      "locator": "Definition 2.1 \u2014 Simple integral",
+      "section": "simple-integral",
+      "line": 5,
+      "statement": [
+        "For a measurable simple function \\(s:X\\to[0,\\infty)\\) , write \\(s=\\sum_{i=1}^k a_i\\mathbf1_{A_i}\\) , where the measurable sets \\(A_i\\) form a partition of \\(X\\) and all \\(a_i\\) are finite and nonnegative. Define",
+        "\\[I(s)=\\sum_{i=1}^k a_i\\mu(A_i).\\tag{2.1}\\]"
+      ]
+    },
+    {
+      "locator": "Proposition 2.2 \u2014 Refinement and simple integral rules",
+      "section": "simple-integral",
+      "line": 8,
+      "statement": [
+        "Equation 2.1 is independent of the partition. The simple integral is monotone, additive, and homogeneous for finite nonnegative scalars."
+      ]
+    },
+    {
+      "locator": "Figure 2.1 \u2014 Weighted rectangles",
+      "section": "simple-integral",
+      "line": 11,
+      "statement": [
+        "Blue and orange rectangles have widths 1/4 and 3/4. Their areas are 1/2 and 3/4, giving the integral 5/4."
+      ]
+    },
+    {
+      "locator": "Definition 2.3 \u2014 Integral by simple minorants",
+      "section": "unsigned-integral",
+      "line": 14,
+      "statement": [
+        "For a measurable \\(f:X\\to[0,\\infty]\\) , set",
+        "\\[\\int_X f\\,d\\mu=\\sup\\{I(s):s\\text{ is nonnegative simple and }s\\le f\\}.\\tag{2.2}\\]",
+        "The zero function is admissible. Enlarging the minorant family proves monotonicity. Proposition 2.2 proves agreement with Equation 2.1 on simple functions, and hence \\(\\int_X\\mathbf1_A\\,d\\mu=\\mu(A)\\) for \\(A\\in\\mathcal F\\) . For \\(A\\in\\mathcal F\\) , define \\(\\int_A f\\,d\\mu\\) by extending the restriction of \\(f\\) by zero off \\(A\\) ."
+      ]
+    },
+    {
+      "locator": "Theorem 2.4 \u2014 Monotone convergence",
+      "section": "unsigned-integral",
+      "line": 17,
+      "statement": [
+        "If measurable \\(f_n:X\\to[0,\\infty]\\) increase pointwise to \\(f\\) , then \\(\\int_X f_n\\,d\\mu\\uparrow\\int_X f\\,d\\mu\\) ."
+      ]
+    },
+    {
+      "locator": "Corollary 2.5 \u2014 Linearity on the nonnegative cone",
+      "section": "unsigned-integral",
+      "line": 21,
+      "statement": [
+        "The nonnegative integral is additive and homogeneous for finite nonnegative scalars. For nonnegative measurable functions \\(f_j\\) , the integral of their countable sum is the sum of their integrals."
+      ]
+    },
+    {
+      "locator": "Theorem 2.6 \u2014 Fatou's lemma",
+      "section": "unsigned-integral",
+      "line": 22,
+      "statement": [
+        "For measurable \\(f_n:X\\to[0,\\infty]\\) ,",
+        "\\[\\int_X\\liminf_n f_n\\,d\\mu\\le\\liminf_n\\int_X f_n\\,d\\mu.\\tag{2.4}\\]"
+      ]
+    },
+    {
+      "locator": "Figure 2.2 \u2014 Increasing lower steps for the square function",
+      "section": "unsigned-integral",
+      "line": 25,
+      "statement": [
+        "Dyadic level 2",
+        "Blue step heights are sampled at the left endpoints of dyadic intervals. Filled and hollow markers show the included and excluded endpoints. The step areas approach 1/3 from below."
+      ]
+    },
+    {
+      "locator": "Figure 2.3 \u2014 A shrinking spike with constant mass",
+      "section": "unsigned-integral",
+      "line": 27,
+      "statement": [
+        "Spike index 2",
+        "As the index increases, the width is its reciprocal and the height is the index. The open left endpoint keeps the value at zero fixed. The area is always 1."
+      ]
+    },
+    {
+      "locator": "Definition 2.7 \u2014 Signed integral and integrability",
+      "section": "signed-integral",
+      "line": 30,
+      "statement": [
+        "For measurable \\(f:X\\to[-\\infty,\\infty]\\) , set \\(f^+=\\max(f,0)\\) and \\(f^-=\\max(-f,0)\\) . Define \\(\\int_X f\\,d\\mu=\\int_X f^+\\,d\\mu-\\int_X f^-\\,d\\mu\\) when at least one term is finite. If both terms are infinite, the signed integral is undefined. A function is integrable when \\(\\int_X|f|\\,d\\mu<\\infty\\) . The space \\(L^1(\\mu)\\) consists of integrable functions modulo equality outside a measurable null set."
+      ]
+    },
+    {
+      "locator": "Proposition 2.8 \u2014 Null sets and the triangle inequality",
+      "section": "signed-integral",
+      "line": 31,
+      "statement": [
+        "For measurable functions, equalities outside a measurable null set preserve integrals when defined. Arbitrary changes on a null set need not preserve measurability unless the space is complete. Integrable functions are finite almost everywhere, their integral is linear, and \\(|\\int_X f\\,d\\mu|\\le\\int_X|f|\\,d\\mu\\) ."
+      ]
+    },
+    {
+      "locator": "Theorem 2.9 \u2014 Dominated convergence",
+      "section": "signed-integral",
+      "line": 34,
+      "statement": [
+        "Suppose measurable real \\(f_n\\) converge almost everywhere to a measurable \\(f\\) and satisfy \\(|f_n|\\le g\\) almost everywhere for a nonnegative integrable \\(g\\) . Then \\(f\\) is integrable, \\(\\int_X|f_n-f|\\,d\\mu\\to0\\) , and the integrals of \\(f_n\\) converge to the integral of \\(f\\) . If only the almost-everywhere existence of the limit is given, a measurable limit representative may be chosen."
+      ]
+    },
+    {
+      "locator": "Figure 2.4 \u2014 Positive and negative contributions",
+      "section": "signed-integral",
+      "line": 37,
+      "statement": [
+        "For the line through zero at the midpoint, the blue and orange triangles have equal area 1/8. The signed integral is zero."
+      ]
+    },
+    {
+      "locator": "Figure 2.5 \u2014 A common integrable envelope",
+      "section": "signed-integral",
+      "line": 38,
+      "statement": [
+        "Power 2",
+        "The blue curve is the selected power of the input. The dashed line is the constant bound 1. The integral is the reciprocal of one plus the selected exponent. The value at the right endpoint does not affect convergence almost everywhere to zero."
+      ]
+    },
+    {
+      "locator": "Proposition 2.10 \u2014 Agreement on compact intervals",
+      "section": "riemann",
+      "line": 41,
+      "statement": [
+        "Every bounded Riemann-integrable function on \\([a,b]\\) is integrable for completed Lebesgue measure there, with the same integral."
+      ]
+    },
+    {
+      "locator": "Figure 2.6 \u2014 Vertical slices and horizontal levels",
+      "section": "riemann",
+      "line": 43,
+      "statement": [
+        "The left plot partitions the input domain into quarters and uses lower heights. The right plot partitions the value range into levels and counts the lengths of the sets above each level. Both approximations increase to the same area when their grids are refined dyadically."
+      ]
+    },
+    {
+      "locator": "Definition 2.11 \u2014 Products and sections",
+      "section": "products",
+      "line": 46,
+      "statement": [
+        "For two measure spaces \\((X,\\mathcal F,\\mu)\\) and \\((Y,\\mathcal G,\\nu)\\) , the product sigma-algebra \\(\\mathcal F\\otimes\\mathcal G\\) is generated by rectangles \\(A\\times B\\) with \\(A\\in\\mathcal F\\) and \\(B\\in\\mathcal G\\) . The section of \\(E\\subseteq X\\times Y\\) at \\(x\\in X\\) is \\(E_x=\\{y:(x,y)\\in E\\}\\) ; at \\(y\\in Y\\) write \\(E^y=\\{x:(x,y)\\in E\\}\\) . A measure is sigma-finite if the space admits a countable measurable cover by finite-measure sets."
+      ]
+    },
+    {
+      "locator": "Theorem 2.12 \u2014 Product measure from section integrals",
+      "section": "products",
+      "line": 47,
+      "statement": [
+        "For sigma-finite \\(\\mu\\) and \\(\\nu\\) , there is a unique measure \\(\\mu\\otimes\\nu\\) on the product sigma-algebra taking value \\(\\mu(A)\\nu(B)\\) on each measurable rectangle, with \\(0\\cdot\\infty=0\\) as in the chapter convention. For all product-measurable \\(E\\) , the sections and their measures are measurable in the appropriate spaces, and",
+        "\\[(\\mu\\otimes\\nu)(E)=\\int_X\\nu(E_x)\\,d\\mu(x)=\\int_Y\\mu(E^y)\\,d\\nu(y).\\tag{2.7}\\]"
+      ]
+    },
+    {
+      "locator": "Theorem 2.13 \u2014 Tonelli's theorem",
+      "section": "products",
+      "line": 52,
+      "statement": [
+        "Under the hypotheses of Theorem 2.12, a product-measurable \\(f:X\\times Y\\to[0,\\infty]\\) has measurable sections and measurable section integrals. Its product integral equals either iterated integral, including when their common value is infinite."
+      ]
+    },
+    {
+      "locator": "Figure 2.7 \u2014 Sections of the unit triangle",
+      "section": "products",
+      "line": 56,
+      "statement": [
+        "Section position in percent 50",
+        "The orange vertical segment has length equal to its horizontal coordinate. Its integral over the unit interval gives the area 1/2."
+      ]
+    },
+    {
+      "locator": "Theorem 2.14 \u2014 Integrating a signed function by sections",
+      "section": "fubini",
+      "line": 59,
+      "statement": [
+        "Under the sigma-finiteness assumptions of Theorem 2.12, let product-measurable \\(f:X\\times Y\\to[-\\infty,\\infty]\\) satisfy \\(\\int |f|\\,d(\\mu\\otimes\\nu)<\\infty\\) . The section at \\(x\\) is integrable for \\(\\mu\\) -almost every \\(x\\) , and the section at \\(y\\) is integrable for \\(\\nu\\) -almost every \\(y\\) . Assigning zero to its signed section integral on the exceptional null set gives an integrable measurable function. Integrating that function in either direction gives the product integral of \\(f\\) ."
+      ]
+    },
+    {
+      "locator": "Theorem 2.15 \u2014 Pushforward integral",
+      "section": "pushforward-integral",
+      "line": 64,
+      "statement": [
+        "Let \\((X,\\mathcal F,\\mu)\\) be a measure space and \\((Y,\\mathcal G)\\) a measurable space. Let \\(T:(X,\\mathcal F)\\to(Y,\\mathcal G)\\) be measurable, and let \\(T_\\#\\mu(B)=\\mu(T^{-1}(B))\\) . For every nonnegative measurable \\(g\\) ,",
+        "\\[\\int_Y g\\,d(T_\\#\\mu)=\\int_X g\\circ T\\,d\\mu.\\tag{2.8}\\]",
+        "The same equality holds for integrable signed \\(g\\) , and \\(g\\) is integrable with respect to \\(T_\\#\\mu\\) exactly when \\(g\\circ T\\) is integrable with respect to \\(\\mu\\) ."
+      ]
+    },
+    {
+      "section": "simple-integral",
+      "line": 4,
+      "statement": "Throughout, \\((X,\\mathcal F,\\mu)\\) is a measure space. We use \\(0\\cdot\\infty=0\\) in nonnegative products."
+    },
+    {
+      "section": "simple-integral",
+      "line": 10,
+      "statement": "For example, on \\([0,1]\\) with Lebesgue measure, the function that takes value \\(2\\) on \\([0,1/4)\\) and \\(1\\) on \\([1/4,1]\\) has integral \\(2/4+3/4=5/4\\) ."
+    },
+    {
+      "section": "unsigned-integral",
+      "line": 26,
+      "statement": "On \\([0,1]\\) , the spike \\(f_n=n\\mathbf1_{(0,1/n]}\\) has integral \\(1\\) . Every fixed point eventually lies outside the nonzero interval \\((0,1/n]\\) . Its pointwise limit is zero, so Fatou's inequality is strict."
+    },
+    {
+      "section": "riemann",
+      "line": 43,
+      "statement": "The indicator of the rationals in \\([0,1]\\) has Lebesgue integral zero. Every nondegenerate interval contains both rational and irrational numbers, so its lower Darboux sums are zero and its upper sums are one."
+    },
+    {
+      "section": "products",
+      "line": 54,
+      "statement": "For two copies of the Lebesgue unit interval, the triangle \\(E=\\{(x,y)\\in[0,1]^2:y\\le x\\}\\) is product-measurable because the coordinate projections are measurable and their difference \\(y-x\\) is measurable by Proposition 1.15. Its vertical section has length \\(x\\) , and its horizontal section length \\(1-y\\) . Both iterated integrals are \\(1/2\\) , by the Riemann comparison in Proposition 2.10."
+    },
+    {
+      "section": "products",
+      "line": 55,
+      "statement": "Sigma-finiteness is essential for a general interchange theorem. Take completed Lebesgue measure in the first copy of \\([0,1]\\) and counting measure on the full power set in the second copy. Counting measure here is not sigma-finite because its finite-measure sets are finite and their countable unions are countable. The diagonal is product-measurable since both coordinate maps are Borel measurable and their difference is measurable. Integrating its indicator in the second variable first gives one at each first coordinate, and hence total one. Integrating in the first variable first gives zero at each second coordinate, and hence total zero."
+    },
+    {
+      "section": "fubini",
+      "line": 61,
+      "statement": "Absolute integrability cannot be dropped. On two copies of the positive integers with counting measure, let \\(f(i,j)=\\mathbf1_{\\{j=i\\}}-\\mathbf1_{\\{j=i+1\\}}\\) . Each row sums to zero. The first column sums to one and every later column sums to zero. Thus the two iterated integrals are zero and one, even though each section has finite support. The integral of \\(|f|\\) is infinite because there are two nonzero entries in every row."
+    },
+    {
+      "section": "pushforward-integral",
+      "line": 68,
+      "statement": "For the square map on the Lebesgue unit interval, the integral of the identity against its pushforward is \\(\\int_0^1 x^2\\,dx=1/3\\) by Proposition 2.10. In probability, this computation evaluates an expectation using the distribution of the transformed variable."
+    },
+    {
+      "section": "integration-takeaways",
+      "line": 72,
+      "statement": "Further reading: Terence Tao, An Introduction to Measure Theory , author\u2019s preliminary version, sections 1.3, 1.4 and 1.7. The source ledger records the inspected results and the differences in presentation."
+    }
+  ]
+}
