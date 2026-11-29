@@ -618,8 +618,9 @@
       "depends": [
         "ch09-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered Chapter 9 variation-by-mesh figure; exact moments, path nesting, variation sums and keyboard reset passed at four widths."
     },
     {
       "id": "ch09-validate",

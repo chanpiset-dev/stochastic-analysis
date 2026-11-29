@@ -116,3 +116,5 @@ Chapter 8 passed the full local development gate and unlocked Chapter 9. Exact B
 Chapter 9 drafted with scaling, the sharp Hölder threshold, nowhere differentiability, deterministic quadratic variation and infinite total variation.
 
 Chapter 9 independent review complete. Implement the variation-by-mesh figure and validate next.
+
+Chapter 9 registered. Targeted four-width variation tests passed, including analytic mean and variance and nested seeded partitions. Full development gate running. GitHub development and PR artifact workflows passed for Chapter 8 source ec0be41.
