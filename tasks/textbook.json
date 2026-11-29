@@ -970,8 +970,9 @@
         "ch10-validate",
         "appB-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original manuscript in src/chapters/18.html."
     },
     {
       "id": "ch18-review",
