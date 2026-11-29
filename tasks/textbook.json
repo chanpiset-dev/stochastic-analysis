@@ -409,8 +409,9 @@
       "depends": [
         "appE-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered Appendix E with seeded Monte Carlo figure and exact benchmark suite."
     },
     {
       "id": "appE-validate",
@@ -418,8 +419,9 @@
       "depends": [
         "appE-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Recovered successful full development gate and verified tested implementation files byte-for-byte. Four-width seeded replay, variance, keyboard and expanded-math evidence in audits/appendixE-review.md and audits/appendixE-browser-results.json."
     },
     {
       "id": "ch05-manuscript",
