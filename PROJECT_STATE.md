@@ -90,3 +90,5 @@ Chapter 6 manuscript drafted with discrete optional sampling, maximal inequaliti
 Chapter 6 independent review is complete. Implement and validate the stopped walk and exact maximal bound figure next.
 
 Chapter 6 is registered. Exact walk trajectories, stopped mean, crossing probabilities and Doob bound passed targeted browser tests at four widths. Full gate running.
+
+Chapter 6 passed the full local development gate. Part I is eligible for integrated preview. Coverage and cross-page evidence are in audits/part01-preview.md.

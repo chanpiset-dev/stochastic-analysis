@@ -504,8 +504,9 @@
       "depends": [
         "ch06-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full local development gate passed on a81558a; four-width exact stopped-walk and maximal bound, expanded math and appendix regression. See audits/chapter06-review.md."
     },
     {
       "id": "ch07-manuscript",
