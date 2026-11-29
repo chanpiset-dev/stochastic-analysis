@@ -1,0 +1,4236 @@
+[
+  {
+    "unit": "ch01",
+    "source": "src/chapters/01.html",
+    "sha256": "98a2877e27a5fb864b999a05ec05a298b7f9fec1c3b944aa594f220372b5e505",
+    "recovered_sha256": "98a2877e27a5fb864b999a05ec05a298b7f9fec1c3b944aa594f220372b5e505",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/verification-ch01-ch03.md",
+    "current_review_sha256": "746412bc7acdbf3b3790d7ebff9a678f4818641ee6ce0467a18bffbda5268fd4",
+    "current_review_revision_matches": true,
+    "review_mentions": 4,
+    "adversarial_reviewer_hashes": [
+      "98a2877e27a5fb864b999a05ec05a298b7f9fec1c3b944aa594f220372b5e505",
+      "98a2877e27a5fb864b999a05ec05a298b7f9fec1c3b944aa594f220372b5e505"
+    ],
+    "record_hashes": {
+      "inventory": "9c76227f24f258f1c90a2083897734a8470bc43df7630a786b4d75a0ead2d537",
+      "first_pass": "8c28a7ed815e503e385a25d6d5497fa94aa8fed1b4eb1d194bb803abbeb7f635",
+      "adversarial": "dfb3a3e75d541d8b26ae94bee91d45235e4dc5d34d5d48d9eb8ea8d6f0d7cb5b"
+    },
+    "inventory_entries": 74,
+    "statements": [
+      {
+        "id": "1.1",
+        "title": "Definition 1.1 — Power set",
+        "line": 2,
+        "inventoried": true,
+        "review_references": [
+          7,
+          9
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.1",
+        "title": "Proposition 1.1 — De Morgan identities",
+        "line": 2,
+        "inventoried": true,
+        "review_references": [
+          7,
+          9
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.2",
+        "title": "Definition 1.2 — Set limits",
+        "line": 2,
+        "inventoried": true,
+        "review_references": [
+          7,
+          10
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.1",
+        "title": "Example 1.1.",
+        "line": 2,
+        "inventoried": true,
+        "review_references": [
+          7,
+          9
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.3",
+        "title": "Definition 1.3 — Sigma-algebra",
+        "line": 3,
+        "inventoried": true,
+        "review_references": [
+          7,
+          11
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.2",
+        "title": "Example 1.2.",
+        "line": 3,
+        "inventoried": true,
+        "review_references": [
+          7,
+          10
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.2",
+        "title": "Theorem 1.2 — Generated sigma-algebra",
+        "line": 3,
+        "inventoried": true,
+        "review_references": [
+          7,
+          10
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.4",
+        "title": "Definition 1.4 — Borel sigma-algebra",
+        "line": 4,
+        "inventoried": true,
+        "review_references": [
+          7,
+          12
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.3",
+        "title": "Example 1.3.",
+        "line": 4,
+        "inventoried": true,
+        "review_references": [
+          7,
+          11
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.3",
+        "title": "Proposition 1.3 — Countable generators",
+        "line": 4,
+        "inventoried": true,
+        "review_references": [
+          7,
+          11
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.5",
+        "title": "Definition 1.5 — Measure",
+        "line": 5,
+        "inventoried": true,
+        "review_references": [
+          7,
+          13
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.4",
+        "title": "Example 1.4.",
+        "line": 5,
+        "inventoried": true,
+        "review_references": [
+          7,
+          12
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.4",
+        "title": "Proposition 1.4 — Basic properties",
+        "line": 5,
+        "inventoried": true,
+        "review_references": [
+          7,
+          12
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.5",
+        "title": "Theorem 1.5 — Continuity of measure",
+        "line": 5,
+        "inventoried": true,
+        "review_references": [
+          7,
+          13
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.1",
+        "title": "Remark 1.1.",
+        "line": 5,
+        "inventoried": true,
+        "review_references": [
+          7,
+          9
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.6",
+        "title": "Definition 1.6 — Outer measure",
+        "line": 6,
+        "inventoried": true,
+        "review_references": [
+          7,
+          14
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.5",
+        "title": "Example 1.5.",
+        "line": 6,
+        "inventoried": true,
+        "review_references": [
+          7,
+          13
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.6",
+        "title": "Proposition 1.6 — Cover construction",
+        "line": 6,
+        "inventoried": true,
+        "review_references": [
+          7,
+          14
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.7",
+        "title": "Definition 1.7 — Carathéodory measurability",
+        "line": 7,
+        "inventoried": true,
+        "review_references": [
+          7,
+          15
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.6",
+        "title": "Example 1.6.",
+        "line": 7,
+        "inventoried": true,
+        "review_references": [
+          7,
+          14
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.7",
+        "title": "Theorem 1.7 — Carathéodory lemma",
+        "line": 7,
+        "inventoried": true,
+        "review_references": [
+          7,
+          15
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.8",
+        "title": "Definition 1.8 — Ring and premeasure",
+        "line": 8,
+        "inventoried": true,
+        "review_references": [
+          7,
+          16,
+          19
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.7",
+        "title": "Example 1.7.",
+        "line": 8,
+        "inventoried": true,
+        "review_references": [
+          7,
+          15
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.8",
+        "title": "Theorem 1.8 — Extension theorem",
+        "line": 8,
+        "inventoried": true,
+        "review_references": [
+          7,
+          16,
+          19
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.9",
+        "title": "Lemma 1.9 — Pi-lambda lemma",
+        "line": 8,
+        "inventoried": true,
+        "review_references": [
+          7,
+          17
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.8",
+        "title": "Example 1.8.",
+        "line": 9,
+        "inventoried": true,
+        "review_references": [
+          7,
+          16,
+          19
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.10",
+        "title": "Proposition 1.10 — Box premeasure",
+        "line": 9,
+        "inventoried": true,
+        "review_references": [
+          7,
+          18
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.11",
+        "title": "Theorem 1.11 — Lebesgue measure on Borel sets",
+        "line": 9,
+        "inventoried": true,
+        "review_references": [
+          7,
+          19
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.2",
+        "title": "Remark 1.2.",
+        "line": 9,
+        "inventoried": true,
+        "review_references": [
+          7,
+          10
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.9",
+        "title": "Definition 1.9 — Complete measure",
+        "line": 10,
+        "inventoried": true,
+        "review_references": [
+          7,
+          17
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.9",
+        "title": "Example 1.9.",
+        "line": 10,
+        "inventoried": true,
+        "review_references": [
+          7,
+          17
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.12",
+        "title": "Theorem 1.12 — Completion",
+        "line": 10,
+        "inventoried": true,
+        "review_references": [
+          7,
+          20
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.3",
+        "title": "Remark 1.3.",
+        "line": 10,
+        "inventoried": true,
+        "review_references": [
+          7,
+          11
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.10",
+        "title": "Example 1.10.",
+        "line": 11,
+        "inventoried": true,
+        "review_references": [
+          7,
+          18
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.13",
+        "title": "Theorem 1.13 — Vitali construction",
+        "line": 11,
+        "inventoried": true,
+        "review_references": [
+          21
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.10",
+        "title": "Definition 1.10 — Measurable mapping",
+        "line": 12,
+        "inventoried": true,
+        "review_references": [
+          7,
+          18
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.11",
+        "title": "Example 1.11.",
+        "line": 12,
+        "inventoried": true,
+        "review_references": [
+          7,
+          19
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.14",
+        "title": "Proposition 1.14 — Generator criterion",
+        "line": 12,
+        "inventoried": true,
+        "review_references": [
+          22
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.15",
+        "title": "Proposition 1.15 — Closure of measurable functions",
+        "line": 12,
+        "inventoried": true,
+        "review_references": [
+          23
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.16",
+        "title": "Proposition 1.16 — Measurability on a finite partition",
+        "line": 13,
+        "inventoried": true,
+        "review_references": [
+          24
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.11",
+        "title": "Definition 1.11 — Simple function",
+        "line": 13,
+        "inventoried": true,
+        "review_references": [
+          7,
+          19
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.12",
+        "title": "Example 1.12.",
+        "line": 13,
+        "inventoried": true,
+        "review_references": [
+          7,
+          20
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.17",
+        "title": "Theorem 1.17 — Monotone approximation",
+        "line": 13,
+        "inventoried": true,
+        "review_references": [
+          25
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.12",
+        "title": "Definition 1.12 — Probability space and pushforward",
+        "line": 14,
+        "inventoried": true,
+        "review_references": [
+          7,
+          20
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.13",
+        "title": "Example 1.13.",
+        "line": 14,
+        "inventoried": true,
+        "review_references": [
+          21
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.18",
+        "title": "Proposition 1.18 — Pushforward measure",
+        "line": 14,
+        "inventoried": true,
+        "review_references": [
+          26
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.14",
+        "title": "Example 1.14.",
+        "line": 15,
+        "inventoried": true,
+        "review_references": [
+          22
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "1.19",
+        "title": "Theorem 1.19 — Agreement with the outer-measure construction",
+        "line": 15,
+        "inventoried": true,
+        "review_references": [
+          27
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "pending",
+      "adversarial": "passed",
+      "technical": "pending",
+      "external_mapping": "pending"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch02",
+    "source": "src/chapters/02.html",
+    "sha256": "a3b2b6399ae24095494e72b8190382dd3fed8fd3f14a4ff303dbc9d0d80470e3",
+    "recovered_sha256": "a3b2b6399ae24095494e72b8190382dd3fed8fd3f14a4ff303dbc9d0d80470e3",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/verification-ch01-ch03.md",
+    "current_review_sha256": "746412bc7acdbf3b3790d7ebff9a678f4818641ee6ce0467a18bffbda5268fd4",
+    "current_review_revision_matches": true,
+    "review_mentions": 2,
+    "adversarial_reviewer_hashes": [
+      "a3b2b6399ae24095494e72b8190382dd3fed8fd3f14a4ff303dbc9d0d80470e3",
+      "a3b2b6399ae24095494e72b8190382dd3fed8fd3f14a4ff303dbc9d0d80470e3"
+    ],
+    "record_hashes": {
+      "inventory": "d0d0c7ede527656982d0a94d59be3b32c50d435efddb9f3bc8f20256bd866c4a",
+      "first_pass": "590f6fc1829446f07cd5731fe1e0d4ac61f48041277a66fffa85c7feb6ad6584",
+      "adversarial": "1db40b9ebed4b35014305da637402778003a91b576efec01acefc5df56a72c2c"
+    },
+    "inventory_entries": 31,
+    "statements": [
+      {
+        "id": "2.1",
+        "title": "Definition 2.1 — Simple integral",
+        "line": 5,
+        "inventoried": true,
+        "review_references": [
+          31
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "2.2",
+        "title": "Proposition 2.2 — Refinement and simple integral rules",
+        "line": 8,
+        "inventoried": true,
+        "review_references": [
+          33
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "2.3",
+        "title": "Definition 2.3 — Integral by simple minorants",
+        "line": 14,
+        "inventoried": true,
+        "review_references": [
+          31
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "2.4",
+        "title": "Theorem 2.4 — Monotone convergence",
+        "line": 17,
+        "inventoried": true,
+        "review_references": [
+          34,
+          35,
+          36
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "2.5",
+        "title": "Corollary 2.5 — Linearity on the nonnegative cone",
+        "line": 21,
+        "inventoried": true,
+        "review_references": [
+          35
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "2.6",
+        "title": "Theorem 2.6 — Fatou's lemma",
+        "line": 22,
+        "inventoried": true,
+        "review_references": [
+          36
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "2.7",
+        "title": "Definition 2.7 — Signed integral and integrability",
+        "line": 30,
+        "inventoried": true,
+        "review_references": [
+          31
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "2.8",
+        "title": "Proposition 2.8 — Null sets and the triangle inequality",
+        "line": 31,
+        "inventoried": true,
+        "review_references": [
+          37
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "2.9",
+        "title": "Theorem 2.9 — Dominated convergence",
+        "line": 34,
+        "inventoried": true,
+        "review_references": [
+          38
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "2.10",
+        "title": "Proposition 2.10 — Agreement on compact intervals",
+        "line": 41,
+        "inventoried": true,
+        "review_references": [
+          39
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "2.11",
+        "title": "Definition 2.11 — Products and sections",
+        "line": 46,
+        "inventoried": true,
+        "review_references": [
+          31
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "2.12",
+        "title": "Theorem 2.12 — Product measure from section integrals",
+        "line": 47,
+        "inventoried": true,
+        "review_references": [
+          40
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "2.13",
+        "title": "Theorem 2.13 — Tonelli's theorem",
+        "line": 52,
+        "inventoried": true,
+        "review_references": [
+          41,
+          42
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "2.14",
+        "title": "Theorem 2.14 — Integrating a signed function by sections",
+        "line": 59,
+        "inventoried": true,
+        "review_references": [
+          42
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "2.15",
+        "title": "Theorem 2.15 — Pushforward integral",
+        "line": 64,
+        "inventoried": true,
+        "review_references": [
+          43,
+          47
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "pending",
+      "adversarial": "passed",
+      "technical": "pending",
+      "external_mapping": "pending"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch03",
+    "source": "src/chapters/03.html",
+    "sha256": "b46ac890d8508835f854c9037223f0fb4fcb833a4c1cac4b9e09cd4f15ac49d1",
+    "recovered_sha256": "b46ac890d8508835f854c9037223f0fb4fcb833a4c1cac4b9e09cd4f15ac49d1",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/verification-ch01-ch03.md",
+    "current_review_sha256": "746412bc7acdbf3b3790d7ebff9a678f4818641ee6ce0467a18bffbda5268fd4",
+    "current_review_revision_matches": true,
+    "review_mentions": 12,
+    "adversarial_reviewer_hashes": [
+      "ae998802541c56e7e4363839a8d0de013d3dfc01797a76586ecbed5131ca1909",
+      "b46ac890d8508835f854c9037223f0fb4fcb833a4c1cac4b9e09cd4f15ac49d1",
+      "ddf5cc490e0d4abbb113b5b430cd3eccfdbd1e299d96181d3900025e6bcf724a"
+    ],
+    "record_hashes": {
+      "inventory": "b296feb375c6fa029f2088b9cf0d5a268d6597d3581a6b0455816b7c20e01319",
+      "first_pass": "73eca6d03d7f78f23fcdcf53c373dce48884ac12a27cb5e4a09c8b7c2925c8db",
+      "adversarial": "20032c203f8bc8c0604fd1f2ba0be9124e6ae996f0cdc7fe3a8321ece79c962c"
+    },
+    "inventory_entries": 15,
+    "statements": [
+      {
+        "id": "3.1",
+        "title": "Definition 3.1 — Probability space and law",
+        "line": 4,
+        "inventoried": true,
+        "review_references": [
+          47
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "3.2",
+        "title": "Proposition 3.2 — Expectation from the law",
+        "line": 5,
+        "inventoried": true,
+        "review_references": [
+          47
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "3.3",
+        "title": "Theorem 3.3 — Construction and uniqueness from a CDF",
+        "line": 11,
+        "inventoried": true,
+        "review_references": [
+          48
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "3.4",
+        "title": "Definition 3.4 — Moments",
+        "line": 18,
+        "inventoried": true,
+        "review_references": [
+          49
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "3.5",
+        "title": "Proposition 3.5 — Covariance under affine maps",
+        "line": 19,
+        "inventoried": true,
+        "review_references": [
+          49
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "3.6",
+        "title": "Proposition 3.6 — Markov and Chebyshev bounds",
+        "line": 21,
+        "inventoried": true,
+        "review_references": [
+          49
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "3.7",
+        "title": "Definition 3.7 — Independence",
+        "line": 24,
+        "inventoried": true,
+        "review_references": [
+          50
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "3.8",
+        "title": "Theorem 3.8 — Independence from generators",
+        "line": 25,
+        "inventoried": true,
+        "review_references": [
+          50
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "3.9",
+        "title": "Corollary 3.9 — Product laws and expectations",
+        "line": 26,
+        "inventoried": true,
+        "review_references": [
+          50
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "3.10",
+        "title": "Definition 3.10 — Standard normals and Gaussian vectors",
+        "line": 38,
+        "inventoried": true,
+        "review_references": [
+          51
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "3.11",
+        "title": "Proposition 3.11 — Gaussian moments and linear combinations",
+        "line": 39,
+        "inventoried": true,
+        "review_references": [
+          51
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "3.12",
+        "title": "Theorem 3.12 — Existence and uniqueness of a Gaussian law with given moments",
+        "line": 42,
+        "inventoried": true,
+        "review_references": [
+          52,
+          53
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "3.13",
+        "title": "Corollary 3.13 — Independence of jointly Gaussian blocks",
+        "line": 46,
+        "inventoried": true,
+        "review_references": [
+          53
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "in_progress",
+      "adversarial": "passed",
+      "technical": "in_progress",
+      "external_mapping": "blocked"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch04",
+    "source": "src/chapters/04.html",
+    "sha256": "2358ff50988d18fa176506b7cb83511444ea3450c92a8d0de88958d2630d73a4",
+    "recovered_sha256": "2358ff50988d18fa176506b7cb83511444ea3450c92a8d0de88958d2630d73a4",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/adversarial-ch04-ch11.md",
+    "current_review_sha256": "ad9aeab59a8399b8be361e199f6149c19f52119bf18b0602a12a166bb2fc30c9",
+    "current_review_revision_matches": true,
+    "review_mentions": 8,
+    "adversarial_reviewer_hashes": [
+      "2358ff50988d18fa176506b7cb83511444ea3450c92a8d0de88958d2630d73a4",
+      "2358ff50988d18fa176506b7cb83511444ea3450c92a8d0de88958d2630d73a4",
+      "7451355ff9ed39f53e6a15d27593f9c5a37146874a786a252734b4914cd9817d"
+    ],
+    "record_hashes": {
+      "inventory": "727ed64fd40bb1b1539b97617c9220343b5442b30efcd3c7d5fed898320cfe36",
+      "first_pass": "dabf9242532fc9ac67130f9a5d385bea8d25808081c905ac884c583b583a9c47",
+      "adversarial": "81ef71299a718c11e59d95e4e5d26ef7995798081d77e889ee22a2e22ae5cd85"
+    },
+    "inventory_entries": 14,
+    "statements": [
+      {
+        "id": "4.1",
+        "title": "Definition 4.1 — Modes of convergence for real random variables",
+        "line": 4,
+        "inventoried": true,
+        "review_references": [
+          24
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "4.2",
+        "title": "Proposition 4.2 — Basic implications",
+        "line": 9,
+        "inventoried": true,
+        "review_references": [
+          24,
+          26
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "4.3",
+        "title": "Theorem 4.3 — Borel–Cantelli",
+        "line": 20,
+        "inventoried": true,
+        "review_references": [
+          25,
+          26,
+          29,
+          31
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "4.4",
+        "title": "Proposition 4.4 — Subsequence characterization",
+        "line": 22,
+        "inventoried": true,
+        "review_references": [
+          26,
+          31
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "4.5",
+        "title": "Definition 4.5 — Uniform integrability",
+        "line": 25,
+        "inventoried": true,
+        "review_references": [
+          27
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "4.6",
+        "title": "Theorem 4.6 — Uniform integrability and convergence in mean",
+        "line": 26,
+        "inventoried": true,
+        "review_references": [
+          27,
+          59
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "4.7",
+        "title": "Lemma 4.7 — Maximal variance bound",
+        "line": 30,
+        "inventoried": true,
+        "review_references": [
+          28,
+          29
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "4.8",
+        "title": "Theorem 4.8 — Strong and weak laws for integrable samples",
+        "line": 33,
+        "inventoried": true,
+        "review_references": [
+          29
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "4.9",
+        "title": "Lemma 4.9 — Bounded continuous tests and tight subsequences",
+        "line": 39,
+        "inventoried": true,
+        "review_references": [
+          30,
+          32
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "4.10",
+        "title": "Lemma 4.10 — Characteristic functions distinguish laws",
+        "line": 41,
+        "inventoried": true,
+        "review_references": [
+          31,
+          32
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "4.11",
+        "title": "Theorem 4.11 — Central limit theorem",
+        "line": 50,
+        "inventoried": true,
+        "review_references": [
+          32
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "in_progress",
+      "adversarial": "passed",
+      "technical": "passed",
+      "external_mapping": "blocked"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch05",
+    "source": "src/chapters/05.html",
+    "sha256": "dab88e21e75ba92220d89781011f67f749bc20224a9297b478b4115b442a45c5",
+    "recovered_sha256": "dab88e21e75ba92220d89781011f67f749bc20224a9297b478b4115b442a45c5",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/adversarial-ch04-ch11.md",
+    "current_review_sha256": "ad9aeab59a8399b8be361e199f6149c19f52119bf18b0602a12a166bb2fc30c9",
+    "current_review_revision_matches": true,
+    "review_mentions": 8,
+    "adversarial_reviewer_hashes": [
+      "d25e59f92cd97a48aab8d69037734a5302dec612f1cef77843d110a253034a98",
+      "dab88e21e75ba92220d89781011f67f749bc20224a9297b478b4115b442a45c5",
+      "0fef40d036f439868cccd7c595a57610c89061ff0f3ae10d8c9e0fcc90791c5a"
+    ],
+    "record_hashes": {
+      "inventory": "2d1426208f9e83c9988936014229ab41c9780c6cc3c8a317e510620a5fb3a5ea",
+      "first_pass": "312fa504dd1b07b7828456da7b3a0eb0ed3dc5740fd3204868d52e78adf38674",
+      "adversarial": "85b50ea0ec150d02dfa599c701be267298c30c8ba6e97ac9dc6ae317eb7659d5"
+    },
+    "inventory_entries": 9,
+    "statements": [
+      {
+        "id": "5.1",
+        "title": "Theorem 5.1 — Radon–Nikodym theorem",
+        "line": 4,
+        "inventoried": true,
+        "review_references": [
+          38
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "5.2",
+        "title": "Theorem 5.2 — Existence and characterization",
+        "line": 13,
+        "inventoried": true,
+        "review_references": [
+          39
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "5.3",
+        "title": "Proposition 5.3 — Linearity, order and the tower rule",
+        "line": 17,
+        "inventoried": true,
+        "review_references": [
+          40
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "5.4",
+        "title": "Proposition 5.4 — Taking out a measurable factor",
+        "line": 20,
+        "inventoried": true,
+        "review_references": [
+          41
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "5.5",
+        "title": "Theorem 5.5 — Conditional Jensen inequality",
+        "line": 24,
+        "inventoried": true,
+        "review_references": [
+          42
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "5.6",
+        "title": "Definition 5.6 — Conditional independence",
+        "line": 26,
+        "inventoried": true,
+        "review_references": [
+          43
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "5.7",
+        "title": "Proposition 5.7 — A formula using a joint density",
+        "line": 36,
+        "inventoried": true,
+        "review_references": [
+          44
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "5.8",
+        "title": "Definition 5.8 — Filtration and adaptedness",
+        "line": 41,
+        "inventoried": true,
+        "review_references": [
+          45
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "passed",
+      "adversarial": "passed",
+      "technical": "in_progress",
+      "external_mapping": "blocked"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch06",
+    "source": "src/chapters/06.html",
+    "sha256": "4c2a14f6c6b7b39dba500e2fe175d85563b67b0d87ec46a0476f4413c90140a2",
+    "recovered_sha256": "4c2a14f6c6b7b39dba500e2fe175d85563b67b0d87ec46a0476f4413c90140a2",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/adversarial-ch04-ch11.md",
+    "current_review_sha256": "ad9aeab59a8399b8be361e199f6149c19f52119bf18b0602a12a166bb2fc30c9",
+    "current_review_revision_matches": true,
+    "review_mentions": 7,
+    "adversarial_reviewer_hashes": [
+      "c7fba242f9024ec09a07a526ed107d6e0bb145b74d2c677498c308662d6c06b0",
+      "4c2a14f6c6b7b39dba500e2fe175d85563b67b0d87ec46a0476f4413c90140a2",
+      "e6581aad66c61f93b5930d4e35c63b52fea8e2596a73a7fe4c2d8d034a925500"
+    ],
+    "record_hashes": {
+      "inventory": "1ab2a1f614981f64901951751119bca3766ad6f45a80bf41d9f404c2a4d7f89d",
+      "first_pass": "fc99434afe729f2f6bf61b332f164c2814d08bfb49aa05978bcc053fe7f651ad",
+      "adversarial": "61453c4bb6256f5f0c4c72cb7ba3ecc445e11d39605bb67cc25043b870eb788b"
+    },
+    "inventory_entries": 9,
+    "statements": [
+      {
+        "id": "6.1",
+        "title": "Definition 6.1 — Processes and stationarity",
+        "line": 4,
+        "inventoried": true,
+        "review_references": [
+          53
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "6.2",
+        "title": "Definition 6.2 — Martingales and their inequalities",
+        "line": 8,
+        "inventoried": true,
+        "review_references": [
+          53,
+          56
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "6.3",
+        "title": "Proposition 6.3 — One-step tests and predictable sums",
+        "line": 9,
+        "inventoried": true,
+        "review_references": [
+          54
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "6.4",
+        "title": "Definition 6.4 — Stopping times",
+        "line": 14,
+        "inventoried": true,
+        "review_references": [
+          55
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "6.5",
+        "title": "Theorem 6.5 — Stopping and bounded optional sampling",
+        "line": 15,
+        "inventoried": true,
+        "review_references": [
+          56
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "6.6",
+        "title": "Theorem 6.6 — Weak and strong maximal bounds",
+        "line": 25,
+        "inventoried": true,
+        "review_references": [
+          57
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "6.7",
+        "title": "Theorem 6.7 — Upcrossing bound",
+        "line": 40,
+        "inventoried": true,
+        "review_references": [
+          58
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "6.8",
+        "title": "Theorem 6.8 — Almost sure convergence and uniform integrability",
+        "line": 43,
+        "inventoried": true,
+        "review_references": [
+          59
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "passed",
+      "adversarial": "passed",
+      "technical": "in_progress",
+      "external_mapping": "blocked"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch07",
+    "source": "src/chapters/07.html",
+    "sha256": "75090c585bc86c1547198bd9b8ccb454da73300c619d9dccdb7e071e8f82f3b0",
+    "recovered_sha256": "75090c585bc86c1547198bd9b8ccb454da73300c619d9dccdb7e071e8f82f3b0",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/adversarial-ch04-ch11.md",
+    "current_review_sha256": "ad9aeab59a8399b8be361e199f6149c19f52119bf18b0602a12a166bb2fc30c9",
+    "current_review_revision_matches": true,
+    "review_mentions": 7,
+    "adversarial_reviewer_hashes": [
+      "75090c585bc86c1547198bd9b8ccb454da73300c619d9dccdb7e071e8f82f3b0",
+      "75090c585bc86c1547198bd9b8ccb454da73300c619d9dccdb7e071e8f82f3b0",
+      "1ce87220d4dae9c1e357f452b8aac3b0c259b4f024b408ea774149c5568a780c"
+    ],
+    "record_hashes": {
+      "inventory": "f01047865e8e8fc6ac5caf2d1f32638ad3f7ff78d42df0748e5b7e08865c28a8",
+      "first_pass": "a0fd33ca36e96e740103b3c5b4d37bcd2b0395ff9f60a026ccbc726a97dfd6b1",
+      "adversarial": "15079b4f40ff892098b228fad0920ad5c1be867d6df2d4485a09ba97ae61516a"
+    },
+    "inventory_entries": 8,
+    "statements": [
+      {
+        "id": "7.1",
+        "title": "Definition 7.1 — Simple symmetric walk",
+        "line": 4,
+        "inventoried": true,
+        "review_references": [
+          67
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "7.2",
+        "title": "Proposition 7.2 — Discrete mass, covariance and increments",
+        "line": 5,
+        "inventoried": true,
+        "review_references": [
+          67
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "7.3",
+        "title": "Definition 7.3 — Linearly interpolated scaling",
+        "line": 11,
+        "inventoried": true,
+        "review_references": [
+          68
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "7.4",
+        "title": "Theorem 7.4 — Finite-dimensional Gaussian limits",
+        "line": 15,
+        "inventoried": true,
+        "review_references": [
+          69,
+          82
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "7.5",
+        "title": "Definition 7.5 — Tightness in path space",
+        "line": 24,
+        "inventoried": true,
+        "review_references": [
+          70
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "7.6",
+        "title": "Lemma 7.6 — Fourth moments of interpolated increments",
+        "line": 25,
+        "inventoried": true,
+        "review_references": [
+          70
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "7.7",
+        "title": "Theorem 7.7 — Tightness of the scaled walk laws",
+        "line": 27,
+        "inventoried": true,
+        "review_references": [
+          70,
+          82
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "passed",
+      "adversarial": "passed",
+      "technical": "passed",
+      "external_mapping": "blocked"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch08",
+    "source": "src/chapters/08.html",
+    "sha256": "a1c9c95e987003bc78237b6c3abfb3ad7ebf7d09673d22406332af3bcd2f6ec5",
+    "recovered_sha256": "a1c9c95e987003bc78237b6c3abfb3ad7ebf7d09673d22406332af3bcd2f6ec5",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/adversarial-ch04-ch11.md",
+    "current_review_sha256": "ad9aeab59a8399b8be361e199f6149c19f52119bf18b0602a12a166bb2fc30c9",
+    "current_review_revision_matches": true,
+    "review_mentions": 8,
+    "adversarial_reviewer_hashes": [
+      "b31719a12d43418c183c720ad8437b258624f27d4b9abadd0cd9b1fc19fa8d6e",
+      "a1c9c95e987003bc78237b6c3abfb3ad7ebf7d09673d22406332af3bcd2f6ec5",
+      "0457b3f9d4ab6c32e67d1fe950e73fde29b6ee3a32c56664abfe7a23e498364f"
+    ],
+    "record_hashes": {
+      "inventory": "0e7bec960bbaf1f0045a5e716deb7b512444829aa2178f529fcd6b0f2f69693d",
+      "first_pass": "0d3a47272ecdb5a6dbf5d369ccd9564085e0cf9a4b6b1bab93e7a9409e20f3ac",
+      "adversarial": "eb33d9d2a659ca1e7aca7d42a921e25b64fabc4ff3a01e49f3f95cecf1412468"
+    },
+    "inventory_entries": 8,
+    "statements": [
+      {
+        "id": "8.1",
+        "title": "Proposition 8.1 — Gaussian finite-dimensional distributions",
+        "line": 4,
+        "inventoried": true,
+        "review_references": [
+          76
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "8.2",
+        "title": "Theorem 8.2 — Euclidean cylinder extension",
+        "line": 6,
+        "inventoried": true,
+        "review_references": [
+          77
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "8.3",
+        "title": "Theorem 8.3 — A continuity criterion on an interval",
+        "line": 12,
+        "inventoried": true,
+        "review_references": [
+          78,
+          113
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "8.4",
+        "title": "Theorem 8.4 — Standard Brownian motion and Wiener measure",
+        "line": 14,
+        "inventoried": true,
+        "review_references": [
+          79,
+          88,
+          98
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "8.5",
+        "title": "Proposition 8.5 — Generating dyadic Brownian values",
+        "line": 18,
+        "inventoried": true,
+        "review_references": [
+          80
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "8.6",
+        "title": "Proposition 8.6 — Removing a terminal value",
+        "line": 26,
+        "inventoried": true,
+        "review_references": [
+          81
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "8.7",
+        "title": "Theorem 8.7 — Donsker convergence for symmetric signs",
+        "line": 30,
+        "inventoried": true,
+        "review_references": [
+          82
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "passed",
+      "adversarial": "passed",
+      "technical": "passed",
+      "external_mapping": "blocked"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch09",
+    "source": "src/chapters/09.html",
+    "sha256": "5288f2cdedd320c2cad172bd68998795b791ed88cc9b8b0ac438ef087b70691e",
+    "recovered_sha256": "5288f2cdedd320c2cad172bd68998795b791ed88cc9b8b0ac438ef087b70691e",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/adversarial-ch04-ch11.md",
+    "current_review_sha256": "ad9aeab59a8399b8be361e199f6149c19f52119bf18b0602a12a166bb2fc30c9",
+    "current_review_revision_matches": true,
+    "review_mentions": 6,
+    "adversarial_reviewer_hashes": [
+      "5288f2cdedd320c2cad172bd68998795b791ed88cc9b8b0ac438ef087b70691e",
+      "5288f2cdedd320c2cad172bd68998795b791ed88cc9b8b0ac438ef087b70691e",
+      "723affc86d3bee84289b4e5d096e81aff68922b7a8bcd5ab164298de8f1b64c0"
+    ],
+    "record_hashes": {
+      "inventory": "49670f5ee6a5da2ef72542c2a7f4abc55011e0e664f98e0fbe277f67096479fb",
+      "first_pass": "18698eb00b578b257e6c8118072f4d477f8763779596e349dd33369fa9d91184",
+      "adversarial": "f4286fbe2fd7bf73f1c143f775d51dac7699f9c53e50385a23802448a7f20c2b"
+    },
+    "inventory_entries": 7,
+    "statements": [
+      {
+        "id": "9.1",
+        "title": "Proposition 9.1 — Brownian scaling",
+        "line": 4,
+        "inventoried": true,
+        "review_references": [
+          88
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "9.2",
+        "title": "Definition 9.2 — Hölder continuity on an interval",
+        "line": 8,
+        "inventoried": true,
+        "review_references": [
+          88
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "9.3",
+        "title": "Theorem 9.3 — Sharp Hölder threshold",
+        "line": 9,
+        "inventoried": true,
+        "review_references": [
+          89
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "9.4",
+        "title": "Theorem 9.4 — Nowhere differentiability",
+        "line": 14,
+        "inventoried": true,
+        "review_references": [
+          90
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "9.5",
+        "title": "Theorem 9.5 — Squared increments on deterministic partitions",
+        "line": 18,
+        "inventoried": true,
+        "review_references": [
+          91
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "9.6",
+        "title": "Corollary 9.6 — Infinite total variation",
+        "line": 23,
+        "inventoried": true,
+        "review_references": [
+          92
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "passed",
+      "adversarial": "passed",
+      "technical": "passed",
+      "external_mapping": "blocked"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch10",
+    "source": "src/chapters/10.html",
+    "sha256": "5f4a3313d50551dd5918014ae8b60d5e580ab9c49dd93018dca8e23183611025",
+    "recovered_sha256": "2ed42010bf7a967d2f9fe9d10d0e09825086dc2cf81f32c5cd2ec23c3ad0c925",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": false,
+    "current_review": "audits/post-recovery/adversarial-ch04-ch11.md",
+    "current_review_sha256": "ad9aeab59a8399b8be361e199f6149c19f52119bf18b0602a12a166bb2fc30c9",
+    "current_review_revision_matches": true,
+    "review_mentions": 6,
+    "adversarial_reviewer_hashes": [
+      "76f36796e1da74cc0e609d150950c557440df4c1904df43bf3df6ff8d064d366",
+      "2ed42010bf7a967d2f9fe9d10d0e09825086dc2cf81f32c5cd2ec23c3ad0c925",
+      "ceb238142eaae29589898500c2ec9918c48bee481e7d60cf194f6fa1b80b4021"
+    ],
+    "record_hashes": {
+      "inventory": "6343d24e19c0e43d5b236d146a3d5fb94ebf9321a36bd55a3e7d18062e7c21a4",
+      "first_pass": "ff824d38365d34d3ac347b122386085d3830246b2c011fea621dc24ed1f43ebb",
+      "adversarial": "3367051d0066a5c367e0073442fa2959e9dba2fe2335d5c792a73d225cd88cdc"
+    },
+    "inventory_entries": 7,
+    "statements": [
+      {
+        "id": "10.1",
+        "title": "Definition 10.1 — Natural filtration and Brownian future increments",
+        "line": 4,
+        "inventoried": true,
+        "review_references": [
+          98
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "10.2",
+        "title": "Proposition 10.2 — Independence at deterministic times",
+        "line": 5,
+        "inventoried": true,
+        "review_references": [
+          98,
+          110
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "10.3",
+        "title": "Theorem 10.3 — Strong Markov property",
+        "line": 9,
+        "inventoried": true,
+        "review_references": [
+          99
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "10.4",
+        "title": "Theorem 10.4 — Reflection principle and hitting law",
+        "line": 14,
+        "inventoried": true,
+        "review_references": [
+          100
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "10.5",
+        "title": "Theorem 10.5 — Visits to neighborhoods",
+        "line": 27,
+        "inventoried": true,
+        "review_references": [
+          101
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "10.6",
+        "title": "Proposition 10.6 — Points in dimensions two and higher",
+        "line": 31,
+        "inventoried": true,
+        "review_references": [
+          102
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "passed",
+      "adversarial": "passed",
+      "technical": "passed",
+      "external_mapping": "blocked"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch11",
+    "source": "src/chapters/11.html",
+    "sha256": "a4fe82abbca40b83cb4a455c0f2925b419f2bf92a5480d1d06e9b9e8624a6b57",
+    "recovered_sha256": "0d2a9a32b2e52f1a0e4deef7f49002fb73924ba60826ac61434037f391a3897f",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": false,
+    "current_review": "audits/post-recovery/adversarial-ch04-ch11.md",
+    "current_review_sha256": "ad9aeab59a8399b8be361e199f6149c19f52119bf18b0602a12a166bb2fc30c9",
+    "current_review_revision_matches": true,
+    "review_mentions": 6,
+    "adversarial_reviewer_hashes": [
+      "0d2a9a32b2e52f1a0e4deef7f49002fb73924ba60826ac61434037f391a3897f",
+      "0d2a9a32b2e52f1a0e4deef7f49002fb73924ba60826ac61434037f391a3897f",
+      "890fbb76d2a69ba515702d7a3f4660e857ca64856ee720592abeda34deaa8173"
+    ],
+    "record_hashes": {
+      "inventory": "1651b6216c2dbe62886e47d119c0c996060b15a00edbad96d7d03da4c999bddd",
+      "first_pass": "8e1b8ce85f6354a1e084966b97e6e3e7d7bcb6fe98ca6cc4d2f511491c0e2e8f",
+      "adversarial": "82e57983dc0dc7dabcef1a7462d6bfef968ba0fa2c39f102d2524d1d17b8cc22"
+    },
+    "inventory_entries": 6,
+    "statements": [
+      {
+        "id": "11.1",
+        "title": "Proposition 11.1 — Basic Brownian martingales",
+        "line": 4,
+        "inventoried": true,
+        "review_references": [
+          110
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "11.2",
+        "title": "Theorem 11.2 — Continuous bounded sampling under domination",
+        "line": 10,
+        "inventoried": true,
+        "review_references": [
+          111,
+          116
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "11.3",
+        "title": "Definition 11.3 — Occupation measure and its averages",
+        "line": 15,
+        "inventoried": true,
+        "review_references": [
+          112
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "11.4",
+        "title": "Theorem 11.4 — Local time at a level",
+        "line": 21,
+        "inventoried": true,
+        "review_references": [
+          113
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "11.5",
+        "title": "Proposition 11.5 — Occupation density at a fixed time",
+        "line": 24,
+        "inventoried": true,
+        "review_references": [
+          114
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "passed",
+      "adversarial": "passed",
+      "technical": "passed",
+      "external_mapping": "blocked"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch12",
+    "source": "src/chapters/12.html",
+    "sha256": "29a8553feb6427fc68b024d2bd3b23c595130b00016eda6b4d6de992473a12ec",
+    "recovered_sha256": "29a8553feb6427fc68b024d2bd3b23c595130b00016eda6b4d6de992473a12ec",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/adversarial-ch12-ch18.md",
+    "current_review_sha256": "fbcfb0c5192072392c25700d2fc681abe3362a060a7d5ab5e2fc266315d971e1",
+    "current_review_revision_matches": true,
+    "review_mentions": 5,
+    "adversarial_reviewer_hashes": [
+      "29a8553feb6427fc68b024d2bd3b23c595130b00016eda6b4d6de992473a12ec",
+      "29a8553feb6427fc68b024d2bd3b23c595130b00016eda6b4d6de992473a12ec"
+    ],
+    "record_hashes": {
+      "inventory": "16050ab57ff1edaad6b8cf224dfe2c0f655911efe51ad14a0276e18e5cb16abf",
+      "first_pass": "234706db94175c4ea0c27a52cfb1533d2654a00bf06b68050df80aaf6cfa85b4",
+      "adversarial": "7e40276a95b84e5c8d675ce9fd51920c4e14a67ed21f4282fb09774a674b66f7"
+    },
+    "inventory_entries": 10,
+    "statements": [
+      {
+        "id": "12.1",
+        "title": "Definition 12.1 — Predictability and the integrand norm",
+        "line": 4,
+        "inventoried": true,
+        "review_references": [
+          17
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "12.2",
+        "title": "Proposition 12.2 — Density of bounded adapted step processes",
+        "line": 5,
+        "inventoried": true,
+        "review_references": [
+          17,
+          31
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "12.3",
+        "title": "Definition 12.3 — Integrating a bounded adapted step process",
+        "line": 10,
+        "inventoried": true,
+        "review_references": [
+          18
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "12.4",
+        "title": "Theorem 12.4 — Itô isometry and martingale property",
+        "line": 13,
+        "inventoried": true,
+        "review_references": [
+          18,
+          48
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "12.5",
+        "title": "Theorem 12.5 — The square-integrable Itô integral",
+        "line": 23,
+        "inventoried": true,
+        "review_references": [
+          19
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "12.6",
+        "title": "Proposition 12.6 — Stopping the integral",
+        "line": 29,
+        "inventoried": true,
+        "review_references": [
+          20
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "12.7",
+        "title": "Theorem 12.7 — Locally square-integrable integrands",
+        "line": 31,
+        "inventoried": true,
+        "review_references": [
+          20
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "passed",
+      "adversarial": "passed",
+      "technical": "passed",
+      "external_mapping": "blocked"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch13",
+    "source": "src/chapters/13.html",
+    "sha256": "9a00792a7c2dd528ba53e3f5bad6f1c88f1e7a4f5b2cce425b25f6d6b7deea03",
+    "recovered_sha256": "9a00792a7c2dd528ba53e3f5bad6f1c88f1e7a4f5b2cce425b25f6d6b7deea03",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/adversarial-ch12-ch18.md",
+    "current_review_sha256": "fbcfb0c5192072392c25700d2fc681abe3362a060a7d5ab5e2fc266315d971e1",
+    "current_review_revision_matches": true,
+    "review_mentions": 6,
+    "adversarial_reviewer_hashes": [
+      "9a00792a7c2dd528ba53e3f5bad6f1c88f1e7a4f5b2cce425b25f6d6b7deea03",
+      "9a00792a7c2dd528ba53e3f5bad6f1c88f1e7a4f5b2cce425b25f6d6b7deea03"
+    ],
+    "record_hashes": {
+      "inventory": "471390710e1eccf5e8ccce4d1b5a230e666ad287f23ac361f4a93823e74b2ab2",
+      "first_pass": "f615fedcdcf44bc8119fcf7f8b76e708267fea61d2d52ff51a7efc49128f794b",
+      "adversarial": "ecc1688b5d49a5fb19853e4a98449b1773f076cd3a5f82e6fbaa4044c466d2d8"
+    },
+    "inventory_entries": 8,
+    "statements": [
+      {
+        "id": "13.1",
+        "title": "Definition 13.1 — Itô process",
+        "line": 4,
+        "inventoried": true,
+        "review_references": [
+          24
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "13.2",
+        "title": "Lemma 13.2 — Weighted quadratic increments",
+        "line": 8,
+        "inventoried": true,
+        "review_references": [
+          24,
+          48
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "13.3",
+        "title": "Theorem 13.3 — Itô's formula",
+        "line": 18,
+        "inventoried": true,
+        "review_references": [
+          24,
+          25
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "13.4",
+        "title": "Corollary 13.4 — Product and exponential rules",
+        "line": 28,
+        "inventoried": true,
+        "review_references": [
+          26
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "13.5",
+        "title": "Theorem 13.5 — Absolute value and local time",
+        "line": 45,
+        "inventoried": true,
+        "review_references": [
+          26
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "passed",
+      "adversarial": "passed",
+      "technical": "passed",
+      "external_mapping": "blocked"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch14",
+    "source": "src/chapters/14.html",
+    "sha256": "dceff06e7af1a6557d489b4e73ec434eee2eb5559758b71f2d579429c3ba793a",
+    "recovered_sha256": "fbe4a060a87cb084b374167e4e15dfb5083c660303ca594d14f1ef1d2b2030ae",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": false,
+    "current_review": "audits/post-recovery/adversarial-ch12-ch18.md",
+    "current_review_sha256": "fbcfb0c5192072392c25700d2fc681abe3362a060a7d5ab5e2fc266315d971e1",
+    "current_review_revision_matches": true,
+    "review_mentions": 3,
+    "adversarial_reviewer_hashes": [
+      "fbe4a060a87cb084b374167e4e15dfb5083c660303ca594d14f1ef1d2b2030ae",
+      "fbe4a060a87cb084b374167e4e15dfb5083c660303ca594d14f1ef1d2b2030ae"
+    ],
+    "record_hashes": {
+      "inventory": "5707a0d72c38d75dca0c1f3a4ccd2b26d86c3a86dc0cc962e25f0976663f5c81",
+      "first_pass": "57a81cab97208bdc8f2400d38cfb0e635ee0fadb8d80391635a51dd74ef2b0da",
+      "adversarial": "2d4493983f8244863dddad696264aa8f13beff68af9c7cefe960195d0844ff8e"
+    },
+    "inventory_entries": 20,
+    "statements": [
+      {
+        "id": "14.1",
+        "title": "Theorem 14.1 — Global existence",
+        "line": 13,
+        "inventoried": true,
+        "review_references": [
+          30,
+          31,
+          49
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "14.2",
+        "title": "Theorem 14.2 — Pathwise uniqueness",
+        "line": 31,
+        "inventoried": true,
+        "review_references": [
+          32
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "14.3",
+        "title": "Theorem 14.3 — Global existence by localization",
+        "line": 38,
+        "inventoried": true,
+        "review_references": [
+          32
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "in_progress",
+      "adversarial": "passed",
+      "technical": "in_progress",
+      "external_mapping": "blocked"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch15",
+    "source": "src/chapters/15.html",
+    "sha256": "4a98cdaa5d4f1074caf0b1695cd7a3393a7b975da9d62fcf02c265d6157b5624",
+    "recovered_sha256": "4a98cdaa5d4f1074caf0b1695cd7a3393a7b975da9d62fcf02c265d6157b5624",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/adversarial-ch12-ch18.md",
+    "current_review_sha256": "fbcfb0c5192072392c25700d2fc681abe3362a060a7d5ab5e2fc266315d971e1",
+    "current_review_revision_matches": true,
+    "review_mentions": 3,
+    "adversarial_reviewer_hashes": [
+      "4a98cdaa5d4f1074caf0b1695cd7a3393a7b975da9d62fcf02c265d6157b5624",
+      "4a98cdaa5d4f1074caf0b1695cd7a3393a7b975da9d62fcf02c265d6157b5624"
+    ],
+    "record_hashes": {
+      "inventory": "a8e6fd13c2235e4b957c8e82af1f5f6fbebacabcfe7bb60c5819c867cb984e4e",
+      "first_pass": "00d70e2298b77d78ed99003cbd2cf1bfd787eedf91da36a48a898a8e847074c1",
+      "adversarial": "c7f4b643a3987a20b9cceca811bb1402b4acf4202a57ff6ac323304c8649b3c3"
+    },
+    "inventory_entries": 15,
+    "statements": [
+      {
+        "id": "15.1",
+        "title": "Theorem 15.1 — Linear solution and law",
+        "line": 5,
+        "inventoried": true,
+        "review_references": [
+          36
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "15.2",
+        "title": "Theorem 15.2 — OU transition and invariant law",
+        "line": 22,
+        "inventoried": true,
+        "review_references": [
+          37
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "15.3",
+        "title": "Theorem 15.3 — Bridge endpoint",
+        "line": 36,
+        "inventoried": true,
+        "review_references": [
+          38
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "in_progress",
+      "adversarial": "passed",
+      "technical": "in_progress",
+      "external_mapping": "blocked"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch16",
+    "source": "src/chapters/16.html",
+    "sha256": "add2fa8428ae1596122d845a1a0b37cf9a7c22ba076bc9290568eab951f33e87",
+    "recovered_sha256": "add2fa8428ae1596122d845a1a0b37cf9a7c22ba076bc9290568eab951f33e87",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/adversarial-ch12-ch18.md",
+    "current_review_sha256": "fbcfb0c5192072392c25700d2fc681abe3362a060a7d5ab5e2fc266315d971e1",
+    "current_review_revision_matches": true,
+    "review_mentions": 3,
+    "adversarial_reviewer_hashes": [
+      "add2fa8428ae1596122d845a1a0b37cf9a7c22ba076bc9290568eab951f33e87",
+      "add2fa8428ae1596122d845a1a0b37cf9a7c22ba076bc9290568eab951f33e87"
+    ],
+    "record_hashes": {
+      "inventory": "b6b333b6d56e7aa586deda1c3f5d0da9265b154afaf4a2a5279d57f1e2eabbac",
+      "first_pass": "f59e601847e7d3efa29d084e4d4702b76ce54923105554d86b8418a2fd7a88a7",
+      "adversarial": "5a66812a4cecb72b21be98666515634a0026a962a249f94b2681d243e797746c"
+    },
+    "inventory_entries": 12,
+    "statements": [
+      {
+        "id": "16.1",
+        "title": "Theorem 16.1 — Strong Euler rate",
+        "line": 9,
+        "inventoried": true,
+        "review_references": [
+          39
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "16.2",
+        "title": "Theorem 16.2 — Strong Milstein rate",
+        "line": 18,
+        "inventoried": true,
+        "review_references": [
+          40
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "16.3",
+        "title": "Theorem 16.3 — Weak Euler rate",
+        "line": 28,
+        "inventoried": true,
+        "review_references": [
+          31,
+          41
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "in_progress",
+      "adversarial": "passed",
+      "technical": "in_progress",
+      "external_mapping": "blocked"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch17",
+    "source": "src/chapters/17.html",
+    "sha256": "40aac32f906106e792f8e2d2b967ec4b2f4689d77ab4f4f6e366b87922585245",
+    "recovered_sha256": "d59b9bc17d12c67fc6d7d8e34f674a89b1b5abcb634075fb5d3e54f2d6619cf0",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": false,
+    "current_review": "audits/post-recovery/adversarial-ch12-ch18.md",
+    "current_review_sha256": "fbcfb0c5192072392c25700d2fc681abe3362a060a7d5ab5e2fc266315d971e1",
+    "current_review_revision_matches": true,
+    "review_mentions": 3,
+    "adversarial_reviewer_hashes": [
+      "d59b9bc17d12c67fc6d7d8e34f674a89b1b5abcb634075fb5d3e54f2d6619cf0",
+      "d59b9bc17d12c67fc6d7d8e34f674a89b1b5abcb634075fb5d3e54f2d6619cf0"
+    ],
+    "record_hashes": {
+      "inventory": "eafdbc9ec8a127796d0ccc4ad4a9bdae9b1e8f6e571b09a580c2422751024d32",
+      "first_pass": "f26dbff4d6661d9f2e4e296378909e414d299ff6cece27767b1ada3f99a8c4d0",
+      "adversarial": "4aaab0ec7feb993e4035c36fb323b17c4ef61f04ae6d687838da582492cf4cf3"
+    },
+    "inventory_entries": 12,
+    "statements": [
+      {
+        "id": "17.1",
+        "title": "Theorem 17.1 — Novikov's sufficient condition",
+        "line": 6,
+        "inventoried": true,
+        "review_references": [
+          45
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "17.2",
+        "title": "Theorem 17.2 — Girsanov change of drift",
+        "line": 17,
+        "inventoried": true,
+        "review_references": [
+          46
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "17.3",
+        "title": "Theorem 17.3 — Cameron–Martin dichotomy",
+        "line": 28,
+        "inventoried": true,
+        "review_references": [
+          47
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "in_progress",
+      "adversarial": "passed",
+      "technical": "in_progress",
+      "external_mapping": "blocked"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch18",
+    "source": "src/chapters/18.html",
+    "sha256": "2cf4ba3577c795f11ac3fb6b1092db2fab41f9ade75c5bb34a25d004e64f553f",
+    "recovered_sha256": "2cf4ba3577c795f11ac3fb6b1092db2fab41f9ade75c5bb34a25d004e64f553f",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/adversarial-ch12-ch18.md",
+    "current_review_sha256": "fbcfb0c5192072392c25700d2fc681abe3362a060a7d5ab5e2fc266315d971e1",
+    "current_review_revision_matches": true,
+    "review_mentions": 3,
+    "adversarial_reviewer_hashes": [
+      "2cf4ba3577c795f11ac3fb6b1092db2fab41f9ade75c5bb34a25d004e64f553f",
+      "2cf4ba3577c795f11ac3fb6b1092db2fab41f9ade75c5bb34a25d004e64f553f"
+    ],
+    "record_hashes": {
+      "inventory": "fc9ba8c133f2bc85b369655dfc76ec57528bc5bbd76b19297d3ffb4090cb22ff",
+      "first_pass": "27f673cb611c7b0817ac1a3b5771120506c2f942dfe58b462a431a15ac97555b",
+      "adversarial": "28d5e85655db1067e5ff61d1d709581fede164b4b7f6df66c545742035de54d9"
+    },
+    "inventory_entries": 14,
+    "statements": [
+      {
+        "id": "18.1",
+        "title": "Theorem 18.1 — Deterministic-time Markov property",
+        "line": 6,
+        "inventoried": true,
+        "review_references": [
+          31,
+          49
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "18.2",
+        "title": "Theorem 18.2 — Feller property",
+        "line": 13,
+        "inventoried": true,
+        "review_references": [
+          50
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "18.3",
+        "title": "Theorem 18.3 — Dynkin identity",
+        "line": 25,
+        "inventoried": true,
+        "review_references": [
+          51
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "in_progress",
+      "adversarial": "passed",
+      "technical": "in_progress",
+      "external_mapping": "blocked"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch19",
+    "source": "src/chapters/19.html",
+    "sha256": "be83b32cadd91efe5330f6ef3647ae668eb4f13153904544ae2ad86c1ab76916",
+    "recovered_sha256": "be83b32cadd91efe5330f6ef3647ae668eb4f13153904544ae2ad86c1ab76916",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/verification-ch19-appF-appH.md",
+    "current_review_sha256": "c748107b5049ddc8d2f5e549b2342e6cc7669a76aa6f79570a17dbec3ba9eeff",
+    "current_review_revision_matches": true,
+    "review_mentions": 2,
+    "adversarial_reviewer_hashes": [
+      "be83b32cadd91efe5330f6ef3647ae668eb4f13153904544ae2ad86c1ab76916",
+      "be83b32cadd91efe5330f6ef3647ae668eb4f13153904544ae2ad86c1ab76916"
+    ],
+    "record_hashes": {
+      "inventory": "5f881eeebf1a62b2668f5d72b404470ad8717f9e27f3a7ef2a7282c8fe03724e",
+      "first_pass": "77c09db2664c11aad065eb92853a17eb75553ab4ec2a655b0ba83b589aa3d17e",
+      "adversarial": "fe62ee75d634ca9865f5ae420541093aa9d401be8164de9ebd449d541a337715"
+    },
+    "inventory_entries": 58,
+    "statements": [
+      {
+        "id": "19.1",
+        "title": "19.1 · Fundamental solution",
+        "line": 1,
+        "inventoried": true,
+        "review_references": [
+          9
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "19.2",
+        "title": "19.2–19.3 · Semigroup identity",
+        "line": 1,
+        "inventoried": true,
+        "review_references": [
+          10
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "19.3",
+        "title": "19.2–19.3 · Semigroup identity",
+        "line": 1,
+        "inventoried": true,
+        "review_references": [
+          10
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "19.4",
+        "title": "19.4 · Initial convergence",
+        "line": 1,
+        "inventoried": true,
+        "review_references": [
+          11,
+          18
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "19.5",
+        "title": "19.5 · Representation",
+        "line": 1,
+        "inventoried": true,
+        "review_references": [
+          12
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "19.6",
+        "title": "19.6 · Itô verification",
+        "line": 1,
+        "inventoried": true,
+        "review_references": [
+          13,
+          19
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "19.7",
+        "title": "19.7 · Scaling",
+        "line": 1,
+        "inventoried": true,
+        "review_references": [
+          14
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "19.8",
+        "title": "19.8 · Second moment",
+        "line": 1,
+        "inventoried": true,
+        "review_references": [
+          15
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "19.9",
+        "title": "19.9 · Empirical convergence",
+        "line": 1,
+        "inventoried": true,
+        "review_references": [
+          16
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "19.10",
+        "title": "19.10 · Derivative estimates",
+        "line": 1,
+        "inventoried": true,
+        "review_references": [
+          17
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "19.11",
+        "title": "19.11 · Existence and smoothing",
+        "line": 1,
+        "inventoried": true,
+        "review_references": [
+          18
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "19.12",
+        "title": "19.12 · Uniqueness",
+        "line": 1,
+        "inventoried": true,
+        "review_references": [
+          19
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "19.13",
+        "title": "19.13 · Well-posedness",
+        "line": 1,
+        "inventoried": true,
+        "review_references": [
+          20
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "19.14",
+        "title": "19.14 · Sampling error",
+        "line": 1,
+        "inventoried": true,
+        "review_references": [
+          21
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "19.15",
+        "title": "19.15 · Mass conservation",
+        "line": 1,
+        "inventoried": true,
+        "review_references": [
+          22
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "19.16",
+        "title": "19.16 · Comparison",
+        "line": 1,
+        "inventoried": true,
+        "review_references": [
+          23
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "19.17",
+        "title": "19.17 · Decay",
+        "line": 1,
+        "inventoried": true,
+        "review_references": [
+          24
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "pending",
+      "adversarial": "passed",
+      "technical": "pending",
+      "external_mapping": "pending"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch20",
+    "source": "src/chapters/20.html",
+    "sha256": "12e53084e939470423f6bc03efc4850fd2dea1158f447e144908ff1cb61b95c5",
+    "recovered_sha256": "12e53084e939470423f6bc03efc4850fd2dea1158f447e144908ff1cb61b95c5",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/adversarial-ch20-ch24-ch26.md",
+    "current_review_sha256": "8c182a01dd5fbc59553ad50b73b1cb700138e17c63c726830d952f68386028aa",
+    "current_review_revision_matches": true,
+    "review_mentions": 3,
+    "adversarial_reviewer_hashes": [
+      "12e53084e939470423f6bc03efc4850fd2dea1158f447e144908ff1cb61b95c5",
+      "12e53084e939470423f6bc03efc4850fd2dea1158f447e144908ff1cb61b95c5"
+    ],
+    "record_hashes": {
+      "inventory": "164e2d4ae02cf313b9791f31741c43a4755ec29b375e744902588da63f35d51e",
+      "first_pass": "8153ec450d28c737cfc71347e946ce7244584577410d24d1209eb94ad881e7fb",
+      "adversarial": "6912cd9e16f3ed41241398c3e606bdcf43b19a42f7abd8acee7b22e41ec389d9"
+    },
+    "inventory_entries": 28,
+    "statements": [
+      {
+        "id": "20.1",
+        "title": "Definition 20.1 — Evolution of laws",
+        "line": 7,
+        "inventoried": true,
+        "review_references": [
+          18
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "20.2",
+        "title": "Theorem 20.2 — Kernel duality",
+        "line": 8,
+        "inventoried": true,
+        "review_references": [
+          19
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "20.3",
+        "title": "Theorem 20.3 — Abstract backward equation",
+        "line": 14,
+        "inventoried": true,
+        "review_references": [
+          20
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "20.4",
+        "title": "Theorem 20.4 — Classical terminal-value verification",
+        "line": 17,
+        "inventoried": true,
+        "review_references": [
+          21
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "20.5",
+        "title": "Theorem 20.5 — Weak forward equation",
+        "line": 23,
+        "inventoried": true,
+        "review_references": [
+          22
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "20.6",
+        "title": "Remark 20.6 — A law need not be a density",
+        "line": 25,
+        "inventoried": true,
+        "review_references": [
+          23,
+          70
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "20.7",
+        "title": "Definition 20.7 — Distributional adjoint",
+        "line": 29,
+        "inventoried": true,
+        "review_references": [
+          24,
+          70
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "20.8",
+        "title": "Theorem 20.8 — Classical forward equation under regularity",
+        "line": 30,
+        "inventoried": true,
+        "review_references": [
+          25,
+          70
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "20.9",
+        "title": "Theorem 20.9 — Local mass balance",
+        "line": 33,
+        "inventoried": true,
+        "review_references": [
+          26
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "20.10",
+        "title": "Theorem 20.10 — Exact Gaussian forward solution",
+        "line": 43,
+        "inventoried": true,
+        "review_references": [
+          27
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "20.11",
+        "title": "Example 20.11 — A bounded detector",
+        "line": 45,
+        "inventoried": true,
+        "review_references": [
+          28
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "pending",
+      "adversarial": "passed",
+      "technical": "blocked",
+      "external_mapping": "pending"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch21",
+    "source": "src/chapters/21.html",
+    "sha256": "8de2638cbff16781addabf5348e31c6ebc7d0152070db136d66e38c1bb5ef309",
+    "recovered_sha256": "b95b3a9048a2d5bdb2c8ed4b5a6c9d3a871a106b5a697360f0c7dd54b65388e5",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": false,
+    "current_review": "audits/post-recovery/adversarial-ch20-ch24-ch26.md",
+    "current_review_sha256": "8c182a01dd5fbc59553ad50b73b1cb700138e17c63c726830d952f68386028aa",
+    "current_review_revision_matches": true,
+    "review_mentions": 2,
+    "adversarial_reviewer_hashes": [
+      "aabf8384305178f7b39d1c06844e100bc73ae5d14452afdca25af8745a046cf2",
+      "b95b3a9048a2d5bdb2c8ed4b5a6c9d3a871a106b5a697360f0c7dd54b65388e5"
+    ],
+    "record_hashes": {
+      "inventory": "9558b03f91583af2092f380845b3b08d590d6c6feb452aa22a929ac33052e9c7",
+      "first_pass": "cad4ad36722861f8514cac4232fef68b4c337110087bc8f042164b6dc27822cb",
+      "adversarial": "03202d4c7ac0ba8c719fafb0c7759e47563ce6f3eb4679d76bb64e27f05aea4d"
+    },
+    "inventory_entries": 18,
+    "statements": [
+      {
+        "id": "21.1",
+        "title": "Definition 21.1 — First exit from an interval",
+        "line": 7,
+        "inventoried": true,
+        "review_references": [
+          34
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "21.2",
+        "title": "Theorem 21.2 — Finite exit time",
+        "line": 8,
+        "inventoried": true,
+        "review_references": [
+          35
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "21.3",
+        "title": "Theorem 21.3 — Exact harmonic measure on an interval",
+        "line": 15,
+        "inventoried": true,
+        "review_references": [
+          36
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "21.4",
+        "title": "Example 21.4 — A detector at the right endpoint",
+        "line": 20,
+        "inventoried": true,
+        "review_references": [
+          37
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "21.5",
+        "title": "Theorem 21.5 — Poisson representation and Green occupation",
+        "line": 26,
+        "inventoried": true,
+        "review_references": [
+          38
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "21.6",
+        "title": "Theorem 21.6 — Stopped-diffusion boundary verification",
+        "line": 42,
+        "inventoried": true,
+        "review_references": [
+          39,
+          49
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "21.7",
+        "title": "Definition 21.7 — The killed transition operator",
+        "line": 50,
+        "inventoried": true,
+        "review_references": [
+          40
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "pending",
+      "adversarial": "passed",
+      "technical": "pending",
+      "external_mapping": "pending"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch22",
+    "source": "src/chapters/22.html",
+    "sha256": "4ca37beb5dc72d77e098cff66368aaf166dbbc60a843d6d75812a88b3afed392",
+    "recovered_sha256": "4ca37beb5dc72d77e098cff66368aaf166dbbc60a843d6d75812a88b3afed392",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/adversarial-ch20-ch24-ch26.md",
+    "current_review_sha256": "8c182a01dd5fbc59553ad50b73b1cb700138e17c63c726830d952f68386028aa",
+    "current_review_revision_matches": true,
+    "review_mentions": 2,
+    "adversarial_reviewer_hashes": [
+      "844cbbf4409cf63a26d9d06c04964461b308c4391c713378cac44553d47a6413",
+      "4ca37beb5dc72d77e098cff66368aaf166dbbc60a843d6d75812a88b3afed392"
+    ],
+    "record_hashes": {
+      "inventory": "6f2d3aa0d7babd8c021557f3afc9fb339be6f71c25b0b07a335b9a6f3d105688",
+      "first_pass": "403f9f79001e077c1786c1e5f0ae810ffb60d56eeac488c586463644883bd403",
+      "adversarial": "b8c7d4a7ffb6730b20ca01ae9802659fe8293a1750e5fd4e320c4293f5f2c6f7"
+    },
+    "inventory_entries": 16,
+    "statements": [
+      {
+        "id": "22.1",
+        "title": "Definition 22.1 — Path weight",
+        "line": 8,
+        "inventoried": true,
+        "review_references": [
+          46
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "22.2",
+        "title": "Theorem 22.2 — Finite-horizon Feynman–Kac verification",
+        "line": 11,
+        "inventoried": true,
+        "review_references": [
+          47
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "22.3",
+        "title": "Theorem 22.3 — Positivity, semigroup law and generator",
+        "line": 27,
+        "inventoried": true,
+        "review_references": [
+          48
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "22.4",
+        "title": "Theorem 22.4 — Stopped boundary verification",
+        "line": 36,
+        "inventoried": true,
+        "review_references": [
+          39,
+          49
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "22.5",
+        "title": "Example 22.5 — Constant potential on a Fourier detector",
+        "line": 44,
+        "inventoried": true,
+        "review_references": [
+          50
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "22.6",
+        "title": "Example 22.6 — A source with constant killing",
+        "line": 47,
+        "inventoried": true,
+        "review_references": [
+          51
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "22.7",
+        "title": "Proposition 22.7 — Unbounded negative potentials can destroy integrability",
+        "line": 50,
+        "inventoried": true,
+        "review_references": [
+          52
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "pending",
+      "adversarial": "passed",
+      "technical": "pending",
+      "external_mapping": "pending"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch23",
+    "source": "src/chapters/23.html",
+    "sha256": "0adc57c5b8f574967a3c8a4e24f6c77994f81dbb9b27ccbbe339fcf858cfba7e",
+    "recovered_sha256": "0adc57c5b8f574967a3c8a4e24f6c77994f81dbb9b27ccbbe339fcf858cfba7e",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/adversarial-ch20-ch24-ch26.md",
+    "current_review_sha256": "8c182a01dd5fbc59553ad50b73b1cb700138e17c63c726830d952f68386028aa",
+    "current_review_revision_matches": true,
+    "review_mentions": 2,
+    "adversarial_reviewer_hashes": [
+      "0adc57c5b8f574967a3c8a4e24f6c77994f81dbb9b27ccbbe339fcf858cfba7e",
+      "0adc57c5b8f574967a3c8a4e24f6c77994f81dbb9b27ccbbe339fcf858cfba7e"
+    ],
+    "record_hashes": {
+      "inventory": "f9e88796b0d34b75d9ffb0424ed6332002fd9638744d5ff3dfb3617665b490bd",
+      "first_pass": "f55204b27b68212389f152b97f3266319f14a9c40f74193d6e4586189d93725e",
+      "adversarial": "d938b5a8589854cb6c842e5bd3c63153233d1e45ef75b174531121c4f5d71b44"
+    },
+    "inventory_entries": 10,
+    "statements": [
+      {
+        "id": "23.1",
+        "title": "Proposition 23.1 — Zero-current density",
+        "line": 2,
+        "inventoried": true,
+        "review_references": [
+          58
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "23.2",
+        "title": "Theorem 23.2 — Gibbs invariance and reversibility",
+        "line": 2,
+        "inventoried": true,
+        "review_references": [
+          59
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "23.3",
+        "title": "Proposition 23.3 — Convergence under uniform convexity",
+        "line": 2,
+        "inventoried": true,
+        "review_references": [
+          60
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "23.4",
+        "title": "Example 23.4 — Exact invariant law",
+        "line": 3,
+        "inventoried": true,
+        "review_references": [
+          61
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "pending",
+      "adversarial": "passed",
+      "technical": "pending",
+      "external_mapping": "pending"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch24",
+    "source": "src/chapters/24.html",
+    "sha256": "ec6ec90f26c04108e3f5421d8c0b0f932f7ed26349828ef28f7fcb9d669171db",
+    "recovered_sha256": "ec6ec90f26c04108e3f5421d8c0b0f932f7ed26349828ef28f7fcb9d669171db",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/adversarial-ch20-ch24-ch26.md",
+    "current_review_sha256": "8c182a01dd5fbc59553ad50b73b1cb700138e17c63c726830d952f68386028aa",
+    "current_review_revision_matches": true,
+    "review_mentions": 2,
+    "adversarial_reviewer_hashes": [
+      "ec6ec90f26c04108e3f5421d8c0b0f932f7ed26349828ef28f7fcb9d669171db",
+      "ec6ec90f26c04108e3f5421d8c0b0f932f7ed26349828ef28f7fcb9d669171db"
+    ],
+    "record_hashes": {
+      "inventory": "bacbe10605d8cb6053be369a8d2d8355932bef806ace759b3ce894807fe945b8",
+      "first_pass": "e373430f72994b2d517861f3c8946c90e18dd916864691ba145d2fe2c075227b",
+      "adversarial": "c57ebbd762bc6ce6393c86300e2a65903d79f74974df909f5963f0b7159b24c3"
+    },
+    "inventory_entries": 10,
+    "statements": [
+      {
+        "id": "24.1",
+        "title": "Theorem 24.1 — Scale and occupation",
+        "line": 2,
+        "inventoried": true,
+        "review_references": [
+          62
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "24.2",
+        "title": "Theorem 24.2 — Logarithmic escape scale",
+        "line": 3,
+        "inventoried": true,
+        "review_references": [
+          63
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "pending",
+      "adversarial": "passed",
+      "technical": "pending",
+      "external_mapping": "pending"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch25",
+    "source": "src/chapters/25.html",
+    "sha256": "2c645758bd2308c0a880f05ba10b2318f2ec1614f77de6be9a155381d4a7e9f4",
+    "recovered_sha256": "59f1adbc17f7376dc389d4d6a241de8ec4813b151e48e72ba615f407133c24cf",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": false,
+    "current_review": "audits/post-recovery/adversarial-ch25.md",
+    "current_review_sha256": "2eb07a7ce1ff82ecbb55fce35c7f1bf3dc458a13538d912e8db368cca6530c5d",
+    "current_review_revision_matches": true,
+    "review_mentions": 2,
+    "adversarial_reviewer_hashes": [
+      "59f1adbc17f7376dc389d4d6a241de8ec4813b151e48e72ba615f407133c24cf",
+      "59f1adbc17f7376dc389d4d6a241de8ec4813b151e48e72ba615f407133c24cf"
+    ],
+    "record_hashes": {
+      "inventory": "5906f945687071eb0a141a9daecc2be402ba1c9644ad1ae0d84150731638bddd",
+      "first_pass": "93a3f9442574613c5710f1817cb2c37afdb111c975bcf966aef6acf73337b41d",
+      "adversarial": "2fe410ba879681ebdb7873d7be2107005d3e5e2ec6804834b44be094165dbe06"
+    },
+    "inventory_entries": 11,
+    "statements": [
+      {
+        "id": "25.1",
+        "title": "Proposition 25.1 — Exact moments",
+        "line": 2,
+        "inventoried": true,
+        "review_references": [
+          3,
+          17
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "25.2",
+        "title": "Proposition 25.2 — Logistic diffusion",
+        "line": 3,
+        "inventoried": true,
+        "review_references": [
+          3,
+          17,
+          18
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "25.3",
+        "title": "Theorem 25.3 — Critical branching law",
+        "line": 3,
+        "inventoried": true,
+        "review_references": [
+          3,
+          20
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "pending",
+      "adversarial": "passed",
+      "technical": "pending",
+      "external_mapping": "pending"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch26",
+    "source": "src/chapters/26.html",
+    "sha256": "2c6356071e969a0a8bfbe1d28e64fc34c2dc93483cb5acd45b116a82aa9b3794",
+    "recovered_sha256": "ef0d877f013bd10d056b7ce5c71fb517f5d03b49a680a23cc667491f5ae531c8",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": false,
+    "current_review": "audits/post-recovery/adversarial-ch20-ch24-ch26.md",
+    "current_review_sha256": "8c182a01dd5fbc59553ad50b73b1cb700138e17c63c726830d952f68386028aa",
+    "current_review_revision_matches": true,
+    "review_mentions": 2,
+    "adversarial_reviewer_hashes": [
+      "ef0d877f013bd10d056b7ce5c71fb517f5d03b49a680a23cc667491f5ae531c8",
+      "ef0d877f013bd10d056b7ce5c71fb517f5d03b49a680a23cc667491f5ae531c8"
+    ],
+    "record_hashes": {
+      "inventory": "2c31bbf504a0c4c532c0ffed255f7ad06192dd5f14f5e607487ce597916a76bb",
+      "first_pass": "8e50ba63d3bbfb8ff7b784bcd73447e572678a8cd72ed5eb1735f954e12673a5",
+      "adversarial": "bb7eb1aa8e101395cb4adf1b53edcf2eb5390854119a58a3381cfef6c52137ac"
+    },
+    "inventory_entries": 10,
+    "statements": [
+      {
+        "id": "26.1",
+        "title": "Proposition 26.1 — Exact Gaussian transport",
+        "line": 2,
+        "inventoried": true,
+        "review_references": [
+          64
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "26.2",
+        "title": "Proposition 26.2 — Mass balance",
+        "line": 3,
+        "inventoried": true,
+        "review_references": [
+          65
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "26.3",
+        "title": "Proposition 26.3 — Gaussian injection",
+        "line": 3,
+        "inventoried": true,
+        "review_references": [
+          66
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "pending",
+      "adversarial": "passed",
+      "technical": "pending",
+      "external_mapping": "pending"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch27",
+    "source": "src/chapters/27.html",
+    "sha256": "811087fddff6dffd29775197eff65f0f39f254ea9b404ceec0c9461a93b0e160",
+    "recovered_sha256": "e96ecea905c5737785b116abe0bf46176db9fc350835619711e64b14a4b795c4",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": false,
+    "current_review": "audits/post-recovery/adversarial-ch27-ch30.md",
+    "current_review_sha256": "b0ff164b040ca84523b2799b259c58af7c99ca4e2a79892c596a03fc53a94a67",
+    "current_review_revision_matches": true,
+    "review_mentions": 2,
+    "adversarial_reviewer_hashes": [
+      "4429a73f76a50f9755a8d45219b81a299463058bf6836343209ede4708aa85a8",
+      "e96ecea905c5737785b116abe0bf46176db9fc350835619711e64b14a4b795c4"
+    ],
+    "record_hashes": {
+      "inventory": "b946ecc74671bfc8fe34b58d6bb324cdc822d951c52efd53164c3a81f395f34b",
+      "first_pass": "f0c72a7ec08b4a54fe8132a49f6aca322f9e0c8524771978ae20773229660603",
+      "adversarial": "de530cb47d8203fffec539e6c5453b2377cdbfcf539623044401b3f12951b2b7"
+    },
+    "inventory_entries": 12,
+    "statements": [
+      {
+        "id": "27.1",
+        "title": "Definition 27.1 — Numéraire and gain",
+        "line": 3,
+        "inventoried": true,
+        "review_references": [
+          14
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "27.2",
+        "title": "Definition 27.2 — Arbitrage in a gain class",
+        "line": 5,
+        "inventoried": true,
+        "review_references": [
+          15
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "27.3",
+        "title": "Theorem 27.3 — Finite-state martingale measures",
+        "line": 10,
+        "inventoried": true,
+        "review_references": [
+          16,
+          17,
+          22
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "27.4",
+        "title": "Proposition 27.4 — No arbitrage for bounded integrands",
+        "line": 21,
+        "inventoried": true,
+        "review_references": [
+          17,
+          29
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "pending",
+      "adversarial": "passed",
+      "technical": "pending",
+      "external_mapping": "pending"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch28",
+    "source": "src/chapters/28.html",
+    "sha256": "706fda08b770247df800ee53efbbba3a13c427c3c467a86d1d5c4c3a4417e1c4",
+    "recovered_sha256": "f09364d221150614c524082bd6f565904f55b6a254db3c0bb684d1f80d77e5b1",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": false,
+    "current_review": "audits/post-recovery/adversarial-ch27-ch30.md",
+    "current_review_sha256": "b0ff164b040ca84523b2799b259c58af7c99ca4e2a79892c596a03fc53a94a67",
+    "current_review_revision_matches": true,
+    "review_mentions": 2,
+    "adversarial_reviewer_hashes": [
+      "d968f46bf12622721239e4750754bf4d519b32f0f6ae20ea4ab3d04d0e71d1c4",
+      "f09364d221150614c524082bd6f565904f55b6a254db3c0bb684d1f80d77e5b1"
+    ],
+    "record_hashes": {
+      "inventory": "8df6e61de90db62e65315024da40f218ccd963573084d3733aedb99ee42ac525",
+      "first_pass": "2e9a6e06c4f87d28190aa147c85a5bfcea8d2a76de025d81cbe057dce8e689c2",
+      "adversarial": "bfe658a562649b56dc2ea26a6919672c62684ecba78a9de491864cc7616a65c7"
+    },
+    "inventory_entries": 7,
+    "statements": [
+      {
+        "id": "28.1",
+        "title": "Definition 28.1 — Replication and completeness",
+        "line": 2,
+        "inventoried": true,
+        "review_references": [
+          21,
+          22
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "28.2",
+        "title": "Theorem 28.2 — Linear pricing and completeness",
+        "line": 3,
+        "inventoried": true,
+        "review_references": [
+          22
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "28.3",
+        "title": "Example 28.3 — Two states",
+        "line": 5,
+        "inventoried": true,
+        "review_references": [
+          23
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "28.4",
+        "title": "Example 28.4 — Three states",
+        "line": 7,
+        "inventoried": true,
+        "review_references": [
+          24
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "pending",
+      "adversarial": "passed",
+      "technical": "pending",
+      "external_mapping": "pending"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch29",
+    "source": "src/chapters/29.html",
+    "sha256": "4c291d64e4228f4aa2d52f9e2b47fc9a1e2b27a88b04b165ef12ede4fdc4c16f",
+    "recovered_sha256": "4c291d64e4228f4aa2d52f9e2b47fc9a1e2b27a88b04b165ef12ede4fdc4c16f",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/adversarial-ch27-ch30.md",
+    "current_review_sha256": "b0ff164b040ca84523b2799b259c58af7c99ca4e2a79892c596a03fc53a94a67",
+    "current_review_revision_matches": true,
+    "review_mentions": 2,
+    "adversarial_reviewer_hashes": [
+      "4c291d64e4228f4aa2d52f9e2b47fc9a1e2b27a88b04b165ef12ede4fdc4c16f",
+      "4c291d64e4228f4aa2d52f9e2b47fc9a1e2b27a88b04b165ef12ede4fdc4c16f"
+    ],
+    "record_hashes": {
+      "inventory": "d34ec8529e0dd437905651585fc3acea859f7e23b79bfed979516ff3ad2b846d",
+      "first_pass": "462d736025b97109bfb673bc2bdf25107f721f593b2e05cd5043f64adbe6a1cd",
+      "adversarial": "2cfea9d4b78a8a9298ebe32ad864a84e3488cd456c07e8bde5f04b8ff0aed14e"
+    },
+    "inventory_entries": 6,
+    "statements": [
+      {
+        "id": "29.1",
+        "title": "Theorem 29.1 — Classical solution and uniqueness",
+        "line": 2,
+        "inventoried": true,
+        "review_references": [
+          28,
+          29
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "29.2",
+        "title": "Proposition 29.2 — Self-financing identity and terminal replication",
+        "line": 4,
+        "inventoried": true,
+        "review_references": [
+          29
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "29.3",
+        "title": "Example 29.3 — Quadratic terminal data",
+        "line": 5,
+        "inventoried": true,
+        "review_references": [
+          30
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "pending",
+      "adversarial": "passed",
+      "technical": "pending",
+      "external_mapping": "pending"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "ch30",
+    "source": "src/chapters/30.html",
+    "sha256": "26a57e9fbb542764de79c9622a837c6655acdf8b699241a60257db41090fc086",
+    "recovered_sha256": "898ca2d5ea6d005af3ffd17250c6d75c818175bacae1a7db3bf3d37c10926e55",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": false,
+    "current_review": "audits/post-recovery/adversarial-ch27-ch30.md",
+    "current_review_sha256": "b0ff164b040ca84523b2799b259c58af7c99ca4e2a79892c596a03fc53a94a67",
+    "current_review_revision_matches": true,
+    "review_mentions": 2,
+    "adversarial_reviewer_hashes": [
+      "898ca2d5ea6d005af3ffd17250c6d75c818175bacae1a7db3bf3d37c10926e55",
+      "898ca2d5ea6d005af3ffd17250c6d75c818175bacae1a7db3bf3d37c10926e55"
+    ],
+    "record_hashes": {
+      "inventory": "fb21762db0d2e3c657b58412da4a47734d9c9045dca3193752197fee681f3a3d",
+      "first_pass": "e93d077dfe96938dcc8782e6e817c1a459da029853a08ea091ff52768f8e57fa",
+      "adversarial": "e7fcf0d5e21279155702e171771051ca182d3c6e22aae661a7cd7e469cfc641f"
+    },
+    "inventory_entries": 8,
+    "statements": [
+      {
+        "id": "30.1",
+        "title": "Theorem 30.1 — Snell envelope",
+        "line": 1,
+        "inventoried": true,
+        "review_references": [
+          34
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "30.2",
+        "title": "Example 30.2 — Two-date reward",
+        "line": 2,
+        "inventoried": true,
+        "review_references": [
+          35
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "30.3",
+        "title": "Example 30.3 — An orthogonal source of randomness",
+        "line": 3,
+        "inventoried": true,
+        "review_references": [
+          36
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "pending",
+      "adversarial": "passed",
+      "technical": "pending",
+      "external_mapping": "pending"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "appA",
+    "source": "src/appendices/a.html",
+    "sha256": "9da96d027394bbd72fc26fc2470d58a26d2ae512e7cffe9ed3af6b568697d1ad",
+    "recovered_sha256": "9da96d027394bbd72fc26fc2470d58a26d2ae512e7cffe9ed3af6b568697d1ad",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/adversarial-appA-appE-appG.md",
+    "current_review_sha256": "1ed48d219ee172f7c4ec9868721a701e1389b2d9773ef9a76793b7bc5becb76a",
+    "current_review_revision_matches": true,
+    "review_mentions": 10,
+    "adversarial_reviewer_hashes": [
+      "57f8f82de77722f8599b63df2879f808b39ecc823c911cc7c5eac5b12ca6e2b5",
+      "9da96d027394bbd72fc26fc2470d58a26d2ae512e7cffe9ed3af6b568697d1ad",
+      "c7ca612d1bf9c7a96b02e3620764cfc552797dab5feecd59cb40e54b5136dddc"
+    ],
+    "record_hashes": {
+      "inventory": "286e82b86d47c82b6ad989bfa41954cf8f909dfdc763502a462acd9ec3693c94",
+      "first_pass": "01b2f7c5492389c9f0c89c65872c59f733fe522e80558a8277d2c8cb39d8ea8b",
+      "adversarial": "d07a5e55be9c3b50a8f43913b5305d612a16592ceab41da70c7866c45b43cc04"
+    },
+    "inventory_entries": 14,
+    "statements": [
+      {
+        "id": "A.1",
+        "title": "Definition A.1 — Limits and Cauchy sequences",
+        "line": 8,
+        "inventoried": true,
+        "review_references": [
+          3,
+          18,
+          19,
+          23,
+          25
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "A.2",
+        "title": "Proposition A.2 — Uniqueness and the Cauchy condition",
+        "line": 12,
+        "inventoried": true,
+        "review_references": [
+          3,
+          19,
+          22,
+          25,
+          26,
+          29,
+          49
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "A.3",
+        "title": "Definition A.3 — Limit inferior and limit superior",
+        "line": 19,
+        "inventoried": true,
+        "review_references": [
+          3,
+          20,
+          21
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "A.4",
+        "title": "Theorem A.4 — A bounded sequence is controlled by its tail bounds",
+        "line": 26,
+        "inventoried": true,
+        "review_references": [
+          3,
+          21,
+          22,
+          26
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "A.5",
+        "title": "Theorem A.5 — Completeness of the real line",
+        "line": 33,
+        "inventoried": true,
+        "review_references": [
+          3,
+          22,
+          28,
+          38,
+          55
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "A.6",
+        "title": "Example A.6 — A geometric Cauchy estimate",
+        "line": 42,
+        "inventoried": true,
+        "review_references": [
+          3,
+          23
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "A.7",
+        "title": "Definition A.7 — Compactness and total boundedness",
+        "line": 64,
+        "inventoried": true,
+        "review_references": [
+          3,
+          24,
+          25
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "A.8",
+        "title": "Theorem A.8 — Three compactness criteria",
+        "line": 68,
+        "inventoried": true,
+        "review_references": [
+          3,
+          25,
+          26
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "A.9",
+        "title": "Corollary A.9 — Euclidean compactness",
+        "line": 83,
+        "inventoried": true,
+        "review_references": [
+          3,
+          26,
+          51,
+          65
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "A.10",
+        "title": "Definition A.10 — Pointwise and uniform limits",
+        "line": 96,
+        "inventoried": true,
+        "review_references": [
+          3,
+          27,
+          28
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "A.11",
+        "title": "Theorem A.11 — Uniformly Cauchy sequences of functions",
+        "line": 100,
+        "inventoried": true,
+        "review_references": [
+          3,
+          28,
+          29,
+          51
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "A.12",
+        "title": "Example A.12 — The effect of changing the domain",
+        "line": 112,
+        "inventoried": true,
+        "review_references": [
+          3,
+          29
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "passed",
+      "adversarial": "passed",
+      "technical": "passed",
+      "external_mapping": "blocked"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "appB",
+    "source": "src/appendices/b.html",
+    "sha256": "031c580db5ee8c19189dc6514cce134140bf77ae3cd7636bed2f6bd0c5745b82",
+    "recovered_sha256": "031c580db5ee8c19189dc6514cce134140bf77ae3cd7636bed2f6bd0c5745b82",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/adversarial-appA-appE-appG.md",
+    "current_review_sha256": "1ed48d219ee172f7c4ec9868721a701e1389b2d9773ef9a76793b7bc5becb76a",
+    "current_review_revision_matches": true,
+    "review_mentions": 7,
+    "adversarial_reviewer_hashes": [
+      "e807df05b80ab62092908801eea1b706bfef15e20522a9324ebd92c78d93a3fa",
+      "031c580db5ee8c19189dc6514cce134140bf77ae3cd7636bed2f6bd0c5745b82",
+      "db256bc9a97b8d85ae67813b6cadb34b27eb58505a64802e3029478538c3a3a2"
+    ],
+    "record_hashes": {
+      "inventory": "7c73acdf0e5bb719b638982c196c45dd32d308bd5f67a08bf40cdcc7b8e92e9b",
+      "first_pass": "bd2289f586e35485c8ddf494122ab976ea65a4bb8ca32f3ce760a0e787618d72",
+      "adversarial": "98ea417a8ec255e2270d3739620248e02ac82039641a0337ff0e464f530594df"
+    },
+    "inventory_entries": 10,
+    "statements": [
+      {
+        "id": "B.1",
+        "title": "Definition B.1 — The spaces of integrable powers",
+        "line": 4,
+        "inventoried": true,
+        "review_references": [
+          3,
+          35,
+          36,
+          37,
+          38
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "B.2",
+        "title": "Theorem B.2 — Hölder's inequality",
+        "line": 7,
+        "inventoried": true,
+        "review_references": [
+          3,
+          36,
+          37,
+          38
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "B.3",
+        "title": "Theorem B.3 — Minkowski's inequality",
+        "line": 10,
+        "inventoried": true,
+        "review_references": [
+          3,
+          37,
+          38
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "B.4",
+        "title": "Theorem B.4 — Completeness of the real integral norms",
+        "line": 14,
+        "inventoried": true,
+        "review_references": [
+          3,
+          38
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "B.5",
+        "title": "Definition B.5 — Inner products and Hilbert spaces",
+        "line": 22,
+        "inventoried": true,
+        "review_references": [
+          3,
+          39,
+          40
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "B.6",
+        "title": "Proposition B.6 — Inner product identities",
+        "line": 23,
+        "inventoried": true,
+        "review_references": [
+          3,
+          40,
+          41,
+          42
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "B.7",
+        "title": "Theorem B.7 — Projection onto a closed subspace",
+        "line": 27,
+        "inventoried": true,
+        "review_references": [
+          3,
+          41,
+          42
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "B.8",
+        "title": "Theorem B.8 — Real Hilbert-space representation",
+        "line": 37,
+        "inventoried": true,
+        "review_references": [
+          3,
+          42
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "in_progress",
+      "adversarial": "passed",
+      "technical": "passed",
+      "external_mapping": "blocked"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "appC",
+    "source": "src/appendices/c.html",
+    "sha256": "e2b46d075d30c1bacafe52af06ce7647fbf3655c96023999321d438cf3c232f8",
+    "recovered_sha256": "e2b46d075d30c1bacafe52af06ce7647fbf3655c96023999321d438cf3c232f8",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/adversarial-appA-appE-appG.md",
+    "current_review_sha256": "1ed48d219ee172f7c4ec9868721a701e1389b2d9773ef9a76793b7bc5becb76a",
+    "current_review_revision_matches": true,
+    "review_mentions": 5,
+    "adversarial_reviewer_hashes": [
+      "e2b46d075d30c1bacafe52af06ce7647fbf3655c96023999321d438cf3c232f8",
+      "e2b46d075d30c1bacafe52af06ce7647fbf3655c96023999321d438cf3c232f8"
+    ],
+    "record_hashes": {
+      "inventory": "6ea29c39838e8a21ccc1c5d5d15eb29e8818f9cb292e97c580153e6067f22242",
+      "first_pass": "5066677f9a5907fea33f816ccf45fe79e4646a942c2155be89f9037e2d6a1c00",
+      "adversarial": "cd5b8cfe9d9167bd339ffe6e5c357c2d08a144cc286b9754157e7b2ec922356e"
+    },
+    "inventory_entries": 13,
+    "statements": [
+      {
+        "id": "C.1",
+        "title": "Definition C.1 — Contractions and fixed points",
+        "line": 7,
+        "inventoried": true,
+        "review_references": [
+          3,
+          48,
+          49,
+          52
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "C.2",
+        "title": "Theorem C.2 — Contraction mapping principle",
+        "line": 11,
+        "inventoried": true,
+        "review_references": [
+          3,
+          49,
+          51
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "C.3",
+        "title": "Definition C.3 — Initial value problem",
+        "line": 26,
+        "inventoried": true,
+        "review_references": [
+          3,
+          50,
+          51,
+          54
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "C.4",
+        "title": "Theorem C.4 — Local existence and uniqueness",
+        "line": 32,
+        "inventoried": true,
+        "review_references": [
+          3,
+          51,
+          55
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "C.5",
+        "title": "Example C.5 — Picard iterates for exponential growth",
+        "line": 42,
+        "inventoried": true,
+        "review_references": [
+          3,
+          52
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "C.6",
+        "title": "Theorem C.6 — Integral Grönwall inequality",
+        "line": 64,
+        "inventoried": true,
+        "review_references": [
+          3,
+          53,
+          54
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "C.7",
+        "title": "Corollary C.7 — Stability for a common time interval",
+        "line": 72,
+        "inventoried": true,
+        "review_references": [
+          3,
+          54
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "C.8",
+        "title": "Theorem C.8 — Continuation inside the equation domain",
+        "line": 83,
+        "inventoried": true,
+        "review_references": [
+          3,
+          55,
+          56
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "C.9",
+        "title": "Example C.9 — Blow-up despite a smooth field",
+        "line": 92,
+        "inventoried": true,
+        "review_references": [
+          3,
+          56
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "in_progress",
+      "adversarial": "passed",
+      "technical": "in_progress",
+      "external_mapping": "blocked"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "appD",
+    "source": "src/appendices/d.html",
+    "sha256": "29540678de993a8c19a8cba05506b3af650d0d9e5202abaeb6736eeab40bb701",
+    "recovered_sha256": "29540678de993a8c19a8cba05506b3af650d0d9e5202abaeb6736eeab40bb701",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/adversarial-appA-appE-appG.md",
+    "current_review_sha256": "1ed48d219ee172f7c4ec9868721a701e1389b2d9773ef9a76793b7bc5becb76a",
+    "current_review_revision_matches": true,
+    "review_mentions": 3,
+    "adversarial_reviewer_hashes": [
+      "29540678de993a8c19a8cba05506b3af650d0d9e5202abaeb6736eeab40bb701",
+      "29540678de993a8c19a8cba05506b3af650d0d9e5202abaeb6736eeab40bb701"
+    ],
+    "record_hashes": {
+      "inventory": "03252a7d068b492e564927c7b0fe078427c64b878cd346104edc48d6be5bfab3",
+      "first_pass": "feed459bdc406255308e7f82ac060cb8276f0ab277c8d35eb5190efb688ea801",
+      "adversarial": "33c56fd0bf1c8b85af12dba7f494f1755e8acaec95e825b2f73113599a0f2b70"
+    },
+    "inventory_entries": 11,
+    "statements": [
+      {
+        "id": "D.1",
+        "title": "Definition D.1 — Classical heat and Poisson solutions",
+        "line": 4,
+        "inventoried": true,
+        "review_references": [
+          3,
+          62,
+          64,
+          65
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "D.2",
+        "title": "Proposition D.2 — A Poisson solution on an interval",
+        "line": 5,
+        "inventoried": true,
+        "review_references": [
+          3,
+          63
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "D.3",
+        "title": "Proposition D.3 — A single heat mode",
+        "line": 8,
+        "inventoried": true,
+        "review_references": [
+          3,
+          64
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "D.4",
+        "title": "Theorem D.4 — Elliptic maximum principle",
+        "line": 19,
+        "inventoried": true,
+        "review_references": [
+          3,
+          65,
+          93
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "D.5",
+        "title": "Theorem D.5 — Parabolic maximum principle",
+        "line": 21,
+        "inventoried": true,
+        "review_references": [
+          3,
+          66
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "D.6",
+        "title": "Theorem D.6 — Classical heat flow on the real line",
+        "line": 26,
+        "inventoried": true,
+        "review_references": [
+          3,
+          67,
+          69
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "D.7",
+        "title": "Definition D.7 — The integrable Fourier transform and the Schwartz class",
+        "line": 36,
+        "inventoried": true,
+        "review_references": [
+          3,
+          68
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "D.8",
+        "title": "Theorem D.8 — Differentiation, Gaussian transform and inversion",
+        "line": 37,
+        "inventoried": true,
+        "review_references": [
+          3,
+          69
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "pending",
+      "adversarial": "passed",
+      "technical": "pending",
+      "external_mapping": "pending"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "appE",
+    "source": "src/appendices/e.html",
+    "sha256": "c4cddd683ab5e88c9f4e9ff1f7324a6930ad239090203cd3b3475b3c15566a69",
+    "recovered_sha256": "c4cddd683ab5e88c9f4e9ff1f7324a6930ad239090203cd3b3475b3c15566a69",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/adversarial-appA-appE-appG.md",
+    "current_review_sha256": "1ed48d219ee172f7c4ec9868721a701e1389b2d9773ef9a76793b7bc5becb76a",
+    "current_review_revision_matches": true,
+    "review_mentions": 2,
+    "adversarial_reviewer_hashes": [
+      "c4cddd683ab5e88c9f4e9ff1f7324a6930ad239090203cd3b3475b3c15566a69",
+      "c4cddd683ab5e88c9f4e9ff1f7324a6930ad239090203cd3b3475b3c15566a69"
+    ],
+    "record_hashes": {
+      "inventory": "49fae81c960d2e83012e4fad8a5c70a756b8dffae9504a4c622fd12f23dd0f7d",
+      "first_pass": "82e2934448bd4f2dbf1206e40556221b2628d51cb9fde753bc2d1d36f535c632",
+      "adversarial": "15ec2506d650960967cabd496541680763894532972ebc436ce309edb8e4fec1"
+    },
+    "inventory_entries": 10,
+    "statements": [
+      {
+        "id": "E.1",
+        "title": "Definition E.1 — Monte Carlo estimator",
+        "line": 4,
+        "inventoried": true,
+        "review_references": [
+          3,
+          75,
+          76,
+          77,
+          78,
+          80
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "E.2",
+        "title": "Theorem E.2 — Consistency, unbiasedness and variance",
+        "line": 5,
+        "inventoried": true,
+        "review_references": [
+          3,
+          76,
+          77,
+          78,
+          80
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "E.3",
+        "title": "Proposition E.3 — Sample variance",
+        "line": 12,
+        "inventoried": true,
+        "review_references": [
+          3,
+          77,
+          78
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "E.4",
+        "title": "Proposition E.4 — A large-sample interval",
+        "line": 17,
+        "inventoried": true,
+        "review_references": [
+          3,
+          78
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "E.5",
+        "title": "Proposition E.5 — Bias and squared error",
+        "line": 23,
+        "inventoried": true,
+        "review_references": [
+          3,
+          79,
+          80
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "E.6",
+        "title": "Proposition E.6 — A midpoint discretization bound",
+        "line": 26,
+        "inventoried": true,
+        "review_references": [
+          3,
+          80
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "in_progress",
+      "adversarial": "passed",
+      "technical": "in_progress",
+      "external_mapping": "blocked"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "appF",
+    "source": "src/appendices/f.html",
+    "sha256": "9edf559fdd5101ba5e5c23afa0045a824da03409d3c4f21c8ddab86b30c704d4",
+    "recovered_sha256": "9edf559fdd5101ba5e5c23afa0045a824da03409d3c4f21c8ddab86b30c704d4",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/verification-ch19-appF-appH.md",
+    "current_review_sha256": "c748107b5049ddc8d2f5e549b2342e6cc7669a76aa6f79570a17dbec3ba9eeff",
+    "current_review_revision_matches": true,
+    "review_mentions": 3,
+    "adversarial_reviewer_hashes": [
+      "9edf559fdd5101ba5e5c23afa0045a824da03409d3c4f21c8ddab86b30c704d4",
+      "9edf559fdd5101ba5e5c23afa0045a824da03409d3c4f21c8ddab86b30c704d4"
+    ],
+    "record_hashes": {
+      "inventory": "dc535e4ac0ccdad6b70be3c84f46c8d1bab67b5c615be4d9d456d8cb37f12c56",
+      "first_pass": "83da38ec3548992981fe4d440476627ca9b3daee5ee0663fdca8d543f3f7c641",
+      "adversarial": "da6b884201d43b1962dca1dd0c4b91b0debd0fc2833b5b7e19ff5655d0f0a7f5"
+    },
+    "inventory_entries": 16,
+    "statements": [],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "in_progress",
+      "adversarial": "passed",
+      "technical": "passed",
+      "external_mapping": "blocked"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "appG",
+    "source": "src/appendices/g.html",
+    "sha256": "3dc364e769699ec81d005f85ef70655f1f3db79eca469ffad1d5c398cfe2db2c",
+    "recovered_sha256": "3dc364e769699ec81d005f85ef70655f1f3db79eca469ffad1d5c398cfe2db2c",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/adversarial-appA-appE-appG.md",
+    "current_review_sha256": "1ed48d219ee172f7c4ec9868721a701e1389b2d9773ef9a76793b7bc5becb76a",
+    "current_review_revision_matches": true,
+    "review_mentions": 0,
+    "adversarial_reviewer_hashes": [
+      "3dc364e769699ec81d005f85ef70655f1f3db79eca469ffad1d5c398cfe2db2c",
+      "3dc364e769699ec81d005f85ef70655f1f3db79eca469ffad1d5c398cfe2db2c"
+    ],
+    "record_hashes": {
+      "inventory": "fb390ec405b694924990b52a6941a62b6b7166275426e90f90b387581c183d33",
+      "first_pass": "05b10755e36490ac5adf045adcd541195b65b10cbbb37179ade076fcfe0e831d",
+      "adversarial": "9daed79cdf195e9152c40297e045400f0a7b1d02c7c852ec8dda0ba96cae4c12"
+    },
+    "inventory_entries": 3,
+    "statements": [],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "not_applicable",
+      "adversarial": "passed",
+      "technical": "pending",
+      "external_mapping": "pending"
+    },
+    "proof_certification": "not established by inventory or status"
+  },
+  {
+    "unit": "appH",
+    "source": "src/appendices/h.html",
+    "sha256": "f6e51139515ac78864483c8aa5915e3c83002034f8652327df8d004a53c96669",
+    "recovered_sha256": "f6e51139515ac78864483c8aa5915e3c83002034f8652327df8d004a53c96669",
+    "recovered_progress_matches": true,
+    "inventory_sha256_matches_recovered": true,
+    "inventory_sha256_matches_current": true,
+    "current_review": "audits/post-recovery/verification-ch19-appF-appH.md",
+    "current_review_sha256": "c748107b5049ddc8d2f5e549b2342e6cc7669a76aa6f79570a17dbec3ba9eeff",
+    "current_review_revision_matches": true,
+    "review_mentions": 2,
+    "adversarial_reviewer_hashes": [
+      "f6e51139515ac78864483c8aa5915e3c83002034f8652327df8d004a53c96669",
+      "f6e51139515ac78864483c8aa5915e3c83002034f8652327df8d004a53c96669"
+    ],
+    "record_hashes": {
+      "inventory": "26a4d0445cd760bf2b7516b8c7f880f66217d7a038ee1f55524c2fd228a1e698",
+      "first_pass": "e2ef0382c05aea424c2d2d4235851c183d5a87c8c93a7ffc4204ba17e1028575",
+      "adversarial": "0da9fc8959aed3e953e9584920471e3e05cfc8e842f5436521ca3b909584e0aa"
+    },
+    "inventory_entries": 12,
+    "statements": [
+      {
+        "id": "H.1",
+        "title": "Definition H.1 — Seed contract",
+        "line": 1,
+        "inventoried": true,
+        "review_references": [
+          36
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "H.2",
+        "title": "Proposition H.2 — Exact replay and open interval",
+        "line": 2,
+        "inventoried": true,
+        "review_references": [
+          37
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      },
+      {
+        "id": "H.3",
+        "title": "Proposition H.3 — Separating errors",
+        "line": 13,
+        "inventoried": true,
+        "review_references": [
+          38
+        ],
+        "review_scope": "candidate citation; verify context and rubric"
+      }
+    ],
+    "recovered_dimensions": {
+      "manuscript": "passed",
+      "pedagogy": "passed",
+      "figures": "pending",
+      "adversarial": "passed",
+      "technical": "pending",
+      "external_mapping": "pending"
+    },
+    "proof_certification": "not established by inventory or status"
+  }
+]

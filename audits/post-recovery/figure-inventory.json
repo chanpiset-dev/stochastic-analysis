@@ -1,0 +1,1712 @@
+[
+  {
+    "unit": "ch01",
+    "source_sha256": "98a2877e27a5fb864b999a05ec05a298b7f9fec1c3b944aa594f220372b5e505",
+    "figures": [
+      {
+        "id": "ch01-f1",
+        "line": 2,
+        "caption": null,
+        "controls": [
+          {
+            "id": "rationals",
+            "type": "range",
+            "min": "1",
+            "max": "30",
+            "step": null,
+            "value": "5"
+          }
+        ]
+      },
+      {
+        "id": "ch01-f2",
+        "line": 2,
+        "caption": "Shading indicates the resulting set; the rectangle is the underlying space.",
+        "controls": []
+      },
+      {
+        "id": "ch01-f3",
+        "line": 3,
+        "caption": "Finer information permits more events.",
+        "controls": [
+          {
+            "id": "blocks",
+            "type": "range",
+            "min": "0",
+            "max": "3",
+            "step": "1",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "id": "ch01-f4",
+        "line": 5,
+        "caption": "Lengths of \\([0,1-\\frac1{n+1}]\\) and \\([0,\\frac1n]\\) .",
+        "controls": [
+          {
+            "id": "continuity",
+            "type": "range",
+            "min": "1",
+            "max": "20",
+            "step": null,
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "id": "ch01-f5",
+        "line": 8,
+        "caption": null,
+        "controls": [
+          {
+            "id": "extension-step",
+            "type": "range",
+            "min": "1",
+            "max": "4",
+            "step": null,
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "id": "ch01-f6",
+        "line": 10,
+        "caption": null,
+        "controls": [
+          {
+            "id": "cantor",
+            "type": "range",
+            "min": "0",
+            "max": "7",
+            "step": null,
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "id": "ch01-f7",
+        "line": 12,
+        "caption": null,
+        "controls": [
+          {
+            "id": "threshold",
+            "type": "range",
+            "min": "0",
+            "max": "1",
+            "step": ".01",
+            "value": ".25"
+          }
+        ]
+      },
+      {
+        "id": "ch01-f8",
+        "line": 13,
+        "caption": null,
+        "controls": [
+          {
+            "id": "dyadic",
+            "type": "range",
+            "min": "1",
+            "max": "6",
+            "step": null,
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "id": "ch01-f9",
+        "line": 14,
+        "caption": null,
+        "controls": [
+          {
+            "id": "pushforward-threshold",
+            "type": "range",
+            "min": "0",
+            "max": "100",
+            "step": null,
+            "value": "25"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter01.js": {
+        "recovered": "8fee53c99d076580755c19afa69844bad31e774ad0a414cf8097e83749633ce2",
+        "current": "8fee53c99d076580755c19afa69844bad31e774ad0a414cf8097e83749633ce2",
+        "bytes": 5548
+      }
+    },
+    "unchanged_test": "tests/chapter01.py",
+    "recovered_adversarial_summary": "Independent reviewer verified finite versus infinite mass, countable approximation and null completion. Simulated checks passed 354 states. Adopted the center marker finding, which matches the exact singleton at zero."
+  },
+  {
+    "unit": "ch02",
+    "source_sha256": "a3b2b6399ae24095494e72b8190382dd3fed8fd3f14a4ff303dbc9d0d80470e3",
+    "figures": [
+      {
+        "id": "ch02-simple",
+        "line": 11,
+        "caption": "Blue and orange rectangles have widths 1/4 and 3/4. Their areas are 1/2 and 3/4, giving the integral 5/4.",
+        "controls": []
+      },
+      {
+        "id": "ch02-monotone",
+        "line": 25,
+        "caption": "Blue step heights are sampled at the left endpoints of dyadic intervals. Filled and hollow markers show the included and excluded endpoints. The step areas approach 1/3 from below.",
+        "controls": [
+          {
+            "id": "ch02-monotone-input",
+            "type": "range",
+            "min": "1",
+            "max": "6",
+            "step": "1",
+            "value": "2"
+          }
+        ]
+      },
+      {
+        "id": "ch02-spike",
+        "line": 27,
+        "caption": "As the index increases, the width is its reciprocal and the height is the index. The open left endpoint keeps the value at zero fixed. The area is always 1.",
+        "controls": [
+          {
+            "id": "ch02-spike-input",
+            "type": "range",
+            "min": "1",
+            "max": "8",
+            "step": "1",
+            "value": "2"
+          }
+        ]
+      },
+      {
+        "id": "ch02-signed",
+        "line": 37,
+        "caption": "For the line through zero at the midpoint, the blue and orange triangles have equal area 1/8. The signed integral is zero.",
+        "controls": []
+      },
+      {
+        "id": "ch02-dominated",
+        "line": 38,
+        "caption": "The blue curve is the selected power of the input. The dashed line is the constant bound 1. The integral is the reciprocal of one plus the selected exponent. The value at the right endpoint does not affect convergence almost everywhere to zero.",
+        "controls": [
+          {
+            "id": "ch02-dominated-input",
+            "type": "range",
+            "min": "1",
+            "max": "12",
+            "step": "1",
+            "value": "2"
+          }
+        ]
+      },
+      {
+        "id": "ch02-partitions",
+        "line": 43,
+        "caption": "The left plot partitions the input domain into quarters and uses lower heights. The right plot partitions the value range into levels and counts the lengths of the sets above each level. Both approximations increase to the same area when their grids are refined dyadically.",
+        "controls": []
+      },
+      {
+        "id": "ch02-triangle",
+        "line": 56,
+        "caption": "The orange vertical segment has length equal to its horizontal coordinate. Its integral over the unit interval gives the area 1/2.",
+        "controls": [
+          {
+            "id": "ch02-triangle-input",
+            "type": "range",
+            "min": "0",
+            "max": "100",
+            "step": "1",
+            "value": "50"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter02.js": {
+        "recovered": "a316dec4f21861c6e074d257c0854b67e0d90fae6ac6b2341ef9c5f2c451010e",
+        "current": "a316dec4f21861c6e074d257c0854b67e0d90fae6ac6b2341ef9c5f2c451010e",
+        "bytes": 5829
+      }
+    },
+    "unchanged_test": "tests/chapter02.py",
+    "recovered_adversarial_summary": "Independent reviewer verified diagonal product measurability and both section values, null-set completeness and absolute integrability scope. Simulated checks passed 128 figure settings."
+  },
+  {
+    "unit": "ch03",
+    "source_sha256": "b46ac890d8508835f854c9037223f0fb4fcb833a4c1cac4b9e09cd4f15ac49d1",
+    "figures": [
+      {
+        "id": "ch03-dice",
+        "line": 29,
+        "caption": "Blue squares satisfy both cutoffs. Uncrossed gray squares are possible but fall outside the event. Crosses mark impossible outcomes when the second die copies the first. Each possible ordered outcome has probability \\(1/36\\) for independent dice and \\(1/6\\) in copy mode. Both marginals are uniform in either mode.",
+        "controls": [
+          {
+            "id": "ch03-dice-cutoff",
+            "type": "range",
+            "min": "1",
+            "max": "6",
+            "step": "1",
+            "value": "2"
+          },
+          {
+            "id": "ch03-dice-separate",
+            "type": "checkbox",
+            "min": null,
+            "max": null,
+            "step": null,
+            "value": null
+          },
+          {
+            "id": "ch03-dice-second",
+            "type": "range",
+            "min": "1",
+            "max": "6",
+            "step": "1",
+            "value": "2"
+          },
+          {
+            "id": "ch03-dice-copy",
+            "type": "checkbox",
+            "min": null,
+            "max": null,
+            "step": null,
+            "value": null
+          }
+        ]
+      },
+      {
+        "id": "ch03-cov",
+        "line": 49,
+        "caption": "The plot shows the image of the unit circle under the map giving \\((Z_1,bZ_1+\\sigma Z_2)\\) . The blue ellipse appears when \\(\\sigma>0\\) . The law has full plane support because the linear map is invertible and the input density is positive everywhere. At \\(\\sigma=0\\) , the orange segment lies along the support line \\(y=bx\\) . Every open interval of first coordinates has positive normal probability, so the full line is the support.",
+        "controls": [
+          {
+            "id": "ch03-cov-weight",
+            "type": "range",
+            "min": "-2",
+            "max": "2",
+            "step": "0.1",
+            "value": "1"
+          },
+          {
+            "id": null,
+            "type": "radio",
+            "min": null,
+            "max": null,
+            "step": null,
+            "value": "1"
+          },
+          {
+            "id": null,
+            "type": "radio",
+            "min": null,
+            "max": null,
+            "step": null,
+            "value": "0"
+          },
+          {
+            "id": "ch03-cov-scale",
+            "type": "range",
+            "min": "0",
+            "max": "1",
+            "step": "0.1",
+            "value": "1"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter03.js": {
+        "recovered": "ddf5cc490e0d4abbb113b5b430cd3eccfdbd1e299d96181d3900025e6bcf724a",
+        "current": "ddf5cc490e0d4abbb113b5b430cd3eccfdbd1e299d96181d3900025e6bcf724a",
+        "bytes": 5702
+      }
+    },
+    "unchanged_test": "tests/chapter03.py",
+    "recovered_adversarial_summary": "Independent reviewer checked 3.1–3.13 with zero covariance, constant marginal, strict/weak thresholds, signed integration and Gram-factor orientation. No substantive defect. Adopted local operator norm, iterated product reference and uncrossed-gray wording. Rechecked against unchanged estimates. Simulated DOM checks covered 72 dice and 902 Gaussian states."
+  },
+  {
+    "unit": "ch04",
+    "source_sha256": "2358ff50988d18fa176506b7cb83511444ea3450c92a8d0de88958d2630d73a4",
+    "figures": [
+      {
+        "id": "ch04-typewriter",
+        "line": 15,
+        "caption": "The blue interval is the set where the indicator equals one. Its left endpoint is included and its right endpoint is excluded. The orange marker gives the indicator value at the fixed outcome \\(3/8\\) . At every level there is one index where that value is one and at least one where it is zero, while the length of the selected interval tends to zero.",
+        "controls": [
+          {
+            "id": "ch04-typewriter-input",
+            "type": "range",
+            "min": "1",
+            "max": "126",
+            "step": "1",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "id": "ch04-mean",
+        "line": 34,
+        "caption": "The blue path shows successive averages of a fixed seeded sequence of fair Bernoulli variables. The orange line is the exact mean. The variance in the readout is a property of the average over all samples, rather than a variance estimated from this path.",
+        "controls": [
+          {
+            "id": "ch04-mean-input",
+            "type": "range",
+            "min": "1",
+            "max": "128",
+            "step": "1",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "id": "ch04-normal",
+        "line": 56,
+        "caption": "For \\(n\\) fair signs, the bar centered at \\((2k-n)/\\sqrt n\\) has width \\(2/\\sqrt n\\) and area \\(2^{-n}\\binom nk\\) , the probability of exactly \\(k\\) positive signs. The orange curve is the standard normal density. The underlying law places each bar’s entire probability at its center.",
+        "controls": [
+          {
+            "id": "ch04-normal-input",
+            "type": "range",
+            "min": "4",
+            "max": "64",
+            "step": "1",
+            "value": "4"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter04.js": {
+        "recovered": "7451355ff9ed39f53e6a15d27593f9c5a37146874a786a252734b4914cd9817d",
+        "current": "7451355ff9ed39f53e6a15d27593f9c5a37146874a786a252734b4914cd9817d",
+        "bytes": 4743
+      }
+    },
+    "unchanged_test": "tests/chapter04.py",
+    "recovered_adversarial_summary": "Independent reviewer challenged threshold equality, complement independence, UI clipping, sparse tails, rational CDF construction, Fourier sign and degenerate variance. No substantive defect. Changed the plot label to 'Interval probability' and checked that it still reports the length. Simulated states covered 126 dyadic, 128 mean and 61 binomial sizes."
+  },
+  {
+    "unit": "ch05",
+    "source_sha256": "dab88e21e75ba92220d89781011f67f749bc20224a9297b478b4115b442a45c5",
+    "figures": [
+      {
+        "id": "ch05-partition",
+        "line": 32,
+        "caption": "Gray bars show the values \\(0,2,4,8\\) with respective probabilities \\(1/10,2/10,3/10,4/10\\) , indicated by their widths. Blue segments show weighted conditional means. The two pairs have probabilities \\(3/10\\) and \\(7/10\\) and conditional means \\(4/3\\) and \\(44/7\\) . Weighting the means by those probabilities gives \\(24/5\\) , as in the tower identity.",
+        "controls": [
+          {
+            "id": null,
+            "type": "radio",
+            "min": null,
+            "max": null,
+            "step": null,
+            "value": "4"
+          },
+          {
+            "id": null,
+            "type": "radio",
+            "min": null,
+            "max": null,
+            "step": null,
+            "value": "2"
+          },
+          {
+            "id": null,
+            "type": "radio",
+            "min": null,
+            "max": null,
+            "step": null,
+            "value": "1"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter05.js": {
+        "recovered": "0fef40d036f439868cccd7c595a57610c89061ff0f3ae10d8c9e0fcc90791c5a",
+        "current": "0fef40d036f439868cccd7c595a57610c89061ff0f3ae10d8c9e0fcc90791c5a",
+        "bytes": 2472
+      }
+    },
+    "unchanged_test": "tests/chapter05.py",
+    "recovered_adversarial_summary": "Independent reviewer challenged zero measure, k=1, incompleteness, unbounded signed multipliers, countably many affine supports and exceptional density sections. No substantive defect. Rechecked the clarified null union, pull-out integrability, and conditional independence factors. Simulated partition figure states matched exact means and weights."
+  },
+  {
+    "unit": "ch06",
+    "source_sha256": "4c2a14f6c6b7b39dba500e2fe175d85563b67b0d87ec46a0476f4413c90140a2",
+    "figures": [
+      {
+        "id": "ch06-walk",
+        "line": 33,
+        "caption": "The blue line follows one fixed seeded path. The dashed orange line follows the stopped walk and holds its value from the first threshold hit onward. The readout enumerates all sign paths at the selected horizon, compares the crossing probability with the bound \\(\\min(1,\\mathbb E|S_N|/a)\\) from Equation 6.3 rounded to four decimals, and computes the exact stopped mean. These exact values do not depend on the displayed seed.",
+        "controls": [
+          {
+            "id": "ch06-horizon",
+            "type": "range",
+            "min": "0",
+            "max": "12",
+            "step": "1",
+            "value": "0"
+          },
+          {
+            "id": "ch06-barrier",
+            "type": "range",
+            "min": "1",
+            "max": "5",
+            "step": "1",
+            "value": "2"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter06.js": {
+        "recovered": "e6581aad66c61f93b5930d4e35c63b52fea8e2596a73a7fe4c2d8d034a925500",
+        "current": "e6581aad66c61f93b5930d4e35c63b52fea8e2596a73a7fe4c2d8d034a925500",
+        "bytes": 3974
+      }
+    },
+    "unchanged_test": "tests/chapter06.py",
+    "recovered_adversarial_summary": "Independent reviewer challenged repeated times, tau=0 or infinity, S=T, crossing k=0, incomplete upcrossing stretch and Fatou. No substantive defect. Simulated DOM matched dynamic programming for all 65 horizon and barrier pairs. Incorporated common sub/supermartingale hypotheses, rounding wording and the checked L1 error identity."
+  },
+  {
+    "unit": "ch07",
+    "source_sha256": "75090c585bc86c1547198bd9b8ccb454da73300c619d9dccdb7e071e8f82f3b0",
+    "figures": [
+      {
+        "id": "ch07-scaling",
+        "line": 17,
+        "caption": "The blue line uses a fixed seeded sequence of signs. Each successive vertex is divided by the square root of the chosen step rate. The orange point marks the selected time, and the variance readout evaluates Equation 7.2 for the law of all fair sign paths. The variance deficit from \\(t\\) is \\(r(1-r)/n\\) . It is zero at grid times and largest halfway between them.",
+        "controls": [
+          {
+            "id": "ch07-steps",
+            "type": "range",
+            "min": "1",
+            "max": "64",
+            "step": "1",
+            "value": "16"
+          },
+          {
+            "id": "ch07-time",
+            "type": "range",
+            "min": "0",
+            "max": "100",
+            "step": "1",
+            "value": "0"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter07.js": {
+        "recovered": "1ce87220d4dae9c1e357f452b8aac3b0c259b4f024b408ea774149c5568a780c",
+        "current": "1ce87220d4dae9c1e357f452b8aac3b0c259b4f024b408ea774149c5568a780c",
+        "bytes": 2810
+      }
+    },
+    "unchanged_test": "tests/chapter07.py",
+    "recovered_adversarial_summary": "Independent reviewer reconstructed the law and proof chain and challenged zero step differences, two-point interpolation and exact dyadic containment. No substantive finding. Simulated DOM with independent integer RNG matched all 6,464 rate/time states."
+  },
+  {
+    "unit": "ch08",
+    "source_sha256": "a1c9c95e987003bc78237b6c3abfb3ad7ebf7d09673d22406332af3bcd2f6ec5",
+    "figures": [
+      {
+        "id": "ch08-dyadic",
+        "line": 20,
+        "caption": "Each orange point is a new midpoint. Its value is the endpoint average plus a fresh centered normal innovation of variance one quarter of the interval length. The blue nodes preserve their earlier values. The segments linearly interpolate the displayed grid of one seeded realization. The readout uses the innovation coefficients to compute the theoretical covariance between the grid time \\(0\\) at level zero or \\(1/2\\) at finer levels and time \\(1\\) , which equals the earlier time.",
+        "controls": [
+          {
+            "id": "ch08-level",
+            "type": "range",
+            "min": "0",
+            "max": "6",
+            "step": "1",
+            "value": "0"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter08.js": {
+        "recovered": "0457b3f9d4ab6c32e67d1fe950e73fde29b6ee3a32c56664abfe7a23e498364f",
+        "current": "0457b3f9d4ab6c32e67d1fe950e73fde29b6ee3a32c56664abfe7a23e498364f",
+        "bytes": 3461
+      }
+    },
+    "unchanged_test": "tests/chapter08.py",
+    "recovered_adversarial_summary": "Independent reviewer challenged empty finite cylinder intersections, degenerate Gaussian inputs, modification versus simultaneous equality, compact interpolation without uniform continuity on the entire path space, and grid invariance. No substantive defect. Adopted the explicit all-pairs moment assumption and the two covariance readout times. Simulated DOM matched all seven levels including retained nodes and all theoretical variances."
+  },
+  {
+    "unit": "ch09",
+    "source_sha256": "5288f2cdedd320c2cad172bd68998795b791ed88cc9b8b0ac438ef087b70691e",
+    "figures": [
+      {
+        "id": "ch09-variation",
+        "line": 25,
+        "caption": "The gray trace is one fixed seeded Brownian skeleton. Blue vertices select the partition used for both variation sums. With horizon \\(T\\) and \\(n\\) equal subdivisions, Equation 9.1 gives mean \\(T\\) and variance \\(2T^2/n\\) for the squared sum. The observed squared sum can fluctuate with refinement, while the absolute sum cannot decrease along nested refinements.",
+        "controls": [
+          {
+            "id": "ch09-horizon",
+            "type": "range",
+            "min": "0",
+            "max": "4",
+            "step": "1",
+            "value": "0"
+          },
+          {
+            "id": "ch09-mesh",
+            "type": "range",
+            "min": "0",
+            "max": "8",
+            "step": "1",
+            "value": "2"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter09.js": {
+        "recovered": "723affc86d3bee84289b4e5d096e81aff68922b7a8bcd5ab164298de8f1b64c0",
+        "current": "723affc86d3bee84289b4e5d096e81aff68922b7a8bcd5ab164298de8f1b64c0",
+        "bytes": 3385
+      }
+    },
+    "unchanged_test": "tests/chapter09.py",
+    "recovered_adversarial_summary": "Independent reviewer challenged simultaneous quantifiers, interval endpoints, finite derivative triple argument and sequence-dependent exceptional sets. No substantive defect. Simulated DOM verified all 45 horizon/refinement states, including zero horizon and monotone absolute sums."
+  },
+  {
+    "unit": "ch10",
+    "source_sha256": "5f4a3313d50551dd5918014ae8b60d5e580ab9c49dd93018dca8e23183611025",
+    "figures": [
+      {
+        "id": "ch10-first-passage",
+        "line": 20,
+        "caption": "The blue curve is the reflection CDF in Equation 10.1, evaluated numerically using twice the upper normal tail. The quadrature stops at ten standard deviations. Beyond this cutoff the plot uses zero and the readout gives an upper bound. The orange point gives the chance of a first hit by the selected time. The scale starts at zero, and raising the level shifts the curve toward later times.",
+        "controls": [
+          {
+            "id": "ch10-level",
+            "type": "range",
+            "min": "1",
+            "max": "6",
+            "step": "1",
+            "value": "2"
+          },
+          {
+            "id": "ch10-time",
+            "type": "range",
+            "min": "0",
+            "max": "80",
+            "step": "1",
+            "value": "0"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter10.js": {
+        "recovered": "ceb238142eaae29589898500c2ec9918c48bee481e7d60cf194f6fa1b80b4021",
+        "current": "ceb238142eaae29589898500c2ec9918c48bee481e7d60cf194f6fa1b80b4021",
+        "bytes": 2483
+      }
+    },
+    "unchanged_test": "tests/chapter10.py",
+    "recovered_adversarial_summary": "Independent reviewer challenged completion, right continuity, finite versus infinite stopping and point polarity for each fixed point. Reconstructed the infinite-mean tail proof and 10-sigma bound. Adopted explicit splitting at time one in the transience proof and checked the density bound for long times. No substantive unresolved defect."
+  },
+  {
+    "unit": "ch11",
+    "source_sha256": "a4fe82abbca40b83cb4a455c0f2925b419f2bf92a5480d1d06e9b9e8624a6b57",
+    "figures": [
+      {
+        "id": "ch11-occupation",
+        "line": 29,
+        "caption": "The orange band has half-width \\(a\\) and full width \\(2a\\). Blue segments count grid intervals whose left endpoint lies in the band on one fixed seeded path. Their total length is a grid estimate. The expected occupation comes from numerical evaluation of Equation 11.3 for the continuous Brownian model. Dividing the observed occupation by the band width gives the corresponding grid estimate of the occupation average in Equation 11.2.",
+        "controls": [
+          {
+            "id": "ch11-band",
+            "type": "range",
+            "min": "1",
+            "max": "4",
+            "step": "1",
+            "value": "2"
+          },
+          {
+            "id": "ch11-horizon",
+            "type": "range",
+            "min": "0",
+            "max": "4",
+            "step": "1",
+            "value": "0"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter11.js": {
+        "recovered": "890fbb76d2a69ba515702d7a3f4660e857ca64856ee720592abeda34deaa8173",
+        "current": "890fbb76d2a69ba515702d7a3f4660e857ca64856ee720592abeda34deaa8173",
+        "bytes": 3266
+      }
+    },
+    "unchanged_test": "tests/chapter11.py",
+    "recovered_adversarial_summary": "Independent reviewer checked optional sampling approximation, occupation formula signs, full time square and L² moment arguments, continuity modification and countable simultaneous test family. Checked boundary-time zero and deterministic mesh convergence. No substantive defect."
+  },
+  {
+    "unit": "ch12",
+    "source_sha256": "29a8553feb6427fc68b024d2bd3b23c595130b00016eda6b4d6de992473a12ec",
+    "figures": [
+      {
+        "id": "ch12-integral",
+        "line": 16,
+        "caption": "The gray curve gives one seeded Brownian skeleton. The blue curve shows its weighted increments joined between sampled times. At time \\(1/2\\) the second weight is chosen as \\(2\\) if the Brownian value is nonnegative and \\(1\\) otherwise. Each case has theoretical probability \\(1/2\\) , so the second squared weight has mean \\(5/2\\) . The displayed theoretical variance uses Equation 12.2 and includes both time intervals reached by the selected horizon.",
+        "controls": [
+          {
+            "id": "ch12-weight",
+            "type": "range",
+            "min": "-2",
+            "max": "2",
+            "step": "1",
+            "value": "1"
+          },
+          {
+            "id": "ch12-time",
+            "type": "range",
+            "min": "0",
+            "max": "64",
+            "step": "1",
+            "value": "0"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter12.js": {
+        "recovered": "4ee560fea92a844bc3841dd0af6be8bdf74acf459f92e09903c33d33abd4550e",
+        "current": "4ee560fea92a844bc3841dd0af6be8bdf74acf459f92e09903c33d33abd4550e",
+        "bytes": 3148
+      }
+    },
+    "unchanged_test": "tests/chapter12.py",
+    "recovered_adversarial_summary": "The reviewer identified a dependency gap in Chapter 13’s use of the L² stopping identity. The added 12.7 argument resolves it. The reviewer checked the final proof and all 325 simulated figure states against direct seeded and variance benchmarks."
+  },
+  {
+    "unit": "ch13",
+    "source_sha256": "9a00792a7c2dd528ba53e3f5bad6f1c88f1e7a4f5b2cce425b25f6d6b7deea03",
+    "figures": [
+      {
+        "id": "ch13-correction",
+        "line": 38,
+        "caption": "On one seeded Brownian skeleton, the blue curve shows \\(B_t^2-t\\) and the orange curve shows twice the left-weighted increment sum at the selected partition points. At the horizon, the difference between the blue value and the orange sum equals the sum of squared increments minus elapsed time. Over all Brownian paths its root mean square equals \\(T\\sqrt{2/n}\\) for horizon \\(T\\) and \\(n\\) equal subdivisions by Equation 9.1.",
+        "controls": [
+          {
+            "id": "ch13-time",
+            "type": "range",
+            "min": "0",
+            "max": "4",
+            "step": "1",
+            "value": "0"
+          },
+          {
+            "id": "ch13-refinement",
+            "type": "range",
+            "min": "0",
+            "max": "6",
+            "step": "1",
+            "value": "2"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter13.js": {
+        "recovered": "d416746879cc5305245967ebe40d551233e16c810e3467ebdfa097c27d251b02",
+        "current": "d416746879cc5305245967ebe40d551233e16c810e3467ebdfa097c27d251b02",
+        "bytes": 3837
+      }
+    },
+    "unchanged_test": "tests/chapter13.py",
+    "recovered_adversarial_summary": "The reviewer challenged weighted convergence, spatial and accumulated-coefficient stops and the fixed-level local-time limit. The preceding Chapter 12 bridge was added and rechecked. All 35 simulated figure states matched the telescoping identity and RMS formula."
+  },
+  {
+    "unit": "ch14",
+    "source_sha256": "dceff06e7af1a6557d489b4e73ec434eee2eb5559758b71f2d579429c3ba793a",
+    "figures": [
+      {
+        "id": "ch14-synchronous",
+        "line": 52,
+        "caption": "Blue starts at 1.5 and orange at −1. They share each Gaussian innovation on the time grid, with noise coefficient \\(1\\). Their difference at each grid time is the initial difference times \\(e^{-at}\\). The displayed bound and second moment refer to the blue solution's law.",
+        "controls": [
+          {
+            "id": "ch14-time",
+            "type": "range",
+            "min": "0",
+            "max": "4",
+            "step": "1",
+            "value": "0"
+          },
+          {
+            "id": "ch14-rate",
+            "type": "range",
+            "min": "0.125",
+            "max": "2",
+            "step": "0.125",
+            "value": "1"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter14.js": {
+        "recovered": "42273edd5f8668452cc7d384105d3032a4d6d3eb0db5086526b3a168dabf7f46",
+        "current": "42273edd5f8668452cc7d384105d3032a4d6d3eb0db5086526b3a168dabf7f46",
+        "bytes": 3054
+      }
+    },
+    "unchanged_test": "tests/chapter14.py",
+    "recovered_adversarial_summary": "The reviewer checked Borel composition, moment bounds and stopped differences, projection/nonexplosion and coupled OU. Updated exact rate display from two to three decimals. All 80 simulated figure states matched closed-form paths and moments."
+  },
+  {
+    "unit": "ch15",
+    "source_sha256": "4a98cdaa5d4f1074caf0b1695cd7a3393a7b975da9d62fcf02c265d6157b5624",
+    "figures": [
+      {
+        "id": "ch15-ou",
+        "line": 26,
+        "caption": "Six seeded exact skeletons start at 1.75 with target mean 0 and diffusion coefficient 1. At each time the shaded interval extends \\(1.96\\) standard deviations to either side of the orange mean, covering about \\(95\\%\\) of the one-time law whenever the variance is positive. Whole-path coverage would require the path to lie inside the bands at every time, a different event. At time zero the interval collapses to the deterministic initial value.",
+        "controls": [
+          {
+            "id": "ch15-time",
+            "type": "range",
+            "min": "0",
+            "max": "4",
+            "step": "1",
+            "value": "0"
+          },
+          {
+            "id": "ch15-rate",
+            "type": "range",
+            "min": "0.25",
+            "max": "2",
+            "step": "0.25",
+            "value": "1"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter15.js": {
+        "recovered": "5f6c593882124665c2371c03803898193eb50395c66ade3e42270ebb75c5197f",
+        "current": "5f6c593882124665c2371c03803898193eb50395c66ade3e42270ebb75c5197f",
+        "bytes": 3233
+      }
+    },
+    "unchanged_test": "tests/chapter15.py",
+    "recovered_adversarial_summary": "The reviewer challenged the Gaussian closure proof, zero variance and singular terminal drift. All 40 simulated OU control states matched independent exact path recursion, means and bands."
+  },
+  {
+    "unit": "ch16",
+    "source_sha256": "add2fa8428ae1596122d845a1a0b37cf9a7c22ba076bc9290568eab951f33e87",
+    "figures": [
+      {
+        "id": "ch16-convergence",
+        "line": 39,
+        "caption": "The blue curve is the exact root mean-square endpoint error from (16.2), using initial value 1, horizon 1 and shared Brownian noise. The orange dashed line has slope \\(-1\\) on the logarithmic axes and starts at the first blue value. It illustrates an error proportional to the reciprocal of the step count.",
+        "controls": [
+          {
+            "id": "ch16-rate",
+            "type": "range",
+            "min": "0.5",
+            "max": "2",
+            "step": "0.25",
+            "value": "1"
+          },
+          {
+            "id": "ch16-refinement",
+            "type": "range",
+            "min": "2",
+            "max": "8",
+            "step": "1",
+            "value": "2"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter16.js": {
+        "recovered": "d32d86b9891b9fc03353ea8ae04e077d0335a72c79321e22f92d8a38ba334d74",
+        "current": "d32d86b9891b9fc03353ea8ae04e077d0335a72c79321e22f92d8a38ba334d74",
+        "bytes": 3124
+      }
+    },
+    "unchanged_test": "tests/chapter16.py",
+    "recovered_adversarial_summary": "The reviewer verified conditional Milstein orders, telescoping and OU exact kernel. The 49 simulated error states matched independent quadrature with worst relative discrepancy 1.53e−9."
+  },
+  {
+    "unit": "ch17",
+    "source_sha256": "40aac32f906106e792f8e2d2b967ec4b2f4689d77ab4f4f6e366b87922585245",
+    "figures": [
+      {
+        "id": "ch17-drift",
+        "line": 36,
+        "caption": "For positive time the blue density is the reference law. The orange density multiplies it by the exponential likelihood, moving the mean and preserving the variance. Each density integrates to one over the real line. The plot displays the interval \\([-5,5]\\). At time zero both laws are the point mass shown at zero.",
+        "controls": [
+          {
+            "id": "ch17-time",
+            "type": "range",
+            "min": "0",
+            "max": "4",
+            "step": "1",
+            "value": "0"
+          },
+          {
+            "id": "ch17-rate",
+            "type": "range",
+            "min": "-2",
+            "max": "2",
+            "step": "0.25",
+            "value": "1"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter17.js": {
+        "recovered": "f2dd2545dfc8d0990964ed00ab047f12f8be1cd944d1f86a6cc3196d245bd10c",
+        "current": "f2dd2545dfc8d0990964ed00ab047f12f8be1cd944d1f86a6cc3196d245bd10c",
+        "bytes": 2468
+      }
+    },
+    "unchanged_test": "tests/chapter17.py",
+    "recovered_adversarial_summary": "The reviewer reconstructed Hölder exponents, conditional factorization, path measurability and dyadic-energy singularity. All 85 simulated drift states matched likelihood weighting and normal densities, including time zero."
+  },
+  {
+    "unit": "ch18",
+    "source_sha256": "2cf4ba3577c795f11ac3fb6b1092db2fab41f9ade75c5bb34a25d004e64f553f",
+    "figures": [
+      {
+        "id": "ch18-semigroup",
+        "line": 35,
+        "caption": "Gray is the starting Gaussian profile. Blue evolves it for the first duration. Orange adds the second duration. The dashed curve evolves gray in one step for the combined duration and coincides with orange. Each profile has total integral \\(\\sqrt{2\\pi v}\\), with initial variance \\(v=1/4\\). As it spreads, its height decreases to preserve that integral.",
+        "controls": [
+          {
+            "id": "ch18-first",
+            "type": "range",
+            "min": "0",
+            "max": "4",
+            "step": "1",
+            "value": "0"
+          },
+          {
+            "id": "ch18-second",
+            "type": "range",
+            "min": "0",
+            "max": "4",
+            "step": "1",
+            "value": "0"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter18.js": {
+        "recovered": "3c134cfa3e0b2703392840ffa88da9688bb3e0fa4fbcbbfa5937c60a3e881e16",
+        "current": "3c134cfa3e0b2703392840ffa88da9688bb3e0fa4fbcbbfa5937c60a3e881e16",
+        "bytes": 2298
+      }
+    },
+    "unchanged_test": "tests/chapter18.py",
+    "recovered_adversarial_summary": "The reviewer reconstructed kernel measurability and norm generator arguments and verified 25 simulated convolution duration pairs, including overlap of both exact paths."
+  },
+  {
+    "unit": "ch19",
+    "source_sha256": "be83b32cadd91efe5330f6ef3647ae668eb4f13153904544ae2ad86c1ab76916",
+    "figures": [
+      {
+        "id": "kernel",
+        "line": 1,
+        "caption": null,
+        "controls": []
+      },
+      {
+        "id": "particles",
+        "line": 1,
+        "caption": null,
+        "controls": []
+      },
+      {
+        "id": "smooth",
+        "line": 1,
+        "caption": null,
+        "controls": []
+      },
+      {
+        "id": "mc",
+        "line": 1,
+        "caption": null,
+        "controls": []
+      }
+    ],
+    "scripts": {},
+    "unchanged_test": "tests/generated.py",
+    "recovered_adversarial_summary": "Independent reviewer checked all 17 results. Simulated benchmarks covered 369 heat kernel states, 40 nonzero smoothing times, five particle states and 820 endpoint Monte Carlo settings. Adopted the midpoint approximation label."
+  },
+  {
+    "unit": "ch20",
+    "source_sha256": "12e53084e939470423f6bc03efc4850fd2dea1158f447e144908ff1cb61b95c5",
+    "figures": [
+      {
+        "id": "ch20-fig-current",
+        "line": 47,
+        "caption": "The top panel plots evolving density, initial density, and stationary density on fixed axes. The bottom panel shows signed current \\(J\\), positive to the right. The finite display window \\([-8,8]\\) excludes Gaussian tails; no curves have been renormalized. The interval \\([-1,1]\\) mass changes at rate \\(J(-1)-J(1)\\).",
+        "controls": [
+          {
+            "id": "ch20-current-time",
+            "type": "range",
+            "min": "0",
+            "max": "4",
+            "step": "0.05",
+            "value": "0"
+          },
+          {
+            "id": "ch20-mean",
+            "type": "range",
+            "min": "-2",
+            "max": "2",
+            "step": "0.25",
+            "value": "2"
+          },
+          {
+            "id": "ch20-variance",
+            "type": "range",
+            "min": "0.25",
+            "max": "2",
+            "step": "0.25",
+            "value": "0.25"
+          },
+          {
+            "id": null,
+            "type": "button",
+            "min": null,
+            "max": null,
+            "step": null,
+            "value": null
+          },
+          {
+            "id": null,
+            "type": "button",
+            "min": null,
+            "max": null,
+            "step": null,
+            "value": null
+          }
+        ]
+      },
+      {
+        "id": "ch20-fig-duality",
+        "line": 55,
+        "caption": "Top: \\(P_tf\\) evaluated against initial density. Bottom: \\(f\\) evaluated against evolved density. Both expectations are exactly \\(e^{-k^2v(t)/2}\\cos(kq(t))\\). The displayed finite-window quadrature is only a diagnostic, not the proof of duality.",
+        "controls": [
+          {
+            "id": "ch20-dual-time",
+            "type": "range",
+            "min": "0",
+            "max": "4",
+            "step": "0.05",
+            "value": "0"
+          },
+          {
+            "id": "ch20-frequency",
+            "type": "range",
+            "min": "0",
+            "max": "3",
+            "step": "0.25",
+            "value": "1"
+          },
+          {
+            "id": null,
+            "type": "button",
+            "min": null,
+            "max": null,
+            "step": null,
+            "value": null
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter20.js": {
+        "recovered": "3dec88f6b97c79457875007f08cbfd5f93a8fdeb168afeb2533520a274e46c2f",
+        "current": "3dec88f6b97c79457875007f08cbfd5f93a8fdeb168afeb2533520a274e46c2f",
+        "bytes": 6571
+      }
+    },
+    "unchanged_test": "tests/chapter20.py",
+    "recovered_adversarial_summary": "Independent reviewer challenged singular laws, backward clock, domain restrictions and current sign. Simulated DOM passed 11,016 current states and 1,053 detector states; independent flux and mass checks matched within six-decimal rounding."
+  },
+  {
+    "unit": "ch21",
+    "source_sha256": "8de2638cbff16781addabf5348e31c6ebc7d0152070db136d66e38c1bb5ef309",
+    "figures": [
+      {
+        "id": "ch21-fig-exit",
+        "line": 52,
+        "caption": "Blue is \\(\\mathbb P_x(X_\\tau=1)=x\\); red is \\(\\mathbb E_x\\tau=x(1-x)/(2D)\\). Both axes use fixed scales: probability \\([0,1]\\), mean time \\([0,0.5]\\). Varying \\(D\\) changes the red curve, not the blue one. There are no stochastic samples in this exact benchmark.",
+        "controls": [
+          {
+            "id": "ch21-position",
+            "type": "range",
+            "min": "0",
+            "max": "1",
+            "step": "0.05",
+            "value": "0.3"
+          },
+          {
+            "id": "ch21-diffusivity",
+            "type": "range",
+            "min": "0.25",
+            "max": "2",
+            "step": "0.25",
+            "value": "1"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter21.js": {
+        "recovered": "767623e079d2b243ca4a6b59f981bc0938813f637df23a5668b5e49faf70e404",
+        "current": "767623e079d2b243ca4a6b59f981bc0938813f637df23a5668b5e49faf70e404",
+        "bytes": 2101
+      }
+    },
+    "unchanged_test": "tests/chapter21.py",
+    "recovered_adversarial_summary": "Independent reviewer verified compact exhaustion, endpoint starts, uniqueness and degenerate non-exit. Adopted cutoff bridge. All 168 figure states matched independent Green integration, exit probabilities and marker geometry."
+  },
+  {
+    "unit": "ch22",
+    "source_sha256": "4ca37beb5dc72d77e098cff66368aaf166dbbc60a843d6d75812a88b3afed392",
+    "figures": [
+      {
+        "id": "ch22-fig-potential",
+        "line": 56,
+        "caption": "The blue line is \\(e^{-ch}\\); the amber line is \\(\\frac12\\int_0^he^{-cr}dr\\); the red line is their sum. The vertical scale is fixed at \\([0,3.2]\\) and time at \\([0,4]\\). Every curve is analytic, not Monte Carlo. Setting \\(c=0\\) tests the removable singularity in (22.8).",
+        "controls": [
+          {
+            "id": "ch22-horizon",
+            "type": "range",
+            "min": "0",
+            "max": "4",
+            "step": "0.05",
+            "value": "2"
+          },
+          {
+            "id": "ch22-potential",
+            "type": "range",
+            "min": "0",
+            "max": "2",
+            "step": "0.25",
+            "value": "0.5"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter22.js": {
+        "recovered": "2b5007da55686ca710ac7a1883f7cf5744ed175801b747be49f632f48773fae3",
+        "current": "2b5007da55686ca710ac7a1883f7cf5744ed175801b747be49f632f48773fae3",
+        "bytes": 2211
+      }
+    },
+    "unchanged_test": "tests/chapter22.py",
+    "recovered_adversarial_summary": "Independent reviewer reconstructed the section limits, verified signs and bounds, and checked 729 analytic/experimental figure states against independent quadrature, including c=0 and h=0."
+  },
+  {
+    "unit": "ch23",
+    "source_sha256": "0adc57c5b8f574967a3c8a4e24f6c77994f81dbb9b27ccbbe339fcf858cfba7e",
+    "figures": [
+      {
+        "id": "ch23-fig",
+        "line": 3,
+        "caption": "Blue: evolving Gaussian density with initial mean \\(2\\) and variance \\(1\\). Dashed red: Gibbs density. Set \\(k=\\gamma=1\\); the exact mean is \\(2e^{-t}\\), variance \\(e^{-2t}+\\theta(1-e^{-2t})\\). Both curves use the same axes. Their total probability is one over the line, with the tails outside the display window \\([-5,5]\\). The initial Gaussian is independent of the driving Brownian motion.",
+        "controls": [
+          {
+            "id": "ch23-parameter",
+            "type": "range",
+            "min": "0.25",
+            "max": "2",
+            "step": "0.25",
+            "value": "1"
+          },
+          {
+            "id": "ch23-time",
+            "type": "range",
+            "min": "0",
+            "max": "5",
+            "step": "0.25",
+            "value": "0"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter23.js": {
+        "recovered": "0e31b1efd2450e679bbd866781b22c4bfe8924ac5cd61d7a581223aa048f6b1e",
+        "current": "0e31b1efd2450e679bbd866781b22c4bfe8924ac5cd61d7a581223aa048f6b1e",
+        "bytes": 1789
+      }
+    },
+    "unchanged_test": "tests/chapter23.py",
+    "recovered_adversarial_summary": "Independent reviewer tested cutoff arguments for potentially heavy Gibbs tails and bounded derivative flow. Simulated DOM checked all 168 temperature/time states."
+  },
+  {
+    "unit": "ch24",
+    "source_sha256": "ec6ec90f26c04108e3f5421d8c0b0f932f7ed26349828ef28f7fcb9d669171db",
+    "figures": [
+      {
+        "id": "ch24-fig",
+        "line": 3,
+        "caption": "Exact analytic curve, not a Monte Carlo estimate. Horizontal axis: Starting position x; vertical axis: Mean exit time. The scale stays fixed when the parameter changes.",
+        "controls": [
+          {
+            "id": "ch24-parameter",
+            "type": "range",
+            "min": "0.25",
+            "max": "2",
+            "step": "0.25",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "id": "ch24-extra",
+        "line": 3,
+        "caption": "The blue curve is the potential on the escape interval. For a start at \\(-1\\), the exit-time estimate uses midpoint quadrature of the Green integral, with panels split at the starting point. Reaching either endpoint counts as escape.",
+        "controls": [
+          {
+            "id": "ch24-extra-param",
+            "type": "range",
+            "min": "0.1",
+            "max": "1",
+            "step": "0.05",
+            "value": "0.5"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter24.js": {
+        "recovered": "9e06864be55e24ac6218cc33c72dd74b7218d6613c8234d637e5902fc181e696",
+        "current": "9e06864be55e24ac6218cc33c72dd74b7218d6613c8234d637e5902fc181e696",
+        "bytes": 3583
+      }
+    },
+    "unchanged_test": "tests/chapter24.py",
+    "recovered_adversarial_summary": "Independent reviewer reconstructed both proofs and compared all 19 numerical double-well states with adaptive quadrature. Largest relative discrepancy 1.94243e−5, inside the 0.003 repository tolerance. All flat-law states and vertices matched independent formulas."
+  },
+  {
+    "unit": "ch25",
+    "source_sha256": "2c645758bd2308c0a880f05ba10b2318f2ec1614f77de6be9a155381d4a7e9f4",
+    "figures": [
+      {
+        "id": "ch25-fig",
+        "line": 3,
+        "caption": "Exact analytic curve, not a Monte Carlo estimate. Horizontal axis: Time t; vertical axis: Variance. The scale stays fixed when the parameter changes.",
+        "controls": [
+          {
+            "id": "ch25-parameter",
+            "type": "range",
+            "min": "0",
+            "max": "1",
+            "step": "0.1",
+            "value": "0.5"
+          }
+        ]
+      },
+      {
+        "id": "ch25-extra",
+        "line": 3,
+        "caption": "Probability of absorption by time \\(t\\), with initial population \\(1\\). It starts at zero and increases both with elapsed time and with the branching intensity.",
+        "controls": [
+          {
+            "id": "ch25-extra-param",
+            "type": "range",
+            "min": "0.1",
+            "max": "2",
+            "step": "0.1",
+            "value": "1"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter25.js": {
+        "recovered": "e5d8ffd9b8893b25aba1a0f289ed18b9bf4097cfbbfa4e00a95fb853c8ad1c66",
+        "current": "e5d8ffd9b8893b25aba1a0f289ed18b9bf4097cfbbfa4e00a95fb853c8ad1c66",
+        "bytes": 2593
+      }
+    },
+    "unchanged_test": "tests/chapter25.py",
+    "recovered_adversarial_summary": "Independent reviewer checked the construction, conditional laws and absorption. All 31 states in the two figures matched exact variances and extinction probabilities."
+  },
+  {
+    "unit": "ch26",
+    "source_sha256": "2c6356071e969a0a8bfbe1d28e64fc34c2dc93483cb5acd45b116a82aa9b3794",
+    "figures": [
+      {
+        "id": "ch26-fig",
+        "line": 3,
+        "caption": "Exact analytic curve, not a Monte Carlo estimate. Horizontal axis: Time t; vertical axis: Surviving mass. The scale stays fixed when the parameter changes.",
+        "controls": [
+          {
+            "id": "ch26-parameter",
+            "type": "range",
+            "min": "0",
+            "max": "1",
+            "step": "0.1",
+            "value": "0.5"
+          }
+        ]
+      },
+      {
+        "id": "ch26-extra",
+        "line": 3,
+        "caption": "Surviving density with unit diffusivity, drift \\(1\\) and loss rate \\(0.5\\). The area over the whole line equals the surviving mass shown in the readout. The displayed window \\([-8,16]\\) excludes the tails.",
+        "controls": [
+          {
+            "id": "ch26-extra-param",
+            "type": "range",
+            "min": "0",
+            "max": "4",
+            "step": "0.1",
+            "value": "1"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter26.js": {
+        "recovered": "38df7b5e50360005920f025155ea252dbf6045a15a1da2ce89a7da38857d323c",
+        "current": "38df7b5e50360005920f025155ea252dbf6045a15a1da2ce89a7da38857d323c",
+        "bytes": 2639
+      }
+    },
+    "unchanged_test": "tests/chapter26.py",
+    "recovered_adversarial_summary": "Independent reviewer reconstructed PDE, mass and localization and checked all 52 simulated benchmark states and their vertices."
+  },
+  {
+    "unit": "ch27",
+    "source_sha256": "811087fddff6dffd29775197eff65f0f39f254ea9b404ceec0c9461a93b0e160",
+    "figures": [
+      {
+        "id": "ch27-discount",
+        "line": 27,
+        "caption": "Under the reference measure, blue shows the expectation before discounting. Orange divides that expectation by the deterministic account value. The thin gray curves mark the 25th and 75th percentiles of the discounted reference law at each positive time. At time zero they coincide at the initial value. The reference drift is \\(0.25\\), the volatility is \\(0.5\\), and the initial value is \\(1\\). The account rate is the adjustable discount parameter.",
+        "controls": [
+          {
+            "id": "ch27-time",
+            "type": "range",
+            "min": "0",
+            "max": "4",
+            "step": "1",
+            "value": "0"
+          },
+          {
+            "id": "ch27-rate",
+            "type": "range",
+            "min": "0",
+            "max": "0.5",
+            "step": "0.05",
+            "value": "0.25"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter27.js": {
+        "recovered": "bb8f64065c9e1eb1d52ba2f19c3edebed729e0a54110273ac585869768d1c6c1",
+        "current": "bb8f64065c9e1eb1d52ba2f19c3edebed729e0a54110273ac585869768d1c6c1",
+        "bytes": 2593
+      }
+    },
+    "unchanged_test": "tests/chapter27.py",
+    "recovered_adversarial_summary": "Independent reviewer checked weighted L² approximation and fixed gain class. All 55 figure states matched independent means, quantiles and coordinates. Incorporated fixed-parameter clarification."
+  },
+  {
+    "unit": "ch28",
+    "source_sha256": "706fda08b770247df800ee53efbbba3a13c427c3c467a86d1d5c4c3a4417e1c4",
+    "figures": [
+      {
+        "id": "ch28-fig",
+        "line": 6,
+        "caption": "The blue target and dashed orange reconstructed bars have equal heights in each state. The cost readout is \\(k/2\\) for second-state target \\(k\\). The residual is the maximum absolute component of \\(Ah-g\\).",
+        "controls": [
+          {
+            "id": "ch28-parameter",
+            "type": "range",
+            "min": "0",
+            "max": "4",
+            "step": "0.25",
+            "value": "0"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter28.js": {
+        "recovered": "347cde74bc1af3ac7da7bcc6e5c8b412b6c4e7e0f080c6942c1d69f3d185c31d",
+        "current": "347cde74bc1af3ac7da7bcc6e5c8b412b6c4e7e0f080c6942c1d69f3d185c31d",
+        "bytes": 1528
+      }
+    },
+    "unchanged_test": "tests/chapter28.py",
+    "recovered_adversarial_summary": "Independent reviewer checked kernel perturbations and exact payoff/cost on all 17 states. Clarified bar geometry as equal heights for paired bars."
+  },
+  {
+    "unit": "ch29",
+    "source_sha256": "4c291d64e4228f4aa2d52f9e2b47fc9a1e2b27a88b04b165ef12ede4fdc4c16f",
+    "figures": [
+      {
+        "id": "ch29-fig",
+        "line": 6,
+        "caption": "Blue: solution with \\(r=0.1,\\sigma=0.4\\). Dashed orange: terminal profile. The displayed residual uses centered differences at an interior point of the analytic extension, including at zero remaining time. This numerical residual measures roundoff and finite-difference error. Direct differentiation in Example 29.3 gives the exact zero residual.",
+        "controls": [
+          {
+            "id": "ch29-parameter",
+            "type": "range",
+            "min": "0",
+            "max": "1",
+            "step": "0.05",
+            "value": "0"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter29.js": {
+        "recovered": "513626372a4e87133fa76f38d5056f411ebc796114de282472ae971ae861b7fe",
+        "current": "513626372a4e87133fa76f38d5056f411ebc796114de282472ae971ae861b7fe",
+        "bytes": 1561
+      }
+    },
+    "unchanged_test": "tests/chapter29.py",
+    "recovered_adversarial_summary": "Independent reviewer checked polynomial and inverse growth, both stopped limits and Q gain restriction. All 21 simulated states passed with largest finite-difference residual about 3.84e−9."
+  },
+  {
+    "unit": "ch30",
+    "source_sha256": "26a57e9fbb542764de79c9622a837c6655acdf8b699241a60257db41090fc086",
+    "figures": [
+      {
+        "id": "ch30-fig",
+        "line": 2,
+        "caption": "Blue: immediate reward. Dashed orange: continuation value. The upper envelope is the date-zero value. At \\(a=1\\) both choices have the same conditional value, and the first-contact convention chooses the earlier date.",
+        "controls": [
+          {
+            "id": "ch30-parameter",
+            "type": "range",
+            "min": "0",
+            "max": "2",
+            "step": "0.05",
+            "value": "0"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "chapter30.js": {
+        "recovered": "43f33b05c432765d1ac429d7fae23bc194ee6ad14535e7cb43b2eaa76c9abcca",
+        "current": "43f33b05c432765d1ac429d7fae23bc194ee6ad14535e7cb43b2eaa76c9abcca",
+        "bytes": 1442
+      }
+    },
+    "unchanged_test": "tests/chapter30.py",
+    "recovered_adversarial_summary": "Independent reviewer checked minimality, supermartingale stopping and independent-coordinate claim. All 41 simulated states matched stop rule and envelope."
+  },
+  {
+    "unit": "appA",
+    "source_sha256": "9da96d027394bbd72fc26fc2470d58a26d2ae512e7cffe9ed3af6b568697d1ad",
+    "figures": [
+      {
+        "id": "figure-a1",
+        "line": 48,
+        "caption": "Blue markers show the partial sums through the selected index. The dashed line shows the limit \\(1\\) . The vertical guide at the selected index marks the gap to the limit. By Equation A.3 it equals \\(2^{-n}\\) . For large indices the gap is smaller than a screen pixel, so use the exact readout.",
+        "controls": [
+          {
+            "id": "a-tail-index",
+            "type": "range",
+            "min": "0",
+            "max": "12",
+            "step": "1",
+            "value": "3"
+          }
+        ]
+      },
+      {
+        "id": "figure-a2",
+        "line": 116,
+        "caption": "Both panels use the same scales. On the left, the blue curve approaches the pointwise limit shown by the orange segment and the endpoint marker. The vertical gap to that limit has supremum \\(1\\) because \\(x^n\\) approaches \\(1\\) as \\(x\\) approaches \\(1\\) from below. On the right, the orange line shows the zero limit on \\([0,1/2]\\) , and the largest gap is \\(2^{-n}\\) .",
+        "controls": [
+          {
+            "id": "a-power",
+            "type": "range",
+            "min": "1",
+            "max": "12",
+            "step": "1",
+            "value": "2"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "appendix-a.js": {
+        "recovered": "c7ca612d1bf9c7a96b02e3620764cfc552797dab5feecd59cb40e54b5136dddc",
+        "current": "c7ca612d1bf9c7a96b02e3620764cfc552797dab5feecd59cb40e54b5136dddc",
+        "bytes": 3704
+      }
+    },
+    "unchanged_test": "tests/appendixA.py",
+    "recovered_adversarial_summary": "Independent reviewer reconstructed A.1–A.12 and the plots. Challenged finite and extended tails, empty-set compactness, r/2 centers, n=0 and r=0. No substantive defect found. Adopted the Euclidean norm notation fix and tied the Cauchy example to incompleteness. Rechecked both changes against A.2, A.8 and A.9."
+  },
+  {
+    "unit": "appB",
+    "source_sha256": "031c580db5ee8c19189dc6514cce134140bf77ae3cd7636bed2f6bd0c5745b82",
+    "figures": [
+      {
+        "id": "b-norm",
+        "line": 17,
+        "caption": "The blue curve shows the selected power of the identity on the unit interval. The shaded region illustrates the integral. Its exact area is the reciprocal of one plus the exponent, and the norm is the corresponding root.",
+        "controls": [
+          {
+            "id": "b-norm-input",
+            "type": "range",
+            "min": "1",
+            "max": "8",
+            "step": "1",
+            "value": "2"
+          }
+        ]
+      },
+      {
+        "id": "b-projection",
+        "line": 32,
+        "caption": "The input is the dark point \\((3,y)\\) . The blue point is its projection \\(((3+y)/2,(3+y)/2)\\) onto the diagonal. The orange segment is perpendicular to the diagonal and has length zero when \\(y=3\\) . The three squared lengths in the readout satisfy the Pythagorean identity.",
+        "controls": [
+          {
+            "id": "b-projection-input",
+            "type": "range",
+            "min": "0",
+            "max": "4",
+            "step": "1",
+            "value": "1"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "appendix-b.js": {
+        "recovered": "db256bc9a97b8d85ae67813b6cadb34b27eb58505a64802e3029478538c3a3a2",
+        "current": "db256bc9a97b8d85ae67813b6cadb34b27eb58505a64802e3029478538c3a3a2",
+        "bytes": 3080
+      }
+    },
+    "unchanged_test": "tests/appendixB.py",
+    "recovered_adversarial_summary": "Independent reviewer checked B.1–B.8 on zero and incomplete measure spaces, endpoint exponents, zero functional and already projected inputs. No substantive defect. Adopted explicit absolute value in endpoint Hölder and the sampled shading clarification. Rechecked against the estimate and plotting code."
+  },
+  {
+    "unit": "appC",
+    "source_sha256": "e2b46d075d30c1bacafe52af06ce7647fbf3655c96023999321d438cf3c232f8",
+    "figures": [
+      {
+        "id": "figure-c1",
+        "line": 49,
+        "caption": "The blue curve is the exact solution \\(e^t\\) . The dashed orange curve is the polynomial after the selected number of Picard iterations. At time \\(1\\) , successive iterates add terms \\(1/k!\\) . The readout compares the gap with the bound \\(e/(n+1)!\\) from Equation C.5.",
+        "controls": [
+          {
+            "id": "c-picard-index",
+            "type": "range",
+            "min": "0",
+            "max": "10",
+            "step": "1",
+            "value": "0"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "appendix-c.js": {
+        "recovered": "ab4a7406d4936e220727cc9629e10f8b968ceddfabc433b359c6679caa0f0c28",
+        "current": "ab4a7406d4936e220727cc9629e10f8b968ceddfabc433b359c6679caa0f0c28",
+        "bytes": 2429
+      }
+    },
+    "unchanged_test": "tests/appendixC.py",
+    "recovered_adversarial_summary": "The reviewer reconstructed the contraction, continuation and stability proofs, and compared 11 simulated slider states with independent factorial series and remainder bounds."
+  },
+  {
+    "unit": "appD",
+    "source_sha256": "29540678de993a8c19a8cba05506b3af650d0d9e5202abaeb6736eeab40bb701",
+    "figures": [
+      {
+        "id": "d-mode",
+        "line": 12,
+        "caption": "For interval length \\(L=1\\) and diffusivity \\(\\kappa=1/\\pi^2\\) , the amplitude is \\(e^{-n^2t}\\) . The gray dashed curve is the initial mode and the blue curve is its value at the selected time. Both ends are pinned at zero. The spatial squared integral is one half of the amplitude squared.",
+        "controls": [
+          {
+            "id": "d-mode-index",
+            "type": "range",
+            "min": "1",
+            "max": "5",
+            "step": "1",
+            "value": "1"
+          },
+          {
+            "id": "d-mode-time",
+            "type": "range",
+            "min": "0",
+            "max": "1",
+            "step": "0.05",
+            "value": "0"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "appendix-d.js": {
+        "recovered": "d68515567328c1bee89f0c291a9b73ef4e838b68ea32b2d8b3f9794d775ecc22",
+        "current": "d68515567328c1bee89f0c291a9b73ef4e838b68ea32b2d8b3f9794d775ecc22",
+        "bytes": 2408
+      }
+    },
+    "unchanged_test": "tests/appendixD.py",
+    "recovered_adversarial_summary": "Independent proof reconstruction checked terminal time in maximum principle and Gaussian Fourier normalization. Simulated DOM checked all 105 modes and times."
+  },
+  {
+    "unit": "appE",
+    "source_sha256": "c4cddd683ab5e88c9f4e9ff1f7324a6930ad239090203cd3b3475b3c15566a69",
+    "figures": [
+      {
+        "id": "e-monte-carlo",
+        "line": 34,
+        "caption": "The blue line shows the selected deterministic sample prefix. The orange line is the exact mean \\(1/2\\) . The pale band extends one theoretical standard error on either side of the mean at each sample size. Its half-width is \\(1/\\sqrt{12n}\\) under independent sampling. The band describes dispersion. The finite-sample guarantee in Equation E.1 uses wider thresholds when a positive coverage lower bound is needed.",
+        "controls": [
+          {
+            "id": "e-sample-size",
+            "type": "range",
+            "min": "1",
+            "max": "128",
+            "step": "1",
+            "value": "1"
+          },
+          {
+            "id": null,
+            "type": "radio",
+            "min": null,
+            "max": null,
+            "step": null,
+            "value": "11"
+          },
+          {
+            "id": null,
+            "type": "radio",
+            "min": null,
+            "max": null,
+            "step": null,
+            "value": "29"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "appendix-e.js": {
+        "recovered": "652fa779dde49ecfaf58ead4d00ba4b6bae6b30bc341985a9a452c8d11b288f9",
+        "current": "652fa779dde49ecfaf58ead4d00ba4b6bae6b30bc341985a9a452c8d11b288f9",
+        "bytes": 2676
+      }
+    },
+    "unchanged_test": "tests/appendixE.py",
+    "recovered_adversarial_summary": "The reviewer checked atom-aware coverage and finite variance assumptions. All 256 simulated seed/size states matched independent exact generator arithmetic, variance and band widths."
+  },
+  {
+    "unit": "appF",
+    "source_sha256": "9edf559fdd5101ba5e5c23afa0045a824da03409d3c4f21c8ddab86b30c704d4",
+    "figures": [
+      {
+        "id": "appf-arcsine",
+        "line": 24,
+        "caption": "The blue curve gives the probability that Brownian motion spends at most the selected fraction of its time above zero. The curve is symmetric in the sense that the probabilities below \\(u\\) and above \\(1-u\\) coincide.",
+        "controls": [
+          {
+            "id": "appf-threshold",
+            "type": "range",
+            "min": "0",
+            "max": "100",
+            "step": "1",
+            "value": "0"
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "appendixF.js": {
+        "recovered": "6cb07b032ce47b54ca36972e6ebdfd5df596200d8eab50175719060f0d542ba9",
+        "current": "6cb07b032ce47b54ca36972e6ebdfd5df596200d8eab50175719060f0d542ba9",
+        "bytes": 1863
+      }
+    },
+    "unchanged_test": "tests/appendixF.py",
+    "recovered_adversarial_summary": "The reviewer verified all three arcsine laws, including endpoint degeneracies and the regional ODE matching. All 101 simulated threshold values matched an independent arcsine CDF and marker benchmark."
+  },
+  {
+    "unit": "appG",
+    "source_sha256": "3dc364e769699ec81d005f85ef70655f1f3db79eca469ffad1d5c398cfe2db2c",
+    "figures": [],
+    "scripts": {},
+    "unchanged_test": "tests/appendixG.py",
+    "recovered_adversarial_summary": "Independent reviewer checked semantic entries and ran unchanged read-only registry test, which passed all 40 entries and chapter coverage."
+  },
+  {
+    "unit": "appH",
+    "source_sha256": "f6e51139515ac78864483c8aa5915e3c83002034f8652327df8d004a53c96669",
+    "figures": [
+      {
+        "id": "apph-replay",
+        "line": 14,
+        "caption": "Blue points show the selected prefix of the deterministic stream. The dashed line is the ideal uniform mean, not a fitted value. Resetting the draw count and selecting it again reproduces the same prefix. At zero draws no sample mean exists. The readout rounds the last output and the sample mean to the displayed precision.",
+        "controls": [
+          {
+            "id": "apph-seed",
+            "type": "range",
+            "min": "0",
+            "max": "10",
+            "step": "1",
+            "value": "1"
+          },
+          {
+            "id": "apph-count",
+            "type": "range",
+            "min": "0",
+            "max": "32",
+            "step": "1",
+            "value": "0"
+          },
+          {
+            "id": "apph-reset",
+            "type": "button",
+            "min": null,
+            "max": null,
+            "step": null,
+            "value": null
+          }
+        ]
+      }
+    ],
+    "scripts": {
+      "appendix-h.js": {
+        "recovered": "2917ddd46bf8891512832a9887692c62e624ec3d666205f4c1da2b17f19f3e10",
+        "current": "2917ddd46bf8891512832a9887692c62e624ec3d666205f4c1da2b17f19f3e10",
+        "bytes": 1461
+      }
+    },
+    "unchanged_test": "tests/appendixH.py",
+    "recovered_adversarial_summary": "Independent reviewer reconstructed exact integer contract and checked all 363 supported seed/draw states by independent BigInt oracle, including reset."
+  }
+]

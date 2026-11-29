@@ -15,7 +15,7 @@
 </section>
 <section id="continuous">
 <h2>27.3 An explicit continuous-time model</h2>
-<p>Fix \(T&lt;\infty\), \(r,\mu\in\mathbb R\), \(\sigma&gt;0\), and \(s_0&gt;0\). Let \(C_t=e^{rt}\) and let \(S\) solve \(dS_t=\mu S_t\,dt+\sigma S_t\,dW_t\) with \(S_0=s_0\). Chapter 15 and deterministic discounting give</p>
+<p>On a usual filtered probability space let \(W\) be Brownian relative to \((\mathcal F_t)\) under \(\mathbb P\). Fix \(0&lt;T&lt;\infty\), \(r,\mu\in\mathbb R\), \(\sigma&gt;0\), and \(s_0&gt;0\). Let \(C_t=e^{rt}\) and let \(S\) solve \(dS_t=\mu S_t\,dt+\sigma S_t\,dW_t\) with \(S_0=s_0\). Chapter 15 and deterministic discounting give</p>
 <div class="math-block">\[D_t=e^{-rt}S_t=s_0e^{(\mu-r-\sigma^2/2)t+\sigma W_t}.\tag{27.1}\]</div>
 <p>Set \(\theta=(r-\mu)/\sigma\), and use the measure \(\mathbb Q\) on \(\mathcal F_T\) with density \(e^{\theta W_T-\theta^2 T/2}\). Chapter 17 gives equivalence and \(\widetilde W_t=W_t-\theta t\) Brownian under \(\mathbb Q\). Substitution into (27.1) yields \(D_t=s_0e^{-\sigma^2t/2+\sigma\widetilde W_t}\). Conditional Gaussian increments give \(\mathbb E_{\mathbb Q}(D_t\mid\mathcal F_s)=D_s\) and \(\mathbb E_{\mathbb Q}D_t^2=s_0^2e^{\sigma^2t}\).</p>
 <div class="theorem"><h3>Proposition 27.4 — No arbitrage for bounded integrands</h3><p>In this model, the class of zero-initial discounted gains \(G_T=\int_0^T H_t\,dD_t\) for bounded predictable \(H\) contains no arbitrage.</p></div>

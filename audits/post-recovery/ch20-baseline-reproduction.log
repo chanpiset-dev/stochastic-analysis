@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/work/post-recovery/tests/chapter20.py", line 58, in <module>
+    assert_page_width(page,width)
+  File "/workspace/work/post-recovery/tests/offline_figure.py", line 20, in assert_page_width
+    assert actual<=width+2,(width,actual)
+           ^^^^^^^^^^^^^^^
+AssertionError: (768, 856)

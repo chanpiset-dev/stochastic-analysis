@@ -1,0 +1,14 @@
+{
+  "command": [
+    "python",
+    "tests/chapter20.py"
+  ],
+  "execution_context": "Loopback browser harness in /workspace/work/post-recovery after a successful python build.py; test used in-memory pages.",
+  "source_commit": "5423a868126997318c11ec37986a24f047892060",
+  "exit_code": 1,
+  "expected_max_width": 770,
+  "viewport_width": 768,
+  "observed_document_width": 856,
+  "log_sha256": "bc7c298814a82584b19f23b044eb5b9b28b75b18ea32f187514a6a5457e0fcaf",
+  "scope": "Reproduced on the unmodified recovery checkout before the CSS and reader fixes."
+}

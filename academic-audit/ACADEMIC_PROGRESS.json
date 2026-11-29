@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline_archive_sha256": "8b54b3a1169dd5f1914813ced6de1058a3a8ab36230dd54e3a5a7932ac5d5fec",
-  "note": "Historical evidence kept at its recorded revision. Pending dimensions require review against current source and dependencies.",
+  "note": "This file preserves the recovered snapshot and its historical statuses. For current proof and technical evidence, use the post-recovery reconciliation. Historical passed labels produced by the inventory updaters do not establish mathematical verification.",
   "protected_hashes": {
     "tasks/part01.json": "ce6a8bd8c6acd051598165981547db7735684c9a6f9c3b436c07c9cab969e8c8",
     "tasks/textbook.json": "231ff790870633b8deea82c814b567abbbf281ab7749c734b5f447f44b024060",
@@ -2481,5 +2481,6 @@
     "development_exit": 1,
     "integration_exit": 1,
     "source_selection": "Latest staged source tree including the shared TeX rendering fix and Chapter 1 threshold-zero visibility fix."
-  }
+  },
+  "post_recovery_evidence": "audits/post-recovery/REPORT.md"
 }

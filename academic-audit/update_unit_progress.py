@@ -41,9 +41,9 @@ for name in sys.argv[1:]:
                                  for dependency in unit['dependencies']}
     reviewed = (folder/'statements.json').is_file() and (
         json.loads((folder/'statements.json').read_text())['sha256'] == inputs[unit['source']])
-    dimensions = dict(manuscript='passed' if reviewed else 'in_progress',
-                      pedagogy='passed' if reviewed else 'in_progress',
-                      adversarial='passed' if reviewed and (folder/'ADVERSARIAL.md').is_file() else 'in_progress',
+    dimensions = dict(manuscript='review_recorded' if reviewed else 'in_progress',
+                      pedagogy='review_recorded' if reviewed and (folder/'REVIEW.md').is_file() else 'in_progress',
+                      adversarial='review_recorded' if reviewed and (folder/'ADVERSARIAL.md').is_file() else 'in_progress',
                       technical=status(browser,inputs),
                       figures=status(folder/'final-expanded-math.json',inputs),
                       external_mapping='blocked')

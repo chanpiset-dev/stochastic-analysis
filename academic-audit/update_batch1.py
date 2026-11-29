@@ -40,9 +40,9 @@ for name, (asset, test, browser, figures) in scoped.items():
     verified = (folder/'statements.json').is_file() and (
         json.loads((folder/'statements.json').read_text())['sha256'] == inputs[unit['source']])
     unit['dimensions'].update(
-        manuscript='passed' if verified else 'stale',
-        pedagogy='passed' if verified else 'stale',
-        adversarial='passed' if verified and (folder/'ADVERSARIAL.md').is_file() else 'stale',
+        manuscript='review_recorded' if verified else 'stale',
+        pedagogy='review_recorded' if verified and (folder/'REVIEW.md').is_file() else 'stale',
+        adversarial='review_recorded' if verified and (folder/'ADVERSARIAL.md').is_file() else 'stale',
         technical=result(folder/f'{browser}.json', inputs),
         figures=result(folder/f'{figures}.json', {k: v for k,v in inputs.items() if k != test_file}),
         external_mapping='blocked',

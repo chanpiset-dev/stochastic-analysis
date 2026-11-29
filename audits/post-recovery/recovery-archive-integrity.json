@@ -1,0 +1,9 @@
+{
+  "archive": "stochastic-analysis-cumulative-recovery.zip",
+  "sha256": "af222a59693ebf526d8db637b9c7e291b802868ffae5d529d614cc81b7d12cca",
+  "zip_crc_integrity": true,
+  "commit": "5423a868126997318c11ec37986a24f047892060",
+  "manuscript_matches": 38,
+  "protected_matches": 57,
+  "host_git": "GitHub read-only remote ref confirmed"
+}

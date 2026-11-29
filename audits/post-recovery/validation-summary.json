@@ -1,0 +1,231 @@
+{
+  "technical_source_fingerprint_sha256": "589433e59efd96ff1d1b6365bea6dc91720a3ebf7efeca30a430831124773564",
+  "tests": {
+    "development": {
+      "state": "executed",
+      "command": [
+        "python",
+        "scripts/quality_gate.py",
+        "--batch",
+        "textbook",
+        "--stage",
+        "development"
+      ],
+      "exit_code": 0,
+      "tested_fingerprint": "d8f2793cc9a70fdbcec48e7ce411d91f40de513fc8638ebaf9fe98e9af53494b",
+      "current_input_differences": {
+        "academic-audit/update_batch1.py": "70d847cffc01b2decb865bda464e4896c892f70386dd46fa7c5c087ae3f9fb6d",
+        "academic-audit/update_unit_progress.py": "6c9d57cfaa21571a3d85b2128a73c07e4d31455e0734e1f78cee88f0af2bee64"
+      },
+      "log": "development.log",
+      "metadata": "development.json",
+      "log_sha256": "a5ea127379ee70b459ceafe0964c3cc1dac1f3d2a5a4151b3269b7d0ca0cf806",
+      "scope": "Unchanged development gate in Linux/loopback Chromium. Hosted CI and device validation are separate."
+    },
+    "integration": {
+      "state": "executed",
+      "command": [
+        "python",
+        "scripts/quality_gate.py",
+        "--batch",
+        "textbook",
+        "--stage",
+        "integration"
+      ],
+      "exit_code": 1,
+      "tested_fingerprint": "d8f2793cc9a70fdbcec48e7ce411d91f40de513fc8638ebaf9fe98e9af53494b",
+      "current_input_differences": {
+        "academic-audit/update_batch1.py": "70d847cffc01b2decb865bda464e4896c892f70386dd46fa7c5c087ae3f9fb6d",
+        "academic-audit/update_unit_progress.py": "6c9d57cfaa21571a3d85b2128a73c07e4d31455e0734e1f78cee88f0af2bee64"
+      },
+      "log": "integration.log",
+      "metadata": "integration.json",
+      "log_sha256": "4cdb89ec66188f2a5f2c4031ad20f75b744764aa1bebf8f367b230fa267ecef9",
+      "scope": "Unchanged integration probe. Ledger prerequisites stop execution before integrated deployment checks."
+    },
+    "reader": {
+      "state": "executed",
+      "command": [
+        "python",
+        "academic-audit/verify_reader.py",
+        "audits/post-recovery/reader-results.json"
+      ],
+      "exit_code": 0,
+      "tested_fingerprint": "d8f2793cc9a70fdbcec48e7ce411d91f40de513fc8638ebaf9fe98e9af53494b",
+      "current_input_differences": {
+        "academic-audit/update_batch1.py": "70d847cffc01b2decb865bda464e4896c892f70386dd46fa7c5c087ae3f9fb6d",
+        "academic-audit/update_unit_progress.py": "6c9d57cfaa21571a3d85b2128a73c07e4d31455e0734e1f78cee88f0af2bee64"
+      },
+      "log": "reader.log",
+      "metadata": "reader.json",
+      "log_sha256": "a7355fa9e965a8c0a453c374a416bab330a4cb734cfd6293782cf15054ff4795",
+      "scope": "Actual routed reader, all 38 units at 768 px. An optional favicon 404 is recorded separately."
+    },
+    "reader-initial": {
+      "state": "executed",
+      "command": [
+        "python",
+        "academic-audit/verify_reader.py",
+        "audits/post-recovery/reader-results.json"
+      ],
+      "exit_code": 1,
+      "tested_fingerprint": null,
+      "current_input_differences": {
+        "academic-audit/run_validation.py": "dc08f5620d77006792b41928f8eee40653c45f983ef683bd9b4d78283acea4dc",
+        "academic-audit/update_batch1.py": "70d847cffc01b2decb865bda464e4896c892f70386dd46fa7c5c087ae3f9fb6d",
+        "academic-audit/update_unit_progress.py": "6c9d57cfaa21571a3d85b2128a73c07e4d31455e0734e1f78cee88f0af2bee64",
+        "academic-audit/verify_reader.py": "033f4b8a45b5d9deeb11008cdf899719e502239644679095cdc7eb25a432f4b9",
+        "assets/reader.js": "6efcc0d859fa4bb1d44cb602a3a48bcad37ded86c7087036802eaa30c9b9a4a3",
+        "src/chapters/10.html": "2ed42010bf7a967d2f9fe9d10d0e09825086dc2cf81f32c5cd2ec23c3ad0c925",
+        "src/chapters/11.html": "0d2a9a32b2e52f1a0e4deef7f49002fb73924ba60826ac61434037f391a3897f",
+        "src/chapters/14.html": "fbe4a060a87cb084b374167e4e15dfb5083c660303ca594d14f1ef1d2b2030ae",
+        "src/chapters/17.html": "d59b9bc17d12c67fc6d7d8e34f674a89b1b5abcb634075fb5d3e54f2d6619cf0",
+        "src/chapters/21.html": "b95b3a9048a2d5bdb2c8ed4b5a6c9d3a871a106b5a697360f0c7dd54b65388e5",
+        "src/chapters/26.html": "ef0d877f013bd10d056b7ce5c71fb517f5d03b49a680a23cc667491f5ae531c8",
+        "src/chapters/27.html": "e96ecea905c5737785b116abe0bf46176db9fc350835619711e64b14a4b795c4",
+        "src/chapters/28.html": "f09364d221150614c524082bd6f565904f55b6a254db3c0bb684d1f80d77e5b1",
+        "src/chapters/30.html": "898ca2d5ea6d005af3ffd17250c6d75c818175bacae1a7db3bf3d37c10926e55"
+      },
+      "log": "reader-initial.log",
+      "metadata": "reader-initial.json",
+      "log_sha256": "c1c352a881426101b1a4a9917ee0b21fa1c9fbf38810e373942905e9adc6adba",
+      "scope": "Intermediate browser run before the final visibility filter and source edits. Superseded."
+    },
+    "cross-references": {
+      "state": "executed",
+      "command": [
+        "python",
+        "tests/global_academic.py"
+      ],
+      "exit_code": 0,
+      "tested_fingerprint": "d8f2793cc9a70fdbcec48e7ce411d91f40de513fc8638ebaf9fe98e9af53494b",
+      "current_input_differences": {
+        "academic-audit/update_batch1.py": "70d847cffc01b2decb865bda464e4896c892f70386dd46fa7c5c087ae3f9fb6d",
+        "academic-audit/update_unit_progress.py": "6c9d57cfaa21571a3d85b2128a73c07e4d31455e0734e1f78cee88f0af2bee64"
+      },
+      "log": "cross-references.log",
+      "metadata": "cross-references.json",
+      "log_sha256": "613cc54b9f4c67c1519084b50ba80fe65acffe4666d6473dd282f7e913143eaa",
+      "scope": "Unchanged static link, equation, and inventory check against generated pages."
+    },
+    "figure20": {
+      "state": "executed",
+      "command": [
+        "python",
+        "academic-audit/verify_figures.py",
+        "ch20"
+      ],
+      "exit_code": 0,
+      "tested_fingerprint": "fbc0a0353bd37ce016c6641cd5dabce142861b4b2f5b59cf9fe66e86df44d33c",
+      "current_input_differences": {},
+      "log": "figure20.log",
+      "metadata": "figure20.json",
+      "log_sha256": "ae54e32bfed8d90383f67bd46af13a923e30f1dcf927978a6b26b7bcb5717dff",
+      "scope": "Routed expanded proof, overflow and reload defaults at four widths, with PNG captures."
+    },
+    "figure23": {
+      "state": "executed",
+      "command": [
+        "python",
+        "academic-audit/verify_figures.py",
+        "ch23"
+      ],
+      "exit_code": 0,
+      "tested_fingerprint": "fbc0a0353bd37ce016c6641cd5dabce142861b4b2f5b59cf9fe66e86df44d33c",
+      "current_input_differences": {},
+      "log": "figure23.log",
+      "metadata": "figure23.json",
+      "log_sha256": "1210a90f32846d101bb5bcf02f2e44bef275141b13f0212e60020b4358202b27",
+      "scope": "Routed expanded proof, overflow and reload defaults at four widths, with PNG captures."
+    },
+    "figure24-26": {
+      "state": "executed",
+      "command": [
+        "python",
+        "tests/batch24_extra.py"
+      ],
+      "exit_code": 1,
+      "tested_fingerprint": "fbc0a0353bd37ce016c6641cd5dabce142861b4b2f5b59cf9fe66e86df44d33c",
+      "current_input_differences": {},
+      "log": "figure24-26.log",
+      "metadata": "figure24-26.json",
+      "log_sha256": "a0415c2ebe42ab9287bcaf748486d59f856ef2b121f96aaf1ab3f6b251a497a4",
+      "scope": "Initial optional check lacked SciPy in this Python. Superseded by the installed SciPy runtime."
+    },
+    "figure24-26-scipy": {
+      "state": "executed",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "tests/batch24_extra.py"
+      ],
+      "exit_code": 0,
+      "tested_fingerprint": "fbc0a0353bd37ce016c6641cd5dabce142861b4b2f5b59cf9fe66e86df44d33c",
+      "current_input_differences": {},
+      "log": "figure24-26-scipy.log",
+      "metadata": "figure24-26-scipy.json",
+      "log_sha256": "9ad77c614dd1f370edd12036da639e45291856a5b56f83c518f47886a64566bc",
+      "scope": "Four-width numeric comparisons, controls and quadrature on auxiliary figures. SciPy 1.17.0."
+    },
+    "figure-layout": {
+      "state": "executed",
+      "command": [
+        "python",
+        "audits/post-recovery/verify_figure_layout.py",
+        "audits/post-recovery/figure-layout-results.json"
+      ],
+      "exit_code": 0,
+      "tested_fingerprint": "fbc0a0353bd37ce016c6641cd5dabce142861b4b2f5b59cf9fe66e86df44d33c",
+      "current_input_differences": {},
+      "log": "figure-layout.log",
+      "metadata": "figure-layout.json",
+      "log_sha256": "6cfab2695032ce5dcc0944875327c8ba43a5124b284bd7894661e93e648cd3a7",
+      "scope": "All routed figure/lab and control bounding boxes at four widths. No quantitative or interaction proof.",
+      "supplemental_test_script_sha256": "33165e5d9049f7f7f1b30edfb8501abde9c9e3da1fe2c201e3f946b17e8b30fa",
+      "supplemental_hash_context": "The added test script was saved before invocation and was hashed on readback."
+    }
+  },
+  "result_artifact_sha256": {
+    "current-test-outputs/audits/academic-autonomous/ch20/ch20-fig-current-1280.png": "c88641cea4ac4aca5f35f049716ba5d08a40600db7fd4cdd7d5d833d92cb4f42",
+    "current-test-outputs/audits/academic-autonomous/ch20/ch20-fig-current-320.png": "5eab13020c98c1ce0413fa5ad6b21b8a31ffa770dd01dcf1cc3f0f20c24545ce",
+    "current-test-outputs/audits/academic-autonomous/ch20/ch20-fig-current-390.png": "5e269c055486d2f91dee5327470212df8ecebfdcebfafb18030f5caad77109c0",
+    "current-test-outputs/audits/academic-autonomous/ch20/ch20-fig-current-768.png": "ed89928f39d3d8898e6260417f6b84c6068993afee26cd4792bb5b513b5d3596",
+    "current-test-outputs/audits/academic-autonomous/ch20/ch20-fig-duality-1280.png": "258a3b565e53e71f1872498a11823bca4a5b151ee52bfa762b3e52ab68a00e8d",
+    "current-test-outputs/audits/academic-autonomous/ch20/ch20-fig-duality-320.png": "8be9d1b2013a3b3419659eeed73b9bdb19bc17e7eefc7621d131bc662b1c4120",
+    "current-test-outputs/audits/academic-autonomous/ch20/ch20-fig-duality-390.png": "d680e242ae8da650d93a5f2162787b03d1ba56ce737103c2e47fdaf8af8dae92",
+    "current-test-outputs/audits/academic-autonomous/ch20/ch20-fig-duality-768.png": "9f7f809128e38fc877b6095b10f2ed29565b46188691c8013174c9e16cfb2a46",
+    "current-test-outputs/audits/academic-autonomous/ch23/ch23-fig-1280.png": "03525a8b2ff4a797c145aedd9b7121ad75d5490ff442d311cf9dead2fedf2fe2",
+    "current-test-outputs/audits/academic-autonomous/ch23/ch23-fig-320.png": "e09aadd77f8f79b0091f883231edd87a3af34a98e84ae666b8064bb89f522940",
+    "current-test-outputs/audits/academic-autonomous/ch23/ch23-fig-390.png": "5623be4bd5cb8e8a8b92babdc84d6967b50fd3a9682777f43b90d943814938f8",
+    "current-test-outputs/audits/academic-autonomous/ch23/ch23-fig-768.png": "4f5324ec1d1ca01c8ed6554aa9351f86be8914d74ad89d29591dfd64ddb1d7bd",
+    "current-test-outputs/audits/all-chapters-results.json": "54bda67a164e3e38cffffb5f3922cafa5313c3bc232f4fafce12263d973f839e",
+    "current-test-outputs/audits/appendices-gh/browser.json": "0aa8d3b960d4fbebc84dbd9c056979804ac0960d602c08d93bee59ec846c697c",
+    "current-test-outputs/audits/appendices-gh/replay-1280.png": "b7dab834b9be88655ef53d77c78b898c9b47cf0921c630d6e7d691e577ba75fe",
+    "current-test-outputs/audits/appendices-gh/replay-320.png": "ac272aa2c66fc6d088e3fac9c99680578e0d27405db85b39a88b77cf7b7e9d22",
+    "current-test-outputs/audits/appendices-gh/replay-390.png": "4c6449c318346c01ea6c5181b15d841a7247ac2d5840ef78bece9bb2806207ad",
+    "current-test-outputs/audits/appendices-gh/replay-768.png": "83ec36e16ddf545714c5786b602ff6cdf1e3231aa9b5d2b1d022d0a9b4b210d2",
+    "current-test-outputs/audits/generated-results.json": "dc7c4cb970adaa574411c6958f459e416637ae849acde02375f66fd710415580",
+    "current-test-outputs/audits/global-academic/inventory.json": "22a4883a0e44d0716a6a7cd5eab29715ad1ab86f72915d0b69da55a269ea0a3f",
+    "current-test-outputs/audits/offline-figures/ch20-fig-current-1280.png": "af6de1071c433338d361f04e165e5a8519d0f619f369dac1fd87092173eabe9f",
+    "current-test-outputs/audits/offline-figures/ch20-fig-current-320.png": "14143dae18c7804717b8e079a59b117681dd34792791e7ad56c5a80c4edd1d0d",
+    "current-test-outputs/audits/offline-figures/ch20-fig-current-390.png": "9bd301a9d8c591606f52a8b3958d82b03c8ec131b9cdcf1169f29b2db5587da0",
+    "current-test-outputs/audits/offline-figures/ch20-fig-current-768.png": "d960546c4c3093646c8a335e4be1f1c72e1dcacc884d56a5b3e7ec7a4ee9ca4e",
+    "current-test-outputs/audits/offline-figures/ch20-fig-duality-1280.png": "7d0cd00009a0134c7b9bf69b3df2227ce45f7e2a0b2892ad7003c951de6f13e0",
+    "current-test-outputs/audits/offline-figures/ch20-fig-duality-320.png": "7932a8905e1a55f5715a3d2c58b9c6d11d03dec1bd6f0dd524aea42afa59ba17",
+    "current-test-outputs/audits/offline-figures/ch20-fig-duality-390.png": "a13fc496379b1fe095cbd004f37f2de40a5bb5a8ebb80f01ea12cd9e72767d2c",
+    "current-test-outputs/audits/offline-figures/ch20-fig-duality-768.png": "48473c89a65e6b367c845d319a54028e36b83bf09f6fcde9e091ed0a1c0186bc",
+    "current-test-outputs/audits/offline-figures/ch21-fig-exit-1280.png": "57d9a3587414312ccddc3026732346da1b0b5148866d6e85ba6c9d48830f1f75",
+    "current-test-outputs/audits/offline-figures/ch21-fig-exit-320.png": "8ef4ac6aee241b4748f18f8f228236f15b1a589de1ee94bfd7b28d7b166e5057",
+    "current-test-outputs/audits/offline-figures/ch21-fig-exit-390.png": "de1cc4eb498ddad1a6799f42e076f1113f4dee998327adce9cc397c0f272a269",
+    "current-test-outputs/audits/offline-figures/ch21-fig-exit-768.png": "53fad9d74b695d9a7e8b521894e2580f6eb9b9cb20ace5d21ebd1a789d00309b",
+    "current-test-outputs/audits/offline-figures/ch22-fig-potential-1280.png": "4b13e3e4b73ecc7f66c25df233badc82a5932d386775597cfec289f0015616ce",
+    "current-test-outputs/audits/offline-figures/ch22-fig-potential-320.png": "6e10780ac551b0745f394321da590b51cb24cd0a6d44fc96032fe97e4a8c3c17",
+    "current-test-outputs/audits/offline-figures/ch22-fig-potential-390.png": "2f9a69d648f6c00e63df5d8598f7879848ffb90804f2faa54e4908aaf5bd15ba",
+    "current-test-outputs/audits/offline-figures/ch22-fig-potential-768.png": "0b8246dde7b80599cdbc36377ca7730315ac69d0e133ae1317398975ac5dfd5f",
+    "current-test-outputs/audits/paths-1280.png": "3eda16552d7670053f4c3a8e634f0634ef2cd9874aebc81964c7e44d633a7688",
+    "current-test-outputs/audits/paths-320.png": "ba085494fdda23bcc98e5780be4bb751054e37dacadfd3531c0aca4ba5c0424b",
+    "current-test-outputs/audits/paths-390.png": "bab2870dc32c729d500435e32f7bafaf58a94e527dd4eb916cccecd29cb1af64",
+    "current-test-outputs/audits/paths-768.png": "3f7e203075afcbfff18dacc1c5b3ba5354724a1cc3f4a6febd76f14322751627",
+    "reader-results.json": "7632fd462469e33dfc875c0364249f9aa50d9d8d4b8c20dfc8a114f2b3c09d2c",
+    "figure-layout-results.json": "3252ba92b0982fcea02cdfff10da85e20063ffadad26d95b5192a6ebe8cf2975"
+  }
+}

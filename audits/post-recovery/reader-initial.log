@@ -1,0 +1,43 @@
+01-measure-theory 417 expressions, 0 initially hidden
+02-lebesgue-integration 170 expressions, 0 initially hidden
+03-probability-spaces 183 expressions, 0 initially hidden
+04-modes-of-convergence 156 expressions, 0 initially hidden
+05-conditional-expectation 121 expressions, 0 initially hidden
+06-processes-and-martingales 115 expressions, 0 initially hidden
+07-random-walks 85 expressions, 0 initially hidden
+08-brownian-construction 82 expressions, 0 initially hidden
+09-path-regularity 70 expressions, 0 initially hidden
+10-markov-properties 149 expressions, 0 initially hidden
+11-brownian-martingales 99 expressions, 0 initially hidden
+12-stochastic-integration 69 expressions, 0 initially hidden
+13-ito-formula 60 expressions, 0 initially hidden
+14-sde-theory 114 expressions, 0 initially hidden
+15-classical-sdes 91 expressions, 0 initially hidden
+16-numerical-sdes 110 expressions, 0 initially hidden
+17-measure-changes 117 expressions, 0 initially hidden
+18-markov-semigroups 115 expressions, 0 initially hidden
+19-heat-equation 226 expressions, 0 initially hidden
+20-kolmogorov-equations 181 expressions, 0 initially hidden
+21-elliptic-boundary 150 expressions, 0 initially hidden
+22-feynman-kac 196 expressions, 0 initially hidden
+23-statistical-physics 75 expressions, 0 initially hidden
+24-random-transitions 60 expressions, 0 initially hidden
+25-population-biology 88 expressions, 0 initially hidden
+26-biological-transport 42 expressions, 0 initially hidden
+27-market-models 78 expressions, 0 initially hidden
+28-arbitrage-and-replication 58 expressions, 0 initially hidden
+29-black-scholes-theory 62 expressions, 0 initially hidden
+30-advanced-pricing-and-limitations 37 expressions, 0 initially hidden
+a-real-analysis 220 expressions, 0 initially hidden
+b-functional-analysis 144 expressions, 0 initially hidden
+c-ordinary-differential-equations 176 expressions, 0 initially hidden
+d-partial-differential-equations 123 expressions, 0 initially hidden
+e-numerical-analysis 71 expressions, 0 initially hidden
+f-advanced-brownian-motion 98 expressions, 0 initially hidden
+g-notation 51 expressions, 0 initially hidden
+h-algorithms-and-reproducibility 25 expressions, 0 initially hidden
+Traceback (most recent call last):
+  File "/workspace/work/post-recovery/academic-audit/verify_reader.py", line 88, in <module>
+    assert not bad, bad
+           ^^^^^^^
+AssertionError: ['01-measure-theory']

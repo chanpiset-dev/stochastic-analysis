@@ -1,0 +1,761 @@
+[
+  {
+    "id": "ch19-validate",
+    "unit": "19",
+    "depends": [
+      "ch19-implement"
+    ],
+    "status": "pending",
+    "description": "Execute unit tests and checkpoint",
+    "incomplete_dependencies": [],
+    "evidence_needed": "Current-source unchanged unit/browser/numerical logs with commands and exit codes, figure controls and responsive results (G4)."
+  },
+  {
+    "id": "ch20-manuscript",
+    "unit": "20",
+    "depends": [
+      "infrastructure",
+      "ch19-validate"
+    ],
+    "status": "pending",
+    "description": "Write complete original manuscript",
+    "incomplete_dependencies": [
+      "ch19-validate"
+    ],
+    "evidence_needed": "Current source fingerprint and complete original proofs, examples, assumptions, dependencies and exact source crosswalk (G1)."
+  },
+  {
+    "id": "ch20-review",
+    "unit": "20",
+    "depends": [
+      "ch20-manuscript"
+    ],
+    "status": "pending",
+    "description": "Statement-level adversarial review and source verification",
+    "incomplete_dependencies": [
+      "ch20-manuscript"
+    ],
+    "evidence_needed": "Source-bound per-result hypothesis, prerequisite, proof and edge-case findings, separate adversarial dispositions and verified exact-source mappings (G2)."
+  },
+  {
+    "id": "ch20-implement",
+    "unit": "20",
+    "depends": [
+      "ch20-review"
+    ],
+    "status": "pending",
+    "description": "Implement or preserve approved content and figures",
+    "incomplete_dependencies": [
+      "ch20-review"
+    ],
+    "evidence_needed": "Reviewed manuscript and figures in the approved templates; stable anchors, accessibility, navigation and source/build comparison (G3)."
+  },
+  {
+    "id": "ch20-validate",
+    "unit": "20",
+    "depends": [
+      "ch20-implement"
+    ],
+    "status": "pending",
+    "description": "Execute unit tests and checkpoint",
+    "incomplete_dependencies": [
+      "ch20-implement"
+    ],
+    "evidence_needed": "Current-source unchanged unit/browser/numerical logs with commands and exit codes, figure controls and responsive results (G4)."
+  },
+  {
+    "id": "ch21-manuscript",
+    "unit": "21",
+    "depends": [
+      "infrastructure",
+      "ch20-validate",
+      "ch10-validate"
+    ],
+    "status": "pending",
+    "description": "Write complete original manuscript",
+    "incomplete_dependencies": [
+      "ch20-validate"
+    ],
+    "evidence_needed": "Current source fingerprint and complete original proofs, examples, assumptions, dependencies and exact source crosswalk (G1)."
+  },
+  {
+    "id": "ch21-review",
+    "unit": "21",
+    "depends": [
+      "ch21-manuscript"
+    ],
+    "status": "pending",
+    "description": "Statement-level adversarial review and source verification",
+    "incomplete_dependencies": [
+      "ch21-manuscript"
+    ],
+    "evidence_needed": "Source-bound per-result hypothesis, prerequisite, proof and edge-case findings, separate adversarial dispositions and verified exact-source mappings (G2)."
+  },
+  {
+    "id": "ch21-implement",
+    "unit": "21",
+    "depends": [
+      "ch21-review"
+    ],
+    "status": "pending",
+    "description": "Implement or preserve approved content and figures",
+    "incomplete_dependencies": [
+      "ch21-review"
+    ],
+    "evidence_needed": "Reviewed manuscript and figures in the approved templates; stable anchors, accessibility, navigation and source/build comparison (G3)."
+  },
+  {
+    "id": "ch21-validate",
+    "unit": "21",
+    "depends": [
+      "ch21-implement"
+    ],
+    "status": "pending",
+    "description": "Execute unit tests and checkpoint",
+    "incomplete_dependencies": [
+      "ch21-implement"
+    ],
+    "evidence_needed": "Current-source unchanged unit/browser/numerical logs with commands and exit codes, figure controls and responsive results (G4)."
+  },
+  {
+    "id": "ch22-manuscript",
+    "unit": "22",
+    "depends": [
+      "infrastructure",
+      "ch21-validate",
+      "ch13-validate"
+    ],
+    "status": "pending",
+    "description": "Write complete original manuscript",
+    "incomplete_dependencies": [
+      "ch21-validate"
+    ],
+    "evidence_needed": "Current source fingerprint and complete original proofs, examples, assumptions, dependencies and exact source crosswalk (G1)."
+  },
+  {
+    "id": "ch22-review",
+    "unit": "22",
+    "depends": [
+      "ch22-manuscript"
+    ],
+    "status": "pending",
+    "description": "Statement-level adversarial review and source verification",
+    "incomplete_dependencies": [
+      "ch22-manuscript"
+    ],
+    "evidence_needed": "Source-bound per-result hypothesis, prerequisite, proof and edge-case findings, separate adversarial dispositions and verified exact-source mappings (G2)."
+  },
+  {
+    "id": "ch22-implement",
+    "unit": "22",
+    "depends": [
+      "ch22-review"
+    ],
+    "status": "pending",
+    "description": "Implement or preserve approved content and figures",
+    "incomplete_dependencies": [
+      "ch22-review"
+    ],
+    "evidence_needed": "Reviewed manuscript and figures in the approved templates; stable anchors, accessibility, navigation and source/build comparison (G3)."
+  },
+  {
+    "id": "ch22-validate",
+    "unit": "22",
+    "depends": [
+      "ch22-implement"
+    ],
+    "status": "pending",
+    "description": "Execute unit tests and checkpoint",
+    "incomplete_dependencies": [
+      "ch22-implement"
+    ],
+    "evidence_needed": "Current-source unchanged unit/browser/numerical logs with commands and exit codes, figure controls and responsive results (G4)."
+  },
+  {
+    "id": "ch23-manuscript",
+    "unit": "23",
+    "depends": [
+      "infrastructure",
+      "ch20-validate",
+      "ch16-validate"
+    ],
+    "status": "pending",
+    "description": "Write complete original manuscript",
+    "incomplete_dependencies": [
+      "ch20-validate"
+    ],
+    "evidence_needed": "Current source fingerprint and complete original proofs, examples, assumptions, dependencies and exact source crosswalk (G1)."
+  },
+  {
+    "id": "ch23-review",
+    "unit": "23",
+    "depends": [
+      "ch23-manuscript"
+    ],
+    "status": "pending",
+    "description": "Statement-level adversarial review and source verification",
+    "incomplete_dependencies": [
+      "ch23-manuscript"
+    ],
+    "evidence_needed": "Source-bound per-result hypothesis, prerequisite, proof and edge-case findings, separate adversarial dispositions and verified exact-source mappings (G2)."
+  },
+  {
+    "id": "ch23-implement",
+    "unit": "23",
+    "depends": [
+      "ch23-review"
+    ],
+    "status": "pending",
+    "description": "Implement or preserve approved content and figures",
+    "incomplete_dependencies": [
+      "ch23-review"
+    ],
+    "evidence_needed": "Reviewed manuscript and figures in the approved templates; stable anchors, accessibility, navigation and source/build comparison (G3)."
+  },
+  {
+    "id": "ch23-validate",
+    "unit": "23",
+    "depends": [
+      "ch23-implement"
+    ],
+    "status": "pending",
+    "description": "Execute unit tests and checkpoint",
+    "incomplete_dependencies": [
+      "ch23-implement"
+    ],
+    "evidence_needed": "Current-source unchanged unit/browser/numerical logs with commands and exit codes, figure controls and responsive results (G4)."
+  },
+  {
+    "id": "ch24-manuscript",
+    "unit": "24",
+    "depends": [
+      "infrastructure",
+      "ch23-validate",
+      "ch21-validate"
+    ],
+    "status": "pending",
+    "description": "Write complete original manuscript",
+    "incomplete_dependencies": [
+      "ch23-validate",
+      "ch21-validate"
+    ],
+    "evidence_needed": "Current source fingerprint and complete original proofs, examples, assumptions, dependencies and exact source crosswalk (G1)."
+  },
+  {
+    "id": "ch24-review",
+    "unit": "24",
+    "depends": [
+      "ch24-manuscript"
+    ],
+    "status": "pending",
+    "description": "Statement-level adversarial review and source verification",
+    "incomplete_dependencies": [
+      "ch24-manuscript"
+    ],
+    "evidence_needed": "Source-bound per-result hypothesis, prerequisite, proof and edge-case findings, separate adversarial dispositions and verified exact-source mappings (G2)."
+  },
+  {
+    "id": "ch24-implement",
+    "unit": "24",
+    "depends": [
+      "ch24-review"
+    ],
+    "status": "pending",
+    "description": "Implement or preserve approved content and figures",
+    "incomplete_dependencies": [
+      "ch24-review"
+    ],
+    "evidence_needed": "Reviewed manuscript and figures in the approved templates; stable anchors, accessibility, navigation and source/build comparison (G3)."
+  },
+  {
+    "id": "ch24-validate",
+    "unit": "24",
+    "depends": [
+      "ch24-implement"
+    ],
+    "status": "pending",
+    "description": "Execute unit tests and checkpoint",
+    "incomplete_dependencies": [
+      "ch24-implement"
+    ],
+    "evidence_needed": "Current-source unchanged unit/browser/numerical logs with commands and exit codes, figure controls and responsive results (G4)."
+  },
+  {
+    "id": "ch25-manuscript",
+    "unit": "25",
+    "depends": [
+      "infrastructure",
+      "ch14-validate",
+      "ch20-validate"
+    ],
+    "status": "pending",
+    "description": "Write complete original manuscript",
+    "incomplete_dependencies": [
+      "ch20-validate"
+    ],
+    "evidence_needed": "Current source fingerprint and complete original proofs, examples, assumptions, dependencies and exact source crosswalk (G1)."
+  },
+  {
+    "id": "ch25-review",
+    "unit": "25",
+    "depends": [
+      "ch25-manuscript"
+    ],
+    "status": "pending",
+    "description": "Statement-level adversarial review and source verification",
+    "incomplete_dependencies": [
+      "ch25-manuscript"
+    ],
+    "evidence_needed": "Source-bound per-result hypothesis, prerequisite, proof and edge-case findings, separate adversarial dispositions and verified exact-source mappings (G2)."
+  },
+  {
+    "id": "ch25-implement",
+    "unit": "25",
+    "depends": [
+      "ch25-review"
+    ],
+    "status": "pending",
+    "description": "Implement or preserve approved content and figures",
+    "incomplete_dependencies": [
+      "ch25-review"
+    ],
+    "evidence_needed": "Reviewed manuscript and figures in the approved templates; stable anchors, accessibility, navigation and source/build comparison (G3)."
+  },
+  {
+    "id": "ch25-validate",
+    "unit": "25",
+    "depends": [
+      "ch25-implement"
+    ],
+    "status": "pending",
+    "description": "Execute unit tests and checkpoint",
+    "incomplete_dependencies": [
+      "ch25-implement"
+    ],
+    "evidence_needed": "Current-source unchanged unit/browser/numerical logs with commands and exit codes, figure controls and responsive results (G4)."
+  },
+  {
+    "id": "ch26-manuscript",
+    "unit": "26",
+    "depends": [
+      "infrastructure",
+      "ch25-validate",
+      "ch22-validate"
+    ],
+    "status": "pending",
+    "description": "Write complete original manuscript",
+    "incomplete_dependencies": [
+      "ch25-validate",
+      "ch22-validate"
+    ],
+    "evidence_needed": "Current source fingerprint and complete original proofs, examples, assumptions, dependencies and exact source crosswalk (G1)."
+  },
+  {
+    "id": "ch26-review",
+    "unit": "26",
+    "depends": [
+      "ch26-manuscript"
+    ],
+    "status": "pending",
+    "description": "Statement-level adversarial review and source verification",
+    "incomplete_dependencies": [
+      "ch26-manuscript"
+    ],
+    "evidence_needed": "Source-bound per-result hypothesis, prerequisite, proof and edge-case findings, separate adversarial dispositions and verified exact-source mappings (G2)."
+  },
+  {
+    "id": "ch26-implement",
+    "unit": "26",
+    "depends": [
+      "ch26-review"
+    ],
+    "status": "pending",
+    "description": "Implement or preserve approved content and figures",
+    "incomplete_dependencies": [
+      "ch26-review"
+    ],
+    "evidence_needed": "Reviewed manuscript and figures in the approved templates; stable anchors, accessibility, navigation and source/build comparison (G3)."
+  },
+  {
+    "id": "ch26-validate",
+    "unit": "26",
+    "depends": [
+      "ch26-implement"
+    ],
+    "status": "pending",
+    "description": "Execute unit tests and checkpoint",
+    "incomplete_dependencies": [
+      "ch26-implement"
+    ],
+    "evidence_needed": "Current-source unchanged unit/browser/numerical logs with commands and exit codes, figure controls and responsive results (G4)."
+  },
+  {
+    "id": "ch27-validate",
+    "unit": "27",
+    "depends": [
+      "ch27-implement"
+    ],
+    "status": "pending",
+    "description": "Execute unit tests and checkpoint",
+    "incomplete_dependencies": [],
+    "evidence_needed": "Current-source unchanged unit/browser/numerical logs with commands and exit codes, figure controls and responsive results (G4)."
+  },
+  {
+    "id": "ch28-manuscript",
+    "unit": "28",
+    "depends": [
+      "infrastructure",
+      "ch27-validate"
+    ],
+    "status": "pending",
+    "description": "Write complete original manuscript",
+    "incomplete_dependencies": [
+      "ch27-validate"
+    ],
+    "evidence_needed": "Current source fingerprint and complete original proofs, examples, assumptions, dependencies and exact source crosswalk (G1)."
+  },
+  {
+    "id": "ch28-review",
+    "unit": "28",
+    "depends": [
+      "ch28-manuscript"
+    ],
+    "status": "pending",
+    "description": "Statement-level adversarial review and source verification",
+    "incomplete_dependencies": [
+      "ch28-manuscript"
+    ],
+    "evidence_needed": "Source-bound per-result hypothesis, prerequisite, proof and edge-case findings, separate adversarial dispositions and verified exact-source mappings (G2)."
+  },
+  {
+    "id": "ch28-implement",
+    "unit": "28",
+    "depends": [
+      "ch28-review"
+    ],
+    "status": "pending",
+    "description": "Implement or preserve approved content and figures",
+    "incomplete_dependencies": [
+      "ch28-review"
+    ],
+    "evidence_needed": "Reviewed manuscript and figures in the approved templates; stable anchors, accessibility, navigation and source/build comparison (G3)."
+  },
+  {
+    "id": "ch28-validate",
+    "unit": "28",
+    "depends": [
+      "ch28-implement"
+    ],
+    "status": "pending",
+    "description": "Execute unit tests and checkpoint",
+    "incomplete_dependencies": [
+      "ch28-implement"
+    ],
+    "evidence_needed": "Current-source unchanged unit/browser/numerical logs with commands and exit codes, figure controls and responsive results (G4)."
+  },
+  {
+    "id": "ch29-manuscript",
+    "unit": "29",
+    "depends": [
+      "infrastructure",
+      "ch28-validate",
+      "ch22-validate"
+    ],
+    "status": "pending",
+    "description": "Write complete original manuscript",
+    "incomplete_dependencies": [
+      "ch28-validate",
+      "ch22-validate"
+    ],
+    "evidence_needed": "Current source fingerprint and complete original proofs, examples, assumptions, dependencies and exact source crosswalk (G1)."
+  },
+  {
+    "id": "ch29-review",
+    "unit": "29",
+    "depends": [
+      "ch29-manuscript"
+    ],
+    "status": "pending",
+    "description": "Statement-level adversarial review and source verification",
+    "incomplete_dependencies": [
+      "ch29-manuscript"
+    ],
+    "evidence_needed": "Source-bound per-result hypothesis, prerequisite, proof and edge-case findings, separate adversarial dispositions and verified exact-source mappings (G2)."
+  },
+  {
+    "id": "ch29-implement",
+    "unit": "29",
+    "depends": [
+      "ch29-review"
+    ],
+    "status": "pending",
+    "description": "Implement or preserve approved content and figures",
+    "incomplete_dependencies": [
+      "ch29-review"
+    ],
+    "evidence_needed": "Reviewed manuscript and figures in the approved templates; stable anchors, accessibility, navigation and source/build comparison (G3)."
+  },
+  {
+    "id": "ch29-validate",
+    "unit": "29",
+    "depends": [
+      "ch29-implement"
+    ],
+    "status": "pending",
+    "description": "Execute unit tests and checkpoint",
+    "incomplete_dependencies": [
+      "ch29-implement"
+    ],
+    "evidence_needed": "Current-source unchanged unit/browser/numerical logs with commands and exit codes, figure controls and responsive results (G4)."
+  },
+  {
+    "id": "ch30-manuscript",
+    "unit": "30",
+    "depends": [
+      "infrastructure",
+      "ch29-validate",
+      "ch16-validate"
+    ],
+    "status": "pending",
+    "description": "Write complete original manuscript",
+    "incomplete_dependencies": [
+      "ch29-validate"
+    ],
+    "evidence_needed": "Current source fingerprint and complete original proofs, examples, assumptions, dependencies and exact source crosswalk (G1)."
+  },
+  {
+    "id": "ch30-review",
+    "unit": "30",
+    "depends": [
+      "ch30-manuscript"
+    ],
+    "status": "pending",
+    "description": "Statement-level adversarial review and source verification",
+    "incomplete_dependencies": [
+      "ch30-manuscript"
+    ],
+    "evidence_needed": "Source-bound per-result hypothesis, prerequisite, proof and edge-case findings, separate adversarial dispositions and verified exact-source mappings (G2)."
+  },
+  {
+    "id": "ch30-implement",
+    "unit": "30",
+    "depends": [
+      "ch30-review"
+    ],
+    "status": "pending",
+    "description": "Implement or preserve approved content and figures",
+    "incomplete_dependencies": [
+      "ch30-review"
+    ],
+    "evidence_needed": "Reviewed manuscript and figures in the approved templates; stable anchors, accessibility, navigation and source/build comparison (G3)."
+  },
+  {
+    "id": "ch30-validate",
+    "unit": "30",
+    "depends": [
+      "ch30-implement"
+    ],
+    "status": "pending",
+    "description": "Execute unit tests and checkpoint",
+    "incomplete_dependencies": [
+      "ch30-implement"
+    ],
+    "evidence_needed": "Current-source unchanged unit/browser/numerical logs with commands and exit codes, figure controls and responsive results (G4)."
+  },
+  {
+    "id": "appG-manuscript",
+    "unit": "G",
+    "depends": [
+      "infrastructure",
+      "ch30-validate",
+      "ch26-validate",
+      "appF-validate"
+    ],
+    "status": "pending",
+    "description": "Write complete original manuscript",
+    "incomplete_dependencies": [
+      "ch30-validate",
+      "ch26-validate"
+    ],
+    "evidence_needed": "Current source fingerprint and complete original proofs, examples, assumptions, dependencies and exact source crosswalk (G1)."
+  },
+  {
+    "id": "appG-review",
+    "unit": "G",
+    "depends": [
+      "appG-manuscript"
+    ],
+    "status": "pending",
+    "description": "Statement-level adversarial review and source verification",
+    "incomplete_dependencies": [
+      "appG-manuscript"
+    ],
+    "evidence_needed": "Source-bound per-result hypothesis, prerequisite, proof and edge-case findings, separate adversarial dispositions and verified exact-source mappings (G2)."
+  },
+  {
+    "id": "appG-implement",
+    "unit": "G",
+    "depends": [
+      "appG-review"
+    ],
+    "status": "pending",
+    "description": "Implement or preserve approved content and figures",
+    "incomplete_dependencies": [
+      "appG-review"
+    ],
+    "evidence_needed": "Reviewed manuscript and figures in the approved templates; stable anchors, accessibility, navigation and source/build comparison (G3)."
+  },
+  {
+    "id": "appG-validate",
+    "unit": "G",
+    "depends": [
+      "appG-implement"
+    ],
+    "status": "pending",
+    "description": "Execute unit tests and checkpoint",
+    "incomplete_dependencies": [
+      "appG-implement"
+    ],
+    "evidence_needed": "Current-source unchanged unit/browser/numerical logs with commands and exit codes, figure controls and responsive results (G4)."
+  },
+  {
+    "id": "appH-manuscript",
+    "unit": "H",
+    "depends": [
+      "infrastructure",
+      "ch30-validate",
+      "ch26-validate",
+      "appE-validate"
+    ],
+    "status": "pending",
+    "description": "Write complete original manuscript",
+    "incomplete_dependencies": [
+      "ch30-validate",
+      "ch26-validate"
+    ],
+    "evidence_needed": "Current source fingerprint and complete original proofs, examples, assumptions, dependencies and exact source crosswalk (G1)."
+  },
+  {
+    "id": "appH-review",
+    "unit": "H",
+    "depends": [
+      "appH-manuscript"
+    ],
+    "status": "pending",
+    "description": "Statement-level adversarial review and source verification",
+    "incomplete_dependencies": [
+      "appH-manuscript"
+    ],
+    "evidence_needed": "Source-bound per-result hypothesis, prerequisite, proof and edge-case findings, separate adversarial dispositions and verified exact-source mappings (G2)."
+  },
+  {
+    "id": "appH-implement",
+    "unit": "H",
+    "depends": [
+      "appH-review"
+    ],
+    "status": "pending",
+    "description": "Implement or preserve approved content and figures",
+    "incomplete_dependencies": [
+      "appH-review"
+    ],
+    "evidence_needed": "Reviewed manuscript and figures in the approved templates; stable anchors, accessibility, navigation and source/build comparison (G3)."
+  },
+  {
+    "id": "appH-validate",
+    "unit": "H",
+    "depends": [
+      "appH-implement"
+    ],
+    "status": "pending",
+    "description": "Execute unit tests and checkpoint",
+    "incomplete_dependencies": [
+      "appH-implement"
+    ],
+    "evidence_needed": "Current-source unchanged unit/browser/numerical logs with commands and exit codes, figure controls and responsive results (G4)."
+  },
+  {
+    "id": "part4-preview",
+    "depends": [
+      "ch18-validate",
+      "ch19-validate",
+      "ch20-validate",
+      "ch21-validate",
+      "ch22-validate"
+    ],
+    "status": "pending",
+    "description": "Integrated academic audit, CI and verified preview; continue without approval",
+    "incomplete_dependencies": [
+      "ch19-validate",
+      "ch20-validate",
+      "ch21-validate",
+      "ch22-validate"
+    ],
+    "evidence_needed": "Dependency coverage, part academic audit, observable hosted CI and preview SHA, plus release checks (G5)."
+  },
+  {
+    "id": "part5-preview",
+    "depends": [
+      "ch23-validate",
+      "ch24-validate",
+      "ch25-validate",
+      "ch26-validate"
+    ],
+    "status": "pending",
+    "description": "Integrated academic audit, CI and verified preview; continue without approval",
+    "incomplete_dependencies": [
+      "ch23-validate",
+      "ch24-validate",
+      "ch25-validate",
+      "ch26-validate"
+    ],
+    "evidence_needed": "Dependency coverage, part academic audit, observable hosted CI and preview SHA, plus release checks (G5)."
+  },
+  {
+    "id": "part6-preview",
+    "depends": [
+      "ch27-validate",
+      "ch28-validate",
+      "ch29-validate",
+      "ch30-validate"
+    ],
+    "status": "pending",
+    "description": "Integrated academic audit, CI and verified preview; continue without approval",
+    "incomplete_dependencies": [
+      "ch27-validate",
+      "ch28-validate",
+      "ch29-validate",
+      "ch30-validate"
+    ],
+    "evidence_needed": "Dependency coverage, part academic audit, observable hosted CI and preview SHA, plus release checks (G5)."
+  },
+  {
+    "id": "global-review",
+    "depends": [
+      "part1-preview",
+      "part2-preview",
+      "part3-preview",
+      "part4-preview",
+      "part5-preview",
+      "part6-preview",
+      "appA-validate",
+      "appC-validate",
+      "appB-validate",
+      "appD-validate",
+      "appE-validate",
+      "appF-validate",
+      "appG-validate",
+      "appH-validate"
+    ],
+    "status": "pending",
+    "description": "Global statement dependencies, bibliography, notation, accessibility and full regression audit",
+    "incomplete_dependencies": [
+      "part4-preview",
+      "part5-preview",
+      "part6-preview",
+      "appG-validate",
+      "appH-validate"
+    ],
+    "evidence_needed": "Source-bound per-result hypothesis, prerequisite, proof and edge-case findings, separate adversarial dispositions and verified exact-source mappings (G2)."
+  }
+]

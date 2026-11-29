@@ -19,6 +19,7 @@
  \le 2L^2(h+4)\int_a^{a+h}\mathbb E|Y_s-Z_s|^2 ds
  \le 2L^2(h+4)h\,\|Y-Z\|^2.\tag{14.3}\]</div>
 <p>The factor 2 comes from adding the drift and martingale contributions. Choose \(h>0\) with \(q=[2L^2(h+4)h]^{1/2}&lt;1\). Starting at \(Y_t^0=\xi\) and setting \(Y^{n+1}=\Phi(Y^n)\) gives successive norm distances bounded by \(q^n\|Y^1-Y^0\|\). Summing and using completeness produces a limit by the contraction argument of Appendix C. The estimate makes \(\Phi\) continuous, so the limit is a fixed point, and applying (14.3) to two fixed points gives uniqueness in the normed space. Concatenate finitely many intervals of length at most \(h\) using the terminal value of each interval as the next \(\xi\). This gives a continuous adapted strong solution, with finite expected squared supremum on \([0,T]\).</p>
+<p>With deterministic data at time \(a\), the iteration can be run in the completed natural filtration of the increments \(W_{a+s}-W_a\). Each integral of a square-integrable integrand predictable in that smaller filtration agrees with its integral in the original filtration: approximate it by bounded adapted step processes in the smaller filtration, use the same step sums in both, and pass to the limit by isometry. The fixed point is therefore also the original-filtration solution by uniqueness. This justifies using only fresh Brownian increments when restarting from a deterministic point.</p>
 </details>
 </section>
 <section id="moment">
