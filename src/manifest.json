@@ -38,6 +38,12 @@
       "source": "chapters/06.html"
     },
     {
+      "number": 7,
+      "title": "Random Walks and Diffusive Scaling",
+      "slug": "07-random-walks",
+      "source": "chapters/07.html"
+    },
+    {
       "number": 19,
       "title": "Brownian Motion and the Heat Equation",
       "source": "chapters/19.html",

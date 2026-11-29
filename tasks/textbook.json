@@ -535,8 +535,9 @@
       "depends": [
         "ch07-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered Chapter 7 and interactive scaling figure. Four-width variance, coordinates, seeded replay and keyboard checks passed."
     },
     {
       "id": "ch07-validate",
