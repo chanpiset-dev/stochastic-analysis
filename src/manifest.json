@@ -80,6 +80,12 @@
       "source": "chapters/13.html"
     },
     {
+      "number": 14,
+      "title": "SDE Theory",
+      "slug": "14-sde-theory",
+      "source": "chapters/14.html"
+    },
+    {
       "number": 19,
       "title": "Brownian Motion and the Heat Equation",
       "source": "chapters/19.html",

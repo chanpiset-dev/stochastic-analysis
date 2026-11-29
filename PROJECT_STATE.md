@@ -160,3 +160,5 @@ Chapter 13 passed the full local development gate. Chapter 14 is eligible.
 Chapter 14 drafted through the strong solution construction, pathwise uniqueness, localization, explosion and synchronous coupling.
 
 Chapter 14 independent review and source verification are complete.
+
+Chapter 14 is registered. Exact coupling, second moment, bound and keyboard tests passed at four widths. Full development gate running.

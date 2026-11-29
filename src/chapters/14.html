@@ -38,4 +38,11 @@
 <p>Consider \(dX_t=-aX_t\,dt+\eta\,dW_t\) with \(a>0\), and two deterministic starting values \(x,y\). Synchronous coupling means using the same \(W\) for both. The difference has no noise and solves \(D'_t=-aD_t\), so \(D_t=e^{-at}(x-y)\). Multiplication by \(e^{at}\) in Itô's product formula gives \(X_t=e^{-at}x+\eta\int_0^t e^{-a(t-s)}\,dW_s\). The integral has mean zero, and the isometry gives</p>
 <div class="math-block">\[\mathbb E|X_t|^2=e^{-2at}x^2+\eta^2\frac{1-e^{-2at}}{2a}\le \max\!\left(x^2,\frac{\eta^2}{2a}\right).\tag{14.5}\]</div>
 <p>This exact moment bound is specific to linear restoring drift. The general bound (14.4) was derived without an explicit solution. For a grid step \(h\), the formula gives a multiplier \(e^{-ah}\) and a centered Gaussian innovation of variance \(\eta^2(1-e^{-2ah})/(2a)\). A deterministic step approximation of the exponential kernel yields Gaussian sums of independent increments. Convergence in \(L^2\) by the isometry gives convergence of their characteristic functions, hence the stated Gaussian law. Innovations on disjoint intervals are independent since the Brownian increments on those intervals are independent, and the same innovation is used for both solutions.</p>
+<figure id="ch14-synchronous"><h3>Figure 14.1 — Coupled solutions</h3>
+<div class="figure-control"><label for="ch14-time">Time in quarter units</label><input id="ch14-time" type="range" min="0" max="4" step="1" value="0"><output class="parameter-value" for="ch14-time">0.00</output></div>
+<div class="figure-control"><label for="ch14-rate">Restoring rate</label><input id="ch14-rate" type="range" min="0.125" max="2" step="0.125" value="1"><output class="parameter-value" for="ch14-rate">1.00</output></div>
+<svg viewBox="0 0 420 248" width="420" role="img" aria-label="Blue and orange solutions driven by the same Brownian noise"></svg><output data-reading></output>
+<figcaption>Blue starts at 1.5 and orange at −1. They share each exact Gaussian innovation on the time grid, with noise coefficient 1. The displayed bound and second moment refer to the blue solution's law.</figcaption></figure>
 </section>
+
+<script defer src="../../assets/chapter14.js"></script>

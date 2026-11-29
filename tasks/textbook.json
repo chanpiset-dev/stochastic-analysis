@@ -828,8 +828,9 @@
       "depends": [
         "ch14-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered the exact synchronous coupling figure. Four-width coupling, moment bound and keyboard checks passed."
     },
     {
       "id": "ch14-validate",
