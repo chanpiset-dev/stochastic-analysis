@@ -102,3 +102,5 @@ Chapter 7 draft is in manuscripts/chapter07.html. It covers the discrete law, ex
 Chapter 7 independent review completed. The next step is to register the scaling figure and run the development gate.
 
 Chapter 7 is registered. Targeted browser checks passed exact interpolated variance, seeded coordinates and keyboard time-zero reset at four widths. Full development gate running.
+
+Chapter 7 passed the full local development gate. The next eligible manuscript is Chapter 8, the construction of Brownian motion.

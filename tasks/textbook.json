@@ -545,8 +545,9 @@
       "depends": [
         "ch07-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full development gate passed on bc2a893 including seeded path, exact interpolated variance, keyboard and expanded math at four widths."
     },
     {
       "id": "ch08-manuscript",
