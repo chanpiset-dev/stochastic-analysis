@@ -754,8 +754,9 @@
       "depends": [
         "ch12-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full local textbook development gate passed on 08393c3. Browser results and four-width exact benchmark evidence are recorded in audits/chapter12-review.md."
     },
     {
       "id": "ch13-manuscript",
