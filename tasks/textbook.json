@@ -692,8 +692,9 @@
       "depends": [
         "ch11-manuscript"
       ],
-      "status": "pending",
-      "description": "Statement-level adversarial review and source verification"
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent review and applied version clarifications in audits/chapter11-review.md."
     },
     {
       "id": "ch11-implement",

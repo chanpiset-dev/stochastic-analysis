@@ -130,3 +130,5 @@ Chapter 10 is registered. The reflection CDF matched an independent error-functi
 Chapter 10 passed the full local development gate. Chapter 11 is the next eligible manuscript.
 
 Chapter 11 drafted through Brownian stopping, fixed-level local time and fixed-time occupation density, with a closed form for expected occupation.
+
+Chapter 11 independent review complete. Implement the expected occupation figure and run the full development gate next.
