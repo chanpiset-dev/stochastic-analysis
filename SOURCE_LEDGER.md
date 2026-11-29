@@ -163,3 +163,7 @@ The predictable sigma-algebra was checked against mathlib [predictable](https://
 ## Chapter 13 — Itô's formula
 
 The Brownian covariance and independent increment inputs are documented in Chapters 8 and 10. The predictable process and Itô isometry inputs are documented in Chapter 12. The fixed-level occupation and local time approximation used for Tanaka's formula are established in Chapter 11. Weighted quadratic increments, the multidimensional Taylor argument and the Tanaka limit are derived in the manuscript from these results.
+
+## Chapter 14 — SDE theory
+
+The Picard and integral Grönwall inputs are established in Appendix C. For comparison, the pinned mathlib [differential Grönwall theorem](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Analysis/ODE/Gronwall.lean#L112) was inspected at its continuity and one-sided slope hypotheses. The chapter applies Appendix C's integral inequality, whose differentiable integral majorant is the comparison function. The Itô isometry and maximal estimates are established in Chapters 6 and 12, and the product formula in Chapter 13. The contraction, stopped estimates, projection argument and moment benchmark are derived explicitly in Chapter 14.
