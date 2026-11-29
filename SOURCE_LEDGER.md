@@ -171,3 +171,7 @@ The Picard and integral Grönwall inputs are established in Appendix C. For comp
 ## Appendix F — Advanced Brownian motion
 
 The local time normalization and Tanaka input are documented in Chapters 11 and 13. Gaussian increments, Brownian scaling and reflection are documented in Chapters 8–10. The three arcsine laws are proved directly from those inputs, with the positive occupation distribution obtained from a bounded resolvent calculation and uniqueness of moments on a compact interval.
+
+## Chapter 15 — Classical SDEs
+
+The covariance characterization and square roots of positive semidefinite matrices are established in Chapter 3. The independent Brownian increment input was inspected at the pinned mathlib source in Chapters 8 and 10, and the stochastic product and uniqueness inputs are documented in Chapters 13 and 14. This manuscript derives the integrating-factor formula, joint laws, stationary Gaussian and bridge endpoint directly from those inputs.

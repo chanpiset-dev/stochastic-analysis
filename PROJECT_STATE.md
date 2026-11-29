@@ -172,3 +172,5 @@ Appendix F is registered. Its exact arcsine CDF and keyboard tests passed at fou
 Chapter 14 passed the full local development gate. Chapter 15 is eligible.
 
 Chapter 15 drafted through linear SDEs, drifted and geometric Brownian motion, Ornstein–Uhlenbeck and Brownian bridge.
+
+Chapter 15 independent mathematical review complete.
