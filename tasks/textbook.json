@@ -1542,8 +1542,9 @@
         "ch05-validate",
         "ch06-validate"
       ],
-      "status": "pending",
-      "description": "Integrated academic audit, CI and verified preview; continue without approval"
+      "status": "running",
+      "description": "Integrated academic audit, CI and verified preview; continue without approval",
+      "evidence": "Local and GitHub source gates passed on a81558a; exact-source Pages workflow triggered by preview commit 2b19e53. Await run 46213467211."
     },
     {
       "id": "part2-preview",

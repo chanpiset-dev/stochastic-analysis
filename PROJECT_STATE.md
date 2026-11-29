@@ -92,3 +92,5 @@ Chapter 6 independent review is complete. Implement and validate the stopped wal
 Chapter 6 is registered. Exact walk trajectories, stopped mean, crossing probabilities and Doob bound passed targeted browser tests at four widths. Full gate running.
 
 Chapter 6 passed the full local development gate. Part I is eligible for integrated preview. Coverage and cross-page evidence are in audits/part01-preview.md.
+
+The Part I preview workflow is running on the separate preview repository. It pins source a81558a, whose GitHub development gate passed in run 46213224973. Resume by verifying preview run 46213467211.

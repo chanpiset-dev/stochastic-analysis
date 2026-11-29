@@ -12,3 +12,5 @@ Textbook source revision: `a81558a142a97f47c2c60a9ec3f84e14ca190e0f`.
 ## Validation
 
 The full local textbook development gate exited successfully on the source used for this preview candidate. Source, assets, test code and gate scripts matched the tested snapshot. GitHub PR build artifact run 46213224951 succeeded. The source validation run is 46213224973. Hosted Pages validation follows the deployment workflow.
+
+The GitHub development gate succeeded on revision `a81558a` in [run 46213224973](https://github.com/chanpiset-dev/stochastic-analysis/actions/runs/46213224973). The designated preview-only repository received deployment commit `2b19e53dc1aacba8ee0de362271c9395f7bffc40`, which pins that exact source and records it in the generated site. [Pages deployment run 46213467211](https://github.com/chanpiset-dev/stochastic-analysis-preview/actions/runs/46213467211) is pending verification.
