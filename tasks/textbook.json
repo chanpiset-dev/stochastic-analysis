@@ -849,8 +849,9 @@
         "infrastructure",
         "ch14-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original manuscript in src/chapters/15.html."
     },
     {
       "id": "ch15-review",

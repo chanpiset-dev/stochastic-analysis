@@ -170,3 +170,5 @@ Appendix F independent mathematical review complete. The arcsine CDF figure is n
 Appendix F is registered. Its exact arcsine CDF and keyboard tests passed at four widths. Full development gate running separately from Chapter 14.
 
 Chapter 14 passed the full local development gate. Chapter 15 is eligible.
+
+Chapter 15 drafted through linear SDEs, drifted and geometric Brownian motion, Ornstein–Uhlenbeck and Brownian bridge.
