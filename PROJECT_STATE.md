@@ -124,3 +124,5 @@ Chapter 9 passed the full local development gate and unlocked Chapter 10. Exact 
 Chapter 10 drafted with usual-filtration strong Markov, reflection and first passage, and dimension-dependent return proofs.
 
 Chapter 10 independent review complete. Next register the first-passage figure and test the reflection CDF.
+
+Chapter 10 is registered. The reflection CDF matched an independent error-function implementation, and the scaling and keyboard checks passed at four widths. Full development gate running.

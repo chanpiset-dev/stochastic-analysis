@@ -660,8 +660,9 @@
       "depends": [
         "ch10-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered first-passage figure with normal-tail integration; four-width CDF, time scaling and keyboard checks passed."
     },
     {
       "id": "ch10-validate",

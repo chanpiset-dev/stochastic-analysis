@@ -56,6 +56,12 @@
       "source": "chapters/09.html"
     },
     {
+      "number": 10,
+      "title": "Markov Properties and First Passage",
+      "slug": "10-markov-properties",
+      "source": "chapters/10.html"
+    },
+    {
       "number": 19,
       "title": "Brownian Motion and the Heat Equation",
       "source": "chapters/19.html",
