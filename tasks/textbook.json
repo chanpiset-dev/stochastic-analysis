@@ -1491,8 +1491,9 @@
       "depends": [
         "appF-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full local textbook development gate passed on 064ed75. See audits/appendixF-review.md and audits/appendixF-browser-results.json."
     },
     {
       "id": "appG-manuscript",
