@@ -144,3 +144,10 @@ The inspected declarations below are pinned to mathlib revision 02a839bc624a2815
 ## Chapter 9 — Brownian path regularity
 
 The increment and covariance inputs were inspected in [mathlib Brownian motion declarations](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/BrownianMotion/Basic.lean#L104). Scaling uses uniqueness of path law. The Hölder threshold, exclusion of finite right derivatives, deterministic-partition estimates and total variation are independently proved using the Gaussian increment laws and the dyadic and convergence methods already established in Chapters 4 and 7–8.
+
+## Chapter 10 — Markov properties and first passage
+
+| Results | Inspected source locator | Correspondence |
+|---|---|---|
+| 10.1–10.3 | [mathlib `IsStoppingTime`](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Process/Stopping.lean#L74) and [Brownian independent increments](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/BrownianMotion/Basic.lean#L167) | Stopping and increment inputs verified. The usual-filtration and stopping-time independence are proved independently. |
+| 10.4–10.6 | Original proofs from Chapter 8 Gaussian laws and the strong Markov property in this chapter | Reflection CDF and density, return to neighborhoods, transience, and point polarity. Occupation estimates are derived directly. |

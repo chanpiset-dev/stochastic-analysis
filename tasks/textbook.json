@@ -640,8 +640,9 @@
         "ch08-validate",
         "ch09-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original manuscript in manuscripts/chapter10.html with inspected input locators in SOURCE_LEDGER.md."
     },
     {
       "id": "ch10-review",

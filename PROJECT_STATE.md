@@ -120,3 +120,5 @@ Chapter 9 independent review complete. Implement the variation-by-mesh figure an
 Chapter 9 registered. Targeted four-width variation tests passed, including analytic mean and variance and nested seeded partitions. Full development gate running. GitHub development and PR artifact workflows passed for Chapter 8 source ec0be41.
 
 Chapter 9 passed the full local development gate and unlocked Chapter 10. Exact analytic and observed variation evidence is in the Chapter 9 audit.
+
+Chapter 10 drafted with usual-filtration strong Markov, reflection and first passage, and dimension-dependent return proofs.
