@@ -86,3 +86,5 @@ Chapter 5 is registered. The weighted partition figure passed four-width exact m
 Chapter 5 passed full development validation and unlocked Chapter 6. Its review audit preserves the exact partition and expanded-math evidence.
 
 Chapter 6 manuscript drafted with discrete optional sampling, maximal inequalities and upcrossing convergence. Sources are pinned in SOURCE_LEDGER.md.
+
+Chapter 6 independent review is complete. Implement and validate the stopped walk and exact maximal bound figure next.
