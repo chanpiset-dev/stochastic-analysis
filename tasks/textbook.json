@@ -598,8 +598,9 @@
         "infrastructure",
         "ch08-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original manuscript in manuscripts/chapter09.html and inspected Brownian increment inputs in SOURCE_LEDGER.md."
     },
     {
       "id": "ch09-review",
