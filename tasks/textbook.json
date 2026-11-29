@@ -911,8 +911,9 @@
       "depends": [
         "ch16-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered exact coupled OU endpoint convergence. Independent kernel quadrature and keyboard checks passed at four widths."
     },
     {
       "id": "ch16-validate",

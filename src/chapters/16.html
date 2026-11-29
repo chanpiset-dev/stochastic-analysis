@@ -27,4 +27,11 @@
 <div class="math-block">\[x^2\{(1-ah)^N-e^{-aT}\}^2+
 \sum_{j=0}^{N-1}\int_{jh}^{(j+1)h}\{(1-ah)^{N-1-j}-e^{-a(T-s)}\}^2ds.\tag{16.2}\]</div>
 <p>For \(ah\le1/2\), \(\log(1-ah)=-ah+O(h^2)\); with at most \(T/h\) powers, this and the mean value theorem give a uniform \(O(h)\) error in the kernel and deterministic coefficient. Thus the exact benchmark is \(O(h)\) in root mean square, faster than the generic Euler guarantee because the diffusion is constant. Under synchronous driving the discrete separation decays exactly by \((1-ah)^k\) and tends to zero as \(k\to\infty\) precisely for \(0&lt;ah&lt;2\), if the starting separation is nonzero. In contrast the exact contraction holds at every step length. For geometric Brownian motion from a positive state the exact solution is positive, but an Euler step multiplies by \(1+\alpha h+\beta\Delta W\); this multiplier has positive probability of being negative whenever \(\beta\ne0\). Strong or weak convergence alone supplies neither unconditional stability nor positivity at finite step size.</p>
+<figure id="ch16-convergence"><h3>Figure 16.1 — Coupled Euler endpoint convergence</h3>
+<div class="figure-control"><label for="ch16-rate">Restoring rate</label><input id="ch16-rate" type="range" min="0.5" max="2" step="0.25" value="1"><output class="parameter-value" for="ch16-rate">1.00</output></div>
+<div class="figure-control"><label for="ch16-refinement">Grid refinement level</label><input id="ch16-refinement" type="range" min="2" max="8" step="1" value="2"><output class="parameter-value" for="ch16-refinement">4</output></div>
+<svg viewBox="0 0 420 248" width="420" role="img" aria-label="Exact coupled Euler root mean-square error on logarithmic axes with dashed order-one reference line"></svg><output data-reading></output>
+<figcaption>The blue curve is the exact root mean-square endpoint error from (16.2), using initial value 1, horizon 1 and shared Brownian noise. The dashed line is proportional to the reciprocal of the step count, with its initial height matched to the curve.</figcaption></figure>
 </section>
+
+<script defer src="../../assets/chapter16.js"></script>

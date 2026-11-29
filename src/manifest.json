@@ -92,6 +92,12 @@
       "source": "chapters/15.html"
     },
     {
+      "number": 16,
+      "title": "Numerical SDEs",
+      "slug": "16-numerical-sdes",
+      "source": "chapters/16.html"
+    },
+    {
       "number": 17,
       "title": "Measure Changes",
       "slug": "17-measure-changes",
