@@ -1324,8 +1324,9 @@
         "ch15-validate",
         "ch17-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original manuscript in src/chapters/27.html. Both prerequisite chapters are validated."
     },
     {
       "id": "ch27-review",

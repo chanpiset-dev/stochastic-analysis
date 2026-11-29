@@ -212,3 +212,5 @@ Chapter 19 retained manuscript audit clarified the radial kernel derivation, the
 Chapter 19 independent proof review and input verification complete. Previously displayed exact sections for two further-reading books remain unverified and are recorded in the source ledger.
 
 Chapter 19 retains the approved figures. The scientific benchmark passed 31 checks in staging. Full development gate running.
+
+Chapter 27 drafted on its independent dependency path. The model and gain classes are purely theoretical.
