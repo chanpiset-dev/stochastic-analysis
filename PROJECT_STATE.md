@@ -80,3 +80,5 @@ On November 29 the retained Appendix E full development gate was reconciled with
 Chapter 5 manuscript drafted. The original proofs cover the sigma-finite density theorem, conditioning, conditional Jensen, and the joint-density example. Independent review follows.
 
 Chapter 5 independent proof review complete. Next register the chapter and validate the partition figure against exact weighted means and the tower rule.
+
+Chapter 5 is registered. The weighted partition figure passed four-width exact means, tower identity and keyboard checks. The full development gate is now running.

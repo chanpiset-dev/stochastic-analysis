@@ -26,6 +26,12 @@
       "source": "chapters/04.html"
     },
     {
+      "number": 5,
+      "title": "Conditional Expectation",
+      "slug": "05-conditional-expectation",
+      "source": "chapters/05.html"
+    },
+    {
       "number": 19,
       "title": "Brownian Motion and the Heat Equation",
       "source": "chapters/19.html",

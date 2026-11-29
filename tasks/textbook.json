@@ -452,8 +452,9 @@
       "depends": [
         "ch05-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered Chapter 5 and weighted partition figure. Exact weighted means and tower identity passed targeted browser checks at four widths."
     },
     {
       "id": "ch05-validate",
