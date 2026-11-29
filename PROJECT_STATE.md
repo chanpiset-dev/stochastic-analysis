@@ -188,3 +188,5 @@ Chapter 17 is registered. Likelihood quadrature and four-width figure checks pas
 Chapter 18 drafted through transition kernels, the Feller property, generators and bounded-stop Dynkin identity.
 
 Chapter 18 independent mathematical review complete. The convolution figure is next.
+
+Chapter 18 is registered. Gaussian convolution quadrature, composition and keyboard checks passed at four widths. Full gate pending.

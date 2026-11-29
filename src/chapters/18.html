@@ -23,4 +23,11 @@
 <h2>18.4 Gaussian convolution</h2>
 <p>For Brownian motion on \(\mathbb R^d\) with \(b=0,\sigma=I\), the transition kernel for \(t&gt;0\) has density \(p_t(y-x)=(2\pi t)^{-d/2}\exp(-|y-x|^2/(2t))\). Independent centered Gaussian increments give \(p_s*p_t=p_{s+t}\), since their covariances add. This identifies the densities almost everywhere, and continuity of the Gaussian densities and the convolution gives equality everywhere. At \(s=0\) the kernel is the point mass, acting as the identity. On \(C_c^2\), the generator is \(\tfrac12\Delta\).</p>
 <p>In dimension one, for \(f(x)=e^{-x^2/(2v)}\) with \(v&gt;0\), write \(f=\sqrt{2\pi v}\,p_v\). Then \(P_tf(x)=\sqrt{v/(v+t)}\,e^{-x^2/(2(v+t))}\). Each extra duration increases variance by that duration. This verifies the convolution identity on the illustrated profile and gives a closed-form benchmark for evolving it in one or two stages.</p>
+<figure id="ch18-semigroup"><h3>Figure 18.1 — Gaussian semigroup evolution</h3>
+<div class="figure-control"><label for="ch18-first">First duration in quarter units</label><input id="ch18-first" type="range" min="0" max="4" step="1" value="0"><output class="parameter-value" for="ch18-first">0.00</output></div>
+<div class="figure-control"><label for="ch18-second">Second duration in quarter units</label><input id="ch18-second" type="range" min="0" max="4" step="1" value="0"><output class="parameter-value" for="ch18-second">0.00</output></div>
+<svg viewBox="0 0 420 248" width="420" role="img" aria-label="Gray starting profile, blue first evolution, orange two-step result and dashed combined-time result"></svg><output data-reading></output>
+<figcaption>Gray is the starting Gaussian profile. Blue evolves it for the first duration. Orange adds the second duration. The dashed curve evolves gray in one step for the combined duration and coincides with orange.</figcaption></figure>
 </section>
+
+<script defer src="../../assets/chapter18.js"></script>

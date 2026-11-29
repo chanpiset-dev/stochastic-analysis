@@ -98,6 +98,12 @@
       "source": "chapters/17.html"
     },
     {
+      "number": 18,
+      "title": "Markov Semigroups",
+      "slug": "18-markov-semigroups",
+      "source": "chapters/18.html"
+    },
+    {
       "number": 19,
       "title": "Brownian Motion and the Heat Equation",
       "source": "chapters/19.html",

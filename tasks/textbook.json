@@ -990,8 +990,9 @@
       "depends": [
         "ch18-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered the Gaussian semigroup figure. Independent convolution quadrature, visual composition and keyboard checks passed at four widths."
     },
     {
       "id": "ch18-validate",
