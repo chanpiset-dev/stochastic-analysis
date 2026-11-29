@@ -21,4 +21,10 @@
 <p>Brownian scaling gives \(A_t\) the law of \(tA_1\). Tonelli in (F.2) gives \(\mathbb E[1/(1+qA_1)]=(1+q)^{-1/2}\). If \(J=\sin^2\Theta\) for \(\Theta\) uniform on \([0,\pi/2]\), substitution \(z=\tan\Theta\) gives</p>
 <div class="math-block">\[\mathbb E\frac1{1+qJ}=\frac2\pi\int_0^\infty\frac{dz}{1+(1+q)z^2}=\frac1{\sqrt{1+q}}.\]</div>
 <p>For \(0\le q&lt;1\) the geometric series converges uniformly in the state in \([0,1]\), so both sides have series with coefficients given by moments. Equality on this interval identifies all moments. For a continuous \(f\) on \([0,1]\), its Bernstein polynomial at \(x\) is \(\mathbb E[f(S_n/n)]\), where \(S_n\) is binomial with parameters \(n,x\). Uniform continuity bounds the error on \(|S_n/n-x|&lt;\delta\), and Chebyshev bounds the remaining contribution by \(2\|f\|_\infty/(4n\delta^2)\). The approximation is uniform, so the moment identities give equality against continuous tests. Approximating closed-set indicators by continuous functions of distance then gives equality of laws. Rescaling proves that \(A_T\) too has the CDF (F.1), with density \(1/(\pi\sqrt{s(T-s)})\) for \(0&lt;s&lt;T\) and no endpoint atoms. The density is larger near either endpoint although the expected occupation is \(T/2\).</p>
+<figure id="appf-arcsine"><h3>Figure F.1 — Positive occupation distribution</h3>
+<div class="figure-control"><label for="appf-threshold">Threshold in hundredths</label><input id="appf-threshold" type="range" min="0" max="100" step="1" value="0"><output class="parameter-value" for="appf-threshold">0.00</output></div>
+<svg viewBox="0 0 420 248" width="420" role="img" aria-label="Arcsine cumulative distribution for the fraction of time spent positive"></svg><output data-reading></output>
+<figcaption>The blue curve gives the probability that Brownian motion spends at most the selected fraction of its time above zero. The curve is symmetric in the sense that the probabilities below \(u\) and above \(1-u\) coincide.</figcaption></figure>
 </section>
+
+<script defer src="../../assets/appendixF.js"></script>

@@ -1475,8 +1475,9 @@
       "depends": [
         "appF-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered Appendix F with analytic positive occupation CDF. Exact endpoints, interior points and keyboard reset passed at four widths."
     },
     {
       "id": "appF-validate",
