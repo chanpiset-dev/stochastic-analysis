@@ -1542,9 +1542,9 @@
         "ch05-validate",
         "ch06-validate"
       ],
-      "status": "running",
+      "status": "complete",
       "description": "Integrated academic audit, CI and verified preview; continue without approval",
-      "evidence": "Local and GitHub source gates passed on a81558a; exact-source Pages workflow triggered by preview commit 2b19e53. Await run 46213467211."
+      "evidence": "Local and GitHub gates passed on a81558a; preview-only commit 2b19e53 and Pages deploy 46213467211 succeeded. Coverage and 37 links verified locally; hosted check 403. See audits/part01-preview.md."
     },
     {
       "id": "part2-preview",

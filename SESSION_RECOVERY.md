@@ -8,8 +8,8 @@ Run python scripts/next_task.py; verify authorization and evidence. A running ta
 
 ## Latest execution recovery
 
-Use the pushed feature/chapter-01 branch, draft PR #2. The author explicitly authorized textbook execution through the final integrated preview. Infrastructure, Appendix A, and Appendix C are complete in the master ledger. Their audits contain local gates, browser evidence, and observed remote infrastructure and Appendix A workflow runs. Preserve their completed tasks.
+Use the pushed feature/chapter-01 branch, draft PR #2. The author explicitly authorized textbook execution through the final integrated preview. Part I (Chapters 1–6), Appendices A–E, and the infrastructure gates are complete in the master ledger. Preserve the completed work and use the scheduler for Part II.
 
 Chapter 1's independent proof review and manuscript corrections are in audits/chapter01-review.md. The author supplied the preliminary Tao PDF and its exact result locators are recorded in SOURCE_LEDGER.md. Keep the reference PDF out of the repository. Run `python scripts/next_task.py` for the current eligible task. Keep hosted and physical browser evidence separate from local Chromium results.
 
-No part preview or production deployment has been made in this execution. The PR workflow produces a build artifact. When a part milestone is eligible, follow AUTONOMOUS_PROTOCOL.md and verify the designated preview deployment SHA separately.
+The Part I preview was deployed by the designated preview-only repository. See audits/part01-preview.md for the source commit, CI and Pages run. The PR artifact workflow is separate. When a later part milestone is eligible, follow AUTONOMOUS_PROTOCOL.md and verify its deployment SHA separately.
