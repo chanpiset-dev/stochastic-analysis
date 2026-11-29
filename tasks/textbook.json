@@ -474,8 +474,9 @@
         "ch04-validate",
         "ch05-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original proofs in manuscripts/chapter06.html and independently inspected source locators."
     },
     {
       "id": "ch06-review",

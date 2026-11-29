@@ -116,3 +116,11 @@ The inspected declarations below are pinned to mathlib revision 02a839bc624a2815
 | 5.2–5.4 | [ConditionalExpectation/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean#L221), integral characterization, uniqueness, linearity, tower and order | The chapter derives these in a probability space and proves the integrable multiplier extension by clipping. |
 | 5.5 | [CondJensen.lean](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/MeasureTheory/Function/ConditionalExpectation/CondJensen.lean#L212), `ConvexOn.map_condExp_le_univ` | Related conditional Jensen theorem. The real scalar proof uses countably many supporting affine functions. |
 | 5.6–5.8 | Original exposition using the integral test and Chapter 2 Tonelli–Fubini | Conditional factorization, a joint-density formula and the filtration definitions. |
+
+## Chapter 6 — Stochastic processes and martingales
+
+| Results | Inspected source locator | Correspondence |
+|---|---|---|
+| 6.2–6.5 | [mathlib martingale definitions](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Martingale/Basic.lean) and [bounded optional sampling](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Martingale/OptionalSampling.lean#L142) | Direct definitions and bounded discrete specialization. The chapter proves sampling by predictable increments. |
+| 6.6 | Original first-crossing and layer-integral proof | Weak and strong Doob bounds for nonnegative discrete submartingales. |
+| 6.7–6.8 | [mathlib upcrossing estimate](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Martingale/Upcrossing.lean#L672) and [bounded submartingale convergence](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Martingale/Convergence.lean#L189) | Same integrable upcrossing bound and almost sure convergence input. The proof here upgrades convergence by Chapter 4 uniform integrability. |

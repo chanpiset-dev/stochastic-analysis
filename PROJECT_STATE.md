@@ -84,3 +84,5 @@ Chapter 5 independent proof review complete. Next register the chapter and valid
 Chapter 5 is registered. The weighted partition figure passed four-width exact means, tower identity and keyboard checks. The full development gate is now running.
 
 Chapter 5 passed full development validation and unlocked Chapter 6. Its review audit preserves the exact partition and expanded-math evidence.
+
+Chapter 6 manuscript drafted with discrete optional sampling, maximal inequalities and upcrossing convergence. Sources are pinned in SOURCE_LEDGER.md.
