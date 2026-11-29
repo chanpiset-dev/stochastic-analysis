@@ -879,8 +879,9 @@
       "depends": [
         "ch15-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full local textbook development gate passed on cbac470. See audits/chapter15-review.md and audits/chapter15-browser-results.json."
     },
     {
       "id": "ch16-manuscript",

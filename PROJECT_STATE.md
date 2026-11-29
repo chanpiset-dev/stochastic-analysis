@@ -190,3 +190,5 @@ Chapter 18 drafted through transition kernels, the Feller property, generators a
 Chapter 18 independent mathematical review complete. The convolution figure is next.
 
 Chapter 18 is registered. Gaussian convolution quadrature, composition and keyboard checks passed at four widths. Full gate pending.
+
+Chapter 15 passed the full local development gate. Chapter 16 is eligible.
