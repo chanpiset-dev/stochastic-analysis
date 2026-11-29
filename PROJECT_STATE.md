@@ -82,3 +82,5 @@ Chapter 5 manuscript drafted. The original proofs cover the sigma-finite density
 Chapter 5 independent proof review complete. Next register the chapter and validate the partition figure against exact weighted means and the tower rule.
 
 Chapter 5 is registered. The weighted partition figure passed four-width exact means, tower identity and keyboard checks. The full development gate is now running.
+
+Chapter 5 passed full development validation and unlocked Chapter 6. Its review audit preserves the exact partition and expanded-math evidence.

@@ -462,8 +462,9 @@
       "depends": [
         "ch05-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full local development gate passed. Four-width exact weighted means and tower, keyboard, expanded math and 35 resolved cross-page links. See audits/chapter05-review.md."
     },
     {
       "id": "ch06-manuscript",
