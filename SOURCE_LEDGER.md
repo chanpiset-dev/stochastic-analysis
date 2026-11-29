@@ -132,3 +132,11 @@ The inspected declarations below are pinned to mathlib revision 02a839bc624a2815
 | 7.1–7.3 | Independent sign counting and covariance calculation, using the product law in Chapter 3 | Original proofs of the discrete mass law and exact interpolation variance. |
 | 7.4 | [mathlib centered unit-variance central limit theorem](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/CentralLimitTheorem.lean#L89), also cross-checked for Chapter 4 | The scalar CLT supplies block limits. Joint convergence via generalized inverses and deterministic interpolation is proved separately. |
 | 7.5–7.7 | [mathlib Kolmogorov moment condition](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Process/Kolmogorov.lean#L16) | Related increment-moment condition. The chapter independently establishes a uniform fourth moment and proves compact containment in the uniform path topology. |
+
+## Chapter 8 — Construction of Brownian motion
+
+| Results | Inspected source locator | Correspondence |
+|---|---|---|
+| 8.1–8.2 | [mathlib Gaussian projective family](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/BrownianMotion/GaussianProjectiveFamily.lean#L145) and Tao preliminary PDF, Thm. 2.4.3, pp. 237–240 | The covariance kernel and inner-regular cylinder extension match. The chapter proves the real-coordinate specialization. |
+| 8.3–8.4 | [mathlib Brownian laws and covariance](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/BrownianMotion/Basic.lean#L104) and the related moment condition recorded for Chapter 7 | Gaussian increment laws and covariance. The continuity and path measurability arguments are developed in the chapter. |
+| 8.5–8.7 | Original derivations from centered Gaussian covariance, uniform compactness and the finite-dimensional limits from Chapter 7 | Exact dyadic refinement, bridge independence and convergence of the interpolated symmetric walks. |

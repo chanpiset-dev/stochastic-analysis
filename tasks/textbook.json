@@ -557,8 +557,9 @@
         "ch07-validate",
         "appA-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original manuscript, including Euclidean cylinder extension, continuity, bridge, midpoint refinement and functional convergence, with inspected source locators."
     },
     {
       "id": "ch08-review",

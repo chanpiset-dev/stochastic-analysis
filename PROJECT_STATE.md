@@ -104,3 +104,5 @@ Chapter 7 independent review completed. The next step is to register the scaling
 Chapter 7 is registered. Targeted browser checks passed exact interpolated variance, seeded coordinates and keyboard time-zero reset at four widths. Full development gate running.
 
 Chapter 7 passed the full local development gate. The next eligible manuscript is Chapter 8, the construction of Brownian motion.
+
+Chapter 8 manuscript is drafted in manuscripts/chapter08.html, including extension, continuity, Wiener measure, dyadic refinement, bridge, and functional convergence for symmetric walks. Independent review follows.
