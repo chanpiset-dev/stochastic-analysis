@@ -208,3 +208,5 @@ Part III editorial review added visible theorem statements, expandable proofs an
 Part III Pages deployment succeeded on source bed364a. Chapters 12–18 and Appendix F passed independent reviews and full local gates. Chapter 19 is the next scheduled audit of the retained heat benchmark.
 
 Chapter 19 retained manuscript audit clarified the radial kernel derivation, the terminal-time verification and dimensions in worked examples. The existing figures remain in place.
+
+Chapter 19 independent proof review and input verification complete. Previously displayed exact sections for two further-reading books remain unverified and are recorded in the source ledger.

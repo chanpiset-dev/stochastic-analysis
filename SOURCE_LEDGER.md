@@ -187,3 +187,12 @@ The manuscript uses the independent Brownian increment input documented in Chapt
 ## Chapter 16 — Numerical SDEs
 
 The isometry, Itô formula and stopped moment input are documented in Chapters 12–14. The exact OU solution is in Chapter 15, and Appendix E develops coupling and exact-error benchmarks. The Euler, Milstein, weak-order and stability arguments are original derivations from those inputs. The weak estimate explicitly assumes bounded propagated derivatives of the test and does not assert that property for arbitrary tests.
+
+## Chapter 19 — Brownian motion and the heat equation
+
+| Results | Inspected source or proof input | Correspondence and status |
+|---|---|---|
+| 19.1, 19.10–19.11 | Pinned mathlib [integral_gaussian](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Analysis/SpecialFunctions/Gaussian/GaussianIntegral.lean#L210) at parameter 1, and the heat normalization and approximation in Appendix D | Gaussian integral checked. The PDE identity, distributional initial value and derivative estimates are proved directly. |
+| 19.2–19.9 | Gaussian covariance and Brownian increments verified in Chapters 3 and 8, and product and generator identities proved in Chapters 13 and 18 | Independent verification of the kernel semigroup, initial convergence, scaling, process representation, and the stated limits. |
+| 19.12–19.17 | Itô verification in Section 19.4, Appendix D bounded-cylinder maximum principle, and Appendix E elementary sampling identities | Independent uniqueness, stability and sampling estimates, mass conservation, comparison and decay. |
+| Retained further reading | Evans, *An Introduction to Stochastic Differential Equations*, v1.2, earlier locator chapters 3 and 6. Mörters and Peres, *Brownian Motion*, earlier locator §7.4. | Exact external section correspondence remains open. Author-hosted PDFs returned HTTP 403 in the cloud. The reader retains the books as further reading without asserting exact theorem or section correspondence. |

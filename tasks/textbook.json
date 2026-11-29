@@ -1028,8 +1028,9 @@
       "depends": [
         "ch19-manuscript"
       ],
-      "status": "pending",
-      "description": "Statement-level adversarial review and source verification"
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent statement audit and verified proof inputs in audits/chapter19-review.md and SOURCE_LEDGER.md. Former exact further-reading locators are tracked as open with no matching claim displayed."
     },
     {
       "id": "ch19-implement",
