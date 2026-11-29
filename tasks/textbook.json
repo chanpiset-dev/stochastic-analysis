@@ -1455,8 +1455,9 @@
         "ch11-validate",
         "ch13-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original manuscript in src/appendices/f.html."
     },
     {
       "id": "appF-review",
