@@ -136,3 +136,5 @@ Chapter 11 independent review complete. Implement the expected occupation figure
 On resume, Chapter 9 and Chapter 10 validation were already checkpointed and pushed. Chapter 11 implementation was recovered from the working tree and matched the retained test snapshot.
 
 Chapter 11 regression completed successfully. Part II is eligible for its integrated preview; use the validated source at 475f4d0.
+
+Part II source CI passed. Preview workflow 46215983463 is running for immutable source 475f4d0 in the designated preview repository.
