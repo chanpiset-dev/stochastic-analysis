@@ -159,3 +159,7 @@ The underlying Gaussian increment laws and independence were verified in [mathli
 ## Chapter 12 — The Itô integral
 
 The predictable sigma-algebra was checked against mathlib [predictable](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Process/Predictable.lean#L51), whose half-line generators give the finite-interval version by differences and restriction. The Brownian independence input is documented in Chapter 10 and the maximal inequality in Chapter 6. The proofs of density, step isometry, uniform extension, random stopping and localization here are independent derivations from those inputs and Appendix B.
+
+## Chapter 13 — Itô's formula
+
+The Brownian covariance and independent increment inputs are documented in Chapters 8 and 10. The predictable process and Itô isometry inputs are documented in Chapter 12. The fixed-level occupation and local time approximation used for Tanaka's formula are established in Chapter 11. Weighted quadratic increments, the multidimensional Taylor argument and the Tanaka limit are derived in the manuscript from these results.
