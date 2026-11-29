@@ -74,6 +74,12 @@
       "source": "chapters/12.html"
     },
     {
+      "number": 13,
+      "title": "It\u00f4's Formula",
+      "slug": "13-ito-formula",
+      "source": "chapters/13.html"
+    },
+    {
       "number": 19,
       "title": "Brownian Motion and the Heat Equation",
       "source": "chapters/19.html",

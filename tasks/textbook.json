@@ -786,8 +786,9 @@
       "depends": [
         "ch13-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered Chapter 13 and its correction figure. Exact finite-partition and keyboard checks passed at four widths."
     },
     {
       "id": "ch13-validate",

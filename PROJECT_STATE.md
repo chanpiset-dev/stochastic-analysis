@@ -152,3 +152,5 @@ Chapter 12 passed the full local development gate. Chapter 13 is eligible.
 Chapter 13 manuscript covers Itô processes, multidimensional Itô formula, products, stochastic exponentials and Tanaka formula.
 
 Chapter 13 independent review complete. The Brownian square correction figure is next.
+
+Chapter 13 is registered. The exact finite-partition identity and keyboard checks passed at four widths. Full development gate running.
