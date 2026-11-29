@@ -132,3 +132,5 @@ Chapter 10 passed the full local development gate. Chapter 11 is the next eligib
 Chapter 11 drafted through Brownian stopping, fixed-level local time and fixed-time occupation density, with a closed form for expected occupation.
 
 Chapter 11 independent review complete. Implement the expected occupation figure and run the full development gate next.
+
+On resume, Chapter 9 and Chapter 10 validation were already checkpointed and pushed. Chapter 11 implementation was recovered from the working tree and matched the retained test snapshot.

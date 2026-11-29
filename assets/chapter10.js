@@ -10,18 +10,7 @@
     const ink = '#26343d';
 
     function reflectedProbability(level, time) {
-        if (time === 0) return 0;
-        const start = level / Math.sqrt(time);
-        if (start >= 10) return 0;
-        // Simpson integration of twice the standard normal upper tail.
-        const count = 512;
-        const step = (10 - start) / count;
-        const integrand = z => Math.exp(-(z ** 2) / 2);
-        let sum = integrand(start) + integrand(10);
-        for (let i = 1; i < count; i += 1) {
-            sum += (i % 2 ? 4 : 2) * integrand(start + i * step);
-        }
-        return Math.sqrt(2 / Math.PI) * step * sum / 3;
+        return time === 0 ? 0 : twiceStandardNormalTail(level / Math.sqrt(time));
     }
 
     function label(px, py, text, anchor = 'middle') {

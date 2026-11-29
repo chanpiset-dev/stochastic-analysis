@@ -702,8 +702,9 @@
       "depends": [
         "ch11-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Recovered Chapter 11 from working tree; targeted four-width expected occupation and replay suite passed."
     },
     {
       "id": "ch11-validate",
