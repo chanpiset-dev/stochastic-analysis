@@ -210,3 +210,5 @@ Part III Pages deployment succeeded on source bed364a. Chapters 12–18 and Appe
 Chapter 19 retained manuscript audit clarified the radial kernel derivation, the terminal-time verification and dimensions in worked examples. The existing figures remain in place.
 
 Chapter 19 independent proof review and input verification complete. Previously displayed exact sections for two further-reading books remain unverified and are recorded in the source ledger.
+
+Chapter 19 retains the approved figures. The scientific benchmark passed 31 checks in staging. Full development gate running.

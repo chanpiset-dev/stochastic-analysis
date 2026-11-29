@@ -1038,8 +1038,9 @@
       "depends": [
         "ch19-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Preserved the approved figures and implementation. Existing numerical benchmark passed 31/31 checks and the added chapter links resolved in staging."
     },
     {
       "id": "ch19-validate",
