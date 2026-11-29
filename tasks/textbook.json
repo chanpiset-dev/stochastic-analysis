@@ -962,8 +962,9 @@
       "depends": [
         "ch17-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full local textbook development gate passed on 200525e. See audits/chapter17-review.md and audits/chapter17-browser-results.json."
     },
     {
       "id": "ch18-manuscript",

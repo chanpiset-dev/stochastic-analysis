@@ -198,3 +198,5 @@ Chapter 16 drafted through strong Euler and Milstein rates, a weak Euler rate, s
 Chapter 16 independent mathematical review complete.
 
 Chapter 16 is registered. OU kernel quadrature and keyboard checks passed at four widths. A full development gate covers both Chapters 16 and 18.
+
+Chapter 17 passed the full local development gate. Chapters 16 and 18 share the in-progress gate on 72f5f8f.
