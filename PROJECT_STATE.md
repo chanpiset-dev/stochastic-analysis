@@ -164,3 +164,5 @@ Chapter 14 independent review and source verification are complete.
 Chapter 14 is registered. Exact coupling, second moment, bound and keyboard tests passed at four widths. Full development gate running.
 
 Appendix F manuscript completed on the independent dependency lane during Chapter 14 validation. It derives all three Brownian arcsine laws.
+
+Appendix F independent mathematical review complete. The arcsine CDF figure is next.

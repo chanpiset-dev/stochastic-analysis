@@ -1465,8 +1465,9 @@
       "depends": [
         "appF-manuscript"
       ],
-      "status": "pending",
-      "description": "Statement-level adversarial review and source verification"
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent review and applied corrections in audits/appendixF-review.md."
     },
     {
       "id": "appF-implement",
