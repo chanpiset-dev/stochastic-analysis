@@ -628,8 +628,9 @@
       "depends": [
         "ch09-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full local development gate passed. Four-width exact seeded variation, analytic first and second moments and expanded-math evidence in audits/chapter09-review.md."
     },
     {
       "id": "ch10-manuscript",
