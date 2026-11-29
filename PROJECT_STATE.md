@@ -78,3 +78,5 @@ Appendix E independent mathematical review completed. The Git transport credenti
 On November 29 the retained Appendix E full development gate was reconciled with the local implementation. Appendix E is complete through validation. Chapter 5 is next.
 
 Chapter 5 manuscript drafted. The original proofs cover the sigma-finite density theorem, conditioning, conditional Jensen, and the joint-density example. Independent review follows.
+
+Chapter 5 independent proof review complete. Next register the chapter and validate the partition figure against exact weighted means and the tower rule.
