@@ -734,8 +734,9 @@
       "depends": [
         "ch12-manuscript"
       ],
-      "status": "pending",
-      "description": "Statement-level adversarial review and source verification"
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent review and applied corrections in audits/chapter12-review.md."
     },
     {
       "id": "ch12-implement",

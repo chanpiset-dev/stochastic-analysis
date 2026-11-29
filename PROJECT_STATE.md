@@ -142,3 +142,5 @@ Part II source CI passed. Preview workflow 46215983463 is running for immutable 
 Part II Pages deployment succeeded in run 46215983463. The immutable source and coverage evidence are recorded in audits/part02-preview.md. Chapter 12 is next.
 
 Chapter 12 drafted through the Itô isometry, continuous extension and locally square-integrable integrands.
+
+Chapter 12 independent review complete. The exact adapted-step isometry figure is next.
