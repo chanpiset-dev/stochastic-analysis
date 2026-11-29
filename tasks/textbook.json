@@ -724,8 +724,9 @@
         "appB-validate",
         "ch11-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original Chapter 12 manuscript through stopped/local integrals; inspected predictability locator in SOURCE_LEDGER.md."
     },
     {
       "id": "ch12-review",

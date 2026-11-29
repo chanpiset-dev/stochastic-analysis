@@ -155,3 +155,7 @@ The increment and covariance inputs were inspected in [mathlib Brownian motion d
 ## Chapter 11 — Brownian martingales and occupation
 
 The underlying Gaussian increment laws and independence were verified in [mathlib Brownian motion](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/BrownianMotion/Basic.lean#L104). The bounded discrete sampling input is in the Chapter 6 source table. The polynomial and exponential examples, continuous sampling under domination, occupation formula and local time approximation are proved independently from these inputs and the preceding textbook chapters. The local time construction uses neither the Itô integral nor Tanaka's formula.
+
+## Chapter 12 — The Itô integral
+
+The predictable sigma-algebra was checked against mathlib [predictable](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Process/Predictable.lean#L51), whose half-line generators give the finite-interval version by differences and restriction. The Brownian independence input is documented in Chapter 10 and the maximal inequality in Chapter 6. The proofs of density, step isometry, uniform extension, random stopping and localization here are independent derivations from those inputs and Appendix B.
