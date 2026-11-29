@@ -948,8 +948,9 @@
       "depends": [
         "ch17-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered the exact change-of-drift figure. Mean, variance, likelihood normalization and keyboard checks passed at four widths."
     },
     {
       "id": "ch17-validate",

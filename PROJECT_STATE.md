@@ -182,3 +182,5 @@ Chapter 17 manuscript prepared independently of Chapter 15 validation, as allowe
 Chapter 17 independent mathematical review complete. Its likelihood figure is next.
 
 Appendix F passed the full local development gate.
+
+Chapter 17 is registered. Likelihood quadrature and four-width figure checks passed. Full development gate running.
