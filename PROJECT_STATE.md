@@ -114,3 +114,5 @@ Chapter 8 is registered. Targeted dyadic covariance and replay checks passed at 
 Chapter 8 passed the full local development gate and unlocked Chapter 9. Exact Brownian variances and covariance match the dyadic coefficient computations at every tested refinement.
 
 Chapter 9 drafted with scaling, the sharp Hölder threshold, nowhere differentiability, deterministic quadratic variation and infinite total variation.
+
+Chapter 9 independent review complete. Implement the variation-by-mesh figure and validate next.
