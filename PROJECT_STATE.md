@@ -98,3 +98,5 @@ The Part I preview workflow is running on the separate preview repository. It pi
 Part I preview deployed successfully in Pages run 46213467211 from pinned textbook source a81558a and separate preview commit 2b19e53. The direct hosted route remains unavailable from this environment because of the proxy. Chapter 7 is next.
 
 Chapter 7 draft is in manuscripts/chapter07.html. It covers the discrete law, exact scaled variance, finite-dimensional Gaussian limits and uniform path tightness. Independent review is next.
+
+Chapter 7 independent review completed. The next step is to register the scaling figure and run the development gate.
