@@ -122,3 +122,5 @@ Chapter 9 registered. Targeted four-width variation tests passed, including anal
 Chapter 9 passed the full local development gate and unlocked Chapter 10. Exact analytic and observed variation evidence is in the Chapter 9 audit.
 
 Chapter 10 drafted with usual-filtration strong Markov, reflection and first passage, and dimension-dependent return proofs.
+
+Chapter 10 independent review complete. Next register the first-passage figure and test the reflection CDF.

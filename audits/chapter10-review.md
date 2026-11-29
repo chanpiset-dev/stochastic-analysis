@@ -1,0 +1,3 @@
+# Chapter 10 independent mathematical review
+
+The independent reviewer checked 10.1–10.6, including completion and right continuity of the filtration, dyadic stopping approximation and extension to infinite stopping times, random-lag symmetry in reflection, dimension-two occupation, transience, and polarity. No substantive proof gap was found. The reviewed changes replace the transience trial-history argument with the finite expected occupation bound and Borel–Cantelli, and clarify measurable dependence of occupation and hitting probabilities on the initial point, the infinite-stop convention, and the time and radius bounds.
