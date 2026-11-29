@@ -144,3 +144,5 @@ Part II Pages deployment succeeded in run 46215983463. The immutable source and 
 Chapter 12 drafted through the Itô isometry, continuous extension and locally square-integrable integrands.
 
 Chapter 12 independent review complete. The exact adapted-step isometry figure is next.
+
+Chapter 12 is registered. The exact adapted-step benchmark and time-zero keyboard reset passed at four widths. Full development gate running.

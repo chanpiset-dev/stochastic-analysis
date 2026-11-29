@@ -68,6 +68,12 @@
       "source": "chapters/11.html"
     },
     {
+      "number": 12,
+      "title": "The It\u00f4 Integral",
+      "slug": "12-stochastic-integration",
+      "source": "chapters/12.html"
+    },
+    {
       "number": 19,
       "title": "Brownian Motion and the Heat Equation",
       "source": "chapters/19.html",

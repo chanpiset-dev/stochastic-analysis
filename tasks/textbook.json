@@ -744,8 +744,9 @@
       "depends": [
         "ch12-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered Chapter 12 with adapted step integral figure. Four-width exact isometry, trajectory and keyboard tests passed."
     },
     {
       "id": "ch12-validate",
