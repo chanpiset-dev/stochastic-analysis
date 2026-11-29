@@ -869,8 +869,9 @@
       "depends": [
         "ch15-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered the OU paths and pointwise law figure. Exact mean, variance and keyboard checks passed at four widths."
     },
     {
       "id": "ch15-validate",

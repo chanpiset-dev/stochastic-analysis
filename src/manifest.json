@@ -86,6 +86,12 @@
       "source": "chapters/14.html"
     },
     {
+      "number": 15,
+      "title": "Classical SDEs",
+      "slug": "15-classical-sdes",
+      "source": "chapters/15.html"
+    },
+    {
       "number": 19,
       "title": "Brownian Motion and the Heat Equation",
       "source": "chapters/19.html",
