@@ -178,3 +178,5 @@ Chapter 15 independent mathematical review complete.
 Chapter 15 is registered. Exact OU moments, path grid and keyboard checks passed at four widths. Full development gate running.
 
 Chapter 17 manuscript prepared independently of Chapter 15 validation, as allowed by its prerequisites. It covers Novikov, Girsanov, deterministic shifts and Stratonovich conversion.
+
+Chapter 17 independent mathematical review complete. Its likelihood figure is next.

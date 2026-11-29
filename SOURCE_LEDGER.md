@@ -175,3 +175,7 @@ The local time normalization and Tanaka input are documented in Chapters 11 and 
 ## Chapter 15 — Classical SDEs
 
 The covariance characterization and square roots of positive semidefinite matrices are established in Chapter 3. The independent Brownian increment input was inspected at the pinned mathlib source in Chapters 8 and 10, and the stochastic product and uniqueness inputs are documented in Chapters 13 and 14. This manuscript derives the integrating-factor formula, joint laws, stationary Gaussian and bridge endpoint directly from those inputs.
+
+## Chapter 17 — Measure changes
+
+The predictable integral, martingale and product formula ingredients are documented in Chapters 6, 12 and 13. Brownian increment and covariance sources are identified in Chapters 8 and 10. Novikov's sufficient condition is proved by scaling and Hölder, Girsanov by the exponential characteristic martingale, the Cameron–Martin dichotomy by a density and dyadic energy argument, and the Stratonovich identity by Chapter 13's increment estimate.
