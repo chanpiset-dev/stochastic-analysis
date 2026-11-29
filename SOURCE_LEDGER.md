@@ -196,3 +196,7 @@ The isometry, Itô formula and stopped moment input are documented in Chapters 1
 | 19.2–19.9 | Gaussian covariance and Brownian increments verified in Chapters 3 and 8, and product and generator identities proved in Chapters 13 and 18 | Independent verification of the kernel semigroup, initial convergence, scaling, process representation, and the stated limits. |
 | 19.12–19.17 | Itô verification in Section 19.4, Appendix D bounded-cylinder maximum principle, and Appendix E elementary sampling identities | Independent uniqueness, stability and sampling estimates, mass conservation, comparison and decay. |
 | Retained further reading | Evans, *An Introduction to Stochastic Differential Equations*, v1.2, earlier locator chapters 3 and 6. Mörters and Peres, *Brownian Motion*, earlier locator §7.4. | Exact external section correspondence remains open. Author-hosted PDFs returned HTTP 403 in the cloud. The reader retains the books as further reading without asserting exact theorem or section correspondence. |
+
+## Chapter 27 — Abstract market models
+
+The finite-state theorem is proved here by Euclidean projection onto the subspace of terminal gains and separation from the probability simplex. The continuous example uses the geometric diffusion of Chapter 15, the constant Brownian drift change of Chapter 17, and the step-integral construction established in Chapter 12. Its equivalence and no-arbitrage result is restricted to the stated bounded gain class.

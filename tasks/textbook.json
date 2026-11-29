@@ -1334,8 +1334,9 @@
       "depends": [
         "ch27-manuscript"
       ],
-      "status": "pending",
-      "description": "Statement-level adversarial review and source verification"
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent proof review and applied corrections in audits/chapter27-review.md."
     },
     {
       "id": "ch27-implement",

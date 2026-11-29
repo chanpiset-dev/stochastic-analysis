@@ -214,3 +214,5 @@ Chapter 19 independent proof review and input verification complete. Previously 
 Chapter 19 retains the approved figures. The scientific benchmark passed 31 checks in staging. Full development gate running.
 
 Chapter 27 drafted on its independent dependency path. The model and gain classes are purely theoretical.
+
+Chapter 27 independent mathematical review complete. The discounting figure is next.
