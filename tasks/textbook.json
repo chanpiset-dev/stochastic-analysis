@@ -1,0 +1,1706 @@
+{
+  "schema": 1,
+  "branch": "feature/chapter-01",
+  "authorization": "Full textbook execution explicitly authorized by the author on 2026-11-28 through final integrated preview",
+  "chapters": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "appendices": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+  ],
+  "tasks": [
+    {
+      "id": "infrastructure",
+      "depends": [],
+      "status": "complete",
+      "evidence": "audits/infrastructure-2026-11-28.md; local development gate and CI run 46158115445 passed on 20a24cbfa4f78e77644e1d3228223f57761b4a54",
+      "description": "Resolve CI failure 46155761182; implement appendix manifest/build/navigation support and validate scheduler"
+    },
+    {
+      "id": "appA-manuscript",
+      "unit": "A",
+      "depends": [
+        "infrastructure"
+      ],
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "manuscripts/appendix-a.html; SOURCE_LEDGER.md; prerequisite infrastructure CI 46158115445"
+    },
+    {
+      "id": "appA-review",
+      "unit": "A",
+      "depends": [
+        "appA-manuscript"
+      ],
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "audits/appendixA-review.md; independent reviewer and corrected manuscript; SOURCE_LEDGER.md"
+    },
+    {
+      "id": "appA-implement",
+      "unit": "A",
+      "depends": [
+        "appA-review"
+      ],
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "src/appendices/a.html; assets/appendix-a.js; registered manifest; figure smoke at 1280, 768, 390 and 320"
+    },
+    {
+      "id": "appA-validate",
+      "unit": "A",
+      "depends": [
+        "appA-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full development gate passed on f928971; audits/appendixA-review.md, appendixA-browser-results.json and four-width exact figure checks"
+    },
+    {
+      "id": "appC-manuscript",
+      "unit": "C",
+      "depends": [
+        "infrastructure",
+        "appA-validate"
+      ],
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "manuscripts/appendix-c.html; inspected versioned source references recorded in SOURCE_LEDGER.md"
+    },
+    {
+      "id": "appC-review",
+      "unit": "C",
+      "depends": [
+        "appC-manuscript"
+      ],
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "audits/appendixC-review.md; independent review and corrected manuscript"
+    },
+    {
+      "id": "appC-implement",
+      "unit": "C",
+      "depends": [
+        "appC-review"
+      ],
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "src/appendices/c.html; assets/appendix-c.js; manifest and four-width Picard browser tests"
+    },
+    {
+      "id": "appC-validate",
+      "unit": "C",
+      "depends": [
+        "appC-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full development gate passed on 062e120; four-width math and Picard benchmarks; audits/appendixC-review.md"
+    },
+    {
+      "id": "ch01-manuscript",
+      "unit": "1",
+      "depends": [
+        "infrastructure",
+        "appA-validate"
+      ],
+      "status": "complete",
+      "description": "Audit and remediate existing manuscript",
+      "evidence": "Existing manuscript independently audited and refined; audits/chapter01-review.md"
+    },
+    {
+      "id": "ch01-review",
+      "unit": "1",
+      "depends": [
+        "ch01-manuscript"
+      ],
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Attached Tao preliminary PDF inspected independently; printed-page and claim-level mappings in SOURCE_LEDGER.md and audits/chapter01-review.md."
+    },
+    {
+      "id": "ch01-implement",
+      "unit": "1",
+      "depends": [
+        "ch01-review"
+      ],
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Source findings reflected in src/chapters/01.html; existing figures, proof corrections and anchors retained."
+    },
+    {
+      "id": "ch01-validate",
+      "unit": "1",
+      "depends": [
+        "ch01-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full textbook development gate passed after source reference update at 3ca2405, including 31 numerical checks, Chapter 1 figures and keyboard at four widths, expanded math, and appendix regression."
+    },
+    {
+      "id": "ch02-manuscript",
+      "unit": "2",
+      "depends": [
+        "infrastructure",
+        "ch01-validate"
+      ],
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original manuscript at manuscripts/chapter02.html follows plans/chapter02.md; inspected Tao source locators in SOURCE_LEDGER.md."
+    },
+    {
+      "id": "ch02-review",
+      "unit": "2",
+      "depends": [
+        "ch02-manuscript"
+      ],
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent statement-level review and corrections in audits/chapter02-review.md; exact source locators in SOURCE_LEDGER.md."
+    },
+    {
+      "id": "ch02-implement",
+      "unit": "2",
+      "depends": [
+        "ch02-review"
+      ],
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered Chapter 2 with original proofs and seven figures, assets/chapter02.js and tests/chapter02.py."
+    },
+    {
+      "id": "ch02-validate",
+      "unit": "2",
+      "depends": [
+        "ch02-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full textbook development gate passed; exact figure benchmarks, keyboard and generic expanded-math checks at all four widths. Evidence in audits/chapter02-review.md and chapter02-browser-results.json."
+    },
+    {
+      "id": "appB-manuscript",
+      "unit": "B",
+      "depends": [
+        "infrastructure",
+        "ch02-validate",
+        "appA-validate"
+      ],
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original proofs in manuscripts/appendix-b.html and source comparison in SOURCE_LEDGER.md."
+    },
+    {
+      "id": "appB-review",
+      "unit": "B",
+      "depends": [
+        "appB-manuscript"
+      ],
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent review in audits/appendixB-review.md; requested precision corrections made."
+    },
+    {
+      "id": "appB-implement",
+      "unit": "B",
+      "depends": [
+        "appB-review"
+      ],
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered Appendix B, assets/appendix-b.js, and four-width figure benchmark test."
+    },
+    {
+      "id": "appB-validate",
+      "unit": "B",
+      "depends": [
+        "appB-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full development gate passed, including four-width norm and projection benchmarks plus expanded-math checks. See audits/appendixB-review.md."
+    },
+    {
+      "id": "appD-manuscript",
+      "unit": "D",
+      "depends": [
+        "infrastructure",
+        "appA-validate",
+        "ch02-validate"
+      ],
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original Appendix D proofs in manuscripts/appendix-d.html. Inspected source locators are in SOURCE_LEDGER.md."
+    },
+    {
+      "id": "appD-review",
+      "unit": "D",
+      "depends": [
+        "appD-manuscript"
+      ],
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent review and corrections in audits/appendixD-review.md."
+    },
+    {
+      "id": "appD-implement",
+      "unit": "D",
+      "depends": [
+        "appD-review"
+      ],
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered Appendix D with an interactive heat mode, fixed axes, time-zero selection and exact browser benchmark."
+    },
+    {
+      "id": "appD-validate",
+      "unit": "D",
+      "depends": [
+        "appD-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full development gate passed; four-width heat decay, endpoint, squared integral, keyboard, and generic expanded math checks."
+    },
+    {
+      "id": "ch03-manuscript",
+      "unit": "3",
+      "depends": [
+        "infrastructure",
+        "ch02-validate"
+      ],
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original Chapter 3 manuscript in manuscripts/chapter03.html, covering the Part I plan; inspected versioned locators in SOURCE_LEDGER.md."
+    },
+    {
+      "id": "ch03-review",
+      "unit": "3",
+      "depends": [
+        "ch03-manuscript"
+      ],
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent proof review, fixes and validated source scope in audits/chapter03-review.md and SOURCE_LEDGER.md."
+    },
+    {
+      "id": "ch03-implement",
+      "unit": "3",
+      "depends": [
+        "ch03-review"
+      ],
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered Chapter 3 with exact dice joint/marginal figure and covariance contour, including singular settings. Figure-specific four-width checks passed."
+    },
+    {
+      "id": "ch03-validate",
+      "unit": "3",
+      "depends": [
+        "ch03-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full development gate passed; four-width exact dice, covariance, singular geometry and keyboard tests plus expanded math. See audits/chapter03-review.md."
+    },
+    {
+      "id": "ch04-manuscript",
+      "unit": "4",
+      "depends": [
+        "infrastructure",
+        "ch03-validate"
+      ],
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original Chapter 4 proofs in manuscripts/chapter04.html through the integrable strong law and finite-variance CLT, with inspected source locators in SOURCE_LEDGER.md."
+    },
+    {
+      "id": "ch04-review",
+      "unit": "4",
+      "depends": [
+        "ch04-manuscript"
+      ],
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent review and precision corrections in audits/chapter04-review.md."
+    },
+    {
+      "id": "ch04-implement",
+      "unit": "4",
+      "depends": [
+        "ch04-review"
+      ],
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered Chapter 4, with three figures and four-width exact benchmarks for dyadic probabilities, seeded averages, and binomial masses."
+    },
+    {
+      "id": "ch04-validate",
+      "unit": "4",
+      "depends": [
+        "ch04-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full textbook development gate passed with 31 numerical checks, four-width exact Chapter 4 benchmarks and expanded-math checks. See audits/chapter04-review.md."
+    },
+    {
+      "id": "appE-manuscript",
+      "unit": "E",
+      "depends": [
+        "infrastructure",
+        "ch03-validate",
+        "ch04-validate"
+      ],
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original proofs in manuscripts/appendix-e.html and inspected probability source locators in SOURCE_LEDGER.md."
+    },
+    {
+      "id": "appE-review",
+      "unit": "E",
+      "depends": [
+        "appE-manuscript"
+      ],
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent proof review and clarifications in audits/appendixE-review.md."
+    },
+    {
+      "id": "appE-implement",
+      "unit": "E",
+      "depends": [
+        "appE-review"
+      ],
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered Appendix E with seeded Monte Carlo figure and exact benchmark suite."
+    },
+    {
+      "id": "appE-validate",
+      "unit": "E",
+      "depends": [
+        "appE-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Recovered successful full development gate and verified tested implementation files byte-for-byte. Four-width seeded replay, variance, keyboard and expanded-math evidence in audits/appendixE-review.md and audits/appendixE-browser-results.json."
+    },
+    {
+      "id": "ch05-manuscript",
+      "unit": "5",
+      "depends": [
+        "infrastructure",
+        "ch03-validate",
+        "ch04-validate",
+        "appB-validate"
+      ],
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original Chapter 5 manuscript in manuscripts/chapter05.html and inspected reference crosswalk in SOURCE_LEDGER.md."
+    },
+    {
+      "id": "ch05-review",
+      "unit": "5",
+      "depends": [
+        "ch05-manuscript"
+      ],
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent statement-level review and applied corrections in audits/chapter05-review.md."
+    },
+    {
+      "id": "ch05-implement",
+      "unit": "5",
+      "depends": [
+        "ch05-review"
+      ],
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered Chapter 5 and weighted partition figure. Exact weighted means and tower identity passed targeted browser checks at four widths."
+    },
+    {
+      "id": "ch05-validate",
+      "unit": "5",
+      "depends": [
+        "ch05-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full local development gate passed. Four-width exact weighted means and tower, keyboard, expanded math and 35 resolved cross-page links. See audits/chapter05-review.md."
+    },
+    {
+      "id": "ch06-manuscript",
+      "unit": "6",
+      "depends": [
+        "infrastructure",
+        "ch04-validate",
+        "ch05-validate"
+      ],
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original proofs in manuscripts/chapter06.html and independently inspected source locators."
+    },
+    {
+      "id": "ch06-review",
+      "unit": "6",
+      "depends": [
+        "ch06-manuscript"
+      ],
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent review and applied clarifications in audits/chapter06-review.md."
+    },
+    {
+      "id": "ch06-implement",
+      "unit": "6",
+      "depends": [
+        "ch06-review"
+      ],
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered Chapter 6. Seeded stopped walk, exact fair path enumeration and maximal bound with four-width checks."
+    },
+    {
+      "id": "ch06-validate",
+      "unit": "6",
+      "depends": [
+        "ch06-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full local development gate passed on a81558a; four-width exact stopped-walk and maximal bound, expanded math and appendix regression. See audits/chapter06-review.md."
+    },
+    {
+      "id": "ch07-manuscript",
+      "unit": "7",
+      "depends": [
+        "infrastructure",
+        "ch06-validate"
+      ],
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original Chapter 7 draft in manuscripts/chapter07.html and inspected source locators. Finite-dimensional limits and uniform tightness established independently as inputs to Chapter 8."
+    },
+    {
+      "id": "ch07-review",
+      "unit": "7",
+      "depends": [
+        "ch07-manuscript"
+      ],
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent review and corrected assumptions in audits/chapter07-review.md."
+    },
+    {
+      "id": "ch07-implement",
+      "unit": "7",
+      "depends": [
+        "ch07-review"
+      ],
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered Chapter 7 and interactive scaling figure. Four-width variance, coordinates, seeded replay and keyboard checks passed."
+    },
+    {
+      "id": "ch07-validate",
+      "unit": "7",
+      "depends": [
+        "ch07-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full development gate passed on bc2a893 including seeded path, exact interpolated variance, keyboard and expanded math at four widths."
+    },
+    {
+      "id": "ch08-manuscript",
+      "unit": "8",
+      "depends": [
+        "infrastructure",
+        "ch07-validate",
+        "appA-validate"
+      ],
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original manuscript, including Euclidean cylinder extension, continuity, bridge, midpoint refinement and functional convergence, with inspected source locators."
+    },
+    {
+      "id": "ch08-review",
+      "unit": "8",
+      "depends": [
+        "ch08-manuscript"
+      ],
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent review and applied corrections in audits/chapter08-review.md."
+    },
+    {
+      "id": "ch08-implement",
+      "unit": "8",
+      "depends": [
+        "ch08-review"
+      ],
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered Brownian construction and dyadic figure. Four-width checks of covariance, marginal variances, retained nodes and keyboard replay passed."
+    },
+    {
+      "id": "ch08-validate",
+      "unit": "8",
+      "depends": [
+        "ch08-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full local development gate passed, including four-width covariance, node preservation, replay, keyboard and expanded math."
+    },
+    {
+      "id": "ch09-manuscript",
+      "unit": "9",
+      "depends": [
+        "infrastructure",
+        "ch08-validate"
+      ],
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original manuscript in manuscripts/chapter09.html and inspected Brownian increment inputs in SOURCE_LEDGER.md."
+    },
+    {
+      "id": "ch09-review",
+      "unit": "9",
+      "depends": [
+        "ch09-manuscript"
+      ],
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent review and applied clarifications in audits/chapter09-review.md."
+    },
+    {
+      "id": "ch09-implement",
+      "unit": "9",
+      "depends": [
+        "ch09-review"
+      ],
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered Chapter 9 variation-by-mesh figure; exact moments, path nesting, variation sums and keyboard reset passed at four widths."
+    },
+    {
+      "id": "ch09-validate",
+      "unit": "9",
+      "depends": [
+        "ch09-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full local development gate passed. Four-width exact seeded variation, analytic first and second moments and expanded-math evidence in audits/chapter09-review.md."
+    },
+    {
+      "id": "ch10-manuscript",
+      "unit": "10",
+      "depends": [
+        "infrastructure",
+        "ch08-validate",
+        "ch09-validate"
+      ],
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original manuscript in manuscripts/chapter10.html with inspected input locators in SOURCE_LEDGER.md."
+    },
+    {
+      "id": "ch10-review",
+      "unit": "10",
+      "depends": [
+        "ch10-manuscript"
+      ],
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent review and applied simplifications and measurable-case clarifications in audits/chapter10-review.md."
+    },
+    {
+      "id": "ch10-implement",
+      "unit": "10",
+      "depends": [
+        "ch10-review"
+      ],
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered first-passage figure with normal-tail integration; four-width CDF, time scaling and keyboard checks passed."
+    },
+    {
+      "id": "ch10-validate",
+      "unit": "10",
+      "depends": [
+        "ch10-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full local development gate passed. Reflection CDF matched independent error function, scaling and keyboard at four widths, expanded math passed."
+    },
+    {
+      "id": "ch11-manuscript",
+      "unit": "11",
+      "depends": [
+        "infrastructure",
+        "ch06-validate",
+        "ch10-validate"
+      ],
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original manuscript in manuscripts/chapter11.html and inspected input sources in SOURCE_LEDGER.md."
+    },
+    {
+      "id": "ch11-review",
+      "unit": "11",
+      "depends": [
+        "ch11-manuscript"
+      ],
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent review and applied version clarifications in audits/chapter11-review.md."
+    },
+    {
+      "id": "ch11-implement",
+      "unit": "11",
+      "depends": [
+        "ch11-review"
+      ],
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Recovered Chapter 11 from working tree; targeted four-width expected occupation and replay suite passed."
+    },
+    {
+      "id": "ch11-validate",
+      "unit": "11",
+      "depends": [
+        "ch11-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Recovered successful full development gate on byte-matched implementation 475f4d0; four-width occupation, expanded math and regressions. See chapter11 review and browser records."
+    },
+    {
+      "id": "ch12-manuscript",
+      "unit": "12",
+      "depends": [
+        "infrastructure",
+        "appB-validate",
+        "ch11-validate"
+      ],
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original Chapter 12 manuscript through stopped/local integrals; inspected predictability locator in SOURCE_LEDGER.md."
+    },
+    {
+      "id": "ch12-review",
+      "unit": "12",
+      "depends": [
+        "ch12-manuscript"
+      ],
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent review and applied corrections in audits/chapter12-review.md."
+    },
+    {
+      "id": "ch12-implement",
+      "unit": "12",
+      "depends": [
+        "ch12-review"
+      ],
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered Chapter 12 with adapted step integral figure. Four-width exact isometry, trajectory and keyboard tests passed."
+    },
+    {
+      "id": "ch12-validate",
+      "unit": "12",
+      "depends": [
+        "ch12-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full local textbook development gate passed on 08393c3. Browser results and four-width exact benchmark evidence are recorded in audits/chapter12-review.md."
+    },
+    {
+      "id": "ch13-manuscript",
+      "unit": "13",
+      "depends": [
+        "infrastructure",
+        "ch12-validate",
+        "ch09-validate"
+      ],
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original manuscript in src/chapters/13.html."
+    },
+    {
+      "id": "ch13-review",
+      "unit": "13",
+      "depends": [
+        "ch13-manuscript"
+      ],
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent review and applied corrections in audits/chapter13-review.md."
+    },
+    {
+      "id": "ch13-implement",
+      "unit": "13",
+      "depends": [
+        "ch13-review"
+      ],
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered Chapter 13 and its correction figure. Exact finite-partition and keyboard checks passed at four widths."
+    },
+    {
+      "id": "ch13-validate",
+      "unit": "13",
+      "depends": [
+        "ch13-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full local textbook development gate passed on af66700. See audits/chapter13-review.md and audits/chapter13-browser-results.json."
+    },
+    {
+      "id": "ch14-manuscript",
+      "unit": "14",
+      "depends": [
+        "infrastructure",
+        "ch13-validate",
+        "appC-validate"
+      ],
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original manuscript in src/chapters/14.html."
+    },
+    {
+      "id": "ch14-review",
+      "unit": "14",
+      "depends": [
+        "ch14-manuscript"
+      ],
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent review and applied corrections in audits/chapter14-review.md."
+    },
+    {
+      "id": "ch14-implement",
+      "unit": "14",
+      "depends": [
+        "ch14-review"
+      ],
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered the exact synchronous coupling figure. Four-width coupling, moment bound and keyboard checks passed."
+    },
+    {
+      "id": "ch14-validate",
+      "unit": "14",
+      "depends": [
+        "ch14-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full local textbook development gate passed on 62412b2. See audits/chapter14-review.md and audits/chapter14-browser-results.json."
+    },
+    {
+      "id": "ch15-manuscript",
+      "unit": "15",
+      "depends": [
+        "infrastructure",
+        "ch14-validate"
+      ],
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original manuscript in src/chapters/15.html."
+    },
+    {
+      "id": "ch15-review",
+      "unit": "15",
+      "depends": [
+        "ch15-manuscript"
+      ],
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent review and applied corrections in audits/chapter15-review.md."
+    },
+    {
+      "id": "ch15-implement",
+      "unit": "15",
+      "depends": [
+        "ch15-review"
+      ],
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered the OU paths and pointwise law figure. Exact mean, variance and keyboard checks passed at four widths."
+    },
+    {
+      "id": "ch15-validate",
+      "unit": "15",
+      "depends": [
+        "ch15-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full local textbook development gate passed on cbac470. See audits/chapter15-review.md and audits/chapter15-browser-results.json."
+    },
+    {
+      "id": "ch16-manuscript",
+      "unit": "16",
+      "depends": [
+        "infrastructure",
+        "ch15-validate",
+        "appE-validate"
+      ],
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original manuscript in src/chapters/16.html."
+    },
+    {
+      "id": "ch16-review",
+      "unit": "16",
+      "depends": [
+        "ch16-manuscript"
+      ],
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent review and applied corrections in audits/chapter16-review.md."
+    },
+    {
+      "id": "ch16-implement",
+      "unit": "16",
+      "depends": [
+        "ch16-review"
+      ],
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered exact coupled OU endpoint convergence. Independent kernel quadrature and keyboard checks passed at four widths."
+    },
+    {
+      "id": "ch16-validate",
+      "unit": "16",
+      "depends": [
+        "ch16-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full local textbook development gate passed on 72f5f8f. See audits/chapter16-review.md and audits/part03-browser-results.json."
+    },
+    {
+      "id": "ch17-manuscript",
+      "unit": "17",
+      "depends": [
+        "infrastructure",
+        "ch13-validate",
+        "ch14-validate"
+      ],
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original manuscript in src/chapters/17.html."
+    },
+    {
+      "id": "ch17-review",
+      "unit": "17",
+      "depends": [
+        "ch17-manuscript"
+      ],
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent review and applied corrections in audits/chapter17-review.md."
+    },
+    {
+      "id": "ch17-implement",
+      "unit": "17",
+      "depends": [
+        "ch17-review"
+      ],
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered the exact change-of-drift figure. Mean, variance, likelihood normalization and keyboard checks passed at four widths."
+    },
+    {
+      "id": "ch17-validate",
+      "unit": "17",
+      "depends": [
+        "ch17-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full local textbook development gate passed on 200525e. See audits/chapter17-review.md and audits/chapter17-browser-results.json."
+    },
+    {
+      "id": "ch18-manuscript",
+      "unit": "18",
+      "depends": [
+        "infrastructure",
+        "ch14-validate",
+        "ch10-validate",
+        "appB-validate"
+      ],
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original manuscript in src/chapters/18.html."
+    },
+    {
+      "id": "ch18-review",
+      "unit": "18",
+      "depends": [
+        "ch18-manuscript"
+      ],
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent review and applied corrections in audits/chapter18-review.md."
+    },
+    {
+      "id": "ch18-implement",
+      "unit": "18",
+      "depends": [
+        "ch18-review"
+      ],
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered the Gaussian semigroup figure. Independent convolution quadrature, visual composition and keyboard checks passed at four widths."
+    },
+    {
+      "id": "ch18-validate",
+      "unit": "18",
+      "depends": [
+        "ch18-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full local textbook development gate passed on 72f5f8f. See audits/chapter18-review.md and audits/part03-browser-results.json."
+    },
+    {
+      "id": "ch19-manuscript",
+      "unit": "19",
+      "depends": [
+        "infrastructure",
+        "ch18-validate",
+        "appD-validate"
+      ],
+      "status": "complete",
+      "description": "Audit and remediate existing manuscript",
+      "evidence": "Retained manuscript audit applied to src/chapters/19.html. Approved figures were preserved."
+    },
+    {
+      "id": "ch19-review",
+      "unit": "19",
+      "depends": [
+        "ch19-manuscript"
+      ],
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent statement audit and verified proof inputs in audits/chapter19-review.md and SOURCE_LEDGER.md. Former exact further-reading locators are tracked as open with no matching claim displayed."
+    },
+    {
+      "id": "ch19-implement",
+      "unit": "19",
+      "depends": [
+        "ch19-review"
+      ],
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Preserved the approved figures and implementation. Existing numerical benchmark passed 31/31 checks and the added chapter links resolved in staging."
+    },
+    {
+      "id": "ch19-validate",
+      "unit": "19",
+      "depends": [
+        "ch19-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch20-manuscript",
+      "unit": "20",
+      "depends": [
+        "infrastructure",
+        "ch19-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch20-review",
+      "unit": "20",
+      "depends": [
+        "ch20-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch20-implement",
+      "unit": "20",
+      "depends": [
+        "ch20-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch20-validate",
+      "unit": "20",
+      "depends": [
+        "ch20-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch21-manuscript",
+      "unit": "21",
+      "depends": [
+        "infrastructure",
+        "ch20-validate",
+        "ch10-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch21-review",
+      "unit": "21",
+      "depends": [
+        "ch21-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch21-implement",
+      "unit": "21",
+      "depends": [
+        "ch21-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch21-validate",
+      "unit": "21",
+      "depends": [
+        "ch21-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch22-manuscript",
+      "unit": "22",
+      "depends": [
+        "infrastructure",
+        "ch21-validate",
+        "ch13-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch22-review",
+      "unit": "22",
+      "depends": [
+        "ch22-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch22-implement",
+      "unit": "22",
+      "depends": [
+        "ch22-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch22-validate",
+      "unit": "22",
+      "depends": [
+        "ch22-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch23-manuscript",
+      "unit": "23",
+      "depends": [
+        "infrastructure",
+        "ch20-validate",
+        "ch16-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch23-review",
+      "unit": "23",
+      "depends": [
+        "ch23-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch23-implement",
+      "unit": "23",
+      "depends": [
+        "ch23-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch23-validate",
+      "unit": "23",
+      "depends": [
+        "ch23-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch24-manuscript",
+      "unit": "24",
+      "depends": [
+        "infrastructure",
+        "ch23-validate",
+        "ch21-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch24-review",
+      "unit": "24",
+      "depends": [
+        "ch24-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch24-implement",
+      "unit": "24",
+      "depends": [
+        "ch24-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch24-validate",
+      "unit": "24",
+      "depends": [
+        "ch24-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch25-manuscript",
+      "unit": "25",
+      "depends": [
+        "infrastructure",
+        "ch14-validate",
+        "ch20-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch25-review",
+      "unit": "25",
+      "depends": [
+        "ch25-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch25-implement",
+      "unit": "25",
+      "depends": [
+        "ch25-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch25-validate",
+      "unit": "25",
+      "depends": [
+        "ch25-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch26-manuscript",
+      "unit": "26",
+      "depends": [
+        "infrastructure",
+        "ch25-validate",
+        "ch22-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch26-review",
+      "unit": "26",
+      "depends": [
+        "ch26-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch26-implement",
+      "unit": "26",
+      "depends": [
+        "ch26-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch26-validate",
+      "unit": "26",
+      "depends": [
+        "ch26-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch27-manuscript",
+      "unit": "27",
+      "depends": [
+        "infrastructure",
+        "ch15-validate",
+        "ch17-validate"
+      ],
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original manuscript in src/chapters/27.html. Both prerequisite chapters are validated."
+    },
+    {
+      "id": "ch27-review",
+      "unit": "27",
+      "depends": [
+        "ch27-manuscript"
+      ],
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent proof review and applied corrections in audits/chapter27-review.md."
+    },
+    {
+      "id": "ch27-implement",
+      "unit": "27",
+      "depends": [
+        "ch27-review"
+      ],
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered the abstract discounting figure. Exact means, account value, discount identity and keyboard checks passed at four widths."
+    },
+    {
+      "id": "ch27-validate",
+      "unit": "27",
+      "depends": [
+        "ch27-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch28-manuscript",
+      "unit": "28",
+      "depends": [
+        "infrastructure",
+        "ch27-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch28-review",
+      "unit": "28",
+      "depends": [
+        "ch28-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch28-implement",
+      "unit": "28",
+      "depends": [
+        "ch28-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch28-validate",
+      "unit": "28",
+      "depends": [
+        "ch28-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch29-manuscript",
+      "unit": "29",
+      "depends": [
+        "infrastructure",
+        "ch28-validate",
+        "ch22-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch29-review",
+      "unit": "29",
+      "depends": [
+        "ch29-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch29-implement",
+      "unit": "29",
+      "depends": [
+        "ch29-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch29-validate",
+      "unit": "29",
+      "depends": [
+        "ch29-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "ch30-manuscript",
+      "unit": "30",
+      "depends": [
+        "infrastructure",
+        "ch29-validate",
+        "ch16-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "ch30-review",
+      "unit": "30",
+      "depends": [
+        "ch30-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "ch30-implement",
+      "unit": "30",
+      "depends": [
+        "ch30-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "ch30-validate",
+      "unit": "30",
+      "depends": [
+        "ch30-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "appF-manuscript",
+      "unit": "F",
+      "depends": [
+        "infrastructure",
+        "ch11-validate",
+        "ch13-validate"
+      ],
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original manuscript in src/appendices/f.html."
+    },
+    {
+      "id": "appF-review",
+      "unit": "F",
+      "depends": [
+        "appF-manuscript"
+      ],
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Independent review and applied corrections in audits/appendixF-review.md."
+    },
+    {
+      "id": "appF-implement",
+      "unit": "F",
+      "depends": [
+        "appF-review"
+      ],
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered Appendix F with analytic positive occupation CDF. Exact endpoints, interior points and keyboard reset passed at four widths."
+    },
+    {
+      "id": "appF-validate",
+      "unit": "F",
+      "depends": [
+        "appF-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full local textbook development gate passed on 064ed75. See audits/appendixF-review.md and audits/appendixF-browser-results.json."
+    },
+    {
+      "id": "appG-manuscript",
+      "unit": "G",
+      "depends": [
+        "infrastructure",
+        "ch30-validate",
+        "ch26-validate",
+        "appF-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "appG-review",
+      "unit": "G",
+      "depends": [
+        "appG-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "appG-implement",
+      "unit": "G",
+      "depends": [
+        "appG-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "appG-validate",
+      "unit": "G",
+      "depends": [
+        "appG-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "appH-manuscript",
+      "unit": "H",
+      "depends": [
+        "infrastructure",
+        "ch30-validate",
+        "ch26-validate",
+        "appE-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    {
+      "id": "appH-review",
+      "unit": "H",
+      "depends": [
+        "appH-manuscript"
+      ],
+      "status": "pending",
+      "description": "Statement-level adversarial review and source verification"
+    },
+    {
+      "id": "appH-implement",
+      "unit": "H",
+      "depends": [
+        "appH-review"
+      ],
+      "status": "pending",
+      "description": "Implement or preserve approved content and figures"
+    },
+    {
+      "id": "appH-validate",
+      "unit": "H",
+      "depends": [
+        "appH-implement"
+      ],
+      "status": "pending",
+      "description": "Execute unit tests and checkpoint"
+    },
+    {
+      "id": "part1-preview",
+      "depends": [
+        "ch01-validate",
+        "ch02-validate",
+        "ch03-validate",
+        "ch04-validate",
+        "ch05-validate",
+        "ch06-validate"
+      ],
+      "status": "complete",
+      "description": "Integrated academic audit, CI and verified preview; continue without approval",
+      "evidence": "Local and GitHub gates passed on a81558a; preview-only commit 2b19e53 and Pages deploy 46213467211 succeeded. Coverage and 37 links verified locally; hosted check 403. See audits/part01-preview.md."
+    },
+    {
+      "id": "part2-preview",
+      "depends": [
+        "ch07-validate",
+        "ch08-validate",
+        "ch09-validate",
+        "ch10-validate",
+        "ch11-validate"
+      ],
+      "status": "complete",
+      "description": "Integrated academic audit, CI and verified preview; continue without approval",
+      "evidence": "Full local and GitHub regression on 475f4d0; exact-source preview commit 8e2a792 deployed in Pages run 46215983463. Direct hosted check blocked by proxy."
+    },
+    {
+      "id": "part3-preview",
+      "depends": [
+        "ch12-validate",
+        "ch13-validate",
+        "ch14-validate",
+        "ch15-validate",
+        "ch16-validate",
+        "ch17-validate"
+      ],
+      "status": "complete",
+      "description": "Integrated academic audit, CI and verified preview; continue without approval",
+      "evidence": "Verified local and GitHub regression on bed364a. Preview-only pin 121d0bb deployed in Pages run 46218712454. See audits/part03-preview.md."
+    },
+    {
+      "id": "part4-preview",
+      "depends": [
+        "ch18-validate",
+        "ch19-validate",
+        "ch20-validate",
+        "ch21-validate",
+        "ch22-validate"
+      ],
+      "status": "pending",
+      "description": "Integrated academic audit, CI and verified preview; continue without approval"
+    },
+    {
+      "id": "part5-preview",
+      "depends": [
+        "ch23-validate",
+        "ch24-validate",
+        "ch25-validate",
+        "ch26-validate"
+      ],
+      "status": "pending",
+      "description": "Integrated academic audit, CI and verified preview; continue without approval"
+    },
+    {
+      "id": "part6-preview",
+      "depends": [
+        "ch27-validate",
+        "ch28-validate",
+        "ch29-validate",
+        "ch30-validate"
+      ],
+      "status": "pending",
+      "description": "Integrated academic audit, CI and verified preview; continue without approval"
+    },
+    {
+      "id": "global-review",
+      "depends": [
+        "part1-preview",
+        "part2-preview",
+        "part3-preview",
+        "part4-preview",
+        "part5-preview",
+        "part6-preview",
+        "appA-validate",
+        "appC-validate",
+        "appB-validate",
+        "appD-validate",
+        "appE-validate",
+        "appF-validate",
+        "appG-validate",
+        "appH-validate"
+      ],
+      "status": "pending",
+      "description": "Global statement dependencies, bibliography, notation, accessibility and full regression audit"
+    },
+    {
+      "id": "final-preview",
+      "depends": [
+        "global-review"
+      ],
+      "status": "pending",
+      "description": "Full textbook technical integration and verified preview"
+    },
+    {
+      "id": "author-review",
+      "depends": [
+        "final-preview"
+      ],
+      "status": "pending",
+      "description": "Stop for final author publication review; never merge"
+    }
+  ]
+}

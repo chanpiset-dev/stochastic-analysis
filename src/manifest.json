@@ -8,10 +8,156 @@
       "slug": "01-measure-theory"
     },
     {
+      "number": 2,
+      "title": "Lebesgue Integration",
+      "slug": "02-lebesgue-integration",
+      "source": "chapters/02.html"
+    },
+    {
+      "number": 3,
+      "title": "Probability Spaces and Random Variables",
+      "slug": "03-probability-spaces",
+      "source": "chapters/03.html"
+    },
+    {
+      "number": 4,
+      "title": "Modes of Convergence",
+      "slug": "04-modes-of-convergence",
+      "source": "chapters/04.html"
+    },
+    {
+      "number": 5,
+      "title": "Conditional Expectation",
+      "slug": "05-conditional-expectation",
+      "source": "chapters/05.html"
+    },
+    {
+      "number": 6,
+      "title": "Stochastic Processes and Martingales",
+      "slug": "06-processes-and-martingales",
+      "source": "chapters/06.html"
+    },
+    {
+      "number": 7,
+      "title": "Random Walks and Diffusive Scaling",
+      "slug": "07-random-walks",
+      "source": "chapters/07.html"
+    },
+    {
+      "number": 8,
+      "title": "Construction of Brownian Motion",
+      "slug": "08-brownian-construction",
+      "source": "chapters/08.html"
+    },
+    {
+      "number": 9,
+      "title": "Brownian Path Regularity",
+      "slug": "09-path-regularity",
+      "source": "chapters/09.html"
+    },
+    {
+      "number": 10,
+      "title": "Markov Properties and First Passage",
+      "slug": "10-markov-properties",
+      "source": "chapters/10.html"
+    },
+    {
+      "number": 11,
+      "title": "Brownian Martingales and Occupation",
+      "slug": "11-brownian-martingales",
+      "source": "chapters/11.html"
+    },
+    {
+      "number": 12,
+      "title": "The It\u00f4 Integral",
+      "slug": "12-stochastic-integration",
+      "source": "chapters/12.html"
+    },
+    {
+      "number": 13,
+      "title": "It\u00f4's Formula",
+      "slug": "13-ito-formula",
+      "source": "chapters/13.html"
+    },
+    {
+      "number": 14,
+      "title": "SDE Theory",
+      "slug": "14-sde-theory",
+      "source": "chapters/14.html"
+    },
+    {
+      "number": 15,
+      "title": "Classical SDEs",
+      "slug": "15-classical-sdes",
+      "source": "chapters/15.html"
+    },
+    {
+      "number": 16,
+      "title": "Numerical SDEs",
+      "slug": "16-numerical-sdes",
+      "source": "chapters/16.html"
+    },
+    {
+      "number": 17,
+      "title": "Measure Changes",
+      "slug": "17-measure-changes",
+      "source": "chapters/17.html"
+    },
+    {
+      "number": 18,
+      "title": "Markov Semigroups",
+      "slug": "18-markov-semigroups",
+      "source": "chapters/18.html"
+    },
+    {
       "number": 19,
       "title": "Brownian Motion and the Heat Equation",
       "source": "chapters/19.html",
       "slug": "19-heat-equation"
+    },
+    {
+      "number": 27,
+      "title": "Market Models",
+      "slug": "27-market-models",
+      "source": "chapters/27.html"
+    }
+  ],
+  "appendices": [
+    {
+      "letter": "A",
+      "title": "Real Analysis",
+      "slug": "a-real-analysis",
+      "source": "appendices/a.html"
+    },
+    {
+      "letter": "B",
+      "title": "Functional Analysis",
+      "slug": "b-functional-analysis",
+      "source": "appendices/b.html"
+    },
+    {
+      "letter": "C",
+      "title": "Ordinary Differential Equations",
+      "slug": "c-ordinary-differential-equations",
+      "source": "appendices/c.html"
+    },
+    {
+      "letter": "D",
+      "title": "Partial Differential Equations",
+      "slug": "d-partial-differential-equations",
+      "source": "appendices/d.html"
+    },
+    {
+      "letter": "E",
+      "title": "Numerical Analysis and Monte Carlo",
+      "slug": "e-numerical-analysis",
+      "source": "appendices/e.html"
+    },
+    {
+      "letter": "F",
+      "title": "Advanced Brownian Motion",
+      "slug": "f-advanced-brownian-motion",
+      "source": "appendices/f.html"
     }
   ]
 }

@@ -1,0 +1,43 @@
+<section id="linear">
+<h2>15.1 Linear equations</h2>
+<p>Let \(W\) be real Brownian motion, \(X_0=x\), and let \(a,b,c\) be bounded continuous deterministic coefficients on a finite interval. Consider \(dX_t=(a(t)X_t+b(t))\,dt+c(t)\,dW_t\). Put \(A(t)=\int_0^t a(s)\,ds\). The product formula with the finite-variation factor \(e^{-A(t)}\) gives the unique solution</p>
+<div class="math-block">\[X_t=e^{A(t)}\left(x+\int_0^t e^{-A(s)}b(s)\,ds+\int_0^t e^{-A(s)}c(s)\,dW_s\right).\tag{15.1}\]</div>
+<div class="theorem"><h3>Theorem 15.1 — Linear solution and law</h3><p>For bounded continuous deterministic \(a,b,c\) on a finite interval, (15.1) is the unique strong solution. Every finite collection of its centered coordinates is jointly Gaussian.</p></div>
+<details><summary>Proof</summary>
+<p>Conversely, applying the product formula with \(e^{A(t)}\) to the quantity in parentheses verifies the original integral equation. Boundedness supplies the global Lipschitz and linear growth hypotheses of Chapter 14. The formula is valid on every finite horizon on which these hypotheses hold. Jointly at finitely many times the stochastic terms are centered Gaussian. Approximate their deterministic kernels by step functions on common grids. The resulting vectors \(Z_n\) are linear images of independent normal increments, and they converge in vector \(L^2\) to the vector \(Z\) of integrals. Their covariance matrices \(\Sigma_n\) converge to the covariance \(\Sigma\) of \(Z\). Choose positive semidefinite square roots \(A_n\) of \(\Sigma_n\). The squared matrix norms \(\operatorname{tr}\Sigma_n\) are bounded, so a subsequence converges to \(A\) with \(AA^\mathsf{T}=\Sigma\). Each \(Z_n\) has the law of \(A_nG\) for a standard Gaussian vector \(G\) of the same dimension, by the covariance characterization in Chapter 3. Along a further subsequence \(Z_n\to Z\) almost surely, while \(A_nG\to AG\) almost surely along the first subsequence. Bounded continuous tests give equality of the limiting laws. These tests determine Borel laws by approximating the indicator of a closed set by continuous functions of distance to that set. The covariance at \(s,t\) is \(e^{A(s)+A(t)}\int_0^{s\wedge t} e^{-2A(u)}c(u)^2\,du\).</p>
+</details>
+<p>Taking \(a=0\), \(b=\mu\), and \(c=\sigma\) gives drifted Brownian motion \(x+\mu t+\sigma W_t\). Increments on disjoint intervals are independent. Over a duration \(h\), their mean is \(\mu h\) and variance \(\sigma^2h\).</p>
+</section>
+<section id="multiplicative">
+<h2>15.2 Multiplicative noise</h2>
+<p>The geometric Brownian equation \(dX_t=\alpha X_t\,dt+\beta X_t\,dW_t\) has globally Lipschitz coefficients. Its solution is</p>
+<div class="math-block">\[ X_t=x\exp\big((\alpha-\beta^2/2)t+\beta W_t\big).\tag{15.2}\]</div>
+<p>Apply Itô's formula to the exponential of the drifted Brownian motion inside the parentheses. The second derivative contributes \(\tfrac12\beta^2X_t\,dt\), yielding the prescribed drift. This argument works for \(x=0\) and \(x&lt;0\) as well as \(x&gt;0\), and Chapter 14 gives uniqueness. For \(x\ne0\) the sign stays fixed and \(\log(|X_t/x|)\) is normal with mean \((\alpha-\beta^2/2)t\) and variance \(\beta^2t\). The Gaussian exponential moment gives \(\mathbb E X_t=xe^{\alpha t}\) and \(\operatorname{Var}(X_t)=x^2e^{2\alpha t}(e^{\beta^2t}-1)\).</p>
+</section>
+<section id="ou">
+<h2>15.3 Ornstein–Uhlenbeck diffusion</h2>
+<p>For \(dX_t=\theta(m-X_t)\,dt+\sigma\,dW_t\) with \(\theta&gt;0\), the centered variable \(X_t-m\) solves the linear equation in Section 15.1. The conditional law over a duration \(h\), from state \(z\), is Gaussian with mean and variance</p>
+<div class="math-block">\[m+(z-m)e^{-\theta h},\qquad
+ v(h)=\frac{\sigma^2}{2\theta}(1-e^{-2\theta h}).\tag{15.3}\]</div>
+<div class="theorem"><h3>Theorem 15.2 — OU transition and invariant law</h3><p>For \(\theta&gt;0\), the transition is Gaussian with moments (15.3). Its unique invariant probability law is \(N(m,\sigma^2/(2\theta))\), with variance zero interpreted as a point mass.</p></div>
+<details><summary>Proof</summary>
+<p>The residual integral on this interval is independent of the earlier filtration by deterministic step approximation and independent Brownian increments. This proves the Markov transition rule and justifies simulating the exact skeleton by independent normal draws at each step. Let \(v_\infty=\sigma^2/(2\theta)\). If the initial state is independent of \(W\) with law \(N(m,v_\infty)\), the mean stays \(m\) and the variance becomes \(e^{-2\theta h}v_\infty+v(h)=v_\infty\). Hence the Gaussian is invariant, including the point mass case when \(\sigma=0\). It is the only invariant probability law. Indeed allow any real initial random variable \(X_0\) independent of \(W\), and enlarge the Brownian filtration by \(X_0\). Brownian increments remain independent of the earlier information, and the explicit linear formula still verifies the equation by localization. For one independent standard normal \(G\), the one-time law of \(X_t-m\) equals that of \(e^{-\theta t}(X_0-m)+\sqrt{v(t)}G\). The latter converges almost surely to \(\sqrt{v_\infty}G\). Bounded continuous tests now give convergence in law to the Gaussian, so an invariant initial law must equal that limit.</p>
+</details>
+<figure id="ch15-ou"><h3>Figure 15.1 — Ornstein–Uhlenbeck paths and laws</h3>
+<div class="figure-control"><label for="ch15-time">Time in quarter units</label><input id="ch15-time" type="range" min="0" max="4" step="1" value="0"><output class="parameter-value" for="ch15-time">0.00</output></div>
+<div class="figure-control"><label for="ch15-rate">Restoring rate</label><input id="ch15-rate" type="range" min="0.25" max="2" step="0.25" value="1"><output class="parameter-value" for="ch15-rate">1.00</output></div>
+<svg viewBox="0 0 420 248" width="420" role="img" aria-label="Seeded blue paths, orange mean and shaded pointwise Gaussian intervals"></svg><output data-reading></output>
+<figcaption>Six seeded exact skeletons start at 1.75 with target mean 0 and diffusion coefficient 1. At each time the shaded interval contains approximately 95% of that time's Gaussian law. The orange curve is the exact mean.</figcaption></figure>
+</section>
+<section id="bridge">
+<h2>15.4 Brownian bridge as a diffusion</h2>
+<p>For \(T&gt;0\) and endpoints \(x,y\), consider \(dX_t=(y-X_t)/(T-t)\,dt+dW_t\), \(X_0=x\), for \(t&lt;T\). On each compact subinterval the integrating factor formula applies and gives</p>
+<div class="math-block">\[ X_t=x+\frac{t}{T}(y-x)+(T-t)\int_0^t\frac{dW_s}{T-s}.\tag{15.4}\]</div>
+<div class="theorem"><h3>Theorem 15.3 — Bridge endpoint</h3><p>Equation (15.4) extends continuously to \(X_T=y\) almost surely. Its centered path law is that of \(W_t-(t/T)W_T\).</p></div>
+<details><summary>Proof</summary>
+<p>The centered Gaussian term has, for \(u\le t&lt;T\), covariance \((T-u)(T-t)\int_0^u(T-s)^{-2}\,ds=u(1-t/T)\). This matches the covariance of \(W_t-(t/T)W_T\), computed from \(\operatorname{Cov}(W_u,W_t)=u\). The two centered continuous processes on \([0,T)\) therefore have the same law on continuous paths, since Borel events are generated by the evaluations at rational times. The probability-one event of convergence to zero at \(T\) for \(W_t-(t/T)W_T\) can be expressed using only its rational evaluations and continuity. Thus the centered term in (15.4) also converges to zero almost surely, giving a continuous extension \(X_T=y\). The mean and variance in (15.4) give \(\mathbb E|y-X_t|/(T-t)\le |y-x|/T+(T-t)^{-1/2}\). This bound is integrable, so Tonelli's theorem shows that the drift integral converges absolutely almost surely up to \(T\). The endpoint integral identity follows by continuity, with the coefficient only evaluated at times below \(T\). Pathwise uniqueness on every smaller compact interval gives uniqueness up to \(T\), including the endpoint by continuity. The description by \(W_t-(t/T)W_T\) identifies the law. Formula (15.4) constructs the solution adapted to the Brownian motion driving the equation.</p>
+</details>
+<aside class="learning"><h3>Takeaway</h3><p>The integrating factor gives both the pathwise solution and the kernels that determine its Gaussian law.</p><details><summary>What happens to the OU variance if the initial law is already invariant?</summary><p>The decayed initial variance and fresh variance sum to \(\sigma^2/(2\theta)\) at each time.</p></details></aside>
+</section>
+
+<script defer src="../../assets/chapter15.js"></script>

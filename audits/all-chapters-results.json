@@ -1,0 +1,90 @@
+[
+  {
+    "overflow": false,
+    "mathErrors": 0,
+    "duplicateIds": false,
+    "broken": 0,
+    "unlabelled": 0,
+    "author": false,
+    "unit": "1",
+    "width": 1280,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "mathErrors": 0,
+    "duplicateIds": false,
+    "broken": 0,
+    "unlabelled": 0,
+    "author": false,
+    "unit": "1",
+    "width": 768,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "mathErrors": 0,
+    "duplicateIds": false,
+    "broken": 0,
+    "unlabelled": 0,
+    "author": false,
+    "unit": "1",
+    "width": 390,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "mathErrors": 0,
+    "duplicateIds": false,
+    "broken": 0,
+    "unlabelled": 0,
+    "author": false,
+    "unit": "1",
+    "width": 320,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "mathErrors": 0,
+    "duplicateIds": false,
+    "broken": 0,
+    "unlabelled": 0,
+    "author": false,
+    "unit": "19",
+    "width": 1280,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "mathErrors": 0,
+    "duplicateIds": false,
+    "broken": 0,
+    "unlabelled": 0,
+    "author": false,
+    "unit": "19",
+    "width": 768,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "mathErrors": 0,
+    "duplicateIds": false,
+    "broken": 0,
+    "unlabelled": 0,
+    "author": false,
+    "unit": "19",
+    "width": 390,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "mathErrors": 0,
+    "duplicateIds": false,
+    "broken": 0,
+    "unlabelled": 0,
+    "author": false,
+    "unit": "19",
+    "width": 320,
+    "errors": []
+  }
+]

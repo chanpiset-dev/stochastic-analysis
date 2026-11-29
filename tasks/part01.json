@@ -1,0 +1,217 @@
+{
+  "batch": "part01",
+  "authorized": true,
+  "branch": "feature/chapter-01",
+  "chapters": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "tasks": [
+    {
+      "id": "ch01-audit",
+      "chapter": 1,
+      "depends": [],
+      "status": "ready",
+      "description": "Resolve academic dependencies and verify sources"
+    },
+    {
+      "id": "ch02-manuscript",
+      "chapter": 2,
+      "depends": [
+        "ch01-audit"
+      ],
+      "status": "pending",
+      "description": "Complete rigorous manuscript"
+    },
+    {
+      "id": "ch02-review",
+      "chapter": 2,
+      "depends": [
+        "ch02-manuscript"
+      ],
+      "status": "pending",
+      "description": "Adversarial proof and reference review"
+    },
+    {
+      "id": "ch02-implement",
+      "chapter": 2,
+      "depends": [
+        "ch02-review"
+      ],
+      "status": "pending",
+      "description": "Website and scientific figures"
+    },
+    {
+      "id": "ch02-validate",
+      "chapter": 2,
+      "depends": [
+        "ch02-implement"
+      ],
+      "status": "pending",
+      "description": "Chapter-specific tests and checkpoint"
+    },
+    {
+      "id": "ch03-manuscript",
+      "chapter": 3,
+      "depends": [
+        "ch02-validate"
+      ],
+      "status": "pending",
+      "description": "Complete rigorous manuscript"
+    },
+    {
+      "id": "ch03-review",
+      "chapter": 3,
+      "depends": [
+        "ch03-manuscript"
+      ],
+      "status": "pending",
+      "description": "Adversarial proof and reference review"
+    },
+    {
+      "id": "ch03-implement",
+      "chapter": 3,
+      "depends": [
+        "ch03-review"
+      ],
+      "status": "pending",
+      "description": "Website and scientific figures"
+    },
+    {
+      "id": "ch03-validate",
+      "chapter": 3,
+      "depends": [
+        "ch03-implement"
+      ],
+      "status": "pending",
+      "description": "Chapter-specific tests and checkpoint"
+    },
+    {
+      "id": "ch04-manuscript",
+      "chapter": 4,
+      "depends": [
+        "ch03-validate"
+      ],
+      "status": "pending",
+      "description": "Complete rigorous manuscript"
+    },
+    {
+      "id": "ch04-review",
+      "chapter": 4,
+      "depends": [
+        "ch04-manuscript"
+      ],
+      "status": "pending",
+      "description": "Adversarial proof and reference review"
+    },
+    {
+      "id": "ch04-implement",
+      "chapter": 4,
+      "depends": [
+        "ch04-review"
+      ],
+      "status": "pending",
+      "description": "Website and scientific figures"
+    },
+    {
+      "id": "ch04-validate",
+      "chapter": 4,
+      "depends": [
+        "ch04-implement"
+      ],
+      "status": "pending",
+      "description": "Chapter-specific tests and checkpoint"
+    },
+    {
+      "id": "ch05-manuscript",
+      "chapter": 5,
+      "depends": [
+        "ch04-validate"
+      ],
+      "status": "pending",
+      "description": "Complete rigorous manuscript"
+    },
+    {
+      "id": "ch05-review",
+      "chapter": 5,
+      "depends": [
+        "ch05-manuscript"
+      ],
+      "status": "pending",
+      "description": "Adversarial proof and reference review"
+    },
+    {
+      "id": "ch05-implement",
+      "chapter": 5,
+      "depends": [
+        "ch05-review"
+      ],
+      "status": "pending",
+      "description": "Website and scientific figures"
+    },
+    {
+      "id": "ch05-validate",
+      "chapter": 5,
+      "depends": [
+        "ch05-implement"
+      ],
+      "status": "pending",
+      "description": "Chapter-specific tests and checkpoint"
+    },
+    {
+      "id": "ch06-manuscript",
+      "chapter": 6,
+      "depends": [
+        "ch05-validate"
+      ],
+      "status": "pending",
+      "description": "Complete rigorous manuscript"
+    },
+    {
+      "id": "ch06-review",
+      "chapter": 6,
+      "depends": [
+        "ch06-manuscript"
+      ],
+      "status": "pending",
+      "description": "Adversarial proof and reference review"
+    },
+    {
+      "id": "ch06-implement",
+      "chapter": 6,
+      "depends": [
+        "ch06-review"
+      ],
+      "status": "pending",
+      "description": "Website and scientific figures"
+    },
+    {
+      "id": "ch06-validate",
+      "chapter": 6,
+      "depends": [
+        "ch06-implement"
+      ],
+      "status": "pending",
+      "description": "Chapter-specific tests and checkpoint"
+    },
+    {
+      "id": "integrated-preview",
+      "depends": [
+        "ch06-validate"
+      ],
+      "status": "pending",
+      "description": "Integrated quality gates and preview deployment"
+    },
+    {
+      "id": "author-review",
+      "depends": [
+        "integrated-preview"
+      ],
+      "status": "pending",
+      "description": "Stop for author review; no merge"
+    }
+  ]
+}
