@@ -515,8 +515,9 @@
         "infrastructure",
         "ch06-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original Chapter 7 draft in manuscripts/chapter07.html and inspected source locators. Finite-dimensional limits and uniform tightness established independently as inputs to Chapter 8."
     },
     {
       "id": "ch07-review",

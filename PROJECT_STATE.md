@@ -96,3 +96,5 @@ Chapter 6 passed the full local development gate. Part I is eligible for integra
 The Part I preview workflow is running on the separate preview repository. It pins source a81558a, whose GitHub development gate passed in run 46213224973. Resume by verifying preview run 46213467211.
 
 Part I preview deployed successfully in Pages run 46213467211 from pinned textbook source a81558a and separate preview commit 2b19e53. The direct hosted route remains unavailable from this environment because of the proxy. Chapter 7 is next.
+
+Chapter 7 draft is in manuscripts/chapter07.html. It covers the discrete law, exact scaled variance, finite-dimensional Gaussian limits and uniform path tightness. Independent review is next.

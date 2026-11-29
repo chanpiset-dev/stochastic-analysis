@@ -124,3 +124,11 @@ The inspected declarations below are pinned to mathlib revision 02a839bc624a2815
 | 6.2–6.5 | [mathlib martingale definitions](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Martingale/Basic.lean) and [bounded optional sampling](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Martingale/OptionalSampling.lean#L142) | Direct definitions and bounded discrete specialization. The chapter proves sampling by predictable increments. |
 | 6.6 | Original first-crossing and layer-integral proof | Weak and strong Doob bounds for nonnegative discrete submartingales. |
 | 6.7–6.8 | [mathlib upcrossing estimate](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Martingale/Upcrossing.lean#L672) and [bounded submartingale convergence](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Martingale/Convergence.lean#L189) | Same integrable upcrossing bound and almost sure convergence input. The proof here upgrades convergence by Chapter 4 uniform integrability. |
+
+## Chapter 7 — Random walks and diffusive scaling
+
+| Results | Inspected source locator | Correspondence |
+|---|---|---|
+| 7.1–7.3 | Independent sign counting and covariance calculation, using the product law in Chapter 3 | Original proofs of the discrete mass law and exact interpolation variance. |
+| 7.4 | [mathlib centered unit-variance central limit theorem](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/CentralLimitTheorem.lean#L89), also cross-checked for Chapter 4 | The scalar CLT supplies block limits. Joint convergence via generalized inverses and deterministic interpolation is proved separately. |
+| 7.5–7.7 | [mathlib Kolmogorov moment condition](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Process/Kolmogorov.lean#L16) | Related increment-moment condition. The chapter independently establishes a uniform fourth moment and proves compact containment in the uniform path topology. |
