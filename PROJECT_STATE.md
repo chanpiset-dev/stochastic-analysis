@@ -110,3 +110,5 @@ Chapter 8 manuscript is drafted in manuscripts/chapter08.html, including extensi
 Chapter 8 independent review complete. Next register and validate the midpoint construction figure and covariance checks.
 
 Chapter 8 is registered. Targeted dyadic covariance and replay checks passed at four viewport widths. Full development gate running.
+
+Chapter 8 passed the full local development gate and unlocked Chapter 9. Exact Brownian variances and covariance match the dyadic coefficient computations at every tested refinement.

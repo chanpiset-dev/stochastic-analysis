@@ -587,8 +587,9 @@
       "depends": [
         "ch08-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full local development gate passed, including four-width covariance, node preservation, replay, keyboard and expanded math."
     },
     {
       "id": "ch09-manuscript",
