@@ -202,3 +202,5 @@ Chapter 16 is registered. OU kernel quadrature and keyboard checks passed at fou
 Chapter 17 passed the full local development gate. Chapters 16 and 18 share the in-progress gate on 72f5f8f.
 
 Chapters 16 and 18 passed the shared full local development gate. The Part III editorial check requires one further regression on the source that will be deployed.
+
+Part III editorial review added visible theorem statements, expandable proofs and comprehension checks to Chapters 14–18. Validate this exact revision before the Pages milestone.
