@@ -921,8 +921,9 @@
       "depends": [
         "ch16-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full local textbook development gate passed on 72f5f8f. See audits/chapter16-review.md and audits/part03-browser-results.json."
     },
     {
       "id": "ch17-manuscript",
@@ -1005,8 +1006,9 @@
       "depends": [
         "ch18-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full local textbook development gate passed on 72f5f8f. See audits/chapter18-review.md and audits/part03-browser-results.json."
     },
     {
       "id": "ch19-manuscript",
