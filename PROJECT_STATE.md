@@ -216,3 +216,5 @@ Chapter 19 retains the approved figures. The scientific benchmark passed 31 chec
 Chapter 27 drafted on its independent dependency path. The model and gain classes are purely theoretical.
 
 Chapter 27 independent mathematical review complete. The discounting figure is next.
+
+Chapter 27 is registered. Its discounting identity and keyboard checks passed at four widths. The full development gate shares the validated snapshot with Chapter 19.

@@ -1344,8 +1344,9 @@
       "depends": [
         "ch27-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered the abstract discounting figure. Exact means, account value, discount identity and keyboard checks passed at four widths."
     },
     {
       "id": "ch27-validate",

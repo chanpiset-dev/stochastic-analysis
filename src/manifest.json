@@ -114,6 +114,12 @@
       "title": "Brownian Motion and the Heat Equation",
       "source": "chapters/19.html",
       "slug": "19-heat-equation"
+    },
+    {
+      "number": 27,
+      "title": "Market Models",
+      "slug": "27-market-models",
+      "source": "chapters/27.html"
     }
   ],
   "appendices": [

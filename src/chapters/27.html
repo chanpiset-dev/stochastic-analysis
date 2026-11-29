@@ -24,4 +24,11 @@
 </details>
 <p>The proposition concerns this model and its specified gain class. The finite-state converse concerns its own gain class.</p>
 <aside class="learning"><h3>Takeaway</h3><p>Discounting expresses values in units of the account process. A martingale measure imposes a conditional identity for these discounted values.</p><details><summary>What changes when the lognormal model is viewed under \(\mathbb Q\)?</summary><p>The Brownian drift shift removes \(\mu-r\) from the drift of \(D_t\). The log variance \(\sigma^2t\) is unchanged.</p></details></aside>
+<figure id="ch27-discount"><h3>Figure 27.1 — Reference distribution after discounting</h3>
+<div class="figure-control"><label for="ch27-time">Time in quarter units</label><input id="ch27-time" type="range" min="0" max="4" step="1" value="0"><output class="parameter-value" for="ch27-time">0.00</output></div>
+<div class="figure-control"><label for="ch27-rate">Account rate</label><input id="ch27-rate" type="range" min="0" max="0.5" step="0.05" value="0.25"><output class="parameter-value" for="ch27-rate">0.25</output></div>
+<svg viewBox="0 0 420 248" width="420" role="img" aria-label="Blue reference expectation, orange discounted expectation, and gray discounted quartiles"></svg><output data-reading></output>
+<figcaption>Under the reference measure, blue shows the expectation before discounting. Orange divides that expectation by the deterministic account value. The thin gray curves bound the middle half of the discounted lognormal law at each positive time.</figcaption></figure>
 </section>
+
+<script defer src="../../assets/chapter27.js"></script>
