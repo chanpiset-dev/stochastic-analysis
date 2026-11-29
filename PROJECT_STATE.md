@@ -138,3 +138,5 @@ On resume, Chapter 9 and Chapter 10 validation were already checkpointed and pus
 Chapter 11 regression completed successfully. Part II is eligible for its integrated preview; use the validated source at 475f4d0.
 
 Part II source CI passed. Preview workflow 46215983463 is running for immutable source 475f4d0 in the designated preview repository.
+
+Part II Pages deployment succeeded in run 46215983463. The immutable source and coverage evidence are recorded in audits/part02-preview.md. Chapter 12 is next.

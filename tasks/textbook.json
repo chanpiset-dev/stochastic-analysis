@@ -1575,9 +1575,9 @@
         "ch10-validate",
         "ch11-validate"
       ],
-      "status": "running",
+      "status": "complete",
       "description": "Integrated academic audit, CI and verified preview; continue without approval",
-      "evidence": "Part II source gates passed; preview-only commit 8e2a792 pins 475f4d0; Pages run 46215983463 pending."
+      "evidence": "Full local and GitHub regression on 475f4d0; exact-source preview commit 8e2a792 deployed in Pages run 46215983463. Direct hosted check blocked by proxy."
     },
     {
       "id": "part3-preview",
