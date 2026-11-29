@@ -105,3 +105,14 @@ Cross-checked against mathlib source pinned to revision 02a839bc624a28155c9f37ed
 | E.1–E.2 | [mathlib \`strong_law_ae_real\`](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/StrongLaw.lean#L598) and the Chapter 4 source crosswalk | Verified the law used for consistency. The estimator identities and variance benchmark are derived from the preceding textbook results. |
 | E.3–E.4 | [mathlib \`tendstoInDistribution_inv_sqrt_mul_sum\`](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/CentralLimitTheorem.lean#L89) | Verified the limiting law input. The sample-variance identity and asymptotic coverage proof are derived independently. |
 | E.5–E.6 and simulation | Original proofs and the repository's shared \`rng\` implementation in \`assets/scientific.js\` | Algebraic bias and error bounds; exact documented finite-state recurrence for reproducibility. |
+
+## Chapter 5 — Conditional expectation
+
+The inspected declarations below are pinned to mathlib revision 02a839bc624a28155c9f37ede1e7945c955633f4. The textbook proofs are independent.
+
+| Results | Source locator | Correspondence |
+|---|---|---|
+| 5.1 | [RadonNikodym.lean](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean#L26), absolute continuity and density identity | The chapter constructs the density by real Hilbert representation in the finite case and a common finite partition in the sigma-finite case. |
+| 5.2–5.4 | [ConditionalExpectation/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean#L221), integral characterization, uniqueness, linearity, tower and order | The chapter derives these in a probability space and proves the integrable multiplier extension by clipping. |
+| 5.5 | [CondJensen.lean](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/MeasureTheory/Function/ConditionalExpectation/CondJensen.lean#L212), `ConvexOn.map_condExp_le_univ` | Related conditional Jensen theorem. The real scalar proof uses countably many supporting affine functions. |
+| 5.6–5.8 | Original exposition using the integral test and Chapter 2 Tonelli–Fubini | Conditional factorization, a joint-density formula and the filtration definitions. |

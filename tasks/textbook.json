@@ -432,8 +432,9 @@
         "ch04-validate",
         "appB-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original Chapter 5 manuscript in manuscripts/chapter05.html and inspected reference crosswalk in SOURCE_LEDGER.md."
     },
     {
       "id": "ch05-review",

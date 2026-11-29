@@ -76,3 +76,5 @@ Appendix E manuscript drafted in manuscripts/appendix-e.html through Monte Carlo
 Appendix E independent mathematical review completed. The Git transport credential prompt cleared. Read access and a fast-forward push were verified on feature/chapter-01, including the Chapter 4 validation and Appendix E manuscript checkpoints. GitHub validation and PR artifact checks passed on the implemented Chapter 4 revision b5c3688.
 
 On November 29 the retained Appendix E full development gate was reconciled with the local implementation. Appendix E is complete through validation. Chapter 5 is next.
+
+Chapter 5 manuscript drafted. The original proofs cover the sigma-finite density theorem, conditioning, conditional Jensen, and the joint-density example. Independent review follows.
