@@ -134,3 +134,5 @@ Chapter 11 drafted through Brownian stopping, fixed-level local time and fixed-t
 Chapter 11 independent review complete. Implement the expected occupation figure and run the full development gate next.
 
 On resume, Chapter 9 and Chapter 10 validation were already checkpointed and pushed. Chapter 11 implementation was recovered from the working tree and matched the retained test snapshot.
+
+Chapter 11 regression completed successfully. Part II is eligible for its integrated preview; use the validated source at 475f4d0.

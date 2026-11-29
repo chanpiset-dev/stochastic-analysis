@@ -712,8 +712,9 @@
       "depends": [
         "ch11-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Recovered successful full development gate on byte-matched implementation 475f4d0; four-width occupation, expanded math and regressions. See chapter11 review and browser records."
     },
     {
       "id": "ch12-manuscript",
