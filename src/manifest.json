@@ -32,6 +32,12 @@
       "source": "chapters/05.html"
     },
     {
+      "number": 6,
+      "title": "Stochastic Processes and Martingales",
+      "slug": "06-processes-and-martingales",
+      "source": "chapters/06.html"
+    },
+    {
       "number": 19,
       "title": "Brownian Motion and the Heat Equation",
       "source": "chapters/19.html",

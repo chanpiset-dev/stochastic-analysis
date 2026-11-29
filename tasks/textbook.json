@@ -494,8 +494,9 @@
       "depends": [
         "ch06-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Registered Chapter 6. Seeded stopped walk, exact fair path enumeration and maximal bound with four-width checks."
     },
     {
       "id": "ch06-validate",

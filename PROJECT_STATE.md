@@ -88,3 +88,5 @@ Chapter 5 passed full development validation and unlocked Chapter 6. Its review 
 Chapter 6 manuscript drafted with discrete optional sampling, maximal inequalities and upcrossing convergence. Sources are pinned in SOURCE_LEDGER.md.
 
 Chapter 6 independent review is complete. Implement and validate the stopped walk and exact maximal bound figure next.
+
+Chapter 6 is registered. Exact walk trajectories, stopped mean, crossing probabilities and Doob bound passed targeted browser tests at four widths. Full gate running.
