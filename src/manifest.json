@@ -44,6 +44,12 @@
       "source": "chapters/07.html"
     },
     {
+      "number": 8,
+      "title": "Construction of Brownian Motion",
+      "slug": "08-brownian-construction",
+      "source": "chapters/08.html"
+    },
+    {
       "number": 19,
       "title": "Brownian Motion and the Heat Equation",
       "source": "chapters/19.html",

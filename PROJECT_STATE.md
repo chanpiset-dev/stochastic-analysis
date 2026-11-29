@@ -108,3 +108,5 @@ Chapter 7 passed the full local development gate. The next eligible manuscript i
 Chapter 8 manuscript is drafted in manuscripts/chapter08.html, including extension, continuity, Wiener measure, dyadic refinement, bridge, and functional convergence for symmetric walks. Independent review follows.
 
 Chapter 8 independent review complete. Next register and validate the midpoint construction figure and covariance checks.
+
+Chapter 8 is registered. Targeted dyadic covariance and replay checks passed at four viewport widths. Full development gate running.
