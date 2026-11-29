@@ -148,3 +148,5 @@ Chapter 12 independent review complete. The exact adapted-step isometry figure i
 Chapter 12 is registered. The exact adapted-step benchmark and time-zero keyboard reset passed at four widths. Full development gate running.
 
 Chapter 12 passed the full local development gate. Chapter 13 is eligible.
+
+Chapter 13 manuscript covers Itô processes, multidimensional Itô formula, products, stochastic exponentials and Tanaka formula.

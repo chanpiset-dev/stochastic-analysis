@@ -766,8 +766,9 @@
         "ch12-validate",
         "ch09-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Original manuscript in src/chapters/13.html."
     },
     {
       "id": "ch13-review",
