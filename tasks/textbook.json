@@ -1018,8 +1018,9 @@
         "ch18-validate",
         "appD-validate"
       ],
-      "status": "pending",
-      "description": "Audit and remediate existing manuscript"
+      "status": "complete",
+      "description": "Audit and remediate existing manuscript",
+      "evidence": "Retained manuscript audit applied to src/chapters/19.html. Approved figures were preserved."
     },
     {
       "id": "ch19-review",
