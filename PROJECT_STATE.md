@@ -192,3 +192,5 @@ Chapter 18 independent mathematical review complete. The convolution figure is n
 Chapter 18 is registered. Gaussian convolution quadrature, composition and keyboard checks passed at four widths. Full gate pending.
 
 Chapter 15 passed the full local development gate. Chapter 16 is eligible.
+
+Chapter 16 drafted through strong Euler and Milstein rates, a weak Euler rate, stability and the exact OU kernel benchmark.
