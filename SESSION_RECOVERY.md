@@ -15,3 +15,9 @@ Chapter 1's independent proof review and manuscript corrections are in audits/ch
 The Part I preview was deployed by the designated preview-only repository. See audits/part01-preview.md for the source commit, CI and Pages run. The PR artifact workflow is separate. When a later part milestone is eligible, follow AUTONOMOUS_PROTOCOL.md and verify its deployment SHA separately.
 
 See audits/part02-preview.md for the verified Part II source and Pages run.
+
+## Part III recovery checkpoint
+
+Part III is complete and previewed. The exact source is bed364a1a410fcd343033b1f151d896dac616470, the preview-only pin is 121d0bbd7125c51fad6f77d4867d6604fcdeb06e, and Pages run 46218712454 deployed successfully. See audits/part03-preview.md. Chapters 12–18 and Appendix F have completed their individual gates. The hosted check returned HTTP 403 from the cloud proxy, with local Chromium audit evidence committed.
+
+The scheduler now selects the Chapter 19 audit of the retained heat-equation manuscript. Preserve the approved figures and assess its exact references. Continue the master dependency graph through the final integrated preview. Part III should only be rebuilt if new evidence requires it.

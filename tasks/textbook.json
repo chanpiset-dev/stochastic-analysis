@@ -1621,8 +1621,9 @@
         "ch16-validate",
         "ch17-validate"
       ],
-      "status": "pending",
-      "description": "Integrated academic audit, CI and verified preview; continue without approval"
+      "status": "complete",
+      "description": "Integrated academic audit, CI and verified preview; continue without approval",
+      "evidence": "Verified local and GitHub regression on bed364a. Preview-only pin 121d0bb deployed in Pages run 46218712454. See audits/part03-preview.md."
     },
     {
       "id": "part4-preview",
