@@ -216,3 +216,14 @@ The Brownian foundations audit uses the new Corollary 3.13 in the dyadic-refinem
 Chapter 12 now proves the local stopping identity used by Chapters 13 and 14. The proof compares cutoff integrals using Proposition 12.6. Appendix C’s remainder benchmark uses the in-book integral Taylor remainder. The new Chapter 17 pathwise likelihood statement follows from the Chapter 12 isometry and limits of step-integral functions on continuous path space. Chapter 18’s conditional-expectation step uses Theorem 18.1 and Fubini. Existing external locators retain their historical status.
 
 The later offline revisions were reconstructed against the preserved in-book proofs. The Chapter 2 diagonal example uses its measurable-section definitions. Chapter 22’s weighted kernel measurability uses Theorem 18.1 and bounded convergence. Chapter 25’s conditional transform uniqueness uses the Bernstein argument in Appendix F and the absorption step uses bounded sampling and conditional Fatou. Chapter 29’s integrable supremum follows from Chapter 11. Exact edition and page mapping remains open for references absent from the offline workspace.
+
+## Chapters 20–22 — integration Batch 2
+
+| Result | Inspected source and correspondence | Proof status |
+| --- | --- | --- |
+| 20.1–20.8, 20.10–20.11 | Chapter 18 §§18.1–18.3 for kernels and the generator, Chapter 13 Theorem 13.3 for stopped Itô, and Chapter 15 §15.3 for OU moments | Original derivations of the evolution and adjoint formulas. Gaussian detector transform proved in Example 20.11. |
+| 20.9 | John K. Hunter, *Notes on Partial Differential Equations* (UC Davis online notes), §1.12, Theorem 1.46, printed p. 17 | Exact match for the Gauss–Green input on a bounded open set with C¹ boundary and a C¹ spatial vector field. The continuity equation gives the mass-balance sign. [UC Davis notes](https://math.ucdavis.edu/~hunter/pdes/pde_notes.pdf) |
+| 21.1–21.7 | Chapter 13 Theorem 13.3 for the stopped square and coordinate identities, Appendix D Proposition D.2 for the same interval Poisson problem after translation and division by D, and Chapter 18 Theorem 18.1 for finite-sample transition expectations | Original derivation of occupation and exit representations, including killed-operator Borel measurability. |
+| 22.1–22.7 | Chapter 13 §§13.2–13.3 for Itô and products, Chapter 18 Theorems 18.1–18.2 for weighted-kernel inputs, Theorem 21.6 for compact exhaustion, and Chapter 19 §19.9 for the Fourier benchmark | Original weighted verification, semigroup and counterexample arguments. The stated domain and regularity conditions delimit the claims. |
+
+The contextual Karatzas–Shreve and Evans edition listings in the earlier crosswalk remain bibliographic references. Exact theorem or page correspondence in those books is open. See audits/integration-batch2/ch20-review.md through ch22-review.md for the separate proof reconciliation and limitations.

@@ -26,7 +26,8 @@
   const cur=document.querySelector('#ch20-fig-current');
   if(cur){
     const svg=cur.querySelector('svg'),out=cur.querySelector('[data-reading]'),time=cur.querySelector('#ch20-current-time'),mean=cur.querySelector('#ch20-mean'),variance=cur.querySelector('#ch20-variance'),play=cur.querySelector('[data-action=play]');let timer=null;
-    const stop=()=>{if(timer!==null){clearInterval(timer);timer=null;}play.textContent='Play';};
+    const motion=matchMedia('(prefers-reduced-motion: reduce)');
+    const stop=()=>{if(timer!==null){clearInterval(timer);timer=null;}play.textContent=motion.matches?'Playback off (reduced motion)':'Play';};
     function draw(){const t=+time.value,q0=+mean.value,v0=+variance.value,{q,v}=moments(q0,v0,t);svg.replaceChildren();
       axes(svg,{y0:65,y1:251,ymin:0,ymax:.85,subtitle:'Density ρ(t, x) · probability per unit x'});
       plot(svg,x=>gaussian(x,q0,v0),{y0:65,y1:251,ymin:0,ymax:.85,color:muted,dash:'5 4'});
@@ -42,7 +43,23 @@
     }
     for(const el of [time,mean,variance])el.addEventListener('input',draw);
     cur.querySelector('[data-action=reset]').addEventListener('click',()=>{stop();time.value='0';draw();});
-    play.addEventListener('click',()=>{if(timer!==null){stop();return;}if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;play.textContent='Pause';timer=setInterval(()=>{if(+time.value>=4){stop();return;}time.value=(Math.min(4,Math.round((+time.value+.05)*20)/20)).toFixed(2);draw();},90);});
+    function updateMotionPreference(){
+      if(motion.matches)stop();
+      play.disabled=motion.matches;
+      play.textContent=motion.matches?'Playback off (reduced motion)':timer===null?'Play':'Pause';
+    }
+    motion.addEventListener('change',updateMotionPreference);
+    play.addEventListener('click',()=>{
+      if(timer!==null){stop();return;}
+      if(+time.value>=4){time.value='0';draw();}
+      play.textContent='Pause';
+      timer=setInterval(()=>{
+        time.value=(Math.min(4,Math.round((+time.value+.05)*20)/20)).toFixed(2);
+        draw();
+        if(+time.value>=4)stop();
+      },90);
+    });
+    updateMotionPreference();
     draw();
   }
   const dual=document.querySelector('#ch20-fig-duality');

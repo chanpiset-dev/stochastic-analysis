@@ -1,0 +1,35 @@
+[
+  {
+    "chapter": 20,
+    "sections": 5,
+    "figures": 2,
+    "equations": 8,
+    "local_links": 3,
+    "crosspage_links": 0,
+    "id_count": 45,
+    "duplicate_ids": 0,
+    "broken_links": 0
+  },
+  {
+    "chapter": 21,
+    "sections": 5,
+    "figures": 1,
+    "equations": 6,
+    "local_links": 2,
+    "crosspage_links": 1,
+    "id_count": 32,
+    "duplicate_ids": 0,
+    "broken_links": 0
+  },
+  {
+    "chapter": 22,
+    "sections": 4,
+    "figures": 1,
+    "equations": 9,
+    "local_links": 1,
+    "crosspage_links": 6,
+    "id_count": 34,
+    "duplicate_ids": 0,
+    "broken_links": 0
+  }
+]

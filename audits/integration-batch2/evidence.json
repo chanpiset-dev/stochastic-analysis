@@ -1,0 +1,398 @@
+{
+  "baseline": "061a16134f9e763367d9b698b1084361e40c2b4d",
+  "ledger_sha256": "0d6feb6d84459950ad2a2b8aa66ba462c19971f284ebe4dbec3de4294635718e",
+  "source_ledger_sha256": "c84e73835040eecf0db10a99924d4031f0b219fb99d68d4eec898f8cdcec009c",
+  "reviewed_prebatch_manuscript_sha256": {
+    "20": "12e53084e939470423f6bc03efc4850fd2dea1158f447e144908ff1cb61b95c5",
+    "21": "8de2638cbff16781addabf5348e31c6ebc7d0152070db136d66e38c1bb5ef309",
+    "22": "4ca37beb5dc72d77e098cff66368aaf166dbbc60a843d6d75812a88b3afed392"
+  },
+  "independent_review_file": "audits/post-recovery/adversarial-ch20-ch24-ch26.md",
+  "independent_review_sha256": "8c182a01dd5fbc59553ad50b73b1cb700138e17c63c726830d952f68386028aa",
+  "reused_runs": {
+    "development": {
+      "metadata": "audits/post-recovery/development.json",
+      "raw_log_digest_matches": true,
+      "changed_inputs": [
+        "academic-audit/update_batch1.py",
+        "academic-audit/update_unit_progress.py",
+        "assets/chapter20.js",
+        "assets/labs.js",
+        "src/chapters/20.html",
+        "src/chapters/21.html",
+        "src/chapters/22.html",
+        "tasks/textbook.json"
+      ]
+    },
+    "reader": {
+      "metadata": "audits/post-recovery/reader.json",
+      "raw_log_digest_matches": true,
+      "changed_inputs": [
+        "academic-audit/update_batch1.py",
+        "academic-audit/update_unit_progress.py",
+        "assets/chapter20.js",
+        "assets/labs.js",
+        "src/chapters/20.html",
+        "src/chapters/21.html",
+        "src/chapters/22.html",
+        "tasks/textbook.json"
+      ]
+    },
+    "cross-references": {
+      "metadata": "audits/post-recovery/cross-references.json",
+      "raw_log_digest_matches": true,
+      "changed_inputs": [
+        "academic-audit/update_batch1.py",
+        "academic-audit/update_unit_progress.py",
+        "assets/chapter20.js",
+        "assets/labs.js",
+        "src/chapters/20.html",
+        "src/chapters/21.html",
+        "src/chapters/22.html",
+        "tasks/textbook.json"
+      ]
+    },
+    "figure-layout": {
+      "metadata": "audits/post-recovery/figure-layout.json",
+      "raw_log_digest_matches": true,
+      "changed_inputs": [
+        "assets/chapter20.js",
+        "assets/labs.js",
+        "src/chapters/20.html",
+        "src/chapters/21.html",
+        "src/chapters/22.html",
+        "tasks/textbook.json"
+      ]
+    }
+  },
+  "tasks": [
+    {
+      "id": "ch20-manuscript",
+      "criterion": "Write complete original manuscript",
+      "gate": "G1",
+      "depends": [
+        "infrastructure",
+        "ch19-validate"
+      ],
+      "evidence": "See audits/integration-batch2/ch20-review.md and source hashes in audits/integration-batch2/evidence.json.",
+      "recommendation": "complete after approval"
+    },
+    {
+      "id": "ch20-review",
+      "criterion": "Statement-level adversarial review and source verification",
+      "gate": "G2",
+      "depends": [
+        "ch20-manuscript"
+      ],
+      "evidence": "See the separate result-level pass in audits/integration-batch2/ch20-review.md and verified mappings in SOURCE_LEDGER.md. Contextual editions remain open where unverified.",
+      "recommendation": "complete after approval"
+    },
+    {
+      "id": "ch20-implement",
+      "criterion": "Implement or preserve approved content and figures",
+      "gate": "G3",
+      "depends": [
+        "ch20-review"
+      ],
+      "evidence": "See audits/integration-batch2/structure-results.json and the implementation scope in audits/integration-batch2/REPORT.md.",
+      "recommendation": "complete after approval"
+    },
+    {
+      "id": "ch20-validate",
+      "criterion": "Execute unit tests and checkpoint",
+      "gate": "G4",
+      "depends": [
+        "ch20-implement"
+      ],
+      "evidence": "See audits/integration-batch2/ch20-unit.log, ch20-routed.json, screenshots, and the source and command bindings in evidence.json. Hosted and device evidence is separate.",
+      "recommendation": "complete after approval"
+    },
+    {
+      "id": "ch21-manuscript",
+      "criterion": "Write complete original manuscript",
+      "gate": "G1",
+      "depends": [
+        "infrastructure",
+        "ch20-validate",
+        "ch10-validate"
+      ],
+      "evidence": "See audits/integration-batch2/ch21-review.md and source hashes in audits/integration-batch2/evidence.json.",
+      "recommendation": "complete after approval"
+    },
+    {
+      "id": "ch21-review",
+      "criterion": "Statement-level adversarial review and source verification",
+      "gate": "G2",
+      "depends": [
+        "ch21-manuscript"
+      ],
+      "evidence": "See the separate result-level pass in audits/integration-batch2/ch21-review.md and verified mappings in SOURCE_LEDGER.md. Contextual editions remain open where unverified.",
+      "recommendation": "complete after approval"
+    },
+    {
+      "id": "ch21-implement",
+      "criterion": "Implement or preserve approved content and figures",
+      "gate": "G3",
+      "depends": [
+        "ch21-review"
+      ],
+      "evidence": "See audits/integration-batch2/structure-results.json and the implementation scope in audits/integration-batch2/REPORT.md.",
+      "recommendation": "complete after approval"
+    },
+    {
+      "id": "ch21-validate",
+      "criterion": "Execute unit tests and checkpoint",
+      "gate": "G4",
+      "depends": [
+        "ch21-implement"
+      ],
+      "evidence": "See audits/integration-batch2/ch21-unit.log, ch21-routed.json, screenshots, and the source and command bindings in evidence.json. Hosted and device evidence is separate.",
+      "recommendation": "complete after approval"
+    },
+    {
+      "id": "ch22-manuscript",
+      "criterion": "Write complete original manuscript",
+      "gate": "G1",
+      "depends": [
+        "infrastructure",
+        "ch21-validate",
+        "ch13-validate"
+      ],
+      "evidence": "See audits/integration-batch2/ch22-review.md and source hashes in audits/integration-batch2/evidence.json.",
+      "recommendation": "complete after approval"
+    },
+    {
+      "id": "ch22-review",
+      "criterion": "Statement-level adversarial review and source verification",
+      "gate": "G2",
+      "depends": [
+        "ch22-manuscript"
+      ],
+      "evidence": "See the separate result-level pass in audits/integration-batch2/ch22-review.md and verified mappings in SOURCE_LEDGER.md. Contextual editions remain open where unverified.",
+      "recommendation": "complete after approval"
+    },
+    {
+      "id": "ch22-implement",
+      "criterion": "Implement or preserve approved content and figures",
+      "gate": "G3",
+      "depends": [
+        "ch22-review"
+      ],
+      "evidence": "See audits/integration-batch2/structure-results.json and the implementation scope in audits/integration-batch2/REPORT.md.",
+      "recommendation": "complete after approval"
+    },
+    {
+      "id": "ch22-validate",
+      "criterion": "Execute unit tests and checkpoint",
+      "gate": "G4",
+      "depends": [
+        "ch22-implement"
+      ],
+      "evidence": "See audits/integration-batch2/ch22-unit.log, ch22-routed.json, screenshots, and the source and command bindings in evidence.json. Hosted and device evidence is separate.",
+      "recommendation": "complete after approval"
+    }
+  ],
+  "inputs_sha256": {
+    "build.py": "91fe20f5a66950c23e42a3d649c774287e1760834d7128ebff7242580db81621",
+    "src/manifest.json": "6bc958418d5bf909d7ee263679307befdd23fc5a1401da864acb10c122ee83a8",
+    "src/templates/chapter.html": "0a12c57cd75e099782ad88ae4cf274bb3f29c5aaf9902aed7f123ab54fee9b28",
+    "assets/style.css": "d91966df44690a371ac0ec5ce443a18c92c84a514fba697352aa6dc49aa7832e",
+    "assets/reader.js": "78027f4451c5cb5ebbd3569b75dcfacfc0e05d2f57463d348cbb0f73d932d6cb",
+    "assets/labs.js": "0701d73df2c47085ad3c0001c6578ba2fa614615d768cc614a211c2b26d243c9",
+    "assets/scientific.js": "23f29910d2039e931e22b398bc9a743ee5cada5af7c94b9fac4226b7f6561f33",
+    "assets/vendor/tex-svg.js": "0383da4c22a61555f3d99877f939f00012d2583381177302987ab04760cdadf3",
+    "tests/browser.py": "9624c7da1438f5ccf3b24be2a2664357b5ff6c41f24e2a8869e3768af08b0ed6",
+    "tests/offline_figure.py": "c745b7c9adcf936e9161e14fe45d0972e4460cb4e461c4bbe6c10dde11fff042",
+    "tests/batch20_22_structure.py": "187c5e2d9325220eadcd6ae071b93e96ffc261289d70d169e03526e3f1a0ac76",
+    "src/chapters/20.html": "1e7859f93009d200b68fe4b897b58b47980b85ad2c50c930ddbbf9e55718b992",
+    "assets/chapter20.js": "30f80aacdb9a42fe900ace20fef0fdc8b9f773c06be9d20d8d2a5cfcf78f1344",
+    "tests/chapter20.py": "e20b87baa4fefb336f9a01f24f3f0b65e1f6f9d3d665fbfe3c540c159d40fee8",
+    "src/chapters/21.html": "8e42382c452acfac1f61edaa03b7a4787a3773a4640ff57a4140306dc5e3cf63",
+    "assets/chapter21.js": "767623e079d2b243ca4a6b59f981bc0938813f637df23a5668b5e49faf70e404",
+    "tests/chapter21.py": "9980415ac791fa73ebceefeaa4ddbc6bf55a4b970581d7a3fd604a797ed8ba4f",
+    "src/chapters/22.html": "ee0252effec55b132c0f3c2e40db51675db1c5f086f83d9e2e3004c49f470b61",
+    "assets/chapter22.js": "2b5007da55686ca710ac7a1883f7cf5744ed175801b747be49f632f48773fae3",
+    "tests/chapter22.py": "e2e6e773e4968d31650a83d9abc57accf15400db41f65182f338e80225c6a54a"
+  },
+  "routed_harness_sha256": "c7cfd5717def76d5ae2bb4677bc16e7b3d6c6e544afefce6f184184fae5f4efa",
+  "runtime": {
+    "python": "Python 3.12.14",
+    "chromium": "Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)"
+  },
+  "runs": [
+    {
+      "cwd": "/workspace/work/integration-batch2-run.BRxT1u",
+      "argv": [
+        "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+        "-B",
+        "build.py"
+      ],
+      "log": "build-ch20.log",
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cwd": "/workspace/work/integration-batch2-run.BRxT1u",
+      "argv": [
+        "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+        "-B",
+        "tests/chapter20.py"
+      ],
+      "log": "ch20-unit.log",
+      "exit_code": 0,
+      "log_sha256": "7e73f5e6d19422f21d8e85fe03eb52b8446225ee32e81b4feeea8fd8e42b7935"
+    },
+    {
+      "cwd": "/workspace/work/github-academic-recovery",
+      "argv": [
+        "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+        "-B",
+        "audits/integration-batch2/check_routed.py",
+        "/workspace/work/integration-batch2-run.BRxT1u",
+        "/workspace/work/github-academic-recovery/audits/integration-batch2",
+        "20"
+      ],
+      "log": "ch20-routed.log",
+      "exit_code": 0,
+      "log_sha256": "af79241814257f87a2d1658118e19f5c168e5081cb1b153c7c6ad54dd327277b"
+    },
+    {
+      "cwd": "/workspace/work/integration-batch2-run.BRxT1u",
+      "argv": [
+        "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+        "-B",
+        "build.py"
+      ],
+      "log": "build-ch21.log",
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cwd": "/workspace/work/integration-batch2-run.BRxT1u",
+      "argv": [
+        "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+        "-B",
+        "tests/chapter21.py"
+      ],
+      "log": "ch21-unit.log",
+      "exit_code": 0,
+      "log_sha256": "cfff7f423aba4ced6043bf2ef7c3216e224302b2ca918b44bf2bc60d3c67c90c"
+    },
+    {
+      "cwd": "/workspace/work/github-academic-recovery",
+      "argv": [
+        "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+        "-B",
+        "audits/integration-batch2/check_routed.py",
+        "/workspace/work/integration-batch2-run.BRxT1u",
+        "/workspace/work/github-academic-recovery/audits/integration-batch2",
+        "21"
+      ],
+      "log": "ch21-routed.log",
+      "exit_code": 0,
+      "log_sha256": "530029ebc612a587cffaf9d3f44cef69853b40a7373eb6f32e65182dc8512f09"
+    },
+    {
+      "cwd": "/workspace/work/integration-batch2-run.BRxT1u",
+      "argv": [
+        "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+        "-B",
+        "build.py"
+      ],
+      "log": "build-ch22.log",
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cwd": "/workspace/work/integration-batch2-run.BRxT1u",
+      "argv": [
+        "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+        "-B",
+        "tests/chapter22.py"
+      ],
+      "log": "ch22-unit.log",
+      "exit_code": 0,
+      "log_sha256": "0f0213e8da75fceafa462679b9d26e7621330890d1dbe5af42cdafeffc5ba914"
+    },
+    {
+      "cwd": "/workspace/work/github-academic-recovery",
+      "argv": [
+        "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+        "-B",
+        "audits/integration-batch2/check_routed.py",
+        "/workspace/work/integration-batch2-run.BRxT1u",
+        "/workspace/work/github-academic-recovery/audits/integration-batch2",
+        "22"
+      ],
+      "log": "ch22-routed.log",
+      "exit_code": 0,
+      "log_sha256": "0a7c2c9672a49d48a29062a2e7601cee2dd6b57778ab621f2ff616d7dd5b5e18"
+    },
+    {
+      "cwd": "/workspace/work/integration-batch2-run.BRxT1u",
+      "argv": [
+        "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+        "-B",
+        "tests/batch20_22_structure.py"
+      ],
+      "log": "structure.log",
+      "exit_code": 0,
+      "log_sha256": "ce56d8a4923144f25dbc8c77a2cb8e940fd6f88a03ef13eae368b33b7b1f7fa1"
+    },
+    {
+      "cwd": "/workspace/work/github-academic-recovery",
+      "argv": [
+        "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+        "-B",
+        "scripts/quality_gate.py",
+        "--batch",
+        "textbook",
+        "--stage",
+        "integration"
+      ],
+      "log": "integration-probe.log",
+      "exit_code": 1,
+      "log_sha256": "5f2b0731a44f0d8fee49ba038ff88c2b31ac3422f4e88fa504d429fc11b552f0"
+    }
+  ],
+  "artifacts_sha256": {
+    "build-ch21.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ch21-routed.json": "0114eba14cb86a885ef402a28e28d13612c37024c816e72bb270894e810b14e5",
+    "ch21-unit.log": "cfff7f423aba4ced6043bf2ef7c3216e224302b2ca918b44bf2bc60d3c67c90c",
+    "ch20-routed.log": "af79241814257f87a2d1658118e19f5c168e5081cb1b153c7c6ad54dd327277b",
+    "structure.log": "ce56d8a4923144f25dbc8c77a2cb8e940fd6f88a03ef13eae368b33b7b1f7fa1",
+    "build-ch20.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "build-ch22.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ch20-review.md": "b3bf5cb059b8d7af6236e80e561d52a78272607e95bdf27fdaaae408268d5e45",
+    "ch20-unit.log": "7e73f5e6d19422f21d8e85fe03eb52b8446225ee32e81b4feeea8fd8e42b7935",
+    "ch22-unit.log": "0f0213e8da75fceafa462679b9d26e7621330890d1dbe5af42cdafeffc5ba914",
+    "integration-probe.log": "5f2b0731a44f0d8fee49ba038ff88c2b31ac3422f4e88fa504d429fc11b552f0",
+    "ch22-routed.json": "f33d074c1aab15ebd79ee1402cfbde12d2d3c2e5f4f26721b6e33dcc4bd89578",
+    "check_routed.py": "c7cfd5717def76d5ae2bb4677bc16e7b3d6c6e544afefce6f184184fae5f4efa",
+    "structure-results.json": "ce56d8a4923144f25dbc8c77a2cb8e940fd6f88a03ef13eae368b33b7b1f7fa1",
+    "ch22-review.md": "0ac24017a2bd869c1a2e0399cf88f91662c639911f5291cd64945843a0e5adc9",
+    "ch22-routed.log": "0a7c2c9672a49d48a29062a2e7601cee2dd6b57778ab621f2ff616d7dd5b5e18",
+    "ch20-routed.json": "49369a14746b8ec9a88af91e3d79e617c2baac7cc07b4a25d9ca86380d296686",
+    "ledger-proposal.json": "df8f947517a2618e76bb2c25094674112bd7a88c21d944ed21a87e9b20b9cb43",
+    "ch21-review.md": "04794be665edac1484144611a2ee8ac9b2c0002f7326847072655670f36c8e56",
+    "ch21-routed.log": "530029ebc612a587cffaf9d3f44cef69853b40a7373eb6f32e65182dc8512f09",
+    "REPORT.md": "76bbc07930924562de3c8fa32cb5e020993ce0ffab06690787b2e21ec5d21185",
+    "phase-a.json": "39a529ee45bce80cc32e3d13de6fdedfc8f2c9521961eba5e5861a3abf92bb7b",
+    "screenshots/ch21-fig-exit-320.png": "671ec1342663b4cd0be3d66b02271d6e679ba94b3fd0b48c392db563eded3be6",
+    "screenshots/ch22-fig-potential-320.png": "4fd76b046ca33a2eb6491cf4e1bd6f2248c4fef9dfb0b4a23851bc574f41f0eb",
+    "screenshots/ch21-fig-exit-1280.png": "e0a915ad11c490e05e6390ba1d28d8744d3fbabb89e10e37fe7dc2d3e8fe64c6",
+    "screenshots/ch21-fig-exit-390.png": "5da1df453c765c5f9859fb8ff31cf6975015300d78db918d481462a752f95612",
+    "screenshots/ch22-fig-potential-1280.png": "cc27c747cf7b1585663899f3e5321dfeca8915e3c289263bdcbaf2ec664c96e9",
+    "screenshots/ch22-fig-potential-768.png": "6086e8cb9dd801531e5e191a6fc59e87c508f1d4952a94fdabb8cdaf4cc0f95d",
+    "screenshots/ch20-fig-current-1280.png": "d3589cfcd81e9129fac059cd527c5cac7c3e4ada2c76a6b0c8efdec90639a081",
+    "screenshots/ch20-fig-duality-768.png": "48473c89a65e6b367c845d319a54028e36b83bf09f6fcde9e091ed0a1c0186bc",
+    "screenshots/ch20-fig-current-390.png": "f7f61381470bbcc8d37bbb4dfc4cf76b49c8dfb7faf93b8916caad33da630c2b",
+    "screenshots/ch20-fig-current-768.png": "47239a134c1b6b0f38569cfebdc8009f2039573a8e38af7efb59dcdca022febb",
+    "screenshots/ch20-fig-duality-390.png": "a13fc496379b1fe095cbd004f37f2de40a5bb5a8ebb80f01ea12cd9e72767d2c",
+    "screenshots/ch21-fig-exit-768.png": "387e2ebd1c3257fbee6a8784b8b4f06a5fae702745e9c81b74acc1bfdddbeaa7",
+    "screenshots/ch22-fig-potential-390.png": "1a921a9270a7ea8e5ee5a63adb3a288e8f783e13885ec3c0feaf801b004810bb",
+    "screenshots/ch20-fig-duality-1280.png": "7d0cd00009a0134c7b9bf69b3df2227ce45f7e2a0b2892ad7003c951de6f13e0",
+    "screenshots/ch20-fig-duality-320.png": "1909f5f222216e95d62420080bf15aeb10ec389cf641ea957f9d94b3e17334cb",
+    "screenshots/ch20-fig-current-320.png": "85f6d13fb592a6076741140db81d50ff1d2b0680136190d8e4e8c8dc519b02d3"
+  }
+}

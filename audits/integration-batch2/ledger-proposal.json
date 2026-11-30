@@ -1,0 +1,343 @@
+{
+  "ledger": "tasks/textbook.json",
+  "expected_ledger_sha256": "0d6feb6d84459950ad2a2b8aa66ba462c19971f284ebe4dbec3de4294635718e",
+  "requires_approval": true,
+  "json_patch": [
+    {
+      "op": "test",
+      "path": "/tasks/97/id",
+      "value": "ch20-manuscript"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/97/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/97/depends",
+      "value": [
+        "infrastructure",
+        "ch19-validate"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/97/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/97/evidence",
+      "value": "See audits/integration-batch2/ch20-review.md and source hashes in audits/integration-batch2/evidence.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/98/id",
+      "value": "ch20-review"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/98/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/98/depends",
+      "value": [
+        "ch20-manuscript"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/98/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/98/evidence",
+      "value": "See the separate result-level pass in audits/integration-batch2/ch20-review.md and verified mappings in SOURCE_LEDGER.md. Contextual editions remain open where unverified."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/99/id",
+      "value": "ch20-implement"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/99/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/99/depends",
+      "value": [
+        "ch20-review"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/99/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/99/evidence",
+      "value": "See audits/integration-batch2/structure-results.json and the implementation scope in audits/integration-batch2/REPORT.md."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/100/id",
+      "value": "ch20-validate"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/100/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/100/depends",
+      "value": [
+        "ch20-implement"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/100/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/100/evidence",
+      "value": "See audits/integration-batch2/ch20-unit.log, ch20-routed.json, screenshots, and the source and command bindings in evidence.json. Hosted and device evidence is separate."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/101/id",
+      "value": "ch21-manuscript"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/101/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/101/depends",
+      "value": [
+        "infrastructure",
+        "ch20-validate",
+        "ch10-validate"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/101/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/101/evidence",
+      "value": "See audits/integration-batch2/ch21-review.md and source hashes in audits/integration-batch2/evidence.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/102/id",
+      "value": "ch21-review"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/102/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/102/depends",
+      "value": [
+        "ch21-manuscript"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/102/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/102/evidence",
+      "value": "See the separate result-level pass in audits/integration-batch2/ch21-review.md and verified mappings in SOURCE_LEDGER.md. Contextual editions remain open where unverified."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/103/id",
+      "value": "ch21-implement"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/103/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/103/depends",
+      "value": [
+        "ch21-review"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/103/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/103/evidence",
+      "value": "See audits/integration-batch2/structure-results.json and the implementation scope in audits/integration-batch2/REPORT.md."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/104/id",
+      "value": "ch21-validate"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/104/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/104/depends",
+      "value": [
+        "ch21-implement"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/104/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/104/evidence",
+      "value": "See audits/integration-batch2/ch21-unit.log, ch21-routed.json, screenshots, and the source and command bindings in evidence.json. Hosted and device evidence is separate."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/105/id",
+      "value": "ch22-manuscript"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/105/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/105/depends",
+      "value": [
+        "infrastructure",
+        "ch21-validate",
+        "ch13-validate"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/105/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/105/evidence",
+      "value": "See audits/integration-batch2/ch22-review.md and source hashes in audits/integration-batch2/evidence.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/106/id",
+      "value": "ch22-review"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/106/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/106/depends",
+      "value": [
+        "ch22-manuscript"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/106/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/106/evidence",
+      "value": "See the separate result-level pass in audits/integration-batch2/ch22-review.md and verified mappings in SOURCE_LEDGER.md. Contextual editions remain open where unverified."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/107/id",
+      "value": "ch22-implement"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/107/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/107/depends",
+      "value": [
+        "ch22-review"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/107/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/107/evidence",
+      "value": "See audits/integration-batch2/structure-results.json and the implementation scope in audits/integration-batch2/REPORT.md."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/108/id",
+      "value": "ch22-validate"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/108/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/108/depends",
+      "value": [
+        "ch22-implement"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/108/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/108/evidence",
+      "value": "See audits/integration-batch2/ch22-unit.log, ch22-routed.json, screenshots, and the source and command bindings in evidence.json. Hosted and device evidence is separate."
+    }
+  ],
+  "remaining_integration_prerequisites": 40,
+  "next_ready_after_approval": [
+    "part4-preview",
+    "ch23-manuscript",
+    "ch25-manuscript",
+    "ch28-manuscript"
+  ]
+}

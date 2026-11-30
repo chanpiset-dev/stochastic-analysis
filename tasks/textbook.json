@@ -1048,8 +1048,9 @@
       "depends": [
         "ch19-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Chapter 19 G4 evidence at 26ffd365f8fd55650f2e1dea3b88f3783ecc2223 plus the local delta recorded in audits/integration-batch1/evidence.json. See audits/integration-batch1/REPORT.md and the raw test results. Hosted and device evidence is separate."
     },
     {
       "id": "ch20-manuscript",
@@ -1354,8 +1355,9 @@
       "depends": [
         "ch27-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Chapter 27 G4 evidence at 26ffd365f8fd55650f2e1dea3b88f3783ecc2223 plus the local delta recorded in audits/integration-batch1/evidence.json. See audits/integration-batch1/REPORT.md and the raw test results. Hosted and device evidence is separate."
     },
     {
       "id": "ch28-manuscript",

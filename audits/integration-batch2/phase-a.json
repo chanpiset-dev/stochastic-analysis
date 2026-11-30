@@ -1,0 +1,397 @@
+{
+  "checkpoint": "061a16134f9e763367d9b698b1084361e40c2b4d",
+  "before": "231ff790870633b8deea82c814b567abbbf281ab7749c734b5f447f44b024060",
+  "after": "0d6feb6d84459950ad2a2b8aa66ba462c19971f284ebe4dbec3de4294635718e",
+  "applied": [
+    "ch19-validate",
+    "ch27-validate"
+  ],
+  "ready": [
+    "ch20-manuscript",
+    "ch28-manuscript"
+  ],
+  "blockers": [
+    {
+      "id": "ch20-manuscript",
+      "status": "pending",
+      "incomplete_dependencies": []
+    },
+    {
+      "id": "ch20-review",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch20-manuscript"
+      ]
+    },
+    {
+      "id": "ch20-implement",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch20-review"
+      ]
+    },
+    {
+      "id": "ch20-validate",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch20-implement"
+      ]
+    },
+    {
+      "id": "ch21-manuscript",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch20-validate"
+      ]
+    },
+    {
+      "id": "ch21-review",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch21-manuscript"
+      ]
+    },
+    {
+      "id": "ch21-implement",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch21-review"
+      ]
+    },
+    {
+      "id": "ch21-validate",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch21-implement"
+      ]
+    },
+    {
+      "id": "ch22-manuscript",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch21-validate"
+      ]
+    },
+    {
+      "id": "ch22-review",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch22-manuscript"
+      ]
+    },
+    {
+      "id": "ch22-implement",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch22-review"
+      ]
+    },
+    {
+      "id": "ch22-validate",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch22-implement"
+      ]
+    },
+    {
+      "id": "ch23-manuscript",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch20-validate"
+      ]
+    },
+    {
+      "id": "ch23-review",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch23-manuscript"
+      ]
+    },
+    {
+      "id": "ch23-implement",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch23-review"
+      ]
+    },
+    {
+      "id": "ch23-validate",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch23-implement"
+      ]
+    },
+    {
+      "id": "ch24-manuscript",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch23-validate",
+        "ch21-validate"
+      ]
+    },
+    {
+      "id": "ch24-review",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch24-manuscript"
+      ]
+    },
+    {
+      "id": "ch24-implement",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch24-review"
+      ]
+    },
+    {
+      "id": "ch24-validate",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch24-implement"
+      ]
+    },
+    {
+      "id": "ch25-manuscript",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch20-validate"
+      ]
+    },
+    {
+      "id": "ch25-review",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch25-manuscript"
+      ]
+    },
+    {
+      "id": "ch25-implement",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch25-review"
+      ]
+    },
+    {
+      "id": "ch25-validate",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch25-implement"
+      ]
+    },
+    {
+      "id": "ch26-manuscript",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch25-validate",
+        "ch22-validate"
+      ]
+    },
+    {
+      "id": "ch26-review",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch26-manuscript"
+      ]
+    },
+    {
+      "id": "ch26-implement",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch26-review"
+      ]
+    },
+    {
+      "id": "ch26-validate",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch26-implement"
+      ]
+    },
+    {
+      "id": "ch28-manuscript",
+      "status": "pending",
+      "incomplete_dependencies": []
+    },
+    {
+      "id": "ch28-review",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch28-manuscript"
+      ]
+    },
+    {
+      "id": "ch28-implement",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch28-review"
+      ]
+    },
+    {
+      "id": "ch28-validate",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch28-implement"
+      ]
+    },
+    {
+      "id": "ch29-manuscript",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch28-validate",
+        "ch22-validate"
+      ]
+    },
+    {
+      "id": "ch29-review",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch29-manuscript"
+      ]
+    },
+    {
+      "id": "ch29-implement",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch29-review"
+      ]
+    },
+    {
+      "id": "ch29-validate",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch29-implement"
+      ]
+    },
+    {
+      "id": "ch30-manuscript",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch29-validate"
+      ]
+    },
+    {
+      "id": "ch30-review",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch30-manuscript"
+      ]
+    },
+    {
+      "id": "ch30-implement",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch30-review"
+      ]
+    },
+    {
+      "id": "ch30-validate",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch30-implement"
+      ]
+    },
+    {
+      "id": "appG-manuscript",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch30-validate",
+        "ch26-validate"
+      ]
+    },
+    {
+      "id": "appG-review",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "appG-manuscript"
+      ]
+    },
+    {
+      "id": "appG-implement",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "appG-review"
+      ]
+    },
+    {
+      "id": "appG-validate",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "appG-implement"
+      ]
+    },
+    {
+      "id": "appH-manuscript",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch30-validate",
+        "ch26-validate"
+      ]
+    },
+    {
+      "id": "appH-review",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "appH-manuscript"
+      ]
+    },
+    {
+      "id": "appH-implement",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "appH-review"
+      ]
+    },
+    {
+      "id": "appH-validate",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "appH-implement"
+      ]
+    },
+    {
+      "id": "part4-preview",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch20-validate",
+        "ch21-validate",
+        "ch22-validate"
+      ]
+    },
+    {
+      "id": "part5-preview",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch23-validate",
+        "ch24-validate",
+        "ch25-validate",
+        "ch26-validate"
+      ]
+    },
+    {
+      "id": "part6-preview",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "ch28-validate",
+        "ch29-validate",
+        "ch30-validate"
+      ]
+    },
+    {
+      "id": "global-review",
+      "status": "pending",
+      "incomplete_dependencies": [
+        "part4-preview",
+        "part5-preview",
+        "part6-preview",
+        "appG-validate",
+        "appH-validate"
+      ]
+    }
+  ],
+  "open_release_checks": [
+    "hosted CI",
+    "preview",
+    "physical-device checks",
+    "publication and author review"
+  ]
+}
