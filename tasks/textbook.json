@@ -1563,8 +1563,9 @@
         "ch26-validate",
         "appF-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "G1 evidence in audits/integration-batch5/ for appG-manuscript. See acceptance.json and evidence-hashes.json."
     },
     {
       "id": "appG-review",
@@ -1572,8 +1573,9 @@
       "depends": [
         "appG-manuscript"
       ],
-      "status": "pending",
-      "description": "Statement-level adversarial review and source verification"
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "G2 evidence in audits/integration-batch5/ for appG-review. See acceptance.json and evidence-hashes.json."
     },
     {
       "id": "appG-implement",
@@ -1581,8 +1583,9 @@
       "depends": [
         "appG-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "G3 evidence in audits/integration-batch5/ for appG-implement. See acceptance.json and evidence-hashes.json."
     },
     {
       "id": "appG-validate",
@@ -1590,8 +1593,9 @@
       "depends": [
         "appG-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "G4 evidence in audits/integration-batch5/ for appG-validate. See acceptance.json and evidence-hashes.json."
     },
     {
       "id": "appH-manuscript",
@@ -1602,8 +1606,9 @@
         "ch26-validate",
         "appE-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "G1 evidence in audits/integration-batch5/ for appH-manuscript. See acceptance.json and evidence-hashes.json."
     },
     {
       "id": "appH-review",
@@ -1611,8 +1616,9 @@
       "depends": [
         "appH-manuscript"
       ],
-      "status": "pending",
-      "description": "Statement-level adversarial review and source verification"
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "G2 evidence in audits/integration-batch5/ for appH-review. See acceptance.json and evidence-hashes.json."
     },
     {
       "id": "appH-implement",
@@ -1620,8 +1626,9 @@
       "depends": [
         "appH-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "G3 evidence in audits/integration-batch5/ for appH-implement. See acceptance.json and evidence-hashes.json."
     },
     {
       "id": "appH-validate",
@@ -1629,8 +1636,9 @@
       "depends": [
         "appH-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "G4 evidence in audits/integration-batch5/ for appH-validate. See acceptance.json and evidence-hashes.json."
     },
     {
       "id": "part1-preview",
