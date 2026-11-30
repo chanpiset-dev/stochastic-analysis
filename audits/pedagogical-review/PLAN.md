@@ -18,4 +18,4 @@ This stage precedes Global Batch E and supplements the official gates.
 | P12 | Explain displayed quantities, separating exact models, numerical values and samples. |
 | P13 | Check that each chapter integrates problem, construction, result and subsequent use. |
 
-P-A covers Chapters 1–10. P-B starts with Chapter 11 when authorized. Chapters 21–30 and Appendices A–H also remain pending. The initial figure inventory lists manuscript titles and controls, with provisional classifications outside P-A. A refinement index, sample count, maturity or horizon may be a static comparison instead of elapsed simulation time. Inspect actual behavior in the assigned batch.
+P-A through P-C cover Chapters 1–30. P-D covers Appendices A–H when authorized. The initial figure inventory lists manuscript titles and controls, with provisional classifications outside P-A. A refinement index, sample count, maturity or horizon may be a static comparison instead of elapsed simulation time. Inspect actual behavior in the assigned batch.

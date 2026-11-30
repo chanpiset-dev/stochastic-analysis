@@ -1,0 +1,9 @@
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B tests/batch24_extra.py
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+v24.22.3
+Traceback (most recent call last):
+  File "/tmp/stochastic-pc.4H0IONXV/tests/batch24_extra.py", line 2, in <module>
+    from scipy.integrate import quad
+ModuleNotFoundError: No module named 'scipy'
+Exit code: 1

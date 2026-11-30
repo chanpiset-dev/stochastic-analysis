@@ -45,6 +45,6 @@
             account.toFixed(4) + ' · Discounted mean: ' + discountMean.toFixed(4);
     }
     rate.addEventListener('input', draw);
-    time.addEventListener('input', draw);
+    bindFigurePlayback(figure, time, draw, {interval: 650});
     draw();
 })();

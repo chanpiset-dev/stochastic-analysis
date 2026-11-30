@@ -1,0 +1,8 @@
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B /workspace/work/github-academic-recovery/audits/pedagogical-review/batch-pc/check_academic_binding.py /workspace/work/github-academic-recovery /tmp/stochastic-pc.4H0IONXV /workspace/work/github-academic-recovery/audits/pedagogical-review/batch-pc/academic-binding.json
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+v24.22.3
+Batch P-B: 51 evidence hashes verified
+Global Batch C: 31 evidence hashes and 10 manuscript hashes
+Unchanged numbered and proof entries: 56
+Exit code: 0

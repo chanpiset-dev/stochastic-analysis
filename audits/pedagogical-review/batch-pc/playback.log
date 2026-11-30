@@ -1,0 +1,21 @@
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B /workspace/work/github-academic-recovery/audits/pedagogical-review/batch-pc/check_playback.py /tmp/stochastic-pc.4H0IONXV
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+v24.22.3
+{"figure": "#ch23-fig", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch23-fig", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch23-fig", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch23-fig", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch26-extra", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch26-extra", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch26-extra", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch26-extra", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch27-discount", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch27-discount", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch27-discount", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch27-discount", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch29-fig", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch29-fig", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch29-fig", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch29-fig", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+Exit code: 0

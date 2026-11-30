@@ -1,0 +1,6 @@
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B /workspace/work/github-academic-recovery/audits/pedagogical-review/batch-pc/check_market.py
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+v24.22.3
+Verified discounted state values, both gain vectors, strict positivity, and replication cost.
+Exit code: 0

@@ -1,0 +1,17 @@
+Command: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python -B tests/batch24_extra.py
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+v24.22.3
+24 1280 passed
+24 768 passed
+24 390 passed
+24 320 passed
+25 1280 passed
+25 768 passed
+25 390 passed
+25 320 passed
+26 1280 passed
+26 768 passed
+26 390 passed
+26 320 passed
+Exit code: 0

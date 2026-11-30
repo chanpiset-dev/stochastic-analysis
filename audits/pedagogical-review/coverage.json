@@ -1404,43 +1404,69 @@
       "unit": "ch21",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Unit running reward motivates the boundary-value equation",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Stopped path to harmonic payoff, occupation and killed operator",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Mean exit time on the unit interval",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Integrate the ODE and cancel drift in stopped Itô",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Bounded derivative and integrable exit allow the limit",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact exit probability and mean duration",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Connects Chapter 19 diffusion and Chapter 22 killing",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Stopped path, spatially killed process and reflected dynamics have different boundary rules",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Explicit boundary values and mean-duration formula",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "Independent initial position and diffusivity parameters",
+          "evidence": "simulation-inventory.json"
         },
         "P11": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "No simulation clock",
+          "evidence": "simulation-inventory.json"
         },
         "P12": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact two-curve benchmark without sampled paths",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Connects PDE data to exit and accrued rewards",
+          "evidence": "batch-pc/CHAPTERS.md"
         }
       }
     },
@@ -1448,43 +1474,69 @@
       "unit": "ch22",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Hazard model motivates the exponential weight",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Path weight to weighted generator and absorbing boundary",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Independent exponential killing clock",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Conditioning on the path yields the survival weight",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Only nonnegative potential is a survival rate",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Terminal and source terms have exact distinct readouts",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Links Chapter 21 spatial killing and Chapter 20 generator",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Interior hazard and first-exit removal combine through stopping and weighting",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Explicit accumulated hazard and conditional probability",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "Selected horizon compares contributions on fixed analytic curves",
+          "evidence": "simulation-inventory.json"
         },
         "P11": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "No simulation clock",
+          "evidence": "simulation-inventory.json"
         },
         "P12": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact source decomposition including the limit at zero potential",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Makes weighted expectations a verification mechanism",
+          "evidence": "batch-pc/CHAPTERS.md"
         }
       }
     },
@@ -1492,43 +1544,69 @@
       "unit": "ch23",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Harmonic confinement motivates zero-current equilibrium",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Current balance to Gibbs law and invariance",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Harmonic potential with adjustable thermal energy",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Integrate the log-density derivative and normalize",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Normalizability and invariance proof have separate roles",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact evolving Gaussian and Gibbs comparison on fixed axes",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Linear OU model in Chapter 15 and current in Chapter 20",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Confinement and thermal noise compete through the variance",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Explicit equilibrium variance and restoring stiffness",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Added time playback to Figure 23.1",
+          "evidence": "batch-pc/playback.log"
         },
         "P11": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Zero reset, keyboard, seek, reduced motion, replay",
+          "evidence": "batch-pc/playback.log"
         },
         "P12": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Gaussian model quantities evaluated analytically on a fixed plotting grid",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Relates potential, noise strength and long-time law",
+          "evidence": "batch-pc/CHAPTERS.md"
         }
       }
     },
@@ -1536,43 +1614,69 @@
       "unit": "ch24",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exit bias motivates the scale function",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Integrating factor to occupation and small-noise escape",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Flat potential recovers affine exit law",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Solve the harmonic derivative equation and normalize at both endpoints",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Finite mean before removing stopping cutoffs",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Flat-well exact curve and double-well quadrature",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Chapter 21 stopped boundary verification",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exit side and mean time probe different quantities",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Explicit scale derivative and boundary normalization",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "Static position and diffusivity comparisons",
+          "evidence": "simulation-inventory.json"
         },
         "P11": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "No simulation clock",
+          "evidence": "simulation-inventory.json"
         },
         "P12": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact flat benchmark and approximate quadrature distinguished",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Connects barrier sensitivity to the formula",
+          "evidence": "batch-pc/CHAPTERS.md"
         }
       }
     },
@@ -1580,43 +1684,69 @@
       "unit": "ch25",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Deterministic mean leaves extinction unaddressed",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Local birth–death variance to absorbed branching theorem",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Single-step population change with specified probabilities",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Zero mean and linear conditional variance yield square-root amplitude",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Absorption and law uniqueness need a separate existence argument",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact multiplicative variance and critical absorption curves",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Itô calculus and Chapter 26 population transport",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Constant mean can coexist with eventual extinction",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Explicit population state and allowed step size",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "Static noise and branching intensity comparisons",
+          "evidence": "simulation-inventory.json"
         },
         "P11": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "No simulation clock",
+          "evidence": "simulation-inventory.json"
         },
         "P12": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Analytic population variance and extinction probability",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Connects individual event rates and aggregate moments",
+          "evidence": "batch-pc/CHAPTERS.md"
         }
       }
     },
@@ -1624,43 +1754,69 @@
       "unit": "ch26",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "A fixed observation window needs a signed flux balance",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Pure advection to diffusion, reaction and injection model",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Moving-window integral of a translated density",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Differentiate the two moving endpoints",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Boundary loss and volumetric loss are distinct",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Whole-line survival law and evolving Gaussian profile",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Chapter 20 probability current and Chapter 22 killing weight",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Area rather than peak gives surviving mass",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Explicit signs and hypotheses on the advected profile",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Added playback to Figure 26.2; Figure 26.1 is static",
+          "evidence": "batch-pc/playback.log"
         },
         "P11": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Starts at zero and deterministic replay and reduced motion verified",
+          "evidence": "batch-pc/playback.log"
         },
         "P12": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact model and finite displayed window",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Relates local transport and boundary exchange to population totals",
+          "evidence": "batch-pc/CHAPTERS.md"
         }
       }
     },
@@ -1668,43 +1824,69 @@
       "unit": "ch27",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "An explicit market motivates discounted gains",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Two-state calculations to finite theorem and bounded continuous gain class",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Two states, chosen account payoff and an arbitrage variant",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Derives self-financing increments and solves both state-weight equations",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Strict positivity preserves the events that witness arbitrage",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Analytic reference means and lognormal quartiles",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Worked model reused in Chapter 28; Chapter 17 drift shift supports the continuous case",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Reference and equivalent probabilities have different expectations",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Explicit account and asset values, gain vectors, and class boundary",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Added playback to Figure 27.1",
+          "evidence": "batch-pc/playback.log"
         },
         "P11": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Zero reset, time readout, deterministic replay, reduced motion",
+          "evidence": "batch-pc/playback.log"
         },
         "P12": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Analytic expectation and quartiles; no simulated paths",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Develops the finite pricing idea before the continuous example",
+          "evidence": "batch-pc/CHAPTERS.md"
         }
       }
     },
@@ -1712,43 +1894,69 @@
       "unit": "ch28",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Pricing a one-state claim motivates replication",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Concrete hedge to linear system and incomplete case",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Half-share portfolio with explicit two-state payoffs",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Solve the two linear payoff equations and price the portfolio",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Equivalent prices of nonreplicable claims need not agree",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact bars and zero residual benchmark",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Reuses the Chapter 27 model and feeds Chapter 29 verification",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "A unique replicating cost can coexist with other incomplete claims",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Explicit discounted holdings and cost",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "Static target amount exploration",
+          "evidence": "simulation-inventory.json"
         },
         "P11": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "No simulation clock",
+          "evidence": "simulation-inventory.json"
         },
         "P12": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact reconstruction in the finite payoff matrix",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Uses the same market to connect pricing and linear algebra",
+          "evidence": "batch-pc/CHAPTERS.md"
         }
       }
     },
@@ -1756,43 +1964,69 @@
       "unit": "ch29",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Discounted hedge motivates the drift equation",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Local matching to existence, uniqueness and terminal integrability",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Smooth candidate and its local delta",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Itô drift and diffusion calculations identify the PDE",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Growth and gain admissibility are separate requirements",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact quadratic price profile and independent numerical residual",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Chapter 27 equivalent law and Chapter 13 Itô formula",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Local PDE verification differs from terminal replication",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Displayed equation and explicit local hypothesis",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Added backward evolution to Figure 29.1",
+          "evidence": "batch-pc/playback.log"
         },
         "P11": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Remaining time starts at zero, then grows with reproducible replay",
+          "evidence": "batch-pc/playback.log"
         },
         "P12": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact analytic curve and finite-difference diagnostic",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Shows what the PDE proves and what the strategy still needs",
+          "evidence": "batch-pc/CHAPTERS.md"
         }
       }
     },
@@ -1800,43 +2034,69 @@
       "unit": "ch30",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Information modifies the continuation value",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Two coin laws to the Snell recursion",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Hidden and revealed next-period reward",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Compute deterministic expectation and conditional maximum",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Stopping decisions require the available sigma-algebra",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact upper envelope with first-contact tie convention",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Conditional expectation and Chapter 28 incompleteness",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Marginal reward law does not determine filtered stopping value",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Explicit one and three-halves values",
+          "evidence": "batch-pc/CHAPTERS.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "Static immediate payoff comparison",
+          "evidence": "simulation-inventory.json"
         },
         "P11": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "No simulation clock",
+          "evidence": "simulation-inventory.json"
         },
         "P12": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact reward, continuation and envelope curves",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Links stopping decisions and unattainable contingent claims",
+          "evidence": "batch-pc/CHAPTERS.md"
         }
       }
     },

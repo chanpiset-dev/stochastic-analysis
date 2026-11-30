@@ -1,0 +1,10 @@
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B /workspace/work/github-academic-recovery/audits/integration-batch3b/check_routed.py /tmp/stochastic-pc.4H0IONXV /workspace/work/github-academic-recovery/audits/pedagogical-review/batch-pc
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+v24.22.3
+Traceback (most recent call last):
+  File "/workspace/work/github-academic-recovery/audits/integration-batch3b/check_routed.py", line 10, in <module>
+    chapter = int(sys.argv[3])
+                  ~~~~~~~~^^^
+IndexError: list index out of range
+Exit code: 1

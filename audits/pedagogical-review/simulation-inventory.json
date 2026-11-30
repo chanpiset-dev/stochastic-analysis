@@ -1133,8 +1133,8 @@
   {
     "unit": "ch21",
     "figure": "ch21-fig-exit",
-    "purpose": "Figure 21.1 — Exit side and expected exit duration",
-    "classification": "provisional static illustration or parameter exploration",
+    "purpose": "Exit-side probability and mean duration as the initial position and diffusivity vary.",
+    "classification": "static parameter exploration",
     "declared_control_labels": [
       "Starting position \\(x\\in[0,1]\\)",
       "Diffusivity \\(D\\)"
@@ -1158,14 +1158,14 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Confirm classification during the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "None. Controls select static comparison parameters.",
+    "validation": "Four-width routed rendering and checked numerical or analytic benchmarks."
   },
   {
     "unit": "ch22",
     "figure": "ch22-fig-potential",
-    "purpose": "Figure 22.1 — Terminal weight and accumulated source",
-    "classification": "possible time-dependent visualization",
+    "purpose": "Analytic terminal weight and integrated source for selected potential and comparison horizon.",
+    "classification": "static parameter exploration",
     "declared_control_labels": [
       "Remaining time \\(h\\)",
       "Constant potential \\(c\\)"
@@ -1189,17 +1189,20 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "None. Controls select static comparison parameters.",
+    "validation": "Four-width routed rendering and checked numerical or analytic benchmarks."
   },
   {
     "unit": "ch23",
     "figure": "ch23-fig",
-    "purpose": "Figure 23.1 — Relaxation toward thermal equilibrium",
-    "classification": "possible time-dependent visualization",
+    "purpose": "Time evolution of a Gaussian law toward the Gibbs equilibrium at the selected thermal energy.",
+    "classification": "time-dependent distribution or observable",
     "declared_control_labels": [
       "Thermal energy \\(\\theta\\)",
-      "Elapsed time \\(t\\)"
+      "Elapsed time \\(t\\)",
+      "Play",
+      "Pause",
+      "Reset"
     ],
     "input_attributes": [
       {
@@ -1220,14 +1223,14 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "Added shared playback, pause, reset to zero, seek and reduced motion.",
+    "validation": "Four-width routed rendering and checked numerical or analytic benchmarks. Four-width playback checks."
   },
   {
     "unit": "ch24",
     "figure": "ch24-fig",
-    "purpose": "Figure 24.1 — Mean exit time",
-    "classification": "provisional static illustration or parameter exploration",
+    "purpose": "Exact mean exit time from a flat well as diffusivity varies.",
+    "classification": "static parameter exploration",
     "declared_control_labels": [
       "Diffusivity \\(D\\)"
     ],
@@ -1242,14 +1245,14 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Confirm classification during the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "None. Controls select static comparison parameters.",
+    "validation": "Four-width routed rendering and checked numerical or analytic benchmarks."
   },
   {
     "unit": "ch24",
     "figure": "ch24-extra",
-    "purpose": "Figure 24.2 — Double-well escape",
-    "classification": "provisional static illustration or parameter exploration",
+    "purpose": "For the quartic well, compare the potential and numerical mean escape time as diffusivity varies.",
+    "classification": "static parameter exploration",
     "declared_control_labels": [
       "Diffusivity"
     ],
@@ -1264,14 +1267,14 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Confirm classification during the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "None. Controls select static comparison parameters.",
+    "validation": "Four-width routed rendering and checked numerical or analytic benchmarks."
   },
   {
     "unit": "ch25",
     "figure": "ch25-fig",
-    "purpose": "Figure 25.1 — Variance",
-    "classification": "provisional static illustration or parameter exploration",
+    "purpose": "Exact variance curve for multiplicative population noise.",
+    "classification": "static parameter exploration",
     "declared_control_labels": [
       "Noise intensity \\(\\sigma\\)"
     ],
@@ -1286,14 +1289,14 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Confirm classification during the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "None. Controls select static comparison parameters.",
+    "validation": "Four-width routed rendering and checked numerical or analytic benchmarks."
   },
   {
     "unit": "ch25",
     "figure": "ch25-extra",
-    "purpose": "Figure 25.2 — Critical branching extinction",
-    "classification": "provisional static illustration or parameter exploration",
+    "purpose": "Exact absorption probability curve for a positive initial population as branching intensity varies.",
+    "classification": "static parameter exploration",
     "declared_control_labels": [
       "Branching intensity"
     ],
@@ -1308,14 +1311,14 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Confirm classification during the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "None. Controls select static comparison parameters.",
+    "validation": "Four-width routed rendering and checked numerical or analytic benchmarks."
   },
   {
     "unit": "ch26",
     "figure": "ch26-fig",
-    "purpose": "Figure 26.1 — Surviving mass",
-    "classification": "provisional static illustration or parameter exploration",
+    "purpose": "Exact whole-line mass across time for a selected loss rate.",
+    "classification": "static parameter exploration",
     "declared_control_labels": [
       "Loss rate \\(k\\)"
     ],
@@ -1330,16 +1333,19 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Confirm classification during the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "None. Controls select static comparison parameters.",
+    "validation": "Four-width routed rendering and checked numerical or analytic benchmarks."
   },
   {
     "unit": "ch26",
     "figure": "ch26-extra",
-    "purpose": "Figure 26.2 — Spatial transport",
-    "classification": "possible time-dependent visualization",
+    "purpose": "Time evolution of the surviving density under advection, diffusion and uniform loss.",
+    "classification": "time-dependent distribution or observable",
     "declared_control_labels": [
-      "Elapsed time"
+      "Elapsed time",
+      "Play",
+      "Pause",
+      "Reset"
     ],
     "input_attributes": [
       {
@@ -1348,21 +1354,24 @@
         "min": "0",
         "max": "4",
         "step": "0.1",
-        "value": "1"
+        "value": "0"
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "Added shared playback, pause, reset to zero, seek and reduced motion.",
+    "validation": "Four-width routed rendering and checked numerical or analytic benchmarks. Four-width playback checks."
   },
   {
     "unit": "ch27",
     "figure": "ch27-discount",
-    "purpose": "Figure 27.1 — Reference distribution after discounting",
-    "classification": "possible time-dependent visualization",
+    "purpose": "Elapsed-time evolution of reference and discounted means and two discounted quartiles.",
+    "classification": "time-dependent distribution or observable",
     "declared_control_labels": [
       "Time in quarter units",
-      "Account rate"
+      "Account rate",
+      "Play",
+      "Pause",
+      "Reset"
     ],
     "input_attributes": [
       {
@@ -1383,14 +1392,14 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "Added shared playback, pause, reset to zero, seek and reduced motion.",
+    "validation": "Four-width routed rendering and checked numerical or analytic benchmarks. Four-width playback checks."
   },
   {
     "unit": "ch28",
     "figure": "ch28-fig",
-    "purpose": "Figure 28.1 — Target and replicated payoff",
-    "classification": "provisional static illustration or parameter exploration",
+    "purpose": "Exact finite-state payoff and portfolio reconstruction as the target payoff varies.",
+    "classification": "static parameter exploration",
     "declared_control_labels": [
       "Second-state target"
     ],
@@ -1405,16 +1414,19 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Confirm classification during the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "None. Controls select static comparison parameters.",
+    "validation": "Four-width routed rendering and checked numerical or analytic benchmarks."
   },
   {
     "unit": "ch29",
     "figure": "ch29-fig",
-    "purpose": "Figure 29.1 — Exact solution and finite-difference PDE residual",
-    "classification": "possible time-dependent visualization",
+    "purpose": "Backward time evolution of an analytic quadratic price profile from its terminal data.",
+    "classification": "time-dependent distribution or observable",
     "declared_control_labels": [
-      "Time remaining"
+      "Time remaining",
+      "Play",
+      "Pause",
+      "Reset"
     ],
     "input_attributes": [
       {
@@ -1427,14 +1439,14 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "Added shared playback, pause, reset to zero, seek and reduced motion.",
+    "validation": "Four-width routed rendering and checked numerical or analytic benchmarks. Four-width playback checks."
   },
   {
     "unit": "ch30",
     "figure": "ch30-fig",
-    "purpose": "Figure 30.1 — Stopping envelope",
-    "classification": "provisional static illustration or parameter exploration",
+    "purpose": "Exact maximum of immediate and continuation values as immediate reward varies.",
+    "classification": "static parameter exploration",
     "declared_control_labels": [
       "Immediate reward"
     ],
@@ -1449,8 +1461,8 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Confirm classification during the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "None. Controls select static comparison parameters.",
+    "validation": "Four-width routed rendering and checked numerical or analytic benchmarks."
   },
   {
     "unit": "appA",
