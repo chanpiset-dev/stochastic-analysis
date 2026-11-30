@@ -1066,7 +1066,7 @@
           "unresolved": [
             {
               "status": "pending",
-              "detail": "Exact contextual Evans and Karatzas\u2013Shreve theorem/page correspondence remains open."
+              "detail": "Exact contextual Evans and Karatzas–Shreve theorem/page correspondence remains open."
             }
           ]
         }
@@ -1125,7 +1125,7 @@
           "unresolved": [
             {
               "status": "pending",
-              "detail": "Contextual Evans and Karatzas\u2013Shreve exact theorem/page loci remain unverified."
+              "detail": "Contextual Evans and Karatzas–Shreve exact theorem/page loci remain unverified."
             }
           ]
         }
@@ -1184,7 +1184,7 @@
           "unresolved": [
             {
               "status": "pending",
-              "detail": "Contextual Evans and Karatzas\u2013Shreve exact theorem/page loci remain unverified."
+              "detail": "Contextual Evans and Karatzas–Shreve exact theorem/page loci remain unverified."
             }
           ]
         }
@@ -1618,35 +1618,59 @@
       "unit": "appA",
       "batch": "D",
       "source": "src/appendices/a.html",
-      "source_sha256": "9da96d027394bbd72fc26fc2470d58a26d2ae512e7cffe9ed3af6b568697d1ad",
+      "source_sha256": "329937d2c33669372736db43edf05203d7c8dd38ec3fabcb44a24dafaef1a987",
       "areas": {
         "F1": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "corrected and validated",
+          "evidence": "batch-d/ACADEMIC.md",
+          "detail": "Quantified uniform convergence. Read compactness, completeness and the unattained supremum case.",
+          "inherited_review": {
+            "path": "audits/post-recovery/adversarial-appA-appE-appG.md",
+            "sha256": "1ed48d219ee172f7c4ec9868721a701e1389b2d9773ef9a76793b7bc5becb76a",
+            "manuscript_sha256": "9da96d027394bbd72fc26fc2470d58a26d2ae512e7cffe9ed3af6b568697d1ad"
+          }
         },
         "F2": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "corrected and validated",
+          "evidence": "batch-d/ACADEMIC.md",
+          "detail": "Read the full manuscript and made local edits to definitions, hypotheses or explanatory prose."
         },
         "F3": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-d/ACADEMIC.md",
+            "batch-d/CROSS-UNIT.md"
+          ],
+          "detail": "Checked local definitions and in-book dependencies. Whole-book reconciliation remains in E."
         },
         "F4": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": "batch-d/ACADEMIC.md",
+          "detail": "Checked that the examples and proof explanations support the prerequisite role of the appendix."
         },
         "F5": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-d/FIGURES.md",
+            "batch-d/appA.log"
+          ],
+          "detail": "Checked unchanged figure against the manuscript and executed the four-width benchmark."
         },
         "F6": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-d/reader.json",
+            "batch-d/appA-390.png"
+          ],
+          "detail": "Routed MathJax, keyboard navigation and controls, disclosure visibility and page width at four widths."
         },
         "F7": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-d/CROSS-UNIT.md",
+            "batch-d/source-bindings.json"
+          ],
+          "detail": "In-book sources and targeted validation reconciled. Whole-book regression, open bibliography and physical-device checks remain."
         }
       }
     },
@@ -1654,35 +1678,59 @@
       "unit": "appB",
       "batch": "D",
       "source": "src/appendices/b.html",
-      "source_sha256": "031c580db5ee8c19189dc6514cce134140bf77ae3cd7636bed2f6bd0c5745b82",
+      "source_sha256": "57bbb74cb68502c3449085f143593d34d351cfc9a6e507f756378fa94087582c",
       "areas": {
         "F1": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "corrected and validated",
+          "evidence": "batch-d/ACADEMIC.md",
+          "detail": "Defined the real Hilbert space and justified the norm dependency. Read completeness and projection.",
+          "inherited_review": {
+            "path": "audits/post-recovery/adversarial-appA-appE-appG.md",
+            "sha256": "1ed48d219ee172f7c4ec9868721a701e1389b2d9773ef9a76793b7bc5becb76a",
+            "manuscript_sha256": "031c580db5ee8c19189dc6514cce134140bf77ae3cd7636bed2f6bd0c5745b82"
+          }
         },
         "F2": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "corrected and validated",
+          "evidence": "batch-d/ACADEMIC.md",
+          "detail": "Read the full manuscript and made local edits to definitions, hypotheses or explanatory prose."
         },
         "F3": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-d/ACADEMIC.md",
+            "batch-d/CROSS-UNIT.md"
+          ],
+          "detail": "Checked local definitions and in-book dependencies. Whole-book reconciliation remains in E."
         },
         "F4": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": "batch-d/ACADEMIC.md",
+          "detail": "Checked that the examples and proof explanations support the prerequisite role of the appendix."
         },
         "F5": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-d/FIGURES.md",
+            "batch-d/appB.log"
+          ],
+          "detail": "Checked unchanged figure against the manuscript and executed the four-width benchmark."
         },
         "F6": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-d/reader.json",
+            "batch-d/appB-390.png"
+          ],
+          "detail": "Routed MathJax, keyboard navigation and controls, disclosure visibility and page width at four widths."
         },
         "F7": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-d/CROSS-UNIT.md",
+            "batch-d/source-bindings.json"
+          ],
+          "detail": "In-book sources and targeted validation reconciled. Whole-book regression, open bibliography and physical-device checks remain."
         }
       }
     },
@@ -1690,35 +1738,59 @@
       "unit": "appC",
       "batch": "D",
       "source": "src/appendices/c.html",
-      "source_sha256": "e2b46d075d30c1bacafe52af06ce7647fbf3655c96023999321d438cf3c232f8",
+      "source_sha256": "c0864741d2354ff056eba92c7a211bea9e48dcfc7e4e94119848d749dfd359c9",
       "areas": {
         "F1": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "corrected and validated",
+          "evidence": "batch-d/ACADEMIC.md",
+          "detail": "Specified both solution domains and time quantifiers in the stability estimate.",
+          "inherited_review": {
+            "path": "audits/post-recovery/adversarial-appA-appE-appG.md",
+            "sha256": "1ed48d219ee172f7c4ec9868721a701e1389b2d9773ef9a76793b7bc5becb76a",
+            "manuscript_sha256": "e2b46d075d30c1bacafe52af06ce7647fbf3655c96023999321d438cf3c232f8"
+          }
         },
         "F2": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "corrected and validated",
+          "evidence": "batch-d/ACADEMIC.md",
+          "detail": "Read the full manuscript and made local edits to definitions, hypotheses or explanatory prose."
         },
         "F3": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-d/ACADEMIC.md",
+            "batch-d/CROSS-UNIT.md"
+          ],
+          "detail": "Checked local definitions and in-book dependencies. Whole-book reconciliation remains in E."
         },
         "F4": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": "batch-d/ACADEMIC.md",
+          "detail": "Checked that the examples and proof explanations support the prerequisite role of the appendix."
         },
         "F5": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-d/FIGURES.md",
+            "batch-d/appC.log"
+          ],
+          "detail": "Checked unchanged figure against the manuscript and executed the four-width benchmark."
         },
         "F6": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-d/reader.json",
+            "batch-d/appC-390.png"
+          ],
+          "detail": "Routed MathJax, keyboard navigation and controls, disclosure visibility and page width at four widths."
         },
         "F7": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-d/CROSS-UNIT.md",
+            "batch-d/source-bindings.json"
+          ],
+          "detail": "In-book sources and targeted validation reconciled. Whole-book regression, open bibliography and physical-device checks remain."
         }
       }
     },
@@ -1726,35 +1798,59 @@
       "unit": "appD",
       "batch": "D",
       "source": "src/appendices/d.html",
-      "source_sha256": "29540678de993a8c19a8cba05506b3af650d0d9e5202abaeb6736eeab40bb701",
+      "source_sha256": "27672d4fcb0e6e2e812837f911bc7b9afb03a0e59059edf377f1447622fb794b",
       "areas": {
         "F1": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "corrected and validated",
+          "evidence": "batch-d/ACADEMIC.md",
+          "detail": "Made maximum-principle domain, positive terminal time and positive diffusivity explicit.",
+          "inherited_review": {
+            "path": "audits/post-recovery/adversarial-appA-appE-appG.md",
+            "sha256": "1ed48d219ee172f7c4ec9868721a701e1389b2d9773ef9a76793b7bc5becb76a",
+            "manuscript_sha256": "29540678de993a8c19a8cba05506b3af650d0d9e5202abaeb6736eeab40bb701"
+          }
         },
         "F2": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "corrected and validated",
+          "evidence": "batch-d/ACADEMIC.md",
+          "detail": "Read the full manuscript and made local edits to definitions, hypotheses or explanatory prose."
         },
         "F3": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-d/ACADEMIC.md",
+            "batch-d/CROSS-UNIT.md"
+          ],
+          "detail": "Checked local definitions and in-book dependencies. Whole-book reconciliation remains in E."
         },
         "F4": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": "batch-d/ACADEMIC.md",
+          "detail": "Checked that the examples and proof explanations support the prerequisite role of the appendix."
         },
         "F5": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-d/FIGURES.md",
+            "batch-d/appD.log"
+          ],
+          "detail": "Checked unchanged figure against the manuscript and executed the four-width benchmark."
         },
         "F6": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-d/reader.json",
+            "batch-d/appD-390.png"
+          ],
+          "detail": "Routed MathJax, keyboard navigation and controls, disclosure visibility and page width at four widths."
         },
         "F7": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-d/CROSS-UNIT.md",
+            "batch-d/source-bindings.json"
+          ],
+          "detail": "In-book sources and targeted validation reconciled. Whole-book regression, open bibliography and physical-device checks remain."
         }
       }
     },
@@ -1762,35 +1858,59 @@
       "unit": "appE",
       "batch": "D",
       "source": "src/appendices/e.html",
-      "source_sha256": "c4cddd683ab5e88c9f4e9ff1f7324a6930ad239090203cd3b3475b3c15566a69",
+      "source_sha256": "d0cc08e009d40f07c5dd79a84245d7b16d46675779c34d8138399e36a6fd6eeb",
       "areas": {
         "F1": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "corrected and validated",
+          "evidence": "batch-d/ACADEMIC.md",
+          "detail": "Specified the ideal uniform law and positive integer count for the midpoint estimator.",
+          "inherited_review": {
+            "path": "audits/post-recovery/adversarial-appA-appE-appG.md",
+            "sha256": "1ed48d219ee172f7c4ec9868721a701e1389b2d9773ef9a76793b7bc5becb76a",
+            "manuscript_sha256": "c4cddd683ab5e88c9f4e9ff1f7324a6930ad239090203cd3b3475b3c15566a69"
+          }
         },
         "F2": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "corrected and validated",
+          "evidence": "batch-d/ACADEMIC.md",
+          "detail": "Read the full manuscript and made local edits to definitions, hypotheses or explanatory prose."
         },
         "F3": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "corrected and validated",
+          "evidence": [
+            "batch-d/ACADEMIC.md",
+            "batch-d/CROSS-UNIT.md"
+          ],
+          "detail": "Checked local definitions and in-book dependencies. Whole-book reconciliation remains in E."
         },
         "F4": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": "batch-d/ACADEMIC.md",
+          "detail": "Checked that the examples and proof explanations support the prerequisite role of the appendix."
         },
         "F5": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-d/FIGURES.md",
+            "batch-d/appE.log"
+          ],
+          "detail": "Checked unchanged figure against the manuscript and executed the four-width benchmark."
         },
         "F6": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-d/reader.json",
+            "batch-d/appE-390.png"
+          ],
+          "detail": "Routed MathJax, keyboard navigation and controls, disclosure visibility and page width at four widths."
         },
         "F7": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-d/CROSS-UNIT.md",
+            "batch-d/source-bindings.json"
+          ],
+          "detail": "In-book sources and targeted validation reconciled. Whole-book regression, open bibliography and physical-device checks remain."
         }
       }
     },
@@ -1798,35 +1918,59 @@
       "unit": "appF",
       "batch": "D",
       "source": "src/appendices/f.html",
-      "source_sha256": "9edf559fdd5101ba5e5c23afa0045a824da03409d3c4f21c8ddab86b30c704d4",
+      "source_sha256": "8ecedeb777cd1af2a2472729f8dafc7bddd704de4bb0bc72f0ea70cad173eb4b",
       "areas": {
         "F1": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "corrected and validated",
+          "evidence": "batch-d/ACADEMIC.md",
+          "detail": "Corrected the future maximum used in reflection and named the natural Brownian filtration.",
+          "inherited_review": {
+            "path": "audits/post-recovery/verification-ch19-appF-appH.md",
+            "sha256": "c748107b5049ddc8d2f5e549b2342e6cc7669a76aa6f79570a17dbec3ba9eeff",
+            "manuscript_sha256": "9edf559fdd5101ba5e5c23afa0045a824da03409d3c4f21c8ddab86b30c704d4"
+          }
         },
         "F2": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "corrected and validated",
+          "evidence": "batch-d/ACADEMIC.md",
+          "detail": "Read the full manuscript and made local edits to definitions, hypotheses or explanatory prose."
         },
         "F3": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "corrected and validated",
+          "evidence": [
+            "batch-d/ACADEMIC.md",
+            "batch-d/CROSS-UNIT.md"
+          ],
+          "detail": "Checked local definitions and in-book dependencies. Whole-book reconciliation remains in E."
         },
         "F4": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": "batch-d/ACADEMIC.md",
+          "detail": "Checked that the examples and proof explanations support the prerequisite role of the appendix."
         },
         "F5": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-d/FIGURES.md",
+            "batch-d/appF.log"
+          ],
+          "detail": "Checked unchanged figure against the manuscript and executed the four-width benchmark."
         },
         "F6": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-d/reader.json",
+            "batch-d/appF-390.png"
+          ],
+          "detail": "Routed MathJax, keyboard navigation and controls, disclosure visibility and page width at four widths."
         },
         "F7": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-d/CROSS-UNIT.md",
+            "batch-d/source-bindings.json"
+          ],
+          "detail": "In-book sources and targeted validation reconciled. Whole-book regression, open bibliography and physical-device checks remain."
         }
       }
     },
@@ -1834,35 +1978,59 @@
       "unit": "appG",
       "batch": "D",
       "source": "src/appendices/g.html",
-      "source_sha256": "c3c73ee27477a937499d01e539c2ff3a7f40def29e1a3658b268ecd168a30097",
+      "source_sha256": "78422daf2957683159bc2dd6607b66254a12897fe73c636dd89e1ae3525f5a45",
       "areas": {
         "F1": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "corrected and validated",
+          "evidence": "batch-d/ACADEMIC.md",
+          "detail": "Scoped convergence, generator, local-time, thermal and finance aliases against the current source.",
+          "inherited_review": {
+            "path": "audits/integration-batch5/appG-review.md",
+            "sha256": "d9e052a1aee6925c1ffd169033ad5b36a72ffec8ae95a0ea90ad1f2b2363dc7c",
+            "manuscript_sha256": "c3c73ee27477a937499d01e539c2ff3a7f40def29e1a3658b268ecd168a30097"
+          }
         },
         "F2": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "corrected and validated",
+          "evidence": "batch-d/ACADEMIC.md",
+          "detail": "Read the full manuscript and made local edits to definitions, hypotheses or explanatory prose."
         },
         "F3": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "corrected and validated",
+          "evidence": [
+            "batch-d/ACADEMIC.md",
+            "batch-d/CROSS-UNIT.md",
+            "batch-d/registry.json"
+          ],
+          "detail": "Checked local definitions and in-book dependencies. Whole-book reconciliation remains in E."
         },
         "F4": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": "batch-d/ACADEMIC.md",
+          "detail": "Checked that the examples and proof explanations support the prerequisite role of the appendix."
         },
         "F5": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "not applicable",
+          "evidence": [
+            "batch-d/FIGURES.md"
+          ],
+          "detail": "Registry with no figure."
         },
         "F6": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-d/reader.json",
+            "batch-d/appG-390.png"
+          ],
+          "detail": "Routed MathJax, keyboard navigation and controls, disclosure visibility and page width at four widths."
         },
         "F7": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-d/CROSS-UNIT.md",
+            "batch-d/source-bindings.json"
+          ],
+          "detail": "In-book sources and targeted validation reconciled. Whole-book regression, open bibliography and physical-device checks remain."
         }
       }
     },
@@ -1870,35 +2038,61 @@
       "unit": "appH",
       "batch": "D",
       "source": "src/appendices/h.html",
-      "source_sha256": "05d460243fc130cf66bc2c0ad66faf18fde1747068e17310b5f6a0bdb0e96e9a",
+      "source_sha256": "8d74ff442be27c38d0e69c1db6dfe7c7ca2d21910e3d0e9a1bf5eb1887974a83",
       "areas": {
         "F1": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "verified using existing source-matched evidence",
+          "evidence": "batch-d/ACADEMIC.md",
+          "detail": "Reconciled the signed integer arithmetic, open-interval sampling, replay and RMSE assumptions.",
+          "inherited_review": {
+            "path": "audits/integration-batch5/appH-review.md",
+            "sha256": "08e3fa9a1e12d9360567db2c1170e78cbb85c219ce447dc70334a9b254530166",
+            "manuscript_sha256": "05d460243fc130cf66bc2c0ad66faf18fde1747068e17310b5f6a0bdb0e96e9a"
+          }
         },
         "F2": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "corrected and validated",
+          "evidence": "batch-d/ACADEMIC.md",
+          "detail": "Read the full manuscript and made local edits to definitions, hypotheses or explanatory prose."
         },
         "F3": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "corrected and validated",
+          "evidence": [
+            "batch-d/ACADEMIC.md",
+            "batch-d/CROSS-UNIT.md"
+          ],
+          "detail": "Checked local definitions and in-book dependencies. Whole-book reconciliation remains in E."
         },
         "F4": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": "batch-d/ACADEMIC.md",
+          "detail": "Checked that the examples and proof explanations support the prerequisite role of the appendix."
         },
         "F5": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-d/FIGURES.md",
+            "batch-d/appH.log",
+            "batch-d/appH-final.log",
+            "batch-d/shared-numerical.json"
+          ],
+          "detail": "Checked unchanged figure against the manuscript and executed the four-width benchmark."
         },
         "F6": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-d/reader.json",
+            "batch-d/appH-390.png"
+          ],
+          "detail": "Routed MathJax, keyboard navigation and controls, disclosure visibility and page width at four widths."
         },
         "F7": {
-          "status": "pending",
-          "detail": "Global Batch D"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-d/CROSS-UNIT.md",
+            "batch-d/source-bindings.json"
+          ],
+          "detail": "In-book sources and targeted validation reconciled. Whole-book regression, open bibliography and physical-device checks remain."
         }
       }
     }

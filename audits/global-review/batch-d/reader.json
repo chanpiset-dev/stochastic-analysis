@@ -1,0 +1,436 @@
+{
+  "inventory": [
+    {
+      "appendix": "A",
+      "formulas": 218,
+      "equation_tags": [
+        "A.1",
+        "A.2",
+        "A.3",
+        "A.4",
+        "A.5"
+      ],
+      "links": 18,
+      "figures": [
+        "figure-a1",
+        "figure-a2"
+      ]
+    },
+    {
+      "appendix": "B",
+      "formulas": 145,
+      "equation_tags": [
+        "B.1",
+        "B.2",
+        "B.3",
+        "B.4",
+        "B.5"
+      ],
+      "links": 16,
+      "figures": [
+        "b-norm",
+        "b-projection"
+      ]
+    },
+    {
+      "appendix": "C",
+      "formulas": 177,
+      "equation_tags": [
+        "C.1",
+        "C.2",
+        "C.3",
+        "C.4",
+        "C.5",
+        "C.6",
+        "C.7"
+      ],
+      "links": 22,
+      "figures": [
+        "figure-c1"
+      ]
+    },
+    {
+      "appendix": "D",
+      "formulas": 125,
+      "equation_tags": [
+        "D.1",
+        "D.2",
+        "D.3",
+        "D.4",
+        "D.5"
+      ],
+      "links": 14,
+      "figures": [
+        "d-mode"
+      ]
+    },
+    {
+      "appendix": "E",
+      "formulas": 73,
+      "equation_tags": [
+        "E.1",
+        "E.2",
+        "E.3",
+        "E.4",
+        "E.5"
+      ],
+      "links": 19,
+      "figures": [
+        "e-monte-carlo"
+      ]
+    },
+    {
+      "appendix": "F",
+      "formulas": 101,
+      "equation_tags": [
+        "F.1",
+        "F.2"
+      ],
+      "links": 3,
+      "figures": [
+        "appf-arcsine"
+      ]
+    },
+    {
+      "appendix": "G",
+      "formulas": 60,
+      "equation_tags": [],
+      "links": 45,
+      "figures": []
+    },
+    {
+      "appendix": "H",
+      "formulas": 38,
+      "equation_tags": [
+        "H.1",
+        "H.2"
+      ],
+      "links": 12,
+      "figures": [
+        "apph-replay"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "appendix": "A",
+      "width": 1280,
+      "chromium": "156.0.8078.79",
+      "formulas": 218,
+      "opened_with_keyboard": 7,
+      "sliders": 2,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "A",
+      "width": 768,
+      "chromium": "156.0.8078.79",
+      "formulas": 218,
+      "opened_with_keyboard": 7,
+      "sliders": 2,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "A",
+      "width": 390,
+      "chromium": "156.0.8078.79",
+      "formulas": 218,
+      "opened_with_keyboard": 7,
+      "sliders": 2,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "A",
+      "width": 320,
+      "chromium": "156.0.8078.79",
+      "formulas": 218,
+      "opened_with_keyboard": 7,
+      "sliders": 2,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "B",
+      "width": 1280,
+      "chromium": "156.0.8078.79",
+      "formulas": 145,
+      "opened_with_keyboard": 7,
+      "sliders": 2,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "B",
+      "width": 768,
+      "chromium": "156.0.8078.79",
+      "formulas": 145,
+      "opened_with_keyboard": 7,
+      "sliders": 2,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "B",
+      "width": 390,
+      "chromium": "156.0.8078.79",
+      "formulas": 145,
+      "opened_with_keyboard": 7,
+      "sliders": 2,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "B",
+      "width": 320,
+      "chromium": "156.0.8078.79",
+      "formulas": 145,
+      "opened_with_keyboard": 7,
+      "sliders": 2,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "C",
+      "width": 1280,
+      "chromium": "156.0.8078.79",
+      "formulas": 177,
+      "opened_with_keyboard": 6,
+      "sliders": 1,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "C",
+      "width": 768,
+      "chromium": "156.0.8078.79",
+      "formulas": 177,
+      "opened_with_keyboard": 6,
+      "sliders": 1,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "C",
+      "width": 390,
+      "chromium": "156.0.8078.79",
+      "formulas": 177,
+      "opened_with_keyboard": 6,
+      "sliders": 1,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "C",
+      "width": 320,
+      "chromium": "156.0.8078.79",
+      "formulas": 177,
+      "opened_with_keyboard": 6,
+      "sliders": 1,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "D",
+      "width": 1280,
+      "chromium": "156.0.8078.79",
+      "formulas": 125,
+      "opened_with_keyboard": 7,
+      "sliders": 2,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "D",
+      "width": 768,
+      "chromium": "156.0.8078.79",
+      "formulas": 125,
+      "opened_with_keyboard": 7,
+      "sliders": 2,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "D",
+      "width": 390,
+      "chromium": "156.0.8078.79",
+      "formulas": 125,
+      "opened_with_keyboard": 7,
+      "sliders": 2,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "D",
+      "width": 320,
+      "chromium": "156.0.8078.79",
+      "formulas": 125,
+      "opened_with_keyboard": 7,
+      "sliders": 2,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "E",
+      "width": 1280,
+      "chromium": "156.0.8078.79",
+      "formulas": 73,
+      "opened_with_keyboard": 6,
+      "sliders": 1,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "E",
+      "width": 768,
+      "chromium": "156.0.8078.79",
+      "formulas": 73,
+      "opened_with_keyboard": 6,
+      "sliders": 1,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "E",
+      "width": 390,
+      "chromium": "156.0.8078.79",
+      "formulas": 73,
+      "opened_with_keyboard": 6,
+      "sliders": 1,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "E",
+      "width": 320,
+      "chromium": "156.0.8078.79",
+      "formulas": 73,
+      "opened_with_keyboard": 6,
+      "sliders": 1,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "F",
+      "width": 1280,
+      "chromium": "156.0.8078.79",
+      "formulas": 101,
+      "opened_with_keyboard": 0,
+      "sliders": 1,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "F",
+      "width": 768,
+      "chromium": "156.0.8078.79",
+      "formulas": 101,
+      "opened_with_keyboard": 0,
+      "sliders": 1,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "F",
+      "width": 390,
+      "chromium": "156.0.8078.79",
+      "formulas": 101,
+      "opened_with_keyboard": 0,
+      "sliders": 1,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "F",
+      "width": 320,
+      "chromium": "156.0.8078.79",
+      "formulas": 101,
+      "opened_with_keyboard": 0,
+      "sliders": 1,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "G",
+      "width": 1280,
+      "chromium": "156.0.8078.79",
+      "formulas": 60,
+      "opened_with_keyboard": 0,
+      "sliders": 0,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "G",
+      "width": 768,
+      "chromium": "156.0.8078.79",
+      "formulas": 60,
+      "opened_with_keyboard": 0,
+      "sliders": 0,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "G",
+      "width": 390,
+      "chromium": "156.0.8078.79",
+      "formulas": 60,
+      "opened_with_keyboard": 0,
+      "sliders": 0,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "G",
+      "width": 320,
+      "chromium": "156.0.8078.79",
+      "formulas": 60,
+      "opened_with_keyboard": 0,
+      "sliders": 0,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "H",
+      "width": 1280,
+      "chromium": "156.0.8078.79",
+      "formulas": 38,
+      "opened_with_keyboard": 2,
+      "sliders": 2,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "H",
+      "width": 768,
+      "chromium": "156.0.8078.79",
+      "formulas": 38,
+      "opened_with_keyboard": 2,
+      "sliders": 2,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "H",
+      "width": 390,
+      "chromium": "156.0.8078.79",
+      "formulas": 38,
+      "opened_with_keyboard": 2,
+      "sliders": 2,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "appendix": "H",
+      "width": 320,
+      "chromium": "156.0.8078.79",
+      "formulas": 38,
+      "opened_with_keyboard": 2,
+      "sliders": 2,
+      "browser_errors": [],
+      "raw_tex": []
+    }
+  ]
+}

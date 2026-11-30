@@ -1,0 +1,5 @@
+Workdir: archived repository with final Appendix A–H sources
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python build.py
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+Exit code: 0

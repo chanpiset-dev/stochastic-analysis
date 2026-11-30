@@ -1,0 +1,4 @@
+Command: node tests/numerical_test.js
+v24.22.3
+31/31 checks passed
+Exit code: 0

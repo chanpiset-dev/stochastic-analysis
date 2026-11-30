@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "g-notation",
+    "width": 1280,
+    "math": 60,
+    "errors": 0
+  },
+  {
+    "slug": "g-notation",
+    "width": 768,
+    "math": 60,
+    "errors": 0
+  },
+  {
+    "slug": "g-notation",
+    "width": 390,
+    "math": 60,
+    "errors": 0
+  },
+  {
+    "slug": "g-notation",
+    "width": 320,
+    "math": 60,
+    "errors": 0
+  },
+  {
+    "slug": "h-algorithms-and-reproducibility",
+    "width": 1280,
+    "math": 38,
+    "errors": 0
+  },
+  {
+    "slug": "h-algorithms-and-reproducibility",
+    "width": 768,
+    "math": 38,
+    "errors": 0
+  },
+  {
+    "slug": "h-algorithms-and-reproducibility",
+    "width": 390,
+    "math": 38,
+    "errors": 0
+  },
+  {
+    "slug": "h-algorithms-and-reproducibility",
+    "width": 320,
+    "math": 38,
+    "errors": 0
+  }
+]

@@ -1,0 +1,7 @@
+Workdir: archived repository with final Appendix A–H sources
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/appendix_infrastructure.py
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+All published chapters and appendices: generic browser checks passed
+Appendix build, contents, references, search index and browser coverage passed
+Exit code: 0

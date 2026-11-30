@@ -1,0 +1,6 @@
+Workdir: archived repository with final Appendix A–H sources
+Commands: /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B build.py and /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B tests/appendixG.py
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+40 registry links resolve; all 30 chapters represented
+Exit code: 0

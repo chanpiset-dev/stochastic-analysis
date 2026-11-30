@@ -1,0 +1,4 @@
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B audits/global-review/batch-d/check_registry.py /tmp/stochastic-batch-d.SpGE6efN audits/global-review/batch-d/registry.json
+Python 3.12.14
+Checked 40 registry targets against the current manuscript sections of all 30 chapters.
+Exit code: 0

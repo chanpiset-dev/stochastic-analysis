@@ -1,0 +1,11 @@
+# Global Batch D recovery checkpoint
+
+All eight actual manuscripts were reviewed for F1–F7, with source-matched independent proof evidence and accepted Batch 5 G–H evidence reused where applicable. The [coverage matrix](../coverage.json) records the result by unit and dimension. G has no scientific visualization. Contextual locators, physical-device evidence and the whole-book regression remain open.
+
+The source changes quantify uniform convergence, state the real Hilbert-space metric and ODE stability domains, expose the maximum-principle hypotheses, specify the ideal Monte Carlo sample law, and correct the arcsine proof's future Brownian quantity from a signed increment to a maximum. The notation registry scopes its generator, local-time, thermal and finance aliases. Appendix E links the exact seed recurrence in H. Appendix H links the L² inequality used in the error estimate and spells out what the Euler pseudocode fixes. [Academic readback](ACADEMIC.md)
+
+The staged build, the eight unchanged appendix tests, the appendix infrastructure fixture and the supplemental reader and registry checks exited zero. The routed check covered 32 appendix/viewport combinations at 1280, 768, 390 and 320 px, 937 source math expressions, 31 numbered equation anchors, 149 internal links, nine figures and 140 keyboard proof/check openings across the runs. No raw TeX, browser errors or page overflow were detected. The shared numerical test passed all 31 checks. The independent registry check matched all 40 targets to their current sections in all 30 chapters. See [figure checks](FIGURES.md), [raw routed results](reader.json), [commands and provenance](commands.md), and the screenshots and logs in this directory.
+
+The [scheduler](scheduler.json) still selects global-review, pending. The ledger, quality gates, tests, shared assets and production workflows were unchanged. No full gate, hosted preview or physical-device check was run for this batch.
+
+The next action is to verify this checkpoint and its manifests, then use [the cross-unit list](CROSS-UNIT.md) to begin Batch E with the operator, heat, local-time and proof-dependency comparisons. Carry forward the recorded Tao, Evans, Mörters–Peres and other contextual source gaps. Run the unchanged mandatory development gate against the final integrated source after any resulting corrections.
