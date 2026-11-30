@@ -1,0 +1,8 @@
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B /workspace/work/github-academic-recovery/audits/pedagogical-review/batch-pd/check_bindings.py /workspace/work/github-academic-recovery /tmp/stochastic-pd.oXw8GXI4 /workspace/work/github-academic-recovery/audits/pedagogical-review/batch-pd/academic-binding.json
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+v24.22.3
+49 P-C artifacts and 42 Global D artifacts bound to their commits.
+All eight incoming manuscripts match. Preserved 81 formal and disclosure entries.
+All 40 registry entries preserved. Four new local navigation links resolved.
+Exit code: 0

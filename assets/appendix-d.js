@@ -52,6 +52,6 @@
     }
 
     index.addEventListener('input', draw);
-    time.addEventListener('input', draw);
+    bindFigurePlayback(figure, time, draw, {interval: 200});
     draw();
 })();

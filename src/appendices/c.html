@@ -22,6 +22,8 @@
 </section>
 <section id="local-solutions">
 <h2>C.2 Local solutions and Picard iteration</h2>
+<p>For the integral map <span class="inline-math">\(\Phi x(t)=x_0+\int_{t_0}^tF(s,x(s))\,ds\)</span>, two inputs with the same initial point satisfy <span class="inline-math">\(\|\Phi x-\Phi y\|_\infty\le h L\|x-y\|_\infty\)</span> on a time interval extending at most <span class="inline-math">\(h\)</span> from <span class="inline-math">\(t_0\)</span>, provided both graphs stay in the Lipschitz rectangle. This estimate explains the small-step requirement. Mapping the path space into itself also requires the separate displacement bound in Theorem C.4. <a href="../../chapters/14-sde-theory/index.html#picard">Chapter 14</a> uses the same fixed-point structure with an expected squared supremum norm and a martingale estimate for the stochastic term.</p>
+
 <div class="definition">
 <h3>Definition C.3 — Initial value problem</h3>
 <p>Let <span class="inline-math">\(d\ge1\)</span> be an integer, <span class="inline-math">\(D\subseteq\mathbb R\times\mathbb R^d\)</span> be open, <span class="inline-math">\(F:D\to\mathbb R^d\)</span> be continuous and <span class="inline-math">\((t_0,x_0)\in D\)</span>. A solution on a nondegenerate interval <span class="inline-math">\(I\)</span> containing <span class="inline-math">\(t_0\)</span> is a continuously differentiable map <span class="inline-math">\(x:I\to\mathbb R^d\)</span> with graph in <span class="inline-math">\(D\)</span>, satisfying <span class="inline-math">\(x(t_0)=x_0\)</span> and <span class="inline-math">\(x'(t)=F(t,x(t))\)</span> for all <span class="inline-math">\(t\in I\)</span>, with one-sided derivatives at any included endpoints. The same problem can be written</p>

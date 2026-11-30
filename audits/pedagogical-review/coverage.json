@@ -2104,43 +2104,69 @@
       "unit": "appA",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Distinguishes completeness from compactness through separated integers",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Sequences to compactness then uniform path convergence",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Moving points expose failure of uniform convergence",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Power example gives a fixed error exactly one half",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Total boundedness is missing in the complete real line",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Geometric tails and power profiles benchmarked",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Links Chapter 7 tightness and Chapter 8 path topology",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "One threshold for all points versus point-dependent thresholds",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Explicit positive index and relative domain",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "Both controls vary mathematical indices",
+          "evidence": "simulation-inventory.json"
         },
         "P11": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "No simulation clock",
+          "evidence": "simulation-inventory.json"
         },
         "P12": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact tail and supremum errors",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Connects scalar estimates to uniform path analysis",
+          "evidence": "batch-pd/APPENDICES.md"
         }
       }
     },
@@ -2148,43 +2174,69 @@
       "unit": "appB",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Least-square prediction motivates projection",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "From integral norms and completeness to orthogonality and representation",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Best constant is the expectation",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Expanding around the mean gives the Pythagorean identity",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Existing closed-subspace counterexample retained",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact integral norm and diagonal projection benchmarked",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Links Chapter 5 density proof and Chapter 12 isometry extension",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "A residual orthogonal to the subspace identifies the minimizer",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Real square-integrable variables and constants specified",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "Both controls vary geometric or norm parameters",
+          "evidence": "simulation-inventory.json"
         },
         "P11": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "No simulation clock",
+          "evidence": "simulation-inventory.json"
         },
         "P12": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Analytic norm, projection and orthogonality",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Links minimization, representation and probability",
+          "evidence": "batch-pd/APPENDICES.md"
         }
       }
     },
@@ -2192,43 +2244,69 @@
       "unit": "appC",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Contraction and invariance explain local time restriction",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Fixed-point principle to ODEs, stability and continuation",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Compare Picard images of two inputs",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Integrating the Lipschitz bound gives hL",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Displacement and contraction bounds have separate roles",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact partial sums versus exponential benchmark",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Links Chapter 14 stochastic Picard argument",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Distinguishes contraction within a set from preservation of the set",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Graphs must stay in the Lipschitz rectangle",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "Iterate index at fixed domain",
+          "evidence": "simulation-inventory.json"
         },
         "P11": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "No simulation clock",
+          "evidence": "simulation-inventory.json"
         },
         "P12": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Partial sums approximate an exact exponential",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Connects iteration, stability and maximal solution",
+          "evidence": "batch-pd/APPENDICES.md"
         }
       }
     },
@@ -2236,43 +2314,69 @@
       "unit": "appD",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Boundary conditions determine PDE problem and solution class",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "From Dirichlet modes to maximum principles and Gaussian convolution",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Gaussian displacement identifies the whole-line kernel",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Variance matches twice diffusivity times time",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Boundary Green kernel integrates occupation only before exit",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Heat mode amplitude and squared norm benchmarked",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Links Chapter 19 heat representation and Chapter 21 Poisson occupation",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Whole-line heat kernel and bounded-domain Green kernel serve distinct equations",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "States the Brownian scaling and diffusivity convention",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Automatic playback added to d-mode",
+          "evidence": "batch-pd/playback.log"
         },
         "P11": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Zero reset, pause/resume, reduced motion, keyboard and deterministic replay",
+          "evidence": "batch-pd/playback.log"
         },
         "P12": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Analytic sine mode and norm evaluated numerically by the figure",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Connects deterministic uniqueness to stochastic representations",
+          "evidence": "batch-pd/APPENDICES.md"
         }
       }
     },
@@ -2280,43 +2384,69 @@
       "unit": "appE",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Separates approximation bias from sampling error",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "From sampling law to uncertainty, bias and reproducibility",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "One-cell approximation to the square on the unit interval",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Compare one quarter with one third for exact bias",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Increasing independent sample count does not change the approximation target",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Seeded Monte Carlo prefixes and exact reference benchmarked",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Links Chapter 19 endpoint experiment",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Direct law sampling removes the time-stepping error but retains statistical error",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Explicit target, interval, integrand and sample model",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "Sample size and seed controls",
+          "evidence": "simulation-inventory.json"
         },
         "P11": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "No simulation clock",
+          "evidence": "simulation-inventory.json"
         },
         "P12": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Seeded averages and theoretical sampling variance distinguished",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Supports numerical tests and model interpretation",
+          "evidence": "batch-pd/APPENDICES.md"
         }
       }
     },
@@ -2324,43 +2454,69 @@
       "unit": "appF",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Explains why reflection is useful at the last-zero threshold",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Local-time conventions to first passage and positive occupation",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Mean occupation follows directly from symmetry",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Tonelli integrates Brownian sign probability",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "A mean does not determine the law; fixed-level occupation has a normalization",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact arcsine CDF benchmarked",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Links Chapters 10, 11 and 13",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Time of an extremum and occupation duration require different arguments",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "States positive horizon and scopes local-time convention",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "Slider selects a CDF argument",
+          "evidence": "simulation-inventory.json"
         },
         "P11": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "No simulation clock",
+          "evidence": "simulation-inventory.json"
         },
         "P12": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact law, independent of any replay",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Relates reflection and Itô calculus to path functionals",
+          "evidence": "batch-pd/APPENDICES.md"
         }
       }
     },
@@ -2368,43 +2524,69 @@
       "unit": "appG",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Navigation starts with the reader’s mathematical question",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Foundations, calculus, applications, then collisions",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Generator comparison requires the operator domain",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "Symbol registry contains no derivations",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Recurring letters depend on reference measure, domain and normalization",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "Registry has no visualization",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "40 validated links covering all 30 chapters",
+          "evidence": "batch-pd/registry.json"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Local conventions and conventional aliases distinguished",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Explicit domain and reference-measure cues added",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "Registry has no simulation",
+          "evidence": "simulation-inventory.json"
         },
         "P11": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "No simulation clock",
+          "evidence": "simulation-inventory.json"
         },
         "P12": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "Registry has no visualization",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Helps locate definitions and compare hypotheses",
+          "evidence": "batch-pd/APPENDICES.md"
         }
       }
     },
@@ -2412,43 +2594,69 @@
       "unit": "appH",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Endpoint comparison identifies where numerical errors enter",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Seed contract to algorithms and error estimates",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Constant-coefficient Euler endpoint is exact under ideal Gaussian increments",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Summing the increments gives the exact endpoint",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "State-dependent estimates use explicit Chapter 16 hypotheses",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Unsigned oracle, deterministic reset and replay benchmarked",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Links Chapter 16 strong error theorem and Chapter 30 recursion",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Separates law sampling, stepping, finite-sample estimation and arithmetic",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact endpoint claim qualified by ideal inputs",
+          "evidence": "batch-pd/APPENDICES.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "Seeded draw count is a discrete prefix selection",
+          "evidence": "simulation-inventory.json"
         },
         "P11": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "No elapsed-time simulation",
+          "evidence": "simulation-inventory.json"
         },
         "P12": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Seed replay is deterministic; ideal uniform mean is a reference",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Relates mathematical accuracy to reproducible computational checks",
+          "evidence": "batch-pd/APPENDICES.md"
         }
       }
     }

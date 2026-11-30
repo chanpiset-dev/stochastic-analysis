@@ -1,0 +1,6 @@
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B /workspace/work/github-academic-recovery/audits/global-review/batch-d/check_registry.py /tmp/stochastic-pd.oXw8GXI4 /workspace/work/github-academic-recovery/audits/pedagogical-review/batch-pd/registry.json
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+v24.22.3
+Checked 40 registry targets against the current manuscript sections of all 30 chapters.
+Exit code: 0

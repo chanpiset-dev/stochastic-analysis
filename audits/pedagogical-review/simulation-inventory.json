@@ -1468,7 +1468,7 @@
     "unit": "appA",
     "figure": "figure-a1",
     "purpose": "Figure A.1 — Geometric partial sums and their limit",
-    "classification": "provisional static illustration or parameter exploration",
+    "classification": "static mathematical parameter exploration",
     "declared_control_labels": [
       "Final partial-sum index \\(n\\)"
     ],
@@ -1483,14 +1483,14 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Confirm classification during the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "None. Parameter, convergence index, or draw count is not physical time.",
+    "validation": "Passed at all four widths in targeted tests and routed reader."
   },
   {
     "unit": "appA",
     "figure": "figure-a2",
     "purpose": "Figure A.2 — The same powers on two intervals",
-    "classification": "provisional static illustration or parameter exploration",
+    "classification": "static mathematical parameter exploration",
     "declared_control_labels": [
       "Power \\(n\\)"
     ],
@@ -1505,14 +1505,14 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Confirm classification during the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "None. Parameter, convergence index, or draw count is not physical time.",
+    "validation": "Passed at all four widths in targeted tests and routed reader."
   },
   {
     "unit": "appB",
     "figure": "b-norm",
     "purpose": "Figure B.1 — Integral norms of the identity function",
-    "classification": "provisional static illustration or parameter exploration",
+    "classification": "static mathematical parameter exploration",
     "declared_control_labels": [
       "Exponent"
     ],
@@ -1527,14 +1527,14 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Confirm classification during the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "None. Parameter, convergence index, or draw count is not physical time.",
+    "validation": "Passed at all four widths in targeted tests and routed reader."
   },
   {
     "unit": "appB",
     "figure": "b-projection",
     "purpose": "Figure B.2 — Orthogonal projection onto the diagonal",
-    "classification": "provisional static illustration or parameter exploration",
+    "classification": "static mathematical parameter exploration",
     "declared_control_labels": [
       "Vertical coordinate of the point"
     ],
@@ -1549,14 +1549,14 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Confirm classification during the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "None. Parameter, convergence index, or draw count is not physical time.",
+    "validation": "Passed at all four widths in targeted tests and routed reader."
   },
   {
     "unit": "appC",
     "figure": "figure-c1",
     "purpose": "Figure C.1 — Picard iterates for the exponential solution",
-    "classification": "provisional static illustration or parameter exploration",
+    "classification": "static mathematical parameter exploration",
     "declared_control_labels": [
       "Iteration index \\(n\\)"
     ],
@@ -1571,17 +1571,20 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Confirm classification during the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "None. Parameter, convergence index, or draw count is not physical time.",
+    "validation": "Passed at all four widths in targeted tests and routed reader."
   },
   {
     "unit": "appD",
     "figure": "d-mode",
     "purpose": "Figure D.1 — Decay of a single Dirichlet heat mode",
-    "classification": "possible time-dependent visualization",
+    "classification": "time-dependent analytic heat mode",
     "declared_control_labels": [
       "Mode number \\(n\\)",
-      "Time \\(t\\)"
+      "Time \\(t\\)",
+      "Play",
+      "Pause",
+      "Reset"
     ],
     "input_attributes": [
       {
@@ -1602,14 +1605,14 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "Added shared Play, Pause and Reset with visible time, seek and reduced motion.",
+    "validation": "Passed at all four widths in targeted tests and routed reader. Automatic playback and zero-time reset passed controlled-clock checks."
   },
   {
     "unit": "appE",
     "figure": "e-monte-carlo",
     "purpose": "Figure E.1 — Seeded Monte Carlo estimates of the uniform mean",
-    "classification": "provisional static illustration or parameter exploration",
+    "classification": "static mathematical parameter exploration",
     "declared_control_labels": [
       "Sample size \\(n\\)",
       "11",
@@ -1634,14 +1637,14 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Confirm classification during the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "None. Parameter, convergence index, or draw count is not physical time.",
+    "validation": "Passed at all four widths in targeted tests and routed reader."
   },
   {
     "unit": "appF",
     "figure": "appf-arcsine",
     "purpose": "Figure F.1 — Positive occupation distribution",
-    "classification": "provisional static illustration or parameter exploration",
+    "classification": "static mathematical parameter exploration",
     "declared_control_labels": [
       "Threshold in hundredths"
     ],
@@ -1656,14 +1659,14 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Confirm classification during the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "None. Parameter, convergence index, or draw count is not physical time.",
+    "validation": "Passed at all four widths in targeted tests and routed reader."
   },
   {
     "unit": "appH",
     "figure": "apph-replay",
     "purpose": "Figure H.1 — Replay the uniform stream",
-    "classification": "provisional static illustration or parameter exploration",
+    "classification": "static mathematical parameter exploration",
     "declared_control_labels": [
       "Seed",
       "Draw count",
@@ -1688,7 +1691,7 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Confirm classification during the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "None. Parameter, convergence index, or draw count is not physical time.",
+    "validation": "Passed at all four widths in targeted tests and routed reader."
   }
 ]

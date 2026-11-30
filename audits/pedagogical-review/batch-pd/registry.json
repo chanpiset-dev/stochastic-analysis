@@ -1,0 +1,322 @@
+[
+  {
+    "symbol": "\\(\\mathcal F,\\mathcal A\\) — Sigma-algebras",
+    "target_href": "../../chapters/01-measure-theory/index.html#sigma",
+    "source": "src/chapters/01.html",
+    "section": "1.2 Sigma-algebras",
+    "previous_section": "1.2 Sigma-algebras",
+    "source_sha256": "e13fa6ff5c265b93ff326857a103a6a72b2ac6304dd0405059ab73baceaad325"
+  },
+  {
+    "symbol": "\\(\\mu\\) — Measure",
+    "target_href": "../../chapters/01-measure-theory/index.html#measure",
+    "source": "src/chapters/01.html",
+    "section": "1.4 Measures and continuity",
+    "previous_section": "1.4 Measures and continuity",
+    "source_sha256": "e13fa6ff5c265b93ff326857a103a6a72b2ac6304dd0405059ab73baceaad325"
+  },
+  {
+    "symbol": "\\(\\int f\\,d\\mu\\) — Lebesgue integral",
+    "target_href": "../../chapters/02-lebesgue-integration/index.html#signed-integral",
+    "source": "src/chapters/02.html",
+    "section": "2.3 Signed functions and dominated convergence",
+    "previous_section": "2.3 Signed functions and dominated convergence",
+    "source_sha256": "6912f7f2b39966c0dc30f7818e416d0b7cc4d3689468150c502305452b14a86e"
+  },
+  {
+    "symbol": "\\(\\Omega,\\mathbb P,X\\) — Probability space and random variable",
+    "target_href": "../../chapters/03-probability-spaces/index.html#laws",
+    "source": "src/chapters/03.html",
+    "section": "3.1 Outcomes, random variables and laws",
+    "previous_section": "3.1 Outcomes, random variables and laws",
+    "source_sha256": "c1ff0076d0a35349130635eec9014a9a80f33094696eb7d44af3610eca2125fa"
+  },
+  {
+    "symbol": "\\(F_X\\) — Distribution function",
+    "target_href": "../../chapters/03-probability-spaces/index.html#cdf",
+    "source": "src/chapters/03.html",
+    "section": "3.2 Cumulative distribution functions",
+    "previous_section": "3.2 Cumulative distribution functions",
+    "source_sha256": "c1ff0076d0a35349130635eec9014a9a80f33094696eb7d44af3610eca2125fa"
+  },
+  {
+    "symbol": "\\(\\mathbb E,\\operatorname{Var},\\operatorname{Cov}\\) — Moments",
+    "target_href": "../../chapters/03-probability-spaces/index.html#moments",
+    "source": "src/chapters/03.html",
+    "section": "3.3 Moments and covariance",
+    "previous_section": "3.3 Moments and covariance",
+    "source_sha256": "c1ff0076d0a35349130635eec9014a9a80f33094696eb7d44af3610eca2125fa"
+  },
+  {
+    "symbol": "\\(N(m,\\Sigma)\\) — Gaussian law",
+    "target_href": "../../chapters/03-probability-spaces/index.html#gaussian",
+    "source": "src/chapters/03.html",
+    "section": "3.5 Gaussian vectors",
+    "previous_section": "3.5 Gaussian vectors",
+    "source_sha256": "c1ff0076d0a35349130635eec9014a9a80f33094696eb7d44af3610eca2125fa"
+  },
+  {
+    "symbol": "\\(\\xrightarrow{\\mathbb P},\\xrightarrow{d},\\xrightarrow{L^p}\\) — Convergence in probability, in law and in \\(L^p\\)",
+    "target_href": "../../chapters/04-modes-of-convergence/index.html#modes",
+    "source": "src/chapters/04.html",
+    "section": "4.1 Four ways to converge",
+    "previous_section": "4.1 Four ways to converge",
+    "source_sha256": "f5ab5f597cdc51e2615896bdb8531d51e77146b75bd7cba8881e477ed282b7f9"
+  },
+  {
+    "symbol": "\\(d\\nu/d\\mu\\) — Radon–Nikodym density",
+    "target_href": "../../chapters/05-conditional-expectation/index.html#radon-nikodym",
+    "source": "src/chapters/05.html",
+    "section": "5.1 Densities of measures",
+    "previous_section": "5.1 Densities of measures",
+    "source_sha256": "b0507d5a9e64fdff081eea2e60ab5cfbac2d21f4404bda36306100e51db2b278"
+  },
+  {
+    "symbol": "\\(\\mathbb E[X\\mid\\mathcal G]\\) — Conditional expectation",
+    "target_href": "../../chapters/05-conditional-expectation/index.html#definition",
+    "source": "src/chapters/05.html",
+    "section": "5.2 Conditioning on a sigma-algebra",
+    "previous_section": "5.2 Conditioning on a sigma-algebra",
+    "source_sha256": "b0507d5a9e64fdff081eea2e60ab5cfbac2d21f4404bda36306100e51db2b278"
+  },
+  {
+    "symbol": "\\((X_t),\\mathcal F_t\\) — Process and filtration",
+    "target_href": "../../chapters/06-processes-and-martingales/index.html#processes",
+    "source": "src/chapters/06.html",
+    "section": "6.1 Processes and their finite-dimensional laws",
+    "previous_section": "6.1 Processes and their finite-dimensional laws",
+    "source_sha256": "5bec421572a4460b7dde87f1c0232c4fabbd01f7a14066ac785bbf5be3830557"
+  },
+  {
+    "symbol": "\\(M_t\\) — Martingale",
+    "target_href": "../../chapters/06-processes-and-martingales/index.html#martingales",
+    "source": "src/chapters/06.html",
+    "section": "6.2 Martingales and predictable increments",
+    "previous_section": "6.2 Martingales and predictable increments",
+    "source_sha256": "5bec421572a4460b7dde87f1c0232c4fabbd01f7a14066ac785bbf5be3830557"
+  },
+  {
+    "symbol": "\\(\\tau\\) — Stopping time",
+    "target_href": "../../chapters/06-processes-and-martingales/index.html#stopping",
+    "source": "src/chapters/06.html",
+    "section": "6.3 Stopping and optional sampling",
+    "previous_section": "6.3 Stopping and optional sampling",
+    "source_sha256": "5bec421572a4460b7dde87f1c0232c4fabbd01f7a14066ac785bbf5be3830557"
+  },
+  {
+    "symbol": "\\(S_n\\) — Random walk",
+    "target_href": "../../chapters/07-random-walks/index.html#walk-law",
+    "source": "src/chapters/07.html",
+    "section": "7.1 Exact laws of a simple symmetric walk",
+    "previous_section": "7.1 Exact laws of a simple symmetric walk",
+    "source_sha256": "c959ac79a631b7677396197d85cacf5f6f32b13a8a664e3c773088abfaba3ba6"
+  },
+  {
+    "symbol": "\\(B_t\\) — Brownian motion",
+    "target_href": "../../chapters/08-brownian-construction/index.html#continuous-version",
+    "source": "src/chapters/08.html",
+    "section": "8.2 A continuous version",
+    "previous_section": "8.2 A continuous version",
+    "source_sha256": "a3aee02b2c5ed037b863c99432a24562c211f6b405cf4a6730033620fb400b5b"
+  },
+  {
+    "symbol": "\\(B_t-tB_1\\) — Bridge on unit interval",
+    "target_href": "../../chapters/08-brownian-construction/index.html#bridge",
+    "source": "src/chapters/08.html",
+    "section": "8.4 The Brownian bridge",
+    "previous_section": "8.4 The Brownian bridge",
+    "source_sha256": "a3aee02b2c5ed037b863c99432a24562c211f6b405cf4a6730033620fb400b5b"
+  },
+  {
+    "symbol": "\\(Q_\\pi\\) — Sum of squared increments along a partition",
+    "target_href": "../../chapters/09-path-regularity/index.html#quadratic-variation",
+    "source": "src/chapters/09.html",
+    "section": "9.4 Quadratic variation and total variation",
+    "previous_section": "9.4 Quadratic variation and total variation",
+    "source_sha256": "33658ccb138ff54b0519b305336055b173f1bace54d7d214195a53374cee0ca3"
+  },
+  {
+    "symbol": "\\(B_{\\tau+t}-B_\\tau\\) — Restarted increments",
+    "target_href": "../../chapters/10-markov-properties/index.html#strong-markov",
+    "source": "src/chapters/10.html",
+    "section": "10.2 Restarting at a stopping time",
+    "previous_section": "10.2 Restarting at a stopping time",
+    "source_sha256": "27c9d1aaed5dd4fcb51acba781d6d7570289838977c00094a3d6d211bab0c01f"
+  },
+  {
+    "symbol": "\\(L_t(a), L_t^a\\) — Local time at level \\(a\\)",
+    "target_href": "../../chapters/11-brownian-martingales/index.html#occupation",
+    "source": "src/chapters/11.html",
+    "section": "11.3 Occupation averages and the local time limit",
+    "previous_section": "11.3 Occupation averages and the local time limit",
+    "source_sha256": "a3f079303800498f5e0b1764dab826648b9dca7b595f92157c1bd33f718ef5ab"
+  },
+  {
+    "symbol": "\\(I_t(H)=\\int_0^t H_u\\,dB_u\\) — Itô integral",
+    "target_href": "../../chapters/12-stochastic-integration/index.html#extension",
+    "source": "src/chapters/12.html",
+    "section": "12.3 Extension to continuous integral paths",
+    "previous_section": "12.3 Extension to continuous integral paths",
+    "source_sha256": "cb6342c08728c1ef9df152e72196d80869203fd57c5e51b6cec5ba7af76b898c"
+  },
+  {
+    "symbol": "\\([X,Y]_t\\) — Covariation",
+    "target_href": "../../chapters/13-ito-formula/index.html#ito-processes",
+    "source": "src/chapters/13.html",
+    "section": "13.1 Itô processes and covariation",
+    "previous_section": "13.1 Itô processes and covariation",
+    "source_sha256": "6826ee7e4d5a7c3fd2cf818c9f8e69256ec317f715947cff3b7c69b2dd57724b"
+  },
+  {
+    "symbol": "\\(b,\\sigma,X_t\\) — SDE coefficients and solution",
+    "target_href": "../../chapters/14-sde-theory/index.html#solutions",
+    "source": "src/chapters/14.html",
+    "section": "14.1 Strong and weak solutions",
+    "previous_section": "14.1 Strong and weak solutions",
+    "source_sha256": "3de87914a142dcebced8213cd8c03375d57037b6df6e5d444618d99601cddaff"
+  },
+  {
+    "symbol": "\\(X_t\\) — Ornstein–Uhlenbeck process",
+    "target_href": "../../chapters/15-classical-sdes/index.html#ou",
+    "source": "src/chapters/15.html",
+    "section": "15.3 Ornstein–Uhlenbeck diffusion",
+    "previous_section": "15.3 Ornstein–Uhlenbeck diffusion",
+    "source_sha256": "f7503ba2ba1fad695f77c51734153d69685ab68b332edd6d4b54d0f51165b4f8"
+  },
+  {
+    "symbol": "\\(h,\\Delta W\\) — Time step and noise increment",
+    "target_href": "../../chapters/16-numerical-sdes/index.html#schemes",
+    "source": "src/chapters/16.html",
+    "section": "16.1 Coupling a scheme to the equation",
+    "previous_section": "16.1 Coupling a scheme to the equation",
+    "source_sha256": "af97572a8d5811dec6fb16bfcf245382c93a45f5f5b6a1b06bdb5058762e4a1d"
+  },
+  {
+    "symbol": "\\(\\mathbb Q\\) — Changed probability measure",
+    "target_href": "../../chapters/17-measure-changes/index.html#girsanov",
+    "source": "src/chapters/17.html",
+    "section": "17.2 A change of Brownian drift",
+    "previous_section": "17.2 A change of Brownian drift",
+    "source_sha256": "bea939fcb8001c920a362d9e0de2f5087dd2276931565113c38ecd5e4b81880c"
+  },
+  {
+    "symbol": "\\(P_t\\) — Transition semigroup",
+    "target_href": "../../chapters/18-markov-semigroups/index.html#kernels",
+    "source": "src/chapters/18.html",
+    "section": "18.1 Transition kernels and the Markov property",
+    "previous_section": "18.1 Transition kernels and the Markov property",
+    "source_sha256": "973439a65b99d220a36af33947f9e793eaaf4192b6e9e57b0ecfe206565adb73"
+  },
+  {
+    "symbol": "\\(A,L\\) — Norm generator and its differential expression",
+    "target_href": "../../chapters/18-markov-semigroups/index.html#generator",
+    "source": "src/chapters/18.html",
+    "section": "18.3 Generator and Dynkin's identity",
+    "previous_section": "18.3 Generator and Dynkin's identity",
+    "source_sha256": "973439a65b99d220a36af33947f9e793eaaf4192b6e9e57b0ecfe206565adb73"
+  },
+  {
+    "symbol": "\\(G_D(t,x)\\) — Whole-space heat kernel",
+    "target_href": "../../chapters/19-heat-equation/index.html#s2",
+    "source": "src/chapters/19.html",
+    "section": "19.2 The heat kernel",
+    "previous_section": "19.2 The heat kernel",
+    "source_sha256": "799dcf6fbada2c0f84dc7ed6ee575a3400d963c3cbf5fa680970b03e500ae2d1"
+  },
+  {
+    "symbol": "\\(L^*,J\\) — Adjoint and probability current",
+    "target_href": "../../chapters/20-kolmogorov-equations/index.html#ch20-adjoint",
+    "source": "src/chapters/20.html",
+    "section": "20.4 The adjoint and probability current",
+    "previous_section": "20.4 The adjoint and probability current",
+    "source_sha256": "ff52c8a64c359ccd410970a857fe4e7b3d4665721ed876c6317776a2302e3902"
+  },
+  {
+    "symbol": "\\(\\tau\\) — Exit time",
+    "target_href": "../../chapters/21-elliptic-boundary/index.html#ch21-exit",
+    "source": "src/chapters/21.html",
+    "section": "21.1 Stopping Brownian motion at a boundary",
+    "previous_section": "21.1 Stopping Brownian motion at a boundary",
+    "source_sha256": "10fa18659748d23b3f3b0e5217290578ccc54d43df34d496f78afea9350c6b45"
+  },
+  {
+    "symbol": "\\(G_D(x,y)\\) — Dirichlet Green kernel on an interval",
+    "target_href": "../../chapters/21-elliptic-boundary/index.html#ch21-green",
+    "source": "src/chapters/21.html",
+    "section": "21.3 Poisson's equation and occupation time",
+    "previous_section": "21.3 Poisson's equation and occupation time",
+    "source_sha256": "10fa18659748d23b3f3b0e5217290578ccc54d43df34d496f78afea9350c6b45"
+  },
+  {
+    "symbol": "\\(V\\) — Potential",
+    "target_href": "../../chapters/22-feynman-kac/index.html#ch22-setup",
+    "source": "src/chapters/22.html",
+    "section": "22.1 A diffusion with a potential and a source",
+    "previous_section": "22.1 A diffusion with a potential and a source",
+    "source_sha256": "9df01d631fee4cbddbaf6f77c2b818bf14a5c2182b9627a7f191cbd09591e067"
+  },
+  {
+    "symbol": "\\(\\mu\\) — Gibbs probability measure",
+    "target_href": "../../chapters/23-statistical-physics/index.html#ch23-gibbs",
+    "source": "src/chapters/23.html",
+    "section": "23.2 Gibbs equilibrium",
+    "previous_section": "23.2 Gibbs equilibrium",
+    "source_sha256": "e890558d13736676e601ec9d53c0abda6ad43023090407b9ba0e4d76dde91440"
+  },
+  {
+    "symbol": "\\(D\\) — Diffusivity, with noise amplitude \\(\\sqrt{2D}\\)",
+    "target_href": "../../chapters/24-random-transitions/index.html#ch24-exit",
+    "source": "src/chapters/24.html",
+    "section": "24.2 Exact exit probability and time",
+    "previous_section": "24.2 Exact exit probability and time",
+    "source_sha256": "c6f933dcd5153a52cd2eb9c0633de789f9088929c95360426b63afc795e2a9f2"
+  },
+  {
+    "symbol": "\\(Z_t,c\\) — Critical branching process and coefficient",
+    "target_href": "../../chapters/25-population-biology/index.html#ch25-branching",
+    "source": "src/chapters/25.html",
+    "section": "25.4 Critical branching diffusion",
+    "previous_section": "25.4 Critical branching diffusion",
+    "source_sha256": "f281948890780a81be22c72a796418783ad431f2417caf391587b48e1f594357"
+  },
+  {
+    "symbol": "\\(M(t)\\) — Total mass \\(\\int_a^b p(t,x)\\,dx\\) on \\([a,b]\\)",
+    "target_href": "../../chapters/26-biological-transport/index.html#ch26-balance",
+    "source": "src/chapters/26.html",
+    "section": "26.3 Conservation and boundary flux",
+    "previous_section": "26.3 Conservation and boundary flux",
+    "source_sha256": "3c1ce74afe3da72b02697aa059cd0946f67cc6ebbba57fdae36f9e5503f6881b"
+  },
+  {
+    "symbol": "\\(S_k,C_k,D_k\\) — Asset values, account value and discounted values",
+    "target_href": "../../chapters/27-market-models/index.html#discounting",
+    "source": "src/chapters/27.html",
+    "section": "27.1 Discounted processes in a filtered model",
+    "previous_section": "27.1 Discounted processes in a filtered model",
+    "source_sha256": "262f436168babca8aae1d8dc613eea6b8202268315d772eaea05342ae2a8b507"
+  },
+  {
+    "symbol": "\\(A,h,q,p,g\\) — Payoff matrix, holdings, pricing vector, prices and claim",
+    "target_href": "../../chapters/28-arbitrage-and-replication/index.html#linear-pricing",
+    "source": "src/chapters/28.html",
+    "section": "28.1 Finite-state replication",
+    "previous_section": "28.1 Finite-state replication",
+    "source_sha256": "39ecf158008d85f88a52107a1eb703328e3cc0317295bb42e48053da26930cc9"
+  },
+  {
+    "symbol": "\\(u(t,s),r,\\sigma\\) — Value function, rate and volatility",
+    "target_href": "../../chapters/29-black-scholes-theory/index.html#pricing-pde",
+    "source": "src/chapters/29.html",
+    "section": "29.1 A terminal-value equation",
+    "previous_section": "29.1 A terminal-value equation",
+    "source_sha256": "27c2e6d035008d1c4fdef0e89bac3aa53af3a6d9eb24fb78ef84a0e438e15016"
+  },
+  {
+    "symbol": "\\(U_k,Y_k\\) — Stopping envelope and reward",
+    "target_href": "../../chapters/30-advanced-pricing-and-limitations/index.html#stopping",
+    "source": "src/chapters/30.html",
+    "section": "30.1 Finite-horizon stopping",
+    "previous_section": "30.1 Finite-horizon stopping",
+    "source_sha256": "799dc9a2c65e08def96101484d8885c1e5edf3f469cc3198283ffe265f592d12"
+  }
+]

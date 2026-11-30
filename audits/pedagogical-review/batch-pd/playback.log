@@ -1,0 +1,9 @@
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B /workspace/work/github-academic-recovery/audits/pedagogical-review/batch-pd/check_playback.py /tmp/stochastic-pd.oXw8GXI4
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+v24.22.3
+{"figure": "d-mode", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "d-mode", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "d-mode", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "d-mode", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+Exit code: 0

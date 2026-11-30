@@ -60,6 +60,8 @@
 
 <section id="compactness">
 <h2>A.2 Compactness in metric spaces</h2>
+<p>Completeness controls Cauchy sequences. Compactness additionally gives convergent subsequences of arbitrary sequences in the set. For example, <span class="inline-math">\(\mathbb R\)</span> is complete, but the integers <span class="inline-math">\(1,2,\ldots\)</span> have pairwise distance at least one and admit no convergent subsequence. The missing ingredient is total boundedness. On a space of paths, <a href="../../chapters/07-random-walks/index.html#tightness">Chapter 7</a> controls oscillations to obtain compact sets for the uniform metric.</p>
+
 <div class="definition">
 <h3 id="result-A-7">Definition A.7 — Compactness and total boundedness</h3>
 <p>A subset <span class="inline-math">\(K\)</span> of a metric space <span class="inline-math">\((X,d)\)</span> is compact if every family of relatively open subsets of <span class="inline-math">\(K\)</span> whose union contains <span class="inline-math">\(K\)</span> has a finite subfamily whose union contains <span class="inline-math">\(K\)</span>. It is sequentially compact if every sequence in <span class="inline-math">\(K\)</span> has a subsequence converging to an element of <span class="inline-math">\(K\)</span>. It is totally bounded if, for each <span class="inline-math">\(r&gt;0\)</span>, finitely many balls <span class="inline-math">\(B_K(x,r)=\{y\in K:d(x,y)&lt;r\}\)</span> with centers <span class="inline-math">\(x\in K\)</span> cover it.</p>
@@ -92,6 +94,8 @@
 
 <section id="uniform">
 <h2>A.3 Uniform convergence and completeness of functions</h2>
+<p>To test the order of the quantifiers, take <span class="inline-math">\(f_n(x)=x^n\)</span> on <span class="inline-math">\([0,1]\)</span> and choose <span class="inline-math">\(x_n=2^{-1/n}\)</span>. At each <span class="inline-math">\(x_n&lt;1\)</span>, the pointwise limit is zero, but <span class="inline-math">\(f_n(x_n)=1/2\)</span> for every <span class="inline-math">\(n\ge1\)</span>. A threshold valid at each fixed point cannot control a point chosen after the index. <a href="../../chapters/08-brownian-construction/index.html#continuous-version">Chapter 8</a> uses the uniform norm to compare continuous paths on a whole time interval.</p>
+
 <div class="definition">
 <h3 id="result-A-10">Definition A.10 — Pointwise and uniform limits</h3>
 <p>Let <span class="inline-math">\(S\)</span> be a nonempty set and let <span class="inline-math">\(f_n,f:S\to\mathbb R\)</span>. Pointwise convergence means that for every <span class="inline-math">\(x\in S\)</span> and <span class="inline-math">\(\varepsilon&gt;0\)</span> there is <span class="inline-math">\(N\)</span> such that <span class="inline-math">\(|f_n(x)-f(x)|&lt;\varepsilon\)</span> for <span class="inline-math">\(n\ge N\)</span>. Uniform convergence reverses the order of the point and index quantifiers:
