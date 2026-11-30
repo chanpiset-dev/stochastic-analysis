@@ -4,7 +4,7 @@
 
 Batch 1 validation for Chapter 19 and Chapter 27 is approved and recorded in the official ledger. Batch 2 contains the Chapter 20–22 corrections and targeted validation evidence. See [the Batch 2 report](../integration-batch2/REPORT.md) and [its evidence index](../integration-batch2/evidence.json).
 
-The official ledger has 52 unfinished integration prerequisites. Review the [12-entry Batch 2 proposal](../integration-batch2/ledger-proposal.json) before applying it. If approved and applied, 40 prerequisites remain and the scheduler prioritizes `part4-preview`. Hosted CI, actual preview deployment, physical-device checks, and publication approval remain open. Preview deployment requires separate authorization.
+All 12 Batch 2 entries are accepted and recorded. The ledger has 40 unfinished integration prerequisites. The scheduler prioritizes `part4-preview`, whose evidence is under [Part IV integration](../part4-integration/). Require current hosted CI, an exact-source preview deployment, and hosted navigation and rendering evidence before closing that task. Track physical-device testing separately.
 
 ## Historical recovery checkpoint
 

@@ -1,0 +1,23 @@
+{
+  "source": "e090f9094b09174826d5cd1cbda64efe47dbd758",
+  "before": 52,
+  "after": 40,
+  "accepted": [
+    "ch20-manuscript",
+    "ch20-review",
+    "ch20-implement",
+    "ch20-validate",
+    "ch21-manuscript",
+    "ch21-review",
+    "ch21-implement",
+    "ch21-validate",
+    "ch22-manuscript",
+    "ch22-review",
+    "ch22-implement",
+    "ch22-validate"
+  ],
+  "ledger_sha256": "2742ab99c0b962457d204de1728717124199ec064ac77bf4401115e67c377786",
+  "batch_evidence_sha256": "6dc0e47f0492411f2076f51442554411921ecfa075dbc4f94c3fc152ef8a1fe3",
+  "verified_inputs": 20,
+  "verified_artifacts": 38
+}

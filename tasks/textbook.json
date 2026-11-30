@@ -1059,8 +1059,9 @@
         "infrastructure",
         "ch19-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "See audits/integration-batch2/ch20-review.md and source hashes in audits/integration-batch2/evidence.json."
     },
     {
       "id": "ch20-review",
@@ -1068,8 +1069,9 @@
       "depends": [
         "ch20-manuscript"
       ],
-      "status": "pending",
-      "description": "Statement-level adversarial review and source verification"
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "See the separate result-level pass in audits/integration-batch2/ch20-review.md and verified mappings in SOURCE_LEDGER.md. Contextual editions remain open where unverified."
     },
     {
       "id": "ch20-implement",
@@ -1077,8 +1079,9 @@
       "depends": [
         "ch20-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "See audits/integration-batch2/structure-results.json and the implementation scope in audits/integration-batch2/REPORT.md."
     },
     {
       "id": "ch20-validate",
@@ -1086,8 +1089,9 @@
       "depends": [
         "ch20-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "See audits/integration-batch2/ch20-unit.log, ch20-routed.json, screenshots, and the source and command bindings in evidence.json. Hosted and device evidence is separate."
     },
     {
       "id": "ch21-manuscript",
@@ -1097,8 +1101,9 @@
         "ch20-validate",
         "ch10-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "See audits/integration-batch2/ch21-review.md and source hashes in audits/integration-batch2/evidence.json."
     },
     {
       "id": "ch21-review",
@@ -1106,8 +1111,9 @@
       "depends": [
         "ch21-manuscript"
       ],
-      "status": "pending",
-      "description": "Statement-level adversarial review and source verification"
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "See the separate result-level pass in audits/integration-batch2/ch21-review.md and verified mappings in SOURCE_LEDGER.md. Contextual editions remain open where unverified."
     },
     {
       "id": "ch21-implement",
@@ -1115,8 +1121,9 @@
       "depends": [
         "ch21-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "See audits/integration-batch2/structure-results.json and the implementation scope in audits/integration-batch2/REPORT.md."
     },
     {
       "id": "ch21-validate",
@@ -1124,8 +1131,9 @@
       "depends": [
         "ch21-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "See audits/integration-batch2/ch21-unit.log, ch21-routed.json, screenshots, and the source and command bindings in evidence.json. Hosted and device evidence is separate."
     },
     {
       "id": "ch22-manuscript",
@@ -1135,8 +1143,9 @@
         "ch21-validate",
         "ch13-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "See audits/integration-batch2/ch22-review.md and source hashes in audits/integration-batch2/evidence.json."
     },
     {
       "id": "ch22-review",
@@ -1144,8 +1153,9 @@
       "depends": [
         "ch22-manuscript"
       ],
-      "status": "pending",
-      "description": "Statement-level adversarial review and source verification"
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "See the separate result-level pass in audits/integration-batch2/ch22-review.md and verified mappings in SOURCE_LEDGER.md. Contextual editions remain open where unverified."
     },
     {
       "id": "ch22-implement",
@@ -1153,8 +1163,9 @@
       "depends": [
         "ch22-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "See audits/integration-batch2/structure-results.json and the implementation scope in audits/integration-batch2/REPORT.md."
     },
     {
       "id": "ch22-validate",
@@ -1162,8 +1173,9 @@
       "depends": [
         "ch22-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "See audits/integration-batch2/ch22-unit.log, ch22-routed.json, screenshots, and the source and command bindings in evidence.json. Hosted and device evidence is separate."
     },
     {
       "id": "ch23-manuscript",

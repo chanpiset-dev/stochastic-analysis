@@ -1,0 +1,18 @@
+{
+  "next": {
+    "id": "part4-preview",
+    "depends": [
+      "ch18-validate",
+      "ch19-validate",
+      "ch20-validate",
+      "ch21-validate",
+      "ch22-validate"
+    ],
+    "status": "pending",
+    "description": "Integrated academic audit, CI and verified preview; continue without approval"
+  },
+  "ready": 4,
+  "complete": 120,
+  "total": 162,
+  "blocked": []
+}
