@@ -1,0 +1,16 @@
+# Batch 5 checkpoint
+
+The starting local and remote recovery SHA was de5143bdd46a2bd86810c3dcaf67f13ca585e87e. Both appendix manuscript tasks had satisfied upstream prerequisites. Appendix G was reviewed and checkpointed before Appendix H validation. The independent recovered reviews matched the original manuscripts. Separate review records cover the retained arguments and the changes.
+
+| Gate | Appendix G | Appendix H |
+| --- | --- | --- |
+| G1 manuscript | Retained the notation registry. Clarified convergence arrows and local aliases, relinked Brownian motion and the Itô integral to their constructions, and clarified kernel, diffusivity, mass and discrete discount notation. | Made the seed and draw domains, exact integer arithmetic, polar Jacobian, autonomous Euler assumptions, fine-grid pairing and arithmetic-error assumptions explicit. |
+| G2 adversarial review and sources | Checked all 40 entries against their source sections and identified their scope and local assumptions. | Rechecked the recurrence and open endpoints, ideal Gaussian change of variables, increment variance, independent-sample error decomposition and numerical tolerances. |
+| G3 implementation | Retained the existing definition-list design and stable registry anchors. The generated route and keyboard navigation worked. | Retained the figure calculation and existing theorem, definition and disclosure design. Styled each associated numeric output and exposed the result as a status. All six internal links and both numbered equation anchors resolved. |
+| G4 validation | The unchanged Appendix G test and all four routed cases passed. All 55 TeX expressions survived HTML generation and rendered correctly. | The unchanged Appendix H test and all four routed cases passed. All 38 TeX expressions survived generation. Both proofs opened, rendered and recollapsed by keyboard. At each width, an independent integer oracle verified all 363 seed/count settings, 11 reset-and-replay sequences and five full-domain seed sequences. |
+
+The isolated build and the unchanged appendix infrastructure fixture passed. The routed cases ran at 1280, 768, 390, and 320 px with zero raw TeX, browser errors or page overflow. The suite verified the figure point coordinates, numeric readouts, zero-draw state and fixed ideal mean. The source ledger distinguishes the in-book proof premises and implementation reference. The logs, screenshots, source hashes and acceptance mapping are saved here. The official ledger, tests and quality gates are byte-identical to the starting checkpoint.
+
+No unresolved Appendix G or H acceptance blocker was found. The unchanged full development gate, hosted validation and physical-device checks remain separate from this targeted batch. The global notation and source reconciliation belongs to global-review.
+
+The guarded proposal contains eight unapplied ledger closures. The official prerequisite count remains nine, and appG-manuscript is still the scheduler's next task. A simulation using the actual scheduler and a disposable ledger gives one remaining prerequisite, global-review, after all eight are accepted. The immediate next action is independent review of the proposal and its evidence, followed by approval before applying any ledger changes.

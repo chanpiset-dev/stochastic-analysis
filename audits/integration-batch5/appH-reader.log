@@ -1,0 +1,10 @@
+Stage /workspace/work/batch5.v43PCO
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
++ python -B /workspace/work/github-academic-recovery/audits/integration-batch5/check_reader.py /workspace/work/batch5.v43PCO /workspace/work/github-academic-recovery/audits/integration-batch5 H
+{'appendix': 'H', 'formulas': 38, 'result_titles': ['Definition H.1 — Seed contract', 'Proposition H.2 — Exact replay and open interval', 'Proposition H.3 — Separating errors'], 'equation_tags': ['H.1', 'H.2'], 'checked_links': 6}
+{'width': 1280, 'chromium': '156.0.8078.79', 'expanded_and_recollapsed': 2, 'formulas': 38, 'raw_tex': [], 'browser_errors': [], 'figure_states': 363, 'reset_replays': 11, 'full_domain_edge_sequences': 5}
+{'width': 768, 'chromium': '156.0.8078.79', 'expanded_and_recollapsed': 2, 'formulas': 38, 'raw_tex': [], 'browser_errors': [], 'figure_states': 363, 'reset_replays': 11, 'full_domain_edge_sequences': 5}
+{'width': 390, 'chromium': '156.0.8078.79', 'expanded_and_recollapsed': 2, 'formulas': 38, 'raw_tex': [], 'browser_errors': [], 'figure_states': 363, 'reset_replays': 11, 'full_domain_edge_sequences': 5}
+{'width': 320, 'chromium': '156.0.8078.79', 'expanded_and_recollapsed': 2, 'formulas': 38, 'raw_tex': [], 'browser_errors': [], 'figure_states': 363, 'reset_replays': 11, 'full_domain_edge_sequences': 5}
+Exit code: 0

@@ -1,0 +1,46 @@
+[
+  {
+    "width": 1280,
+    "chromium": "156.0.8078.79",
+    "expanded_and_recollapsed": 2,
+    "formulas": 38,
+    "raw_tex": [],
+    "browser_errors": [],
+    "figure_states": 363,
+    "reset_replays": 11,
+    "full_domain_edge_sequences": 5
+  },
+  {
+    "width": 768,
+    "chromium": "156.0.8078.79",
+    "expanded_and_recollapsed": 2,
+    "formulas": 38,
+    "raw_tex": [],
+    "browser_errors": [],
+    "figure_states": 363,
+    "reset_replays": 11,
+    "full_domain_edge_sequences": 5
+  },
+  {
+    "width": 390,
+    "chromium": "156.0.8078.79",
+    "expanded_and_recollapsed": 2,
+    "formulas": 38,
+    "raw_tex": [],
+    "browser_errors": [],
+    "figure_states": 363,
+    "reset_replays": 11,
+    "full_domain_edge_sequences": 5
+  },
+  {
+    "width": 320,
+    "chromium": "156.0.8078.79",
+    "expanded_and_recollapsed": 2,
+    "formulas": 38,
+    "raw_tex": [],
+    "browser_errors": [],
+    "figure_states": 363,
+    "reset_replays": 11,
+    "full_domain_edge_sequences": 5
+  }
+]

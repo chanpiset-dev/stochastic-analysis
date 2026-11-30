@@ -1,0 +1,52 @@
+{
+  "current": {
+    "next": {
+      "id": "appG-manuscript",
+      "unit": "G",
+      "depends": [
+        "infrastructure",
+        "ch30-validate",
+        "ch26-validate",
+        "appF-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    "ready": 2,
+    "complete": 151,
+    "total": 162,
+    "blocked": []
+  },
+  "projected": {
+    "next": {
+      "id": "global-review",
+      "depends": [
+        "part1-preview",
+        "part2-preview",
+        "part3-preview",
+        "part4-preview",
+        "part5-preview",
+        "part6-preview",
+        "appA-validate",
+        "appC-validate",
+        "appB-validate",
+        "appD-validate",
+        "appE-validate",
+        "appF-validate",
+        "appG-validate",
+        "appH-validate"
+      ],
+      "status": "pending",
+      "description": "Global statement dependencies, bibliography, notation, accessibility and full regression audit"
+    },
+    "ready": 1,
+    "complete": 159,
+    "total": 162,
+    "blocked": []
+  },
+  "current_integration_prerequisites": 9,
+  "projected_integration_prerequisites": 1,
+  "projected_pending_ids": [
+    "global-review"
+  ]
+}

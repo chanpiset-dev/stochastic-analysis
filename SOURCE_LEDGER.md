@@ -234,3 +234,15 @@ The later offline revisions were reconstructed against the preserved in-book pro
 | 22.1–22.7 | Chapter 13 §§13.2–13.3 for Itô and products, Chapter 18 Theorems 18.1–18.2 for weighted-kernel inputs, Theorem 21.6 for compact exhaustion, and Chapter 19 §19.9 for the Fourier benchmark | Original weighted verification, semigroup and counterexample arguments. The stated domain and regularity conditions delimit the claims. |
 
 The contextual Karatzas–Shreve and Evans edition listings in the earlier crosswalk remain bibliographic references. Exact theorem or page correspondence in those books is open. See audits/integration-batch2/ch20-review.md through ch22-review.md for the separate proof reconciliation and limitations.
+
+## Appendices G–H — Batch 5
+
+| Item | Verified in-book inputs and proof status |
+| --- | --- |
+| G.1–G.5 | Forty registry entries map to the exact sections of Chapters 1–30. The definitions and hypotheses reside in those sections. The per-entry targets and source hashes are recorded in audits/integration-batch5/appG-registry.json. |
+| Definition H.1 and Proposition H.2 | The recurrence in assets/scientific.js is the reference implementation. Exact replay, strict endpoints and binary64 representability follow from the unsigned residue and dyadic midpoint calculation proved in the appendix. The ideal normal marginal follows from the displayed polar change of variables and the Gaussian normalization in Chapter 3. |
+| H.2 | Chapter 16 §16.1 supplies the fine-to-coarse increment coupling. The displayed autonomous scalar Euler loop specifies a reference draw order. The finite stopping recursion refers to Theorem 30.1. |
+| Proposition H.3 | Appendix E Theorem E.2 and Proposition E.5 give the independent-sample variance and bias identities. The original derivation in Appendix H combines them. The numerical-error extension uses the triangle inequality in Appendix B Theorem B.3. |
+| H.4–H.5 | The deterministic replay in assets/appendix-h.js supplies the figure. The routed browser test compares it against independent integer arithmetic for all supported settings. |
+
+No external edition or page locator is used as a proof premise for these entries.

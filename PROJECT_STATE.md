@@ -226,3 +226,7 @@ Chapters 28–30 completed targeted academic and technical validation on recover
 ## Part VI recovery checkpoint
 
 All Batch 4 chapter entries and part6-preview are complete. The unchanged local and hosted gates, public preview and browser evidence are recorded in audits/part6-integration/REPORT.md. Nine integration prerequisites remain. The scheduler selects appG-manuscript for the next authorized batch.
+
+## Batch 5 recovery checkpoint
+
+Appendices G and H completed targeted G1–G4 validation. Eight proposed ledger closures await independent review and approval. The official count remains nine. Applying all eight would leave global-review. See audits/integration-batch5/REPORT.md and audits/post-recovery/RESUME.md.

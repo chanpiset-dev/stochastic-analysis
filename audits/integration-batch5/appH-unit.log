@@ -1,0 +1,6 @@
+Stage /workspace/work/batch5.v43PCO
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
++ python -B tests/appendixH.py
+[{"slug": "g-notation", "width": 1280, "math": 55, "errors": 0}, {"slug": "g-notation", "width": 768, "math": 55, "errors": 0}, {"slug": "g-notation", "width": 390, "math": 55, "errors": 0}, {"slug": "g-notation", "width": 320, "math": 55, "errors": 0}, {"slug": "h-algorithms-and-reproducibility", "width": 1280, "math": 38, "errors": 0}, {"slug": "h-algorithms-and-reproducibility", "width": 768, "math": 38, "errors": 0}, {"slug": "h-algorithms-and-reproducibility", "width": 390, "math": 38, "errors": 0}, {"slug": "h-algorithms-and-reproducibility", "width": 320, "math": 38, "errors": 0}]
+Exit code: 0

@@ -1,0 +1,231 @@
+{
+  "ledger": "tasks/textbook.json",
+  "expected_ledger_sha256": "188805e6a958196ad25eada576e3f606ca3e7c79682caaa9eb009cfae6ef4f96",
+  "requires_approval": true,
+  "json_patch": [
+    {
+      "op": "test",
+      "path": "/tasks/145/id",
+      "value": "appG-manuscript"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/145/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/145/depends",
+      "value": [
+        "infrastructure",
+        "ch30-validate",
+        "ch26-validate",
+        "appF-validate"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/145/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/145/evidence",
+      "value": "G1 evidence in audits/integration-batch5/ for appG-manuscript. See acceptance.json and evidence-hashes.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/146/id",
+      "value": "appG-review"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/146/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/146/depends",
+      "value": [
+        "appG-manuscript"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/146/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/146/evidence",
+      "value": "G2 evidence in audits/integration-batch5/ for appG-review. See acceptance.json and evidence-hashes.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/147/id",
+      "value": "appG-implement"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/147/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/147/depends",
+      "value": [
+        "appG-review"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/147/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/147/evidence",
+      "value": "G3 evidence in audits/integration-batch5/ for appG-implement. See acceptance.json and evidence-hashes.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/148/id",
+      "value": "appG-validate"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/148/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/148/depends",
+      "value": [
+        "appG-implement"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/148/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/148/evidence",
+      "value": "G4 evidence in audits/integration-batch5/ for appG-validate. See acceptance.json and evidence-hashes.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/149/id",
+      "value": "appH-manuscript"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/149/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/149/depends",
+      "value": [
+        "infrastructure",
+        "ch30-validate",
+        "ch26-validate",
+        "appE-validate"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/149/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/149/evidence",
+      "value": "G1 evidence in audits/integration-batch5/ for appH-manuscript. See acceptance.json and evidence-hashes.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/150/id",
+      "value": "appH-review"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/150/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/150/depends",
+      "value": [
+        "appH-manuscript"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/150/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/150/evidence",
+      "value": "G2 evidence in audits/integration-batch5/ for appH-review. See acceptance.json and evidence-hashes.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/151/id",
+      "value": "appH-implement"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/151/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/151/depends",
+      "value": [
+        "appH-review"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/151/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/151/evidence",
+      "value": "G3 evidence in audits/integration-batch5/ for appH-implement. See acceptance.json and evidence-hashes.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/152/id",
+      "value": "appH-validate"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/152/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/152/depends",
+      "value": [
+        "appH-implement"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/152/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/152/evidence",
+      "value": "G4 evidence in audits/integration-batch5/ for appH-validate. See acceptance.json and evidence-hashes.json."
+    }
+  ],
+  "projected_remaining": 1,
+  "next_after_approval": "global-review"
+}

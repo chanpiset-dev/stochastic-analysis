@@ -1,0 +1,126 @@
+[
+  {
+    "index": 145,
+    "id": "appG-manuscript",
+    "status": "pending",
+    "depends": [
+      "infrastructure",
+      "ch30-validate",
+      "ch26-validate",
+      "appF-validate"
+    ],
+    "gate": "G1",
+    "criterion": "Write complete original manuscript",
+    "evidence": [
+      "appG-review.md",
+      "src/appendices/g.html"
+    ]
+  },
+  {
+    "index": 146,
+    "id": "appG-review",
+    "status": "pending",
+    "depends": [
+      "appG-manuscript"
+    ],
+    "gate": "G2",
+    "criterion": "Statement-level adversarial review and source verification",
+    "evidence": [
+      "appG-review.md",
+      "appG-registry.json"
+    ]
+  },
+  {
+    "index": 147,
+    "id": "appG-implement",
+    "status": "pending",
+    "depends": [
+      "appG-review"
+    ],
+    "gate": "G3",
+    "criterion": "Implement or preserve approved content and figures",
+    "evidence": [
+      "appG-reader.log",
+      "appG-reader.json"
+    ]
+  },
+  {
+    "index": 148,
+    "id": "appG-validate",
+    "status": "pending",
+    "depends": [
+      "appG-implement"
+    ],
+    "gate": "G4",
+    "criterion": "Execute unit tests and checkpoint",
+    "evidence": [
+      "build.log",
+      "infrastructure-fixture.log",
+      "appG-unit.log",
+      "appG-reader.log",
+      "appG-reader.json"
+    ]
+  },
+  {
+    "index": 149,
+    "id": "appH-manuscript",
+    "status": "pending",
+    "depends": [
+      "infrastructure",
+      "ch30-validate",
+      "ch26-validate",
+      "appE-validate"
+    ],
+    "gate": "G1",
+    "criterion": "Write complete original manuscript",
+    "evidence": [
+      "appH-review.md",
+      "src/appendices/h.html"
+    ]
+  },
+  {
+    "index": 150,
+    "id": "appH-review",
+    "status": "pending",
+    "depends": [
+      "appH-manuscript"
+    ],
+    "gate": "G2",
+    "criterion": "Statement-level adversarial review and source verification",
+    "evidence": [
+      "appH-review.md",
+      "SOURCE_LEDGER.md"
+    ]
+  },
+  {
+    "index": 151,
+    "id": "appH-implement",
+    "status": "pending",
+    "depends": [
+      "appH-review"
+    ],
+    "gate": "G3",
+    "criterion": "Implement or preserve approved content and figures",
+    "evidence": [
+      "appH-reader.log",
+      "appH-reader.json"
+    ]
+  },
+  {
+    "index": 152,
+    "id": "appH-validate",
+    "status": "pending",
+    "depends": [
+      "appH-implement"
+    ],
+    "gate": "G4",
+    "criterion": "Execute unit tests and checkpoint",
+    "evidence": [
+      "build.log",
+      "infrastructure-fixture.log",
+      "appH-unit.log",
+      "appH-reader.log",
+      "appH-reader.json"
+    ]
+  }
+]

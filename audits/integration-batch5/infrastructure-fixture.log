@@ -1,0 +1,7 @@
+Stage /workspace/work/batch5.v43PCO
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
++ python -B tests/appendix_infrastructure.py
+All published chapters and appendices: generic browser checks passed
+Appendix build, contents, references, search index and browser coverage passed
+Exit code: 0
