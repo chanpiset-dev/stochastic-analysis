@@ -704,43 +704,69 @@
       "unit": "ch11",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Time spent in a band motivates occupation density",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Ordinary Gaussian laws to path occupation then spatial density",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Band occupation on a subinterval",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Tonelli expresses mean occupation as an integral of one-time probabilities",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Mean-square control is needed for the random spatial limit",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Seeded grid count and Gaussian occupation benchmark",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Brownian densities and later Itô–Tanaka formula",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Time occupation differs from mass at a fixed time",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Explicit interval and width normalization",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Added playback to Figure 11.1",
+          "evidence": "batch-pb/playback.log"
         },
         "P11": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Quarter-grid horizon, exact replay, zero reset and reduced motion",
+          "evidence": "batch-pb/playback.log"
         },
         "P12": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Left-endpoint grid estimate versus Gaussian model expectation",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Connects martingale properties and path occupation",
+          "evidence": "batch-pb/CHAPTERS.md"
         }
       }
     },
@@ -748,43 +774,69 @@
       "unit": "ch12",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Information at each step changes the resulting integral",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Predictable step integrals to extension and localization",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Compare right and left Brownian weights",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Difference equals the quadratic variation sum",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Future endpoint weights introduce a correction",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Adaptive step-weight figure and exact isometry variance",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Chapter 9 deterministic partition result and Chapter 13 Itô correction",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Predictability has both mathematical and information content",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Specified deterministic partition and mean-square limit",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Added playback to Figure 12.1",
+          "evidence": "batch-pb/playback.log"
         },
         "P11": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Time 0–1, deterministic weighted path and seek",
+          "evidence": "batch-pb/playback.log"
         },
         "P12": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Sample integral versus ensemble variance",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Integrability, approximation and localization follow the step construction",
+          "evidence": "batch-pb/CHAPTERS.md"
         }
       }
     },
@@ -792,43 +844,69 @@
       "unit": "ch13",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Brownian squared increments motivate the Itô correction",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact square identity to Taylor terms and generalized formula",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Single quadratic step",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Linear term becomes an integral and square term survives",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Mixed terms and Taylor remainder use the inherited hypotheses",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Seeded Brownian-square error and its model RMS",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Chapters 9 and 12 and the earlier local-time construction",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Second-order accumulation differs from ordinary calculus",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Explicit single-step identity and mode of convergence",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Added playback to Figure 13.1",
+          "evidence": "batch-pb/playback.log"
         },
         "P11": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Quarter-time grid, preserved refinement, deterministic replay",
+          "evidence": "batch-pb/playback.log"
         },
         "P12": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Seeded correction versus theoretical RMS",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Connects construction to Itô, products and Tanaka",
+          "evidence": "batch-pb/CHAPTERS.md"
         }
       }
     },
@@ -836,43 +914,69 @@
       "unit": "ch14",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Control of entire paths motivates the Picard norm",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Deterministic and stochastic estimates to contraction and localization",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Compare drift and diffusion differences",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Cauchy–Schwarz and Doob plus isometry yield the two bounds",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Lipschitz and short time control contraction",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Synchronous seeded pair and exact difference",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Chapter 12 isometry and Chapter 15 linear examples",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Pathwise uniqueness differs from uniqueness in law",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Explicit expected squared supremum and integrability regime",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Added playback to Figure 14.1",
+          "evidence": "batch-pb/playback.log"
         },
         "P11": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Time 0–1 and exact shared-innovation replay",
+          "evidence": "batch-pb/playback.log"
         },
         "P12": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Same-noise path difference and exact law moments",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Builds existence, uniqueness and coupling from path estimates",
+          "evidence": "batch-pb/CHAPTERS.md"
         }
       }
     },
@@ -880,43 +984,69 @@
       "unit": "ch15",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Past noise weights explain finite limiting variance",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Deterministic integrating factor to Gaussian transitions and stationarity",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "OU with constant noise and arbitrary positive restoring rate",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Integrate the squared exponential kernel",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Positive rate makes infinite-time variance finite",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Six exact-transition seeded paths and pointwise Gaussian band",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Linear SDE construction plus Chapter 20 density example",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Marginal intervals differ from pathwise simultaneous coverage",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Explicit kernel variance and rate assumption",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Added playback to Figure 15.1",
+          "evidence": "batch-pb/playback.log"
         },
         "P11": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Quarter-time grid, retained rate, numerical readouts and deterministic replay",
+          "evidence": "batch-pb/playback.log"
         },
         "P12": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact pointwise moments and illustrative finite path sample",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Connects drift and noise to invariant law",
+          "evidence": "batch-pb/CHAPTERS.md"
         }
       }
     },
@@ -924,43 +1054,69 @@
       "unit": "ch16",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Weak global error needs a propagated local error",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Step operators to fixed-horizon rates",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact versus numerical one-step operators",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Noncommutative telescoping identity",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "One-step bound must hold for the propagated tests",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact endpoint RMS and reference slope",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "SDE coupling and later semigroup interpretation",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Weak observable error differs from strong pathwise coupling",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Specified order and fixed-time scaling",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "Refinement comparison at one fixed horizon",
+          "evidence": "simulation-inventory.json"
         },
         "P11": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "No simulation clock",
+          "evidence": "simulation-inventory.json"
         },
         "P12": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact benchmark versus illustrative slope",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Connects numerical schemes, rates and stability",
+          "evidence": "batch-pb/CHAPTERS.md"
         }
       }
     },
@@ -968,43 +1124,69 @@
       "unit": "ch17",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "A tractable likelihood tilt motivates drift change",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Single-time likelihood to consistent path probabilities",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Complete the Gaussian square",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Derive shifted mean and unit mass",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Path consistency requires a martingale density",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Analytic Gaussian curves and degenerate start",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Gaussian laws and martingale-density construction",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Drift moves while variance is preserved",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Explicit positive time, real tilt and exponent identity",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Added playback to Figure 17.1",
+          "evidence": "batch-pb/playback.log"
         },
         "P11": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Zero point mass, seek and deterministic density replay",
+          "evidence": "batch-pb/playback.log"
         },
         "P12": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact normal laws evaluated on a display grid",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Moves from likelihood to Girsanov and deterministic shifts",
+          "evidence": "batch-pb/CHAPTERS.md"
         }
       }
     },
@@ -1012,43 +1194,69 @@
       "unit": "ch18",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "A short-time Gaussian calculation motivates generators",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Transition laws to Feller space and differential generator",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Cosine under Brownian transitions",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Compute exact expectation and uniform difference quotient",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Cosine lies outside the stated C₀ generator domain",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Independent-duration semigroup comparison",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Gaussian characteristic functions, Itô and Chapter 19 heat kernel",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Formal differential expression versus norm generator",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Explicit expression with its domain qualification",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "Independent durations compare composition, so static exploration",
+          "evidence": "simulation-inventory.json"
         },
         "P11": {
-          "status": "pending"
+          "status": "not applicable",
+          "finding": "No simulation clock",
+          "evidence": "simulation-inventory.json"
         },
         "P12": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Analytic Gaussian profiles and preservation of total integral",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Connects Markov averaging to local differential behavior",
+          "evidence": "batch-pb/CHAPTERS.md"
         }
       }
     },
@@ -1056,43 +1264,69 @@
       "unit": "ch19",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Finite-particle variability motivates a density description",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Empirical tests to kernel expectations and weak PDE",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Bounded test against empirical measure",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Expectations and variance of independent average",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Independence enables variance reduction",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Four approved laboratory computations regression-tested",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Semigroup averaging and Chapter 20 density evolution",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Finite sample versus exact law including initial atom",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact test expectation and variance at fixed time",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Retained four existing playback controls",
+          "evidence": "batch-pb/playback.log"
         },
         "P11": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Added reduced-motion support and tested keyboard, reset, replay and scheduler",
+          "evidence": "batch-pb/playback.log"
         },
         "P12": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact density, seeded particles, quadrature and sampling diagnostics distinguished",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Connects microscopic random dynamics to macroscopic heat",
+          "evidence": "batch-pb/CHAPTERS.md"
         }
       }
     },
@@ -1100,43 +1334,69 @@
       "unit": "ch20",
       "criteria": {
         "P1": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "A singular initial law motivates the measure-valued forward equation",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P2": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Kernel duality to adjoint and flux",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P3": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Brownian motion from a point mass",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P4": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Evaluate the same test under transition and density",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P5": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Classical density equation needs extra regularity",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P6": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "OU density, flux, duality and quadrature benchmarks",
+          "evidence": "simulation-inventory.json"
         },
         "P7": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Chapter 18 kernels and Chapter 19 heat smoothing",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P8": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Backward test versus forward measure",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P9": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Positive-time density and time-zero evaluation separated",
+          "evidence": "batch-pb/CHAPTERS.md"
         },
         "P10": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Preserved Figure 20.1 and added playback to Figure 20.2",
+          "evidence": "batch-pb/playback.log"
         },
         "P11": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Both figures share one scheduler and keep reduced-motion seek",
+          "evidence": "batch-pb/playback.log"
         },
         "P12": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Exact expectation versus finite-window quadrature",
+          "evidence": "simulation-inventory.json"
         },
         "P13": {
-          "status": "pending"
+          "status": "reviewed",
+          "finding": "Connects both Kolmogorov descriptions through test functions",
+          "evidence": "batch-pb/CHAPTERS.md"
         }
       }
     },

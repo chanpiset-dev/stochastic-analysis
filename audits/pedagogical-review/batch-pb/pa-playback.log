@@ -1,0 +1,21 @@
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B /workspace/work/github-academic-recovery/audits/pedagogical-review/batch-pa/check_playback.py /tmp/stochastic-pb.JsedIwK4
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+v24.22.3
+{"figure": "ch06-walk", "width": 1280, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch06-walk", "width": 768, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch06-walk", "width": 390, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch06-walk", "width": 320, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch07-scaling", "width": 1280, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch07-scaling", "width": 768, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch07-scaling", "width": 390, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch07-scaling", "width": 320, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch09-variation", "width": 1280, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch09-variation", "width": 768, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch09-variation", "width": 390, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch09-variation", "width": 320, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch10-first-passage", "width": 1280, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch10-first-passage", "width": 768, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch10-first-passage", "width": 390, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch10-first-passage", "width": 320, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+Exit code: 0

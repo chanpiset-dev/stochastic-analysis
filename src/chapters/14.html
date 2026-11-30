@@ -7,6 +7,8 @@
 </section>
 <section id="picard">
 <h2>14.2 Global existence by Picard iteration</h2>
+<p>The squared supremum norm keeps the whole path under control. For a difference <span class="inline-math">\(h\)</span> of two drift integrands on <span class="inline-math">\([0,T]\)</span>, Cauchy–Schwarz gives <span class="inline-math">\(\sup_{t\le T}|\int_0^t h_s\,ds|^2\le T\int_0^T|h_s|^2\,ds\)</span>. For the difference of two diffusion integrands, the isometry together with Doob's maximal inequality bounds the expected squared supremum by four times the expected integrated squared difference. A Lipschitz condition converts each bound to a bound in terms of the two input paths. Choosing a short interval makes the iteration contractive.</p>
+
 <p>Suppose that for all \(t,x,y\)</p>
 <div class="math-block">\[|b(t,x)-b(t,y)|+\|\sigma(t,x)-\sigma(t,y)\|_{\rm HS}\le L|x-y|,\qquad
  |b(t,x)|^2+\|\sigma(t,x)\|_{\rm HS}^2\le K(1+|x|^2).\tag{14.2}\]</div>
@@ -52,6 +54,12 @@
 <figure id="ch14-synchronous"><h3>Figure 14.1 — Coupled solutions</h3>
 <div class="figure-control"><label for="ch14-time">Time in quarter units</label><input id="ch14-time" type="range" min="0" max="4" step="1" value="0"><output class="parameter-value" for="ch14-time">0.00</output></div>
 <div class="figure-control"><label for="ch14-rate">Restoring rate</label><input id="ch14-rate" type="range" min="0.125" max="2" step="0.125" value="1"><output class="parameter-value" for="ch14-rate">1.00</output></div>
+<div class="transport" role="group" aria-label="Time playback">
+  <button type="button" data-play>Play</button>
+  <button type="button" data-pause disabled>Pause</button>
+  <button type="button" data-reset>Reset</button>
+</div>
+<p data-motion-note hidden>Automatic playback is off with reduced motion. Use the time slider to seek.</p>
 <svg viewBox="0 0 420 248" width="420" role="img" aria-label="Blue and orange solutions driven by the same Brownian noise"></svg><output data-reading></output>
 <figcaption>Blue starts at 1.5 and orange at −1. They share each Gaussian innovation on the time grid, with noise coefficient \(1\). Their difference at each grid time is the initial difference times \(e^{-at}\). The displayed bound and second moment refer to the blue solution's law.</figcaption></figure>
 <aside class="learning"><h3>Takeaway</h3><p>Local Lipschitz estimates control uniqueness. The moment bound controls the probability of reaching large radii.</p><details><summary>Why use the same Brownian path for both initial states?</summary><p>The stochastic terms cancel in the difference, so the signed difference is multiplied by \(e^{-at}\).</p></details></aside>

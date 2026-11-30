@@ -26,6 +26,8 @@
 </section>
 <section id="ch20-adjoint">
 <h2>20.4 The adjoint and probability current</h2>
+<p>The same transition law can transport mass without a density at the initial time. For Brownian motion started at zero, evaluating an observable at time <span class="inline-math">\(t\)</span> gives <span class="inline-math">\(\mathbb E f(B_t)\)</span>. In the forward description the initial law is <span class="inline-math">\(\delta_0\)</span>, and for <span class="inline-math">\(t>0\)</span> the new law integrates the same <span class="inline-math">\(f\)</span> against the Gaussian density of variance <span class="inline-math">\(t\)</span>. At <span class="inline-math">\(t=0\)</span> the first expression gives <span class="inline-math">\(f(0)\)</span>, still meaningful for every bounded Borel <span class="inline-math">\(f\)</span>. This example separates the kernel identity from the additional regularity needed to write a differential equation for a density.</p>
+
 <div class="definition" id="ch20-def-adjoint"><h3>Definition 20.7 — Distributional adjoint</h3><p>For a locally finite nonnegative Borel measure \(\nu\), define the distribution \(L^*\nu\) by \(\langle L^*\nu,\phi\rangle=\int L\phi\,d\nu\) for \(\phi\in C_c^\infty\). If \(\nu(dx)=\rho(x)\,dx\), then</p><div class="display-math" tabindex="0">\[L^*\rho=-\sum_i\partial_i(b_i\rho)+\tfrac12\sum_{i,j}\partial_{ij}(a_{ij}\rho).\tag{20.4}\]</div><p>Indeed, the definition of distributional differentiation gives one minus sign for the first derivative and two for the second. Compact test support removes boundary terms when the derivatives exist classically. The distributional formula also applies to locally integrable products.</p></div>
 <div class="theorem" id="ch20-thm-density"><h3>Theorem 20.8 — Classical forward equation under regularity</h3><p>Suppose \(\mu_t(dx)=\rho(t,x)\,dx\) for every \(t&gt;0\), and \(\rho,\partial_t\rho,\partial_i(b_i\rho),\partial_j(a_{ij}\rho),\partial_{ij}(a_{ij}\rho)\) are continuous on positive time-space, with the indicated derivatives classical. Then \(\partial_t\rho=L^*\rho\) pointwise there.</p></div>
 <details><summary>Proof</summary><p>Use test functions supported strictly inside positive time in (20.3). Integrate by parts in time and use (20.4) in space. The continuous function \(\partial_t\rho-L^*\rho\) has zero integral against every smooth compactly supported test function. If nonzero at a point, continuity gives an open neighborhood of fixed sign and magnitude bounded below; a nonnegative smooth bump supported there contradicts the zero integral. This proves the claim.</p></details>
@@ -55,7 +57,12 @@
 <figure id="ch20-fig-duality"><h3>Figure 20.2 — Two sides of semigroup duality</h3>
 <div class="figure-control"><label for="ch20-dual-time">Elapsed time \(t\)</label><input id="ch20-dual-time" type="range" min="0" max="4" step="0.05" value="0"><output class="parameter-value" for="ch20-dual-time">0.00</output></div>
 <div class="figure-control"><label for="ch20-frequency">Detector frequency \(k\)</label><input id="ch20-frequency" type="range" min="0" max="3" step="0.25" value="1"><output class="parameter-value" for="ch20-frequency">1.00</output></div>
-<div class="figure-control"><button type="button" data-action="reset">Reset time</button></div>
+<div class="transport" role="group" aria-label="Time playback">
+  <button type="button" data-play>Play</button>
+  <button type="button" data-pause disabled>Pause</button>
+  <button type="button" data-reset data-action="reset">Reset time</button>
+</div>
+<p data-motion-note hidden>Automatic playback is off with reduced motion. Use the time slider to seek.</p>
 <svg viewBox="0 0 640 740" role="img" aria-label="Two aligned rows comparing the evolving detector against initial density and the original detector against evolved density; each has independently labelled density and detector scales" style="width:100%;height:auto"></svg>
 <output data-reading role="status" aria-live="polite"></output>
 <figcaption>Top: \(P_tf\) evaluated against initial density. Bottom: \(f\) evaluated against evolved density. Both expectations are exactly \(e^{-k^2v(t)/2}\cos(kq(t))\). The displayed finite-window quadrature is only a diagnostic, not the proof of duality.</figcaption></figure>

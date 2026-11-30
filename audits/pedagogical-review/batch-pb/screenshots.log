@@ -1,0 +1,7 @@
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B /workspace/work/github-academic-recovery/audits/pedagogical-review/batch-pb/capture_figures.py /tmp/stochastic-pb.JsedIwK4 /workspace/work/github-academic-recovery/audits/pedagogical-review/batch-pb
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+v24.22.3
+Captured ch15-ou at 0.75
+Captured ch20-fig-duality at 1.00
+Exit code: 0

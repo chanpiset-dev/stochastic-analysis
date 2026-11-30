@@ -26,7 +26,7 @@ function bindFigurePlayback(figure, time, draw, {stepsPerTick = 1, interval = 18
     const motion = matchMedia('(prefers-reduced-motion: reduce)');
     const min = Number(time.min);
     const max = Number(time.max);
-    const stride = Number(time.step) * stepsPerTick;
+    const step = Number(time.step);
     let timer = null;
 
     function updateControls() {
@@ -48,10 +48,10 @@ function bindFigurePlayback(figure, time, draw, {stepsPerTick = 1, interval = 18
             draw();
         }
         timer = LabScheduler.start(pause, () => {
-            const nextTime = Math.min(max, Number(time.value) + stride);
-            time.value = nextTime;
+            const index = Math.round((Number(time.value) - min) / step);
+            time.value = Math.min(max, min + (index + stepsPerTick) * step);
             draw();
-            if (nextTime === max) pause();
+            if (Number(time.value) >= max) pause();
         }, interval);
         updateControls();
         pauseButton.focus({preventScroll: true});

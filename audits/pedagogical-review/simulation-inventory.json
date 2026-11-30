@@ -638,11 +638,14 @@
   {
     "unit": "ch11",
     "figure": "ch11-occupation",
-    "purpose": "Figure 11.1 — Time spent in a band around zero",
-    "classification": "possible time-dependent visualization",
+    "purpose": "Left-endpoint grid estimate versus Gaussian model expectation",
+    "classification": "time-dependent path",
     "declared_control_labels": [
       "Band half-width in quarter units",
-      "Time horizon in quarter units"
+      "Time horizon in quarter units",
+      "Play",
+      "Pause",
+      "Reset"
     ],
     "input_attributes": [
       {
@@ -663,17 +666,20 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "Added playback to Figure 11.1",
+    "validation": "Four-width routed rendering and numerical or analytical figure benchmark passed. Four-width playback checks passed."
   },
   {
     "unit": "ch12",
     "figure": "ch12-integral",
-    "purpose": "Figure 12.1 — Step weights chosen before the next increment",
-    "classification": "possible time-dependent visualization",
+    "purpose": "Sample integral versus ensemble variance",
+    "classification": "time-dependent path",
     "declared_control_labels": [
       "First weight",
-      "Time in sixty-fourths of a unit"
+      "Time in sixty-fourths of a unit",
+      "Play",
+      "Pause",
+      "Reset"
     ],
     "input_attributes": [
       {
@@ -694,17 +700,20 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "Added playback to Figure 12.1",
+    "validation": "Four-width routed rendering and numerical or analytical figure benchmark passed. Four-width playback checks passed."
   },
   {
     "unit": "ch13",
     "figure": "ch13-correction",
-    "purpose": "Figure 13.1 — The correction in the Brownian square",
-    "classification": "possible time-dependent visualization",
+    "purpose": "Seeded correction versus theoretical RMS",
+    "classification": "time-dependent path",
     "declared_control_labels": [
       "Time in quarter units",
-      "Partition refinement level"
+      "Partition refinement level",
+      "Play",
+      "Pause",
+      "Reset"
     ],
     "input_attributes": [
       {
@@ -725,17 +734,20 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "Added playback to Figure 13.1",
+    "validation": "Four-width routed rendering and numerical or analytical figure benchmark passed. Four-width playback checks passed."
   },
   {
     "unit": "ch14",
     "figure": "ch14-synchronous",
-    "purpose": "Figure 14.1 — Coupled solutions",
-    "classification": "possible time-dependent visualization",
+    "purpose": "Same-noise path difference and exact law moments",
+    "classification": "time-dependent path",
     "declared_control_labels": [
       "Time in quarter units",
-      "Restoring rate"
+      "Restoring rate",
+      "Play",
+      "Pause",
+      "Reset"
     ],
     "input_attributes": [
       {
@@ -756,17 +768,20 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "Added playback to Figure 14.1",
+    "validation": "Four-width routed rendering and numerical or analytical figure benchmark passed. Four-width playback checks passed."
   },
   {
     "unit": "ch15",
     "figure": "ch15-ou",
-    "purpose": "Figure 15.1 — Ornstein–Uhlenbeck paths and laws",
-    "classification": "possible time-dependent visualization",
+    "purpose": "Exact pointwise moments and illustrative finite path sample",
+    "classification": "time-dependent path",
     "declared_control_labels": [
       "Time in quarter units",
-      "Restoring rate"
+      "Restoring rate",
+      "Play",
+      "Pause",
+      "Reset"
     ],
     "input_attributes": [
       {
@@ -787,14 +802,14 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "Added playback to Figure 15.1",
+    "validation": "Four-width routed rendering and numerical or analytical figure benchmark passed. Four-width playback checks passed."
   },
   {
     "unit": "ch16",
     "figure": "ch16-convergence",
-    "purpose": "Figure 16.1 — Coupled Euler endpoint convergence",
-    "classification": "provisional static illustration or parameter exploration",
+    "purpose": "Exact benchmark versus illustrative slope",
+    "classification": "static parameter exploration",
     "declared_control_labels": [
       "Restoring rate",
       "Grid refinement level"
@@ -818,17 +833,20 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Confirm classification during the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "Refinement comparison at one fixed horizon",
+    "validation": "Four-width routed rendering and numerical or analytical figure benchmark passed."
   },
   {
     "unit": "ch17",
     "figure": "ch17-drift",
-    "purpose": "Figure 17.1 — Brownian endpoint under a change of measure",
-    "classification": "possible time-dependent visualization",
+    "purpose": "Exact normal laws evaluated on a display grid",
+    "classification": "time-dependent distribution or observable",
     "declared_control_labels": [
       "Time in quarter units",
-      "Drift under the new measure"
+      "Drift under the new measure",
+      "Play",
+      "Pause",
+      "Reset"
     ],
     "input_attributes": [
       {
@@ -849,14 +867,14 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "Added playback to Figure 17.1",
+    "validation": "Four-width routed rendering and numerical or analytical figure benchmark passed. Four-width playback checks passed."
   },
   {
     "unit": "ch18",
     "figure": "ch18-semigroup",
-    "purpose": "Figure 18.1 — Gaussian semigroup evolution",
-    "classification": "possible time-dependent visualization",
+    "purpose": "Analytic Gaussian profiles and preservation of total integral",
+    "classification": "static parameter exploration",
     "declared_control_labels": [
       "First duration in quarter units",
       "Second duration in quarter units"
@@ -880,78 +898,167 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "Independent durations compare composition, so static exploration",
+    "validation": "Four-width routed rendering and numerical or analytical figure benchmark passed."
   },
   {
     "unit": "ch19",
     "figure": "kernel",
     "purpose": "Heat kernel",
-    "classification": "possible time-dependent visualization",
+    "classification": "time-dependent distribution or observable",
     "declared_control_labels": [
       "Play",
       "Pause",
       "Reset",
-      "Time"
+      "Time",
+      "Diffusion coefficient"
     ],
-    "input_attributes": [],
+    "input_attributes": [
+      {
+        "type": "range",
+        "aria-label": "Time",
+        "min": "0",
+        "max": "4",
+        "step": "0.1",
+        "value": "0"
+      },
+      {
+        "type": "range",
+        "aria-label": "Diffusion coefficient",
+        "min": "0.2",
+        "max": "1",
+        "step": "0.1",
+        "value": "0.5"
+      }
+    ],
     "controls_generated_by_script": true,
-    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "Preserved approved controls and added reduced-motion handling.",
+    "validation": "Four-width routed rendering and numerical or analytical figure benchmark passed. Four-width playback checks passed."
   },
   {
     "unit": "ch19",
     "figure": "particles",
     "purpose": "Seeded particle paths and exact density",
-    "classification": "possible time-dependent visualization",
+    "classification": "time-dependent distribution or observable",
     "declared_control_labels": [
       "Play",
       "Pause",
       "Reset",
-      "Time"
+      "Time",
+      "Diffusion coefficient",
+      "Samples",
+      "New realization",
+      "Show paths",
+      "Number of paths"
     ],
-    "input_attributes": [],
+    "input_attributes": [
+      {
+        "type": "range",
+        "aria-label": "Time",
+        "min": "0",
+        "max": "4",
+        "step": "0.1",
+        "value": "0"
+      },
+      {
+        "type": "range",
+        "aria-label": "Diffusion coefficient",
+        "min": "0.2",
+        "max": "1",
+        "step": "0.1",
+        "value": "0.5"
+      },
+      {
+        "type": "range",
+        "aria-label": "Samples",
+        "min": "50",
+        "max": "1000",
+        "step": "50",
+        "value": "200"
+      },
+      {
+        "type": "checkbox",
+        "label": "Show paths",
+        "checked": true
+      },
+      {
+        "type": "range",
+        "aria-label": "Number of paths",
+        "min": "1",
+        "max": "200",
+        "step": "1",
+        "value": "6"
+      }
+    ],
     "controls_generated_by_script": true,
-    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "Preserved approved controls and added reduced-motion handling.",
+    "validation": "Four-width routed rendering and numerical or analytical figure benchmark passed. Four-width playback checks passed."
   },
   {
     "unit": "ch19",
     "figure": "smooth",
     "purpose": "Heat smoothing of a triangular profile",
-    "classification": "possible time-dependent visualization",
+    "classification": "time-dependent distribution or observable",
     "declared_control_labels": [
       "Play",
       "Pause",
       "Reset",
       "Time"
     ],
-    "input_attributes": [],
+    "input_attributes": [
+      {
+        "type": "range",
+        "aria-label": "Time",
+        "min": "0",
+        "max": "4",
+        "step": "0.1",
+        "value": "0"
+      }
+    ],
     "controls_generated_by_script": true,
-    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "Preserved approved controls and added reduced-motion handling.",
+    "validation": "Four-width routed rendering and numerical or analytical figure benchmark passed. Four-width playback checks passed."
   },
   {
     "unit": "ch19",
     "figure": "mc",
     "purpose": "Monte Carlo endpoint estimator",
-    "classification": "possible time-dependent visualization",
+    "classification": "time-dependent distribution or observable",
     "declared_control_labels": [
       "Play",
       "Pause",
       "Reset",
-      "Time"
+      "Time",
+      "Samples",
+      "New realization"
     ],
-    "input_attributes": [],
+    "input_attributes": [
+      {
+        "type": "range",
+        "aria-label": "Time",
+        "min": "0",
+        "max": "4",
+        "step": "0.1",
+        "value": "0"
+      },
+      {
+        "type": "range",
+        "aria-label": "Samples",
+        "min": "50",
+        "max": "1000",
+        "step": "50",
+        "value": "200"
+      }
+    ],
     "controls_generated_by_script": true,
-    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "Preserved approved controls and added reduced-motion handling.",
+    "validation": "Four-width routed rendering and numerical or analytical figure benchmark passed. Four-width playback checks passed."
   },
   {
     "unit": "ch20",
     "figure": "ch20-fig-current",
     "purpose": "Figure 20.1 — Gaussian density and probability current",
-    "classification": "possible time-dependent visualization",
+    "classification": "time-dependent distribution or observable",
     "declared_control_labels": [
       "Elapsed time \\(t\\)",
       "Initial mean \\(q_0\\)",
@@ -986,17 +1093,19 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "Preserved existing toggle and shared the scheduler with the duality figure.",
+    "validation": "Four-width routed rendering and numerical or analytical figure benchmark passed. Four-width playback checks passed."
   },
   {
     "unit": "ch20",
     "figure": "ch20-fig-duality",
     "purpose": "Figure 20.2 — Two sides of semigroup duality",
-    "classification": "possible time-dependent visualization",
+    "classification": "time-dependent distribution or observable",
     "declared_control_labels": [
       "Elapsed time \\(t\\)",
       "Detector frequency \\(k\\)",
+      "Play",
+      "Pause",
       "Reset time"
     ],
     "input_attributes": [
@@ -1018,8 +1127,8 @@
       }
     ],
     "controls_generated_by_script": false,
-    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
-    "validation": "Pending. Source markup inventory only."
+    "playback_action": "Added shared time playback, including instant pause and reset.",
+    "validation": "Four-width routed rendering and numerical or analytical figure benchmark passed. Four-width playback checks passed."
   },
   {
     "unit": "ch21",

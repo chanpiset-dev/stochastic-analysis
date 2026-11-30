@@ -68,6 +68,6 @@
             ' · Grid occupation per unit width: ' + (observed / (2 * a)).toFixed(6);
     }
     band.addEventListener('input', draw);
-    horizon.addEventListener('input', draw);
+    bindFigurePlayback(figure, horizon, draw, {stepsPerTick: 1, interval: 650});
     draw();
 })();

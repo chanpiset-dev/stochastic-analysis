@@ -58,7 +58,7 @@
         Object.assign(reading.dataset, {mean, variance});
         reading.textContent = 'Mean: ' + mean.toFixed(4) + ' · Variance: ' + variance.toFixed(4);
     }
-    time.addEventListener('input', draw);
+    bindFigurePlayback(figure, time, draw, {stepsPerTick: 1, interval: 650});
     rate.addEventListener('input', draw);
     draw();
 })();

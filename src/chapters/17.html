@@ -14,6 +14,8 @@
 </section>
 <section id="girsanov">
 <h2>17.2 A change of Brownian drift</h2>
+<p>The endpoint calculation already shows how a likelihood can change drift. For <span class="inline-math">\(t>0\)</span> and <span class="inline-math">\(X\sim\mathcal N(0,t)\)</span>, multiply its density at <span class="inline-math">\(x\)</span> by <span class="inline-math">\(e^{ax-a^2t/2}\)</span> for fixed real <span class="inline-math">\(a\)</span>. The exponent becomes <span class="inline-math">\(-x^2/(2t)+ax-a^2t/2=-(x-at)^2/(2t)\)</span>. Thus the new law has mean <span class="inline-math">\(at\)</span> and the same variance <span class="inline-math">\(t\)</span>, and the likelihood integrates to one. The path-space theorem below needs a martingale density to make the new laws consistent across observation times.</p>
+
 <div class="theorem"><h3>Theorem 17.2 — Girsanov change of drift</h3><p>If \(Z(1)\) is a martingale, the measure with density \(Z_T(1)\) is equivalent to \(\mathbb P\), and \(\widetilde W\) in (17.2) is Brownian in the given filtration under the new measure.</p></div>
 <details><summary>Proof</summary>
 <p>Write \(Z=Z(1)\). Suppose \(Z\) is a martingale, which holds under Theorem 17.1. On \(\mathcal F_T\) define \(\mathbb Q(E)=\mathbb E_{\mathbb P}[\mathbf1_E Z_T]\). This is a probability measure equivalent to \(\mathbb P\) because \(Z_T&gt;0\) almost surely. On \(\mathcal F_t\) its density is \(Z_t\), and the filtration remains usual under \(\mathbb Q\), with the same null sets. Then</p>
@@ -36,6 +38,12 @@
 <figure id="ch17-drift"><h3>Figure 17.1 — Brownian endpoint under a change of measure</h3>
 <div class="figure-control"><label for="ch17-time">Time in quarter units</label><input id="ch17-time" type="range" min="0" max="4" step="1" value="0"><output class="parameter-value" for="ch17-time">0.00</output></div>
 <div class="figure-control"><label for="ch17-rate">Drift under the new measure</label><input id="ch17-rate" type="range" min="-2" max="2" step="0.25" value="1"><output class="parameter-value" for="ch17-rate">1.00</output></div>
+<div class="transport" role="group" aria-label="Time playback">
+  <button type="button" data-play>Play</button>
+  <button type="button" data-pause disabled>Pause</button>
+  <button type="button" data-reset>Reset</button>
+</div>
+<p data-motion-note hidden>Automatic playback is off with reduced motion. Use the time slider to seek.</p>
 <svg viewBox="0 0 420 248" width="420" role="img" aria-label="Blue reference Brownian endpoint density and orange likelihood-weighted endpoint density"></svg><output data-reading></output>
 <figcaption>For positive time the blue density is the reference law. The orange density multiplies it by the exponential likelihood, moving the mean and preserving the variance. Each density integrates to one over the real line. The plot displays the interval \([-5,5]\). At time zero both laws are the point mass shown at zero.</figcaption></figure>
 </section>

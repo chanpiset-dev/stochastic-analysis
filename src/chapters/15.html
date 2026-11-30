@@ -16,6 +16,8 @@
 </section>
 <section id="ou">
 <h2>15.3 Ornstein–Uhlenbeck diffusion</h2>
+<p>The deterministic equation with restoring rate <span class="inline-math">\(\theta>0\)</span> and target <span class="inline-math">\(m\)</span> leaves the difference from <span class="inline-math">\(m\)</span> multiplied by <span class="inline-math">\(e^{-\theta t}\)</span>. With Brownian forcing, the same factor discounts earlier shocks. For constant noise coefficient <span class="inline-math">\(\sigma\)</span>, a shock at time <span class="inline-math">\(s\le t\)</span> enters the time-<span class="inline-math">\(t\)</span> solution with weight <span class="inline-math">\(\sigma e^{-\theta(t-s)}\)</span>. Squaring and integrating the weights gives the extra variance <span class="inline-math">\(\sigma^2(1-e^{-2\theta t})/(2\theta)\)</span>. This bounded variance is the reason the law can approach a stationary Gaussian despite continual forcing.</p>
+
 <p>For \(dX_t=\theta(m-X_t)\,dt+\sigma\,dW_t\) with \(\theta&gt;0\), the centered variable \(X_t-m\) solves the linear equation in Section 15.1. The conditional law over a duration \(h\), from state \(z\), is Gaussian with mean and variance</p>
 <div class="math-block">\[m+(z-m)e^{-\theta h},\qquad
  v(h)=\frac{\sigma^2}{2\theta}(1-e^{-2\theta h}).\tag{15.3}\]</div>
@@ -26,6 +28,12 @@
 <figure id="ch15-ou"><h3>Figure 15.1 — Ornstein–Uhlenbeck paths and laws</h3>
 <div class="figure-control"><label for="ch15-time">Time in quarter units</label><input id="ch15-time" type="range" min="0" max="4" step="1" value="0"><output class="parameter-value" for="ch15-time">0.00</output></div>
 <div class="figure-control"><label for="ch15-rate">Restoring rate</label><input id="ch15-rate" type="range" min="0.25" max="2" step="0.25" value="1"><output class="parameter-value" for="ch15-rate">1.00</output></div>
+<div class="transport" role="group" aria-label="Time playback">
+  <button type="button" data-play>Play</button>
+  <button type="button" data-pause disabled>Pause</button>
+  <button type="button" data-reset>Reset</button>
+</div>
+<p data-motion-note hidden>Automatic playback is off with reduced motion. Use the time slider to seek.</p>
 <svg viewBox="0 0 420 248" width="420" role="img" aria-label="Seeded blue paths, orange mean and shaded pointwise Gaussian intervals"></svg><output data-reading></output>
 <figcaption>Six seeded exact skeletons start at 1.75 with target mean 0 and diffusion coefficient 1. At each time the shaded interval extends \(1.96\) standard deviations to either side of the orange mean, covering about \(95\%\) of the one-time law whenever the variance is positive. Whole-path coverage would require the path to lie inside the bands at every time, a different event. At time zero the interval collapses to the deterministic initial value.</figcaption></figure>
 </section>

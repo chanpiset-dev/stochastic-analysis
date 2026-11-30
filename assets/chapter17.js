@@ -49,7 +49,7 @@
             ' · Exact mean likelihood: 1';
     }
 
-    time.addEventListener('input', draw);
+    bindFigurePlayback(figure, time, draw, {stepsPerTick: 1, interval: 650});
     drift.addEventListener('input', draw);
     draw();
 })();

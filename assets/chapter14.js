@@ -58,6 +58,6 @@
     }
 
     rate.addEventListener('input', draw);
-    time.addEventListener('input', draw);
+    bindFigurePlayback(figure, time, draw, {stepsPerTick: 1, interval: 650});
     draw();
 })();

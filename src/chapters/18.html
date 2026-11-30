@@ -19,6 +19,8 @@
 </section>
 <section id="generator">
 <h2>18.3 Generator and Dynkin's identity</h2>
+<p>Brownian transitions already illustrate the generator calculation. For <span class="inline-math">\(f(x)=\cos x\)</span>, evaluating the Gaussian characteristic function gives <span class="inline-math">\(P_t f(x)=e^{-t/2}\cos x\)</span>, hence the uniform difference quotient tends to <span class="inline-math">\(-\cos x/2=f''(x)/2\)</span>. This calculation on a bounded test motivates the differential expression. The generator considered here is defined on <span class="inline-math">\(C_0\)</span>, which does not contain this cosine. The result below identifies the same differential expression on smooth compactly supported tests in the norm-generator domain.</p>
+
 <p>For the Feller semigroup define its generator \(A\) on the domain of \(f\in C_0\) for which \((P_tf-f)/t\) converges in supremum norm as \(t\downarrow0\). The limit is \(Af\in C_0\). For \(f\in C_c^2(\mathbb R^d)\), the candidate operator is</p>
 <div class="math-block">\[Lf=b\cdot\nabla f+\tfrac12\operatorname{tr}(\sigma\sigma^{\mathsf T}D^2f).\]</div>
 <p>Itô's formula has a square-integrable martingale term because the coefficients and \(\nabla f\) are bounded. Taking expectations gives \(P_tf-f=\int_0^t P_sLf\,ds\), pointwise. The function \(Lf\) is in \(C_0\) by continuity and compact support. Strong continuity bounds \(\|(P_tf-f)/t-Lf\|_\infty\) by \(\sup_{s\le t}\|P_sLf-Lf\|_\infty\to0\). Thus \(C_c^2\) lies in the domain and \(Af=Lf\) there. This establishes a domain inclusion; the definition of the full generator domain remains the norm limit.</p>

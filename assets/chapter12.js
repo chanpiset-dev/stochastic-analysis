@@ -63,6 +63,6 @@
         figure.querySelector('output[for="ch12-time"]').textContent = (k / n).toFixed(3);
     }
     amount.addEventListener('input', draw);
-    time.addEventListener('input', draw);
+    bindFigurePlayback(figure, time, draw, {stepsPerTick: 2, interval: 125});
     draw();
 })();

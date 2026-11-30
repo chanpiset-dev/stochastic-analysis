@@ -8,7 +8,7 @@ Global Batch C reviewed Chapters 21–30. The [Batch C report](batch-c/REPORT.md
 
 Global Batch D reviewed Appendices A–H, including source-matched reconciliation of the accepted Batch 5 records. The [Batch D report](batch-d/REPORT.md) links all eight coverage rows, mathematical corrections, raw logs and source hashes. The official ledger and quality gates were preserved.
 
-The [pedagogical and mathematical exposition review](../pedagogical-review/RESUME.md) now precedes Global Batch E. Batch P-A covers Chapters 1–10. The next unfinished unit is Chapter 11 in P-B, pending authorization.
+The [pedagogical and mathematical exposition review](../pedagogical-review/RESUME.md) now precedes Global Batch E. Batches P-A and P-B cover Chapters 1–20. The next unfinished unit is Chapter 21 in P-C, pending authorization.
 
 After the pedagogical stage, resume Global Batch E. Verify the Batch D remote checkpoint and the evidence and source hashes. Begin with the [cross-unit dependency list](batch-d/CROSS-UNIT.md), comparing Chapter 19 and Appendix D diffusivity notation, the Chapter 18 generator domain, and the Chapters 11 and 13 and Appendix F local-time normalization. Reconcile the remaining dependency, source and reproducibility items against the full 38-unit matrix, correct confirmed defects, and then run the unchanged mandatory development gate on the final integrated source.
 

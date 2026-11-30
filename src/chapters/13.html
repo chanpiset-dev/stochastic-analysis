@@ -15,6 +15,10 @@
 <p>The same bound holds for the integrated difference of the two squared row lengths. Bounded weights therefore preserve uniform approximation in mean. The left-endpoint values of <span class="inline-math">\(h\)</span> approach it uniformly on each continuous path and dominated convergence replaces the step weight in the limiting time integral. First fix the approximation, let the mesh tend to zero, then improve the approximation. This proves the squared-increment result for the martingale part. A bounded drift has squared-increment sum bounded by a constant times the mesh. Cauchy–Schwarz and the bounded means of martingale squared-increment sums dispose of the mixed terms. Finally polarize the squared-increment identity, using sums of two coordinates, to get Equation 13.2.</p></details></div>
 </section>
 <section id="ito-formula"><h2>13.2 The multidimensional formula</h2>
+<p>For <span class="inline-math">\(f(x)=x^2\)</span>, the identity for a single step is exact:
+<span class="inline-math">\(f(x+\delta)-f(x)=2x\delta+\delta^2\)</span>.
+For Brownian increments on a deterministic partition, Chapter 12 treats the sum of the first terms as an integral, and Chapter 9 gives the limit of the second terms. A general smooth <span class="inline-math">\(f\)</span> has the local quadratic term <span class="inline-math">\(f''(x)\delta^2/2\)</span>. The Taylor proof below shows how such terms accumulate, how the mixed terms behave in several dimensions, and why the remainder disappears.</p>
+
 <div class="theorem"><h3>Theorem 13.3 — Itô's formula</h3><p>For Equation 13.1 and a real function <span class="inline-math">\(F(t,x)\)</span> with continuous first time and first and second spatial derivatives, one has, simultaneously on compact time intervals almost surely,</p>
 <div class="display-math">\[\begin{aligned}
 F(t,X_t)-F(0,X_0)={}&amp;\int_0^t\left(F_t(u,X_u)+\nabla F(u,X_u)\cdot b_u
@@ -38,6 +42,12 @@ F(t,X_t)-F(0,X_0)={}&amp;\int_0^t\left(F_t(u,X_u)+\nabla F(u,X_u)\cdot b_u
 <figure id="ch13-correction"><h3>Figure 13.1 — The correction in the Brownian square</h3>
 <div class="figure-control"><label for="ch13-time">Time in quarter units</label><input id="ch13-time" type="range" min="0" max="4" step="1" value="0"><output class="parameter-value" for="ch13-time">0.00</output></div>
 <div class="figure-control"><label for="ch13-refinement">Partition refinement level</label><input id="ch13-refinement" type="range" min="0" max="6" step="1" value="2"><output class="parameter-value" for="ch13-refinement">4</output></div>
+<div class="transport" role="group" aria-label="Time playback">
+  <button type="button" data-play>Play</button>
+  <button type="button" data-pause disabled>Pause</button>
+  <button type="button" data-reset>Reset</button>
+</div>
+<p data-motion-note hidden>Automatic playback is off with reduced motion. Use the time slider to seek.</p>
 <svg viewBox="0 0 420 248" width="420" role="img" aria-label="Blue Brownian square minus time and orange doubled weighted increment sum"></svg><output data-reading></output>
 <figcaption>On one seeded Brownian skeleton, the blue curve shows <span class="inline-math">\(B_t^2-t\)</span> and the orange curve shows twice the left-weighted increment sum at the selected partition points. At the horizon, the difference between the blue value and the orange sum equals the sum of squared increments minus elapsed time. Over all Brownian paths its root mean square equals <span class="inline-math">\(T\sqrt{2/n}\)</span> for horizon <span class="inline-math">\(T\)</span> and <span class="inline-math">\(n\)</span> equal subdivisions by Equation 9.1.</figcaption></figure>
 </section>

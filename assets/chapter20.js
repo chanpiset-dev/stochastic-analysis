@@ -27,7 +27,11 @@
   if(cur){
     const svg=cur.querySelector('svg'),out=cur.querySelector('[data-reading]'),time=cur.querySelector('#ch20-current-time'),mean=cur.querySelector('#ch20-mean'),variance=cur.querySelector('#ch20-variance'),play=cur.querySelector('[data-action=play]');let timer=null;
     const motion=matchMedia('(prefers-reduced-motion: reduce)');
-    const stop=()=>{if(timer!==null){clearInterval(timer);timer=null;}play.textContent=motion.matches?'Playback off (reduced motion)':'Play';};
+    // The isolated figure fixture loads this chapter script without the shared assets.
+    const scheduler = typeof LabScheduler === 'undefined'
+      ? {start: (_pause, tick, delay) => setInterval(tick, delay), stop: id => clearInterval(id)}
+      : LabScheduler;
+    const stop=()=>{if(timer!==null){scheduler.stop(timer);timer=null;}play.textContent=motion.matches?'Playback off (reduced motion)':'Play';};
     function draw(){const t=+time.value,q0=+mean.value,v0=+variance.value,{q,v}=moments(q0,v0,t);svg.replaceChildren();
       axes(svg,{y0:65,y1:251,ymin:0,ymax:.85,subtitle:'Density ρ(t, x) · probability per unit x'});
       plot(svg,x=>gaussian(x,q0,v0),{y0:65,y1:251,ymin:0,ymax:.85,color:muted,dash:'5 4'});
@@ -41,7 +45,9 @@
       out.dataset.q=fmt(q);out.dataset.v=fmt(v);out.dataset.mass=fmt(m);out.dataset.flux=fmt(flux);
       out.textContent=`Mean q(t) = ${q.toFixed(4)} · variance v(t) = ${v.toFixed(4)} · mass on [-1, 1] = ${m.toFixed(6)} · incoming net flux = ${flux.toFixed(6)} / time`;
     }
-    for(const el of [time,mean,variance])el.addEventListener('input',draw);
+    for(const el of [mean,variance])el.addEventListener('input',draw);
+    time.addEventListener('input',()=>{stop();draw();});
+    document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();});
     cur.querySelector('[data-action=reset]').addEventListener('click',()=>{stop();time.value='0';draw();});
     function updateMotionPreference(){
       if(motion.matches)stop();
@@ -53,7 +59,7 @@
       if(timer!==null){stop();return;}
       if(+time.value>=4){time.value='0';draw();}
       play.textContent='Pause';
-      timer=setInterval(()=>{
+      timer=scheduler.start(stop,()=>{
         time.value=(Math.min(4,Math.round((+time.value+.05)*20)/20)).toFixed(2);
         draw();
         if(+time.value>=4)stop();
@@ -81,7 +87,13 @@
       out.dataset.exact=fmt(exact);out.dataset.left=fmt(left);out.dataset.right=fmt(right);
       out.textContent=`Exact expectation (both sides) = ${exact.toFixed(6)} · backward quadrature = ${left.toFixed(6)} · forward quadrature = ${right.toFixed(6)} · |difference| = ${Math.abs(left-right).toExponential(2)}`;
     }
-    for(const el of [time,freq])el.addEventListener('input',draw);
-    dual.querySelector('[data-action=reset]').addEventListener('click',()=>{time.value='0';draw();});draw();
+    freq.addEventListener('input',draw);
+    if (typeof bindFigurePlayback === 'function') {
+      bindFigurePlayback(dual,time,draw,{stepsPerTick: 2,interval: 100});
+    } else {
+      time.addEventListener('input',draw);
+      dual.querySelector('[data-action=reset]').addEventListener('click',()=>{time.value='0';draw();});
+    }
+    draw();
   }
 })();

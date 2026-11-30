@@ -81,7 +81,7 @@
             ' · Weighted sum: ' + left.toFixed(4) + ' · Squared-increment sum: ' + square.toFixed(4) +
             ' · Model RMS gap: ' + rms.toFixed(4);
     }
-    horizon.addEventListener('input', draw);
+    bindFigurePlayback(figure, horizon, draw, {stepsPerTick: 1, interval: 650});
     refinement.addEventListener('input', draw);
     draw();
 })();
