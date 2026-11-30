@@ -2,7 +2,7 @@
 <h2>16.1 Coupling a scheme to the equation</h2>
 <p>Let \(X\) solve \(dX=b(X)\,dt+\sigma(X)\,dW\) in one dimension, with deterministic \(X_0=x\), on \([0,T]\). On \(t_k=kh\), \(h=T/N\), write \(\Delta W_k=W_{t_{k+1}}-W_{t_k}\). Euler–Maruyama takes \(Y_0=x\) and</p>
 <div class="math-block">\[Y_{k+1}=Y_k+b(Y_k)h+\sigma(Y_k)\Delta W_k.\tag{16.1}\]</div>
-<p>For a strong error use the increments of the Brownian motion driving \(X\). Coupling nested grids uses the sum of fine increments as each coarse increment. The strong error considered here is root mean-square error with this joint construction. A weak error compares expectations of a specified test function and depends only on the two marginal laws.</p>
+<p>Use the Brownian motion driving \(X\) for both the exact and numerical paths. On nested grids, each coarse increment is the sum of the fine increments over its interval. The endpoint strong error is \((\mathbb E|X_T-Y_N|^2)^{1/2}\). The weak error for a test \(f\) is \(|\mathbb E f(X_T)-\mathbb E f(Y_N)|\), which depends only on the marginal laws.</p>
 </section>
 <section id="euler-strong">
 <h2>16.2 Strong Euler estimate</h2>
