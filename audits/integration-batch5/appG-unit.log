@@ -1,0 +1,6 @@
+Stage /workspace/work/batch5.v43PCO
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
++ python -B tests/appendixG.py
+40 registry links resolve; all 30 chapters represented
+Exit code: 0

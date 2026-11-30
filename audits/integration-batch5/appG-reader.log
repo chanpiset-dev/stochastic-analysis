@@ -1,0 +1,10 @@
+Stage /workspace/work/batch5.v43PCO
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
++ python -B /workspace/work/github-academic-recovery/audits/integration-batch5/check_reader.py /workspace/work/batch5.v43PCO /workspace/work/github-academic-recovery/audits/integration-batch5 G
+{'appendix': 'G', 'formulas': 55, 'result_titles': [], 'equation_tags': [], 'checked_links': 40}
+{'width': 1280, 'chromium': '156.0.8078.79', 'expanded_and_recollapsed': 0, 'formulas': 55, 'raw_tex': [], 'browser_errors': []}
+{'width': 768, 'chromium': '156.0.8078.79', 'expanded_and_recollapsed': 0, 'formulas': 55, 'raw_tex': [], 'browser_errors': []}
+{'width': 390, 'chromium': '156.0.8078.79', 'expanded_and_recollapsed': 0, 'formulas': 55, 'raw_tex': [], 'browser_errors': []}
+{'width': 320, 'chromium': '156.0.8078.79', 'expanded_and_recollapsed': 0, 'formulas': 55, 'raw_tex': [], 'browser_errors': []}
+Exit code: 0

@@ -1,0 +1,28 @@
+{
+  "base": "de5143bdd46a2bd86810c3dcaf67f13ca585e87e",
+  "inputs": {
+    "src/appendices/g.html": "c3c73ee27477a937499d01e539c2ff3a7f40def29e1a3658b268ecd168a30097",
+    "audits/academic-autonomous/appG/ADVERSARIAL.md": "9daed79cdf195e9152c40297e045400f0a7b1d02c7c852ec8dda0ba96cae4c12",
+    "tests/appendixG.py": "2af87db485b563fa56861876eb7077b376590e1949999bdd2e8c6db41090d7d0",
+    "tasks/textbook.json": "188805e6a958196ad25eada576e3f606ca3e7c79682caaa9eb009cfae6ef4f96",
+    "build.py": "91fe20f5a66950c23e42a3d649c774287e1760834d7128ebff7242580db81621",
+    "src/manifest.json": "6bc958418d5bf909d7ee263679307befdd23fc5a1401da864acb10c122ee83a8",
+    "assets/style.css": "d91966df44690a371ac0ec5ce443a18c92c84a514fba697352aa6dc49aa7832e",
+    "assets/reader.js": "78027f4451c5cb5ebbd3569b75dcfacfc0e05d2f57463d348cbb0f73d932d6cb"
+  },
+  "inherited_source": "3dc364e769699ec81d005f85ef70655f1f3db79eca469ffad1d5c398cfe2db2c",
+  "artifacts": {
+    "appG-reader.json": "c0620cff43e89bd32f05f1f400e41d4d53673104a2a598e2b9aaf809786073e9",
+    "appG-reader.log": "59c4f85e9341956766f6747ec8a32ed117762550d4b55740f74db5a47d820ce3",
+    "appG-registry-1280.png": "250a3b1a4e1edad30b2fb8a84c1a857c2d28da4a470261331e1bf128220b4353",
+    "appG-registry-320.png": "b66d263703e9bc977e92091c9a777bfacf4f3d4d7cc800223028d47303dbd074",
+    "appG-registry-390.png": "74915d6f812afe3ce33a301380568d18d88bb2f48efd5346b5fca53e10518d0c",
+    "appG-registry-768.png": "31143e51129b852a7a2c123686444873043b8cbe0e5ae9e73bc8145d10e24c3e",
+    "appG-registry.json": "d9a501fbcd893436580417db063bd32eb664488d1e43f5f8bf408abdc41e8eec",
+    "appG-review.md": "d9e052a1aee6925c1ffd169033ad5b36a72ffec8ae95a0ea90ad1f2b2363dc7c",
+    "appG-unit.log": "60ea0acd2fd2ff2a9c2dd33bb1fd56e9cfd48a3a3926ef2349195d0ebbdb7abf",
+    "build.log": "d81c7f6378778b9f2e581a2a10cfdce73c0150ee75b463f4834fe80255c674f9",
+    "check_reader.py": "a1ad821aeb7d1b773ee43b9c2155904c7a7b8c4e8296063cc9517c2a710dc94e"
+  },
+  "next_action": "Run the unchanged Appendix H test and the routed proof and replay checks."
+}

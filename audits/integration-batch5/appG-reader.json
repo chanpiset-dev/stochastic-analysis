@@ -1,0 +1,34 @@
+[
+  {
+    "width": 1280,
+    "chromium": "156.0.8078.79",
+    "expanded_and_recollapsed": 0,
+    "formulas": 55,
+    "raw_tex": [],
+    "browser_errors": []
+  },
+  {
+    "width": 768,
+    "chromium": "156.0.8078.79",
+    "expanded_and_recollapsed": 0,
+    "formulas": 55,
+    "raw_tex": [],
+    "browser_errors": []
+  },
+  {
+    "width": 390,
+    "chromium": "156.0.8078.79",
+    "expanded_and_recollapsed": 0,
+    "formulas": 55,
+    "raw_tex": [],
+    "browser_errors": []
+  },
+  {
+    "width": 320,
+    "chromium": "156.0.8078.79",
+    "expanded_and_recollapsed": 0,
+    "formulas": 55,
+    "raw_tex": [],
+    "browser_errors": []
+  }
+]
