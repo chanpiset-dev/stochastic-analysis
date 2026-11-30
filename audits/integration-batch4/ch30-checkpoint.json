@@ -1,0 +1,102 @@
+{
+  "baseline": "3cbc03436426c25932dd045082d2cd5c7a67773d",
+  "official_ledger_sha256": "b614b944242b1573494a8e3b5c5b196448ad98a05cfac1a72e66d5a91161346f",
+  "chapter": 30,
+  "inherited_review": "audits/post-recovery/adversarial-ch27-ch30.md",
+  "inherited_review_sha256": "b0ff164b040ca84523b2799b259c58af7c99ca4e2a79892c596a03fc53a94a67",
+  "inherited_inputs_sha256": {
+    "src/chapters/30.html": "26a57e9fbb542764de79c9622a837c6655acdf8b699241a60257db41090fc086",
+    "assets/chapter30.js": "43f33b05c432765d1ac429d7fae23bc194ee6ad14535e7cb43b2eaa76c9abcca"
+  },
+  "tested_inputs_sha256": {
+    "src/chapters/30.html": "4ff44b82a5de6f68f7e6ecd9fa64f60ced8bb32af81bff25e0a89a84b9f9cb10",
+    "assets/chapter30.js": "43f33b05c432765d1ac429d7fae23bc194ee6ad14535e7cb43b2eaa76c9abcca",
+    "build.py": "91fe20f5a66950c23e42a3d649c774287e1760834d7128ebff7242580db81621",
+    "src/manifest.json": "6bc958418d5bf909d7ee263679307befdd23fc5a1401da864acb10c122ee83a8",
+    "src/templates/chapter.html": "0a12c57cd75e099782ad88ae4cf274bb3f29c5aaf9902aed7f123ab54fee9b28",
+    "assets/reader.js": "78027f4451c5cb5ebbd3569b75dcfacfc0e05d2f57463d348cbb0f73d932d6cb",
+    "assets/labs.js": "0701d73df2c47085ad3c0001c6578ba2fa614615d768cc614a211c2b26d243c9",
+    "assets/scientific.js": "23f29910d2039e931e22b398bc9a743ee5cada5af7c94b9fac4226b7f6561f33",
+    "assets/style.css": "d91966df44690a371ac0ec5ce443a18c92c84a514fba697352aa6dc49aa7832e",
+    "assets/vendor/tex-svg.js": "0383da4c22a61555f3d99877f939f00012d2583381177302987ab04760cdadf3",
+    "tests/browser.py": "9624c7da1438f5ccf3b24be2a2664357b5ff6c41f24e2a8869e3768af08b0ed6",
+    "tests/offline_figure.py": "c745b7c9adcf936e9161e14fe45d0972e4460cb4e461c4bbe6c10dde11fff042",
+    "tests/chapter30.py": "80dd4f11622fb263f2c82bb21a32054d4c3078afc2f157e3661e595eedff9647",
+    "src/chapters/05.html": "dab88e21e75ba92220d89781011f67f749bc20224a9297b478b4115b442a45c5",
+    "src/chapters/06.html": "4c2a14f6c6b7b39dba500e2fe175d85563b67b0d87ec46a0476f4413c90140a2",
+    "src/chapters/12.html": "29a8553feb6427fc68b024d2bd3b23c595130b00016eda6b4d6de992473a12ec",
+    "src/chapters/13.html": "9a00792a7c2dd528ba53e3f5bad6f1c88f1e7a4f5b2cce425b25f6d6b7deea03",
+    "src/chapters/16.html": "add2fa8428ae1596122d845a1a0b37cf9a7c22ba076bc9290568eab951f33e87",
+    "src/chapters/28.html": "86ad3033a00726e04729d0a9a05072c1148e0f428f9eae55dad344224ff18073"
+  },
+  "supplemental_harness_sha256": "a42816c4952cc2338b6f1924f32250cfd08b4f4d0117739f3626c3e96c2157e5",
+  "acceptance": [
+    {
+      "id": "ch30-manuscript",
+      "gate": "G1",
+      "criterion": "Write complete original manuscript",
+      "depends": [
+        "infrastructure",
+        "ch29-validate",
+        "ch16-validate"
+      ],
+      "evidence": [
+        "ch30-review.md"
+      ]
+    },
+    {
+      "id": "ch30-review",
+      "gate": "G2",
+      "criterion": "Statement-level adversarial review and source verification",
+      "depends": [
+        "ch30-manuscript"
+      ],
+      "evidence": [
+        "ch30-review.md"
+      ]
+    },
+    {
+      "id": "ch30-implement",
+      "gate": "G3",
+      "criterion": "Implement or preserve approved content and figures",
+      "depends": [
+        "ch30-review"
+      ],
+      "evidence": [
+        "ch30-review.md",
+        "ch30-browser.log"
+      ]
+    },
+    {
+      "id": "ch30-validate",
+      "gate": "G4",
+      "criterion": "Execute unit tests and checkpoint",
+      "depends": [
+        "ch30-implement"
+      ],
+      "evidence": [
+        "ch30-build.log",
+        "ch30-unit.log",
+        "ch30-browser.log",
+        "ch30-browser.json"
+      ]
+    }
+  ],
+  "exit_codes": {
+    "ch30-build.log": 0,
+    "ch30-unit.log": 0,
+    "ch30-browser.log": 0
+  },
+  "artifacts_sha256": {
+    "ch30-browser.json": "aafa726edfdd31a708df25138fb34f78c9c51f11a4dab513d6b36b5861bc2583",
+    "ch30-browser.log": "a49442444e890c1ab7f068640b51c6a22a0525b5b0b8472afaee8349ee892e7f",
+    "ch30-build.log": "5b6864af78c6fa0ac9ff6db52088de1b9c01539a5394dceb34347d5a513b9175",
+    "ch30-figure-1280.png": "13b7a1f375734b1cf46db01cea3638a83ba4c1bcdf0d3495ade96f6857383850",
+    "ch30-figure-320.png": "52cd4a2501931ca2a391379bdd4a409e35c6c4cf67f9f11d913c4fb4a9cb2f29",
+    "ch30-figure-390.png": "42c743d0d981e84c55635be0f08ad6b57793ae2467efd680092e85ea9c1c52bf",
+    "ch30-figure-768.png": "34f3c2ec8338f70bf6b73453ef7373b3823cb5ea4215b07bc2929c0284187bc8",
+    "ch30-review.md": "eb30f69fd303f5e11e5591003f3c2ad9e8865023c8871fea9b68d8a735de8331",
+    "ch30-unit.log": "e3e2fe0cd25b6c088480ab62c251fe3213120b58df7dc110e8fc74d80a78077d"
+  },
+  "next_action": "Prepare the guarded 12-entry proposal for independent review."
+}

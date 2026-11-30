@@ -1,0 +1,6 @@
+Directory /workspace/work/batch4.UeLCUQ
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
++ python -B tests/chapter30.py
+Four viewport checks passed
+Exit code: 0

@@ -1,0 +1,10 @@
+Directory /workspace/work/batch4.UeLCUQ
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
++ python -B /workspace/work/github-academic-recovery/audits/integration-batch4/check_chapter.py /workspace/work/batch4.UeLCUQ /workspace/work/github-academic-recovery/audits/integration-batch4 30
+{'chapter': 30, 'linked_references': ['../../chapters/05-conditional-expectation/index.html#result-5-3', '../../chapters/28-arbitrage-and-replication/index.html#example-28-4', '../../chapters/13-ito-formula/index.html#result-13-4', '../../chapters/12-stochastic-integration/index.html#result-12-5', '../../chapters/12-stochastic-integration/index.html#result-12-7'], 'equations': ['30.1'], 'statements': [1, 2, 3], 'preserved_math_tokens': 43}
+{'width': 1280, 'states': 41, 'chromium': '156.0.8078.79', 'expanded_details': 2, 'math': 43, 'raw_tex': [], 'browser_errors': [], 'peak_residual': 0}
+{'width': 768, 'states': 41, 'chromium': '156.0.8078.79', 'expanded_details': 2, 'math': 43, 'raw_tex': [], 'browser_errors': [], 'peak_residual': 0}
+{'width': 390, 'states': 41, 'chromium': '156.0.8078.79', 'expanded_details': 2, 'math': 43, 'raw_tex': [], 'browser_errors': [], 'peak_residual': 0}
+{'width': 320, 'states': 41, 'chromium': '156.0.8078.79', 'expanded_details': 2, 'math': 43, 'raw_tex': [], 'browser_errors': [], 'peak_residual': 0}
+Exit code: 0
