@@ -1,0 +1,6 @@
+Stage /workspace/work/global-a.ysjkN5
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
++ python -B tests/chapter01.py
+Chapter 1 interactive smoke checks passed
+Exit code: 0

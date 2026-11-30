@@ -1,0 +1,6 @@
+Stage /workspace/work/global-a.ysjkN5
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
++ python -B tests/generated.py
+[{'width': 1280, 'scroll': 1280, 'hits': 5, 'paths': 6, 'reset': True, 'errors': [], 'math': 190, 'mathErrors': 0, 'all_paths': 200, 'clamped': '50', 'final_math': 205, 'final_math_errors': 0, 'scheduler': True, 'unlabelled_inputs': 0, 'broken_local_anchors': 0}, {'width': 768, 'scroll': 768, 'hits': 5, 'paths': 6, 'reset': True, 'errors': [], 'math': 194, 'mathErrors': 0, 'all_paths': 200, 'clamped': '50', 'final_math': 209, 'final_math_errors': 0, 'scheduler': True, 'unlabelled_inputs': 0, 'broken_local_anchors': 0}, {'width': 390, 'scroll': 390, 'hits': 5, 'paths': 6, 'reset': True, 'errors': [], 'math': 191, 'mathErrors': 0, 'all_paths': 200, 'clamped': '50', 'final_math': 214, 'final_math_errors': 0, 'scheduler': True, 'unlabelled_inputs': 0, 'broken_local_anchors': 0}, {'width': 320, 'scroll': 320, 'hits': 5, 'paths': 6, 'reset': True, 'errors': [], 'math': 193, 'mathErrors': 0, 'all_paths': 200, 'clamped': '50', 'final_math': 216, 'final_math_errors': 0, 'scheduler': True, 'unlabelled_inputs': 0, 'broken_local_anchors': 0}]
+Exit code: 0

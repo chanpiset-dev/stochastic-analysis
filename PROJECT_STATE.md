@@ -230,3 +230,7 @@ All Batch 4 chapter entries and part6-preview are complete. The unchanged local 
 ## Batch 5 recovery checkpoint
 
 Appendices G and H completed targeted G1–G4 validation. Eight proposed ledger closures await independent review and approval. The official count remains nine. Applying all eight would leave global-review. See audits/integration-batch5/REPORT.md and audits/post-recovery/RESUME.md.
+
+## Global Batch A checkpoint
+
+The Appendix G and H closures are accepted, and global-review is the only counted integration prerequisite. Chapters 1–10 completed the first editorial and academic refinement batch. See audits/global-review/RESUME.md for coverage, validation, and continuation at Chapter 11.

@@ -1,0 +1,7 @@
+# Resume global textbook refinement
+
+Batch 5 was accepted in the guarded dependency order. The official ledger has one remaining integration prerequisite, global-review. The [Batch A record](batch-a/REPORT.md) covers Chapters 1–10 and is bound to the committed source. The [coverage matrix](coverage.json) records all 38 units, and [the plan](PLAN.md) records batches A–E.
+
+The next execution starts Global Batch B at Chapter 11, Brownian martingales and occupation. Match the Chapter 11 manuscript and figure to the Chapter 11 section of the recovered adversarial review. Read the actual Chapter 11 manuscript, then Chapters 12–20 in order. Preserve supporting evidence and update F1–F7 as each unit is addressed. Keep the source-backed findings on Chapter 19's author-hosted contextual references visible and distinguish Chapter 19's approved figure behavior from any new work. Run only needed targeted checks during the batch, and leave final regression to Batch E.
+
+Before entering Batch B, verify the remote branch and the Batch A evidence hashes. A fresh verification of the Tao preliminary PDF's historical locators still needs access to the recorded edition. Physical-device checks remain open. Leave global-review pending until all 38 unit rows and the cross-unit integration work are resolved to the applicable standard. Final preview and author review follow the official dependency order.

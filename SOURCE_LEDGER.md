@@ -246,3 +246,9 @@ The contextual Karatzas–Shreve and Evans edition listings in the earlier cross
 | H.4–H.5 | The deterministic replay in assets/appendix-h.js supplies the figure. The routed browser test compares it against independent integer arithmetic for all supported settings. |
 
 No external edition or page locator is used as a proof premise for these entries.
+
+## Chapters 1–10 — Global Batch A
+
+The archived statement-level reviews were matched to the pre-edit manuscripts and the updated proofs were checked against the same in-book dependencies. Chapter 8 now establishes separability of each finite-horizon path space by polygonal interpolation with rational heights, using uniform continuity on compact intervals. Chapter 10 constructs its multidimensional process from Theorem 8.4 and the finite iteration of Theorem 2.12. The real-valued and completed-space conventions in Chapters 1–2 continue to apply to the updated statements.
+
+The pinned mathlib source probes, declarations and SHA-256 hashes are in audits/global-review/batch-a/source-probes.json. For the Chapter 3 multivariate Gaussian correspondence, the pinned file has the construction at line 165 and the covariance theorem at line 196. For Chapter 5 Radon–Nikodym, the density identity is withDensity_rnDeriv_eq at line 58 of the pinned file. The proof in the manuscript uses Appendix B. The two Tao PDF probes returned HTTP 403. Earlier printed-page mappings retain their recorded historical status and the complete log is in audits/global-review/batch-a/tao-source.log.

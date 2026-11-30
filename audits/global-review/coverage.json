@@ -1,0 +1,1578 @@
+{
+  "counts": {
+    "A": 10,
+    "B": 10,
+    "C": 10,
+    "D": 8
+  },
+  "units": [
+    {
+      "unit": "ch01",
+      "batch": "A",
+      "source": "src/chapters/01.html",
+      "source_sha256": "c6d0d98932bce2582861e6b609116f041f3c4bfef373516e78618bad9a4ce8a4",
+      "areas": {
+        "F1": {
+          "status": "corrected and validated",
+          "inherited_review": {
+            "path": "audits/post-recovery/verification-ch01-ch03.md",
+            "sha256": "746412bc7acdbf3b3790d7ebff9a678f4818641ee6ce0467a18bffbda5268fd4",
+            "manuscript_sha256": "98a2877e27a5fb864b999a05ec05a298b7f9fec1c3b944aa594f220372b5e505",
+            "inventory_items": 48
+          },
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Inherited statement-level review plus readback of hypotheses, scope and intermediate steps."
+        },
+        "F2": {
+          "status": "corrected and validated",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Actual chapter manuscript inspected. Selected prose and formulations edited in source."
+        },
+        "F3": {
+          "status": "corrected and validated",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Local conventions, in-book prerequisites and generated references checked. Cross-unit comparison continues in Batch E."
+        },
+        "F4": {
+          "status": "corrected and validated",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Motivation and proof transitions reviewed and refined. Existing examples and conceptual checks retained."
+        },
+        "F5": {
+          "status": "corrected and validated",
+          "evidence": [
+            "batch-a/ch01.log",
+            "batch-a/FIGURES.md"
+          ],
+          "detail": "Checked ch01-f1, ch01-f2, ch01-f3, ch01-f4, ch01-f5, ch01-f6, ch01-f7, ch01-f8, ch01-f9. Playback, pause and restart are inapplicable to these static or deterministic controls."
+        },
+        "F6": {
+          "status": "corrected and validated",
+          "evidence": "batch-a/reader.json",
+          "detail": "Four Chromium widths, generated text, equations, links, disclosures and keyboard controls. Physical-device check pending."
+        },
+        "F7": {
+          "status": "newly reviewed",
+          "evidence": "batch-a/SOURCES.md",
+          "detail": "In-book inputs reconciled and chapter-specific checks passed. Full integrated regression pending in Batch E.",
+          "unresolved": [
+            {
+              "status": "blocked",
+              "detail": "Fresh Tao preliminary edition page check. Two author-hosted URLs returned HTTP 403."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "unit": "ch02",
+      "batch": "A",
+      "source": "src/chapters/02.html",
+      "source_sha256": "55203cba288182bca3487c64fe0d95c3429ee2b41c8054c65befbbcd918f7bb9",
+      "areas": {
+        "F1": {
+          "status": "corrected and validated",
+          "inherited_review": {
+            "path": "audits/post-recovery/verification-ch01-ch03.md",
+            "sha256": "746412bc7acdbf3b3790d7ebff9a678f4818641ee6ce0467a18bffbda5268fd4",
+            "manuscript_sha256": "a3b2b6399ae24095494e72b8190382dd3fed8fd3f14a4ff303dbc9d0d80470e3",
+            "inventory_items": 15
+          },
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Inherited statement-level review plus readback of hypotheses, scope and intermediate steps."
+        },
+        "F2": {
+          "status": "corrected and validated",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Actual chapter manuscript inspected. Selected prose and formulations edited in source."
+        },
+        "F3": {
+          "status": "newly reviewed",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Local conventions, in-book prerequisites and generated references checked. Cross-unit comparison continues in Batch E."
+        },
+        "F4": {
+          "status": "corrected and validated",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Motivation and proof transitions reviewed and refined. Existing examples and conceptual checks retained."
+        },
+        "F5": {
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-a/ch02.log",
+            "batch-a/FIGURES.md"
+          ],
+          "detail": "Checked ch02-simple, ch02-monotone, ch02-spike, ch02-signed, ch02-dominated, ch02-partitions, ch02-triangle. Playback, pause and restart are inapplicable to these static or deterministic controls."
+        },
+        "F6": {
+          "status": "newly reviewed",
+          "evidence": "batch-a/reader.json",
+          "detail": "Four Chromium widths, generated text, equations, links, disclosures and keyboard controls. Physical-device check pending."
+        },
+        "F7": {
+          "status": "newly reviewed",
+          "evidence": "batch-a/SOURCES.md",
+          "detail": "In-book inputs reconciled and chapter-specific checks passed. Full integrated regression pending in Batch E.",
+          "unresolved": [
+            {
+              "status": "blocked",
+              "detail": "Fresh Tao preliminary edition page check. Two author-hosted URLs returned HTTP 403."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "unit": "ch03",
+      "batch": "A",
+      "source": "src/chapters/03.html",
+      "source_sha256": "c223f3bcec9863842aabc847d9e0e6ffdeb09d697ea0abaa2a3d8e50a7cfe5fa",
+      "areas": {
+        "F1": {
+          "status": "verified using existing source-matched evidence",
+          "inherited_review": {
+            "path": "audits/post-recovery/verification-ch01-ch03.md",
+            "sha256": "746412bc7acdbf3b3790d7ebff9a678f4818641ee6ce0467a18bffbda5268fd4",
+            "manuscript_sha256": "b46ac890d8508835f854c9037223f0fb4fcb833a4c1cac4b9e09cd4f15ac49d1",
+            "inventory_items": 13
+          },
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Inherited statement-level review plus readback of hypotheses, scope and intermediate steps."
+        },
+        "F2": {
+          "status": "corrected and validated",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Actual chapter manuscript inspected. Selected prose and formulations edited in source."
+        },
+        "F3": {
+          "status": "newly reviewed",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Local conventions, in-book prerequisites and generated references checked. Cross-unit comparison continues in Batch E."
+        },
+        "F4": {
+          "status": "corrected and validated",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Motivation and proof transitions reviewed and refined. Existing examples and conceptual checks retained."
+        },
+        "F5": {
+          "status": "corrected and validated",
+          "evidence": [
+            "batch-a/ch03.log",
+            "batch-a/FIGURES.md"
+          ],
+          "detail": "Checked ch03-dice, ch03-cov. Playback, pause and restart are inapplicable to these static or deterministic controls."
+        },
+        "F6": {
+          "status": "newly reviewed",
+          "evidence": "batch-a/reader.json",
+          "detail": "Four Chromium widths, generated text, equations, links, disclosures and keyboard controls. Physical-device check pending."
+        },
+        "F7": {
+          "status": "newly reviewed",
+          "evidence": "batch-a/SOURCES.md",
+          "detail": "In-book inputs reconciled and chapter-specific checks passed. Full integrated regression pending in Batch E.",
+          "unresolved": [
+            {
+              "status": "blocked",
+              "detail": "Fresh Tao preliminary edition page check. Two author-hosted URLs returned HTTP 403."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "unit": "ch04",
+      "batch": "A",
+      "source": "src/chapters/04.html",
+      "source_sha256": "57dd765a618bdadc3e7a748b8324c7a9b49d0fef7fd136d9b1dd4dc80d92891e",
+      "areas": {
+        "F1": {
+          "status": "verified using existing source-matched evidence",
+          "inherited_review": {
+            "path": "audits/post-recovery/adversarial-ch04-ch11.md",
+            "sha256": "ad9aeab59a8399b8be361e199f6149c19f52119bf18b0602a12a166bb2fc30c9",
+            "manuscript_sha256": "2358ff50988d18fa176506b7cb83511444ea3450c92a8d0de88958d2630d73a4",
+            "inventory_items": 11
+          },
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Inherited statement-level review plus readback of hypotheses, scope and intermediate steps."
+        },
+        "F2": {
+          "status": "corrected and validated",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Actual chapter manuscript inspected. Selected prose and formulations edited in source."
+        },
+        "F3": {
+          "status": "newly reviewed",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Local conventions, in-book prerequisites and generated references checked. Cross-unit comparison continues in Batch E."
+        },
+        "F4": {
+          "status": "corrected and validated",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Motivation and proof transitions reviewed and refined. Existing examples and conceptual checks retained."
+        },
+        "F5": {
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-a/ch04.log",
+            "batch-a/FIGURES.md"
+          ],
+          "detail": "Checked ch04-typewriter, ch04-mean, ch04-normal. Playback, pause and restart are inapplicable to these static or deterministic controls."
+        },
+        "F6": {
+          "status": "newly reviewed",
+          "evidence": "batch-a/reader.json",
+          "detail": "Four Chromium widths, generated text, equations, links, disclosures and keyboard controls. Physical-device check pending."
+        },
+        "F7": {
+          "status": "newly reviewed",
+          "evidence": "batch-a/SOURCES.md",
+          "detail": "In-book inputs reconciled and chapter-specific checks passed. Full integrated regression pending in Batch E.",
+          "unresolved": [
+            {
+              "status": "blocked",
+              "detail": "Fresh Tao preliminary edition page check. Two author-hosted URLs returned HTTP 403."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "unit": "ch05",
+      "batch": "A",
+      "source": "src/chapters/05.html",
+      "source_sha256": "204489ed9e700d8d6fbea3a5dcebe3947cd0389ea0032853053a452b6e5d2847",
+      "areas": {
+        "F1": {
+          "status": "verified using existing source-matched evidence",
+          "inherited_review": {
+            "path": "audits/post-recovery/adversarial-ch04-ch11.md",
+            "sha256": "ad9aeab59a8399b8be361e199f6149c19f52119bf18b0602a12a166bb2fc30c9",
+            "manuscript_sha256": "dab88e21e75ba92220d89781011f67f749bc20224a9297b478b4115b442a45c5",
+            "inventory_items": 8
+          },
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Inherited statement-level review plus readback of hypotheses, scope and intermediate steps."
+        },
+        "F2": {
+          "status": "corrected and validated",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Actual chapter manuscript inspected. Selected prose and formulations edited in source."
+        },
+        "F3": {
+          "status": "newly reviewed",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Local conventions, in-book prerequisites and generated references checked. Cross-unit comparison continues in Batch E."
+        },
+        "F4": {
+          "status": "corrected and validated",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Motivation and proof transitions reviewed and refined. Existing examples and conceptual checks retained."
+        },
+        "F5": {
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-a/ch05.log",
+            "batch-a/FIGURES.md"
+          ],
+          "detail": "Checked ch05-partition. Playback, pause and restart are inapplicable to these static or deterministic controls."
+        },
+        "F6": {
+          "status": "newly reviewed",
+          "evidence": "batch-a/reader.json",
+          "detail": "Four Chromium widths, generated text, equations, links, disclosures and keyboard controls. Physical-device check pending."
+        },
+        "F7": {
+          "status": "newly reviewed",
+          "evidence": "batch-a/SOURCES.md",
+          "detail": "In-book inputs reconciled and chapter-specific checks passed. Full integrated regression pending in Batch E.",
+          "unresolved": []
+        }
+      }
+    },
+    {
+      "unit": "ch06",
+      "batch": "A",
+      "source": "src/chapters/06.html",
+      "source_sha256": "c7a8ed81371b418b296a679723b19e40518b76a94c60d0eb879b2fba6820c8c5",
+      "areas": {
+        "F1": {
+          "status": "verified using existing source-matched evidence",
+          "inherited_review": {
+            "path": "audits/post-recovery/adversarial-ch04-ch11.md",
+            "sha256": "ad9aeab59a8399b8be361e199f6149c19f52119bf18b0602a12a166bb2fc30c9",
+            "manuscript_sha256": "4c2a14f6c6b7b39dba500e2fe175d85563b67b0d87ec46a0476f4413c90140a2",
+            "inventory_items": 8
+          },
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Inherited statement-level review plus readback of hypotheses, scope and intermediate steps."
+        },
+        "F2": {
+          "status": "corrected and validated",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Actual chapter manuscript inspected. Selected prose and formulations edited in source."
+        },
+        "F3": {
+          "status": "newly reviewed",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Local conventions, in-book prerequisites and generated references checked. Cross-unit comparison continues in Batch E."
+        },
+        "F4": {
+          "status": "corrected and validated",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Motivation and proof transitions reviewed and refined. Existing examples and conceptual checks retained."
+        },
+        "F5": {
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-a/ch06.log",
+            "batch-a/FIGURES.md"
+          ],
+          "detail": "Checked ch06-walk. Playback, pause and restart are inapplicable to these static or deterministic controls."
+        },
+        "F6": {
+          "status": "newly reviewed",
+          "evidence": "batch-a/reader.json",
+          "detail": "Four Chromium widths, generated text, equations, links, disclosures and keyboard controls. Physical-device check pending."
+        },
+        "F7": {
+          "status": "newly reviewed",
+          "evidence": "batch-a/SOURCES.md",
+          "detail": "In-book inputs reconciled and chapter-specific checks passed. Full integrated regression pending in Batch E.",
+          "unresolved": []
+        }
+      }
+    },
+    {
+      "unit": "ch07",
+      "batch": "A",
+      "source": "src/chapters/07.html",
+      "source_sha256": "f5b7eed7d2f85c4bc45709e723d67b1a745f025864c385967b8b85fdee12f412",
+      "areas": {
+        "F1": {
+          "status": "verified using existing source-matched evidence",
+          "inherited_review": {
+            "path": "audits/post-recovery/adversarial-ch04-ch11.md",
+            "sha256": "ad9aeab59a8399b8be361e199f6149c19f52119bf18b0602a12a166bb2fc30c9",
+            "manuscript_sha256": "75090c585bc86c1547198bd9b8ccb454da73300c619d9dccdb7e071e8f82f3b0",
+            "inventory_items": 7
+          },
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Inherited statement-level review plus readback of hypotheses, scope and intermediate steps."
+        },
+        "F2": {
+          "status": "corrected and validated",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Actual chapter manuscript inspected. Selected prose and formulations edited in source."
+        },
+        "F3": {
+          "status": "newly reviewed",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Local conventions, in-book prerequisites and generated references checked. Cross-unit comparison continues in Batch E."
+        },
+        "F4": {
+          "status": "corrected and validated",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Motivation and proof transitions reviewed and refined. Existing examples and conceptual checks retained."
+        },
+        "F5": {
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-a/ch07.log",
+            "batch-a/FIGURES.md"
+          ],
+          "detail": "Checked ch07-scaling. Playback, pause and restart are inapplicable to these static or deterministic controls."
+        },
+        "F6": {
+          "status": "newly reviewed",
+          "evidence": "batch-a/reader.json",
+          "detail": "Four Chromium widths, generated text, equations, links, disclosures and keyboard controls. Physical-device check pending."
+        },
+        "F7": {
+          "status": "newly reviewed",
+          "evidence": "batch-a/SOURCES.md",
+          "detail": "In-book inputs reconciled and chapter-specific checks passed. Full integrated regression pending in Batch E.",
+          "unresolved": []
+        }
+      }
+    },
+    {
+      "unit": "ch08",
+      "batch": "A",
+      "source": "src/chapters/08.html",
+      "source_sha256": "1bdb781d5520d837483746d84c8c6b91f13046a0d1ea5acb9456c9ce116cabe6",
+      "areas": {
+        "F1": {
+          "status": "corrected and validated",
+          "inherited_review": {
+            "path": "audits/post-recovery/adversarial-ch04-ch11.md",
+            "sha256": "ad9aeab59a8399b8be361e199f6149c19f52119bf18b0602a12a166bb2fc30c9",
+            "manuscript_sha256": "a1c9c95e987003bc78237b6c3abfb3ad7ebf7d09673d22406332af3bcd2f6ec5",
+            "inventory_items": 7
+          },
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Inherited statement-level review plus readback of hypotheses, scope and intermediate steps."
+        },
+        "F2": {
+          "status": "corrected and validated",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Actual chapter manuscript inspected. Selected prose and formulations edited in source."
+        },
+        "F3": {
+          "status": "corrected and validated",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Local conventions, in-book prerequisites and generated references checked. Cross-unit comparison continues in Batch E."
+        },
+        "F4": {
+          "status": "corrected and validated",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Motivation and proof transitions reviewed and refined. Existing examples and conceptual checks retained."
+        },
+        "F5": {
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-a/ch08.log",
+            "batch-a/FIGURES.md"
+          ],
+          "detail": "Checked ch08-dyadic. Playback, pause and restart are inapplicable to these static or deterministic controls."
+        },
+        "F6": {
+          "status": "newly reviewed",
+          "evidence": "batch-a/reader.json",
+          "detail": "Four Chromium widths, generated text, equations, links, disclosures and keyboard controls. Physical-device check pending."
+        },
+        "F7": {
+          "status": "newly reviewed",
+          "evidence": "batch-a/SOURCES.md",
+          "detail": "In-book inputs reconciled and chapter-specific checks passed. Full integrated regression pending in Batch E.",
+          "unresolved": [
+            {
+              "status": "blocked",
+              "detail": "Fresh Tao preliminary edition page check. Two author-hosted URLs returned HTTP 403."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "unit": "ch09",
+      "batch": "A",
+      "source": "src/chapters/09.html",
+      "source_sha256": "61e146231b68c7cb33731d91f56e87b5d8af6b8ea5d5f3164231b4061da5dba7",
+      "areas": {
+        "F1": {
+          "status": "verified using existing source-matched evidence",
+          "inherited_review": {
+            "path": "audits/post-recovery/adversarial-ch04-ch11.md",
+            "sha256": "ad9aeab59a8399b8be361e199f6149c19f52119bf18b0602a12a166bb2fc30c9",
+            "manuscript_sha256": "5288f2cdedd320c2cad172bd68998795b791ed88cc9b8b0ac438ef087b70691e",
+            "inventory_items": 6
+          },
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Inherited statement-level review plus readback of hypotheses, scope and intermediate steps."
+        },
+        "F2": {
+          "status": "corrected and validated",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Actual chapter manuscript inspected. Selected prose and formulations edited in source."
+        },
+        "F3": {
+          "status": "newly reviewed",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Local conventions, in-book prerequisites and generated references checked. Cross-unit comparison continues in Batch E."
+        },
+        "F4": {
+          "status": "corrected and validated",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Motivation and proof transitions reviewed and refined. Existing examples and conceptual checks retained."
+        },
+        "F5": {
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-a/ch09.log",
+            "batch-a/FIGURES.md"
+          ],
+          "detail": "Checked ch09-variation. Playback, pause and restart are inapplicable to these static or deterministic controls."
+        },
+        "F6": {
+          "status": "newly reviewed",
+          "evidence": "batch-a/reader.json",
+          "detail": "Four Chromium widths, generated text, equations, links, disclosures and keyboard controls. Physical-device check pending."
+        },
+        "F7": {
+          "status": "newly reviewed",
+          "evidence": "batch-a/SOURCES.md",
+          "detail": "In-book inputs reconciled and chapter-specific checks passed. Full integrated regression pending in Batch E.",
+          "unresolved": []
+        }
+      }
+    },
+    {
+      "unit": "ch10",
+      "batch": "A",
+      "source": "src/chapters/10.html",
+      "source_sha256": "085c34f0ef65d956c8fa153ecacd2169d8f7241510e57de0e2ceae40fb83945d",
+      "areas": {
+        "F1": {
+          "status": "corrected and validated",
+          "inherited_review": {
+            "path": "audits/post-recovery/adversarial-ch04-ch11.md",
+            "sha256": "ad9aeab59a8399b8be361e199f6149c19f52119bf18b0602a12a166bb2fc30c9",
+            "manuscript_sha256": "5f4a3313d50551dd5918014ae8b60d5e580ab9c49dd93018dca8e23183611025",
+            "inventory_items": 6
+          },
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Inherited statement-level review plus readback of hypotheses, scope and intermediate steps."
+        },
+        "F2": {
+          "status": "corrected and validated",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Actual chapter manuscript inspected. Selected prose and formulations edited in source."
+        },
+        "F3": {
+          "status": "corrected and validated",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Local conventions, in-book prerequisites and generated references checked. Cross-unit comparison continues in Batch E."
+        },
+        "F4": {
+          "status": "corrected and validated",
+          "evidence": "batch-a/ACADEMIC.md",
+          "detail": "Motivation and proof transitions reviewed and refined. Existing examples and conceptual checks retained."
+        },
+        "F5": {
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-a/ch10.log",
+            "batch-a/FIGURES.md"
+          ],
+          "detail": "Checked ch10-first-passage. Playback, pause and restart are inapplicable to these static or deterministic controls."
+        },
+        "F6": {
+          "status": "newly reviewed",
+          "evidence": "batch-a/reader.json",
+          "detail": "Four Chromium widths, generated text, equations, links, disclosures and keyboard controls. Physical-device check pending."
+        },
+        "F7": {
+          "status": "newly reviewed",
+          "evidence": "batch-a/SOURCES.md",
+          "detail": "In-book inputs reconciled and chapter-specific checks passed. Full integrated regression pending in Batch E.",
+          "unresolved": []
+        }
+      }
+    },
+    {
+      "unit": "ch11",
+      "batch": "B",
+      "source": "src/chapters/11.html",
+      "source_sha256": "a4fe82abbca40b83cb4a455c0f2925b419f2bf92a5480d1d06e9b9e8624a6b57",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        }
+      }
+    },
+    {
+      "unit": "ch12",
+      "batch": "B",
+      "source": "src/chapters/12.html",
+      "source_sha256": "29a8553feb6427fc68b024d2bd3b23c595130b00016eda6b4d6de992473a12ec",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        }
+      }
+    },
+    {
+      "unit": "ch13",
+      "batch": "B",
+      "source": "src/chapters/13.html",
+      "source_sha256": "9a00792a7c2dd528ba53e3f5bad6f1c88f1e7a4f5b2cce425b25f6d6b7deea03",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        }
+      }
+    },
+    {
+      "unit": "ch14",
+      "batch": "B",
+      "source": "src/chapters/14.html",
+      "source_sha256": "dceff06e7af1a6557d489b4e73ec434eee2eb5559758b71f2d579429c3ba793a",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        }
+      }
+    },
+    {
+      "unit": "ch15",
+      "batch": "B",
+      "source": "src/chapters/15.html",
+      "source_sha256": "4a98cdaa5d4f1074caf0b1695cd7a3393a7b975da9d62fcf02c265d6157b5624",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        }
+      }
+    },
+    {
+      "unit": "ch16",
+      "batch": "B",
+      "source": "src/chapters/16.html",
+      "source_sha256": "add2fa8428ae1596122d845a1a0b37cf9a7c22ba076bc9290568eab951f33e87",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        }
+      }
+    },
+    {
+      "unit": "ch17",
+      "batch": "B",
+      "source": "src/chapters/17.html",
+      "source_sha256": "40aac32f906106e792f8e2d2b967ec4b2f4689d77ab4f4f6e366b87922585245",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        }
+      }
+    },
+    {
+      "unit": "ch18",
+      "batch": "B",
+      "source": "src/chapters/18.html",
+      "source_sha256": "2cf4ba3577c795f11ac3fb6b1092db2fab41f9ade75c5bb34a25d004e64f553f",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        }
+      }
+    },
+    {
+      "unit": "ch19",
+      "batch": "B",
+      "source": "src/chapters/19.html",
+      "source_sha256": "be83b32cadd91efe5330f6ef3647ae668eb4f13153904544ae2ad86c1ab76916",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        }
+      }
+    },
+    {
+      "unit": "ch20",
+      "batch": "B",
+      "source": "src/chapters/20.html",
+      "source_sha256": "1e7859f93009d200b68fe4b897b58b47980b85ad2c50c930ddbbf9e55718b992",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch B"
+        }
+      }
+    },
+    {
+      "unit": "ch21",
+      "batch": "C",
+      "source": "src/chapters/21.html",
+      "source_sha256": "8e42382c452acfac1f61edaa03b7a4787a3773a4640ff57a4140306dc5e3cf63",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        }
+      }
+    },
+    {
+      "unit": "ch22",
+      "batch": "C",
+      "source": "src/chapters/22.html",
+      "source_sha256": "ee0252effec55b132c0f3c2e40db51675db1c5f086f83d9e2e3004c49f470b61",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        }
+      }
+    },
+    {
+      "unit": "ch23",
+      "batch": "C",
+      "source": "src/chapters/23.html",
+      "source_sha256": "12a9b06dad675c28c49f780a404d328dd5a8c8a9a409550fa02a0b70fe57f756",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        }
+      }
+    },
+    {
+      "unit": "ch24",
+      "batch": "C",
+      "source": "src/chapters/24.html",
+      "source_sha256": "5d760df610f707ad438e4153f5411687e3a32b1797d043b9b73d411af94741bb",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        }
+      }
+    },
+    {
+      "unit": "ch25",
+      "batch": "C",
+      "source": "src/chapters/25.html",
+      "source_sha256": "8caa6216635a2fe272f25fa3ff55ad8402550374d6f6d446407edcb736c2e380",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        }
+      }
+    },
+    {
+      "unit": "ch26",
+      "batch": "C",
+      "source": "src/chapters/26.html",
+      "source_sha256": "4c60fe5e956cf0ec125521000bd0c972d79fc92bda6a70195ac8fb9a3ec4740a",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        }
+      }
+    },
+    {
+      "unit": "ch27",
+      "batch": "C",
+      "source": "src/chapters/27.html",
+      "source_sha256": "811087fddff6dffd29775197eff65f0f39f254ea9b404ceec0c9461a93b0e160",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        }
+      }
+    },
+    {
+      "unit": "ch28",
+      "batch": "C",
+      "source": "src/chapters/28.html",
+      "source_sha256": "86ad3033a00726e04729d0a9a05072c1148e0f428f9eae55dad344224ff18073",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        }
+      }
+    },
+    {
+      "unit": "ch29",
+      "batch": "C",
+      "source": "src/chapters/29.html",
+      "source_sha256": "9c4d6be2375c0601dad88aec2848c76f4a1b2de79d806d415fd7438cecd04d70",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        }
+      }
+    },
+    {
+      "unit": "ch30",
+      "batch": "C",
+      "source": "src/chapters/30.html",
+      "source_sha256": "4ff44b82a5de6f68f7e6ecd9fa64f60ced8bb32af81bff25e0a89a84b9f9cb10",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch C"
+        }
+      }
+    },
+    {
+      "unit": "appA",
+      "batch": "D",
+      "source": "src/appendices/a.html",
+      "source_sha256": "9da96d027394bbd72fc26fc2470d58a26d2ae512e7cffe9ed3af6b568697d1ad",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        }
+      }
+    },
+    {
+      "unit": "appB",
+      "batch": "D",
+      "source": "src/appendices/b.html",
+      "source_sha256": "031c580db5ee8c19189dc6514cce134140bf77ae3cd7636bed2f6bd0c5745b82",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        }
+      }
+    },
+    {
+      "unit": "appC",
+      "batch": "D",
+      "source": "src/appendices/c.html",
+      "source_sha256": "e2b46d075d30c1bacafe52af06ce7647fbf3655c96023999321d438cf3c232f8",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        }
+      }
+    },
+    {
+      "unit": "appD",
+      "batch": "D",
+      "source": "src/appendices/d.html",
+      "source_sha256": "29540678de993a8c19a8cba05506b3af650d0d9e5202abaeb6736eeab40bb701",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        }
+      }
+    },
+    {
+      "unit": "appE",
+      "batch": "D",
+      "source": "src/appendices/e.html",
+      "source_sha256": "c4cddd683ab5e88c9f4e9ff1f7324a6930ad239090203cd3b3475b3c15566a69",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        }
+      }
+    },
+    {
+      "unit": "appF",
+      "batch": "D",
+      "source": "src/appendices/f.html",
+      "source_sha256": "9edf559fdd5101ba5e5c23afa0045a824da03409d3c4f21c8ddab86b30c704d4",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        }
+      }
+    },
+    {
+      "unit": "appG",
+      "batch": "D",
+      "source": "src/appendices/g.html",
+      "source_sha256": "c3c73ee27477a937499d01e539c2ff3a7f40def29e1a3658b268ecd168a30097",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        }
+      }
+    },
+    {
+      "unit": "appH",
+      "batch": "D",
+      "source": "src/appendices/h.html",
+      "source_sha256": "05d460243fc130cf66bc2c0ad66faf18fde1747068e17310b5f6a0bdb0e96e9a",
+      "areas": {
+        "F1": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F2": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F3": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F4": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F5": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F6": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        },
+        "F7": {
+          "status": "pending",
+          "detail": "Global Batch D"
+        }
+      }
+    }
+  ],
+  "integrated": {
+    "batch": "E",
+    "status": "pending",
+    "scope": "Cross-unit consistency, bibliography carryovers and final unchanged regression gate."
+  }
+}

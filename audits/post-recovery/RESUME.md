@@ -10,7 +10,7 @@ All eight Batch 3A entries and all eight Batch 3B entries are accepted and recor
 
 All 12 Batch 4 entries are accepted and Part VI is complete. The prerequisites moved from 22 to 10 after Batch 4 acceptance and to nine after the preview closure. The [Part VI report](../part6-integration/REPORT.md) records the exact deployed source, hosted run and public URL. The [remaining task graph](../part6-integration/remaining-tasks.json) records the still-open dependencies. The official scheduler selects `appG-manuscript`. Physical-device validation and publication approval remain open.
 
-Batch 5 completed the Appendix G and H academic review and targeted validation. The [Batch 5 report](../integration-batch5/REPORT.md) and [guarded proposal](../integration-batch5/ledger-proposal.json) are ready for independent review. The official ledger has nine remaining prerequisites and still schedules `appG-manuscript`. Verify the proposal precondition and evidence hashes, then apply justified entries only after approval. If all eight are applied, `global-review` is the sole remaining counted prerequisite and the scheduler selects it next.
+All eight Batch 5 entries are accepted. The official backlog fell from nine to one, and the scheduler selects `global-review`. Global Batch A covered Chapters 1–10. See the [Global review resume record](../global-review/RESUME.md) for the source-matched evidence, coverage matrix and next exact action at Chapter 11.
 
 ## Historical recovery checkpoint
 
