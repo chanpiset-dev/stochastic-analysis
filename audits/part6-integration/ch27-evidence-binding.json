@@ -1,0 +1,22 @@
+{
+  "existing_evidence": "audits/integration-batch1/evidence.json",
+  "matched_inputs": {
+    "assets/chapter27.js": "bb8f64065c9e1eb1d52ba2f19c3edebed729e0a54110273ac585869768d1c6c1",
+    "assets/reader.js": "78027f4451c5cb5ebbd3569b75dcfacfc0e05d2f57463d348cbb0f73d932d6cb",
+    "assets/scientific.js": "23f29910d2039e931e22b398bc9a743ee5cada5af7c94b9fac4226b7f6561f33",
+    "assets/style.css": "d91966df44690a371ac0ec5ce443a18c92c84a514fba697352aa6dc49aa7832e",
+    "build.py": "91fe20f5a66950c23e42a3d649c774287e1760834d7128ebff7242580db81621",
+    "src/manifest.json": "6bc958418d5bf909d7ee263679307befdd23fc5a1401da864acb10c122ee83a8",
+    "src/templates/chapter.html": "0a12c57cd75e099782ad88ae4cf274bb3f29c5aaf9902aed7f123ab54fee9b28",
+    "src/chapters/27.html": "811087fddff6dffd29775197eff65f0f39f254ea9b404ceec0c9461a93b0e160",
+    "tests/browser.py": "9624c7da1438f5ccf3b24be2a2664357b5ff6c41f24e2a8869e3768af08b0ed6",
+    "tests/generated.py": "6a8c5c80b0f37437c43040983389c1b5b5e05be0accb008782d18dbeaffc41a3",
+    "tests/chapter27.py": "719851fc724298a23bf593e552959cd6db6ca2c3de38b9af824e740175cede05",
+    "tests/numerical_test.js": "7b306bb0c43457b93e0f5dd7882c5b2913aae94368d406024d9ae18f1b2cc69b",
+    "audits/integration-batch1/check_controls.py": "f2561d3028bcd562886e09a7999217eea567d017207516806bc5ef31f4213749"
+  },
+  "excluded": {
+    "src/chapters/19.html": "Outside this milestone",
+    "assets/labs.js": "Shared asset since changed; rechecked by the unchanged full gate and Part VI browser checks"
+  }
+}

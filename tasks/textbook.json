@@ -1394,8 +1394,9 @@
         "infrastructure",
         "ch27-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Chapter 28 G1 checkpoint in audits/integration-batch4/. ch28-review.md. Input and validation hashes are in ch28-checkpoint.json."
     },
     {
       "id": "ch28-review",
@@ -1403,8 +1404,9 @@
       "depends": [
         "ch28-manuscript"
       ],
-      "status": "pending",
-      "description": "Statement-level adversarial review and source verification"
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Chapter 28 G2 checkpoint in audits/integration-batch4/. ch28-review.md. Input and validation hashes are in ch28-checkpoint.json."
     },
     {
       "id": "ch28-implement",
@@ -1412,8 +1414,9 @@
       "depends": [
         "ch28-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Chapter 28 G3 checkpoint in audits/integration-batch4/. ch28-review.md, ch28-browser.log. Input and validation hashes are in ch28-checkpoint.json."
     },
     {
       "id": "ch28-validate",
@@ -1421,8 +1424,9 @@
       "depends": [
         "ch28-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Chapter 28 G4 checkpoint in audits/integration-batch4/. ch28-build.log, ch28-unit.log, ch28-browser.log, ch28-browser.json. Input and validation hashes are in ch28-checkpoint.json."
     },
     {
       "id": "ch29-manuscript",
@@ -1432,8 +1436,9 @@
         "ch28-validate",
         "ch22-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Chapter 29 G1 checkpoint in audits/integration-batch4/. ch29-review.md. Input and validation hashes are in ch29-checkpoint.json."
     },
     {
       "id": "ch29-review",
@@ -1441,8 +1446,9 @@
       "depends": [
         "ch29-manuscript"
       ],
-      "status": "pending",
-      "description": "Statement-level adversarial review and source verification"
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Chapter 29 G2 checkpoint in audits/integration-batch4/. ch29-review.md. Input and validation hashes are in ch29-checkpoint.json."
     },
     {
       "id": "ch29-implement",
@@ -1450,8 +1456,9 @@
       "depends": [
         "ch29-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Chapter 29 G3 checkpoint in audits/integration-batch4/. ch29-review.md, ch29-browser.log. Input and validation hashes are in ch29-checkpoint.json."
     },
     {
       "id": "ch29-validate",
@@ -1459,8 +1466,9 @@
       "depends": [
         "ch29-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Chapter 29 G4 checkpoint in audits/integration-batch4/. ch29-build.log, ch29-unit.log, ch29-browser.log, ch29-browser.json. Input and validation hashes are in ch29-checkpoint.json."
     },
     {
       "id": "ch30-manuscript",
@@ -1470,8 +1478,9 @@
         "ch29-validate",
         "ch16-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Chapter 30 G1 checkpoint in audits/integration-batch4/. ch30-review.md. Input and validation hashes are in ch30-checkpoint.json."
     },
     {
       "id": "ch30-review",
@@ -1479,8 +1488,9 @@
       "depends": [
         "ch30-manuscript"
       ],
-      "status": "pending",
-      "description": "Statement-level adversarial review and source verification"
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Chapter 30 G2 checkpoint in audits/integration-batch4/. ch30-review.md. Input and validation hashes are in ch30-checkpoint.json."
     },
     {
       "id": "ch30-implement",
@@ -1488,8 +1498,9 @@
       "depends": [
         "ch30-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Chapter 30 G3 checkpoint in audits/integration-batch4/. ch30-review.md, ch30-browser.log. Input and validation hashes are in ch30-checkpoint.json."
     },
     {
       "id": "ch30-validate",
@@ -1497,8 +1508,9 @@
       "depends": [
         "ch30-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Chapter 30 G4 checkpoint in audits/integration-batch4/. ch30-build.log, ch30-unit.log, ch30-browser.log, ch30-browser.json. Input and validation hashes are in ch30-checkpoint.json."
     },
     {
       "id": "appF-manuscript",
