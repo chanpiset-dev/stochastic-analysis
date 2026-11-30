@@ -565,35 +565,49 @@
       "unit": "ch11",
       "batch": "B",
       "source": "src/chapters/11.html",
-      "source_sha256": "a4fe82abbca40b83cb4a455c0f2925b419f2bf92a5480d1d06e9b9e8624a6b57",
+      "source_sha256": "8fca06a2b70d1a764a04715c17a31f2b40d6433a04547dabe0a634aad5d9a187",
       "areas": {
         "F1": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "verified using existing source-matched evidence",
+          "detail": "Baseline statement-level review bound by hash. Rechecked the amended statements and dependencies.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F2": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "corrected and validated",
+          "detail": "Inspected the manuscript and revised selected prose for mathematical precision.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F3": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Checked local symbols, prerequisite classes and generated statement links. Cross-unit sweep remains in Batch E.",
+          "evidence": [
+            "batch-b/ACADEMIC.md",
+            "batch-b/reader.json"
+          ]
         },
         "F4": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "corrected and validated",
+          "detail": "Refined mathematical motivation or an edge-case explanation. Retained the examples and existing chapter structure.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F5": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Rechecked ch11-occupation. Automatic playback is inapplicable to the static or deterministically scrubbed figure.",
+          "evidence": [
+            "batch-b/ch11.log",
+            "batch-b/FIGURES.md"
+          ]
         },
         "F6": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Actual reader tested at four Chromium widths. Physical-device checks pending.",
+          "evidence": "batch-b/reader.json"
         },
         "F7": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Essential inputs reconciled and targeted validation passed. Integrated gate pending in Batch E.",
+          "evidence": "batch-b/SOURCES.md",
+          "unresolved": []
         }
       }
     },
@@ -601,35 +615,49 @@
       "unit": "ch12",
       "batch": "B",
       "source": "src/chapters/12.html",
-      "source_sha256": "29a8553feb6427fc68b024d2bd3b23c595130b00016eda6b4d6de992473a12ec",
+      "source_sha256": "5316958a799468144f97fda5da4d7b999e7dcf896cdbe581a53e6569b3446823",
       "areas": {
         "F1": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "verified using existing source-matched evidence",
+          "detail": "Baseline statement-level review bound by hash. Rechecked the amended statements and dependencies.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F2": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "corrected and validated",
+          "detail": "Inspected the manuscript and revised selected prose for mathematical precision.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F3": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Checked local symbols, prerequisite classes and generated statement links. Cross-unit sweep remains in Batch E.",
+          "evidence": [
+            "batch-b/ACADEMIC.md",
+            "batch-b/reader.json"
+          ]
         },
         "F4": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "corrected and validated",
+          "detail": "Refined mathematical motivation or an edge-case explanation. Retained the examples and existing chapter structure.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F5": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Rechecked ch12-integral. Automatic playback is inapplicable to the static or deterministically scrubbed figure.",
+          "evidence": [
+            "batch-b/ch12.log",
+            "batch-b/FIGURES.md"
+          ]
         },
         "F6": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Actual reader tested at four Chromium widths. Physical-device checks pending.",
+          "evidence": "batch-b/reader.json"
         },
         "F7": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Essential inputs reconciled and targeted validation passed. Integrated gate pending in Batch E.",
+          "evidence": "batch-b/SOURCES.md",
+          "unresolved": []
         }
       }
     },
@@ -637,35 +665,49 @@
       "unit": "ch13",
       "batch": "B",
       "source": "src/chapters/13.html",
-      "source_sha256": "9a00792a7c2dd528ba53e3f5bad6f1c88f1e7a4f5b2cce425b25f6d6b7deea03",
+      "source_sha256": "0b5071721a3bb5f3648a99aa3975b422203a4c0dcc80756d6e9ed07b46f8ef2d",
       "areas": {
         "F1": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "corrected and validated",
+          "detail": "Baseline statement-level review bound by hash. Rechecked the amended statements and dependencies.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F2": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "corrected and validated",
+          "detail": "Inspected the manuscript and revised selected prose for mathematical precision.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F3": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "corrected and validated",
+          "detail": "Checked local symbols, prerequisite classes and generated statement links. Cross-unit sweep remains in Batch E.",
+          "evidence": [
+            "batch-b/ACADEMIC.md",
+            "batch-b/reader.json"
+          ]
         },
         "F4": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "corrected and validated",
+          "detail": "Refined mathematical motivation or an edge-case explanation. Retained the examples and existing chapter structure.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F5": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Rechecked ch13-correction. Automatic playback is inapplicable to the static or deterministically scrubbed figure.",
+          "evidence": [
+            "batch-b/ch13.log",
+            "batch-b/FIGURES.md"
+          ]
         },
         "F6": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Actual reader tested at four Chromium widths. Physical-device checks pending.",
+          "evidence": "batch-b/reader.json"
         },
         "F7": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Essential inputs reconciled and targeted validation passed. Integrated gate pending in Batch E.",
+          "evidence": "batch-b/SOURCES.md",
+          "unresolved": []
         }
       }
     },
@@ -673,35 +715,49 @@
       "unit": "ch14",
       "batch": "B",
       "source": "src/chapters/14.html",
-      "source_sha256": "dceff06e7af1a6557d489b4e73ec434eee2eb5559758b71f2d579429c3ba793a",
+      "source_sha256": "0eb337832fb7963b9600c541eb80be9677bee7d597e0b54ad27aaf525bb84ab2",
       "areas": {
         "F1": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "corrected and validated",
+          "detail": "Baseline statement-level review bound by hash. Rechecked the amended statements and dependencies.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F2": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "corrected and validated",
+          "detail": "Inspected the manuscript and revised selected prose for mathematical precision.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F3": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "corrected and validated",
+          "detail": "Checked local symbols, prerequisite classes and generated statement links. Cross-unit sweep remains in Batch E.",
+          "evidence": [
+            "batch-b/ACADEMIC.md",
+            "batch-b/reader.json"
+          ]
         },
         "F4": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "corrected and validated",
+          "detail": "Refined mathematical motivation or an edge-case explanation. Retained the examples and existing chapter structure.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F5": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Rechecked ch14-synchronous. Automatic playback is inapplicable to the static or deterministically scrubbed figure.",
+          "evidence": [
+            "batch-b/ch14.log",
+            "batch-b/FIGURES.md"
+          ]
         },
         "F6": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Actual reader tested at four Chromium widths. Physical-device checks pending.",
+          "evidence": "batch-b/reader.json"
         },
         "F7": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Essential inputs reconciled and targeted validation passed. Integrated gate pending in Batch E.",
+          "evidence": "batch-b/SOURCES.md",
+          "unresolved": []
         }
       }
     },
@@ -709,35 +765,49 @@
       "unit": "ch15",
       "batch": "B",
       "source": "src/chapters/15.html",
-      "source_sha256": "4a98cdaa5d4f1074caf0b1695cd7a3393a7b975da9d62fcf02c265d6157b5624",
+      "source_sha256": "04f2fbac38bb320d3a7dce7ea6d3137a5f469716c43fae344e1ead2d2a040b03",
       "areas": {
         "F1": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "verified using existing source-matched evidence",
+          "detail": "Baseline statement-level review bound by hash. Rechecked the amended statements and dependencies.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F2": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "corrected and validated",
+          "detail": "Inspected the manuscript and revised selected prose for mathematical precision.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F3": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Checked local symbols, prerequisite classes and generated statement links. Cross-unit sweep remains in Batch E.",
+          "evidence": [
+            "batch-b/ACADEMIC.md",
+            "batch-b/reader.json"
+          ]
         },
         "F4": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "corrected and validated",
+          "detail": "Refined mathematical motivation or an edge-case explanation. Retained the examples and existing chapter structure.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F5": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Rechecked ch15-ou. Automatic playback is inapplicable to the static or deterministically scrubbed figure.",
+          "evidence": [
+            "batch-b/ch15.log",
+            "batch-b/FIGURES.md"
+          ]
         },
         "F6": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Actual reader tested at four Chromium widths. Physical-device checks pending.",
+          "evidence": "batch-b/reader.json"
         },
         "F7": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Essential inputs reconciled and targeted validation passed. Integrated gate pending in Batch E.",
+          "evidence": "batch-b/SOURCES.md",
+          "unresolved": []
         }
       }
     },
@@ -745,35 +815,49 @@
       "unit": "ch16",
       "batch": "B",
       "source": "src/chapters/16.html",
-      "source_sha256": "add2fa8428ae1596122d845a1a0b37cf9a7c22ba076bc9290568eab951f33e87",
+      "source_sha256": "60746a158dc1d609e45d5cfdfa9836e33dc2d12fd42f59756548eb9482da933b",
       "areas": {
         "F1": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "verified using existing source-matched evidence",
+          "detail": "Baseline statement-level review bound by hash. Rechecked the amended statements and dependencies.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F2": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "corrected and validated",
+          "detail": "Inspected the manuscript and revised selected prose for mathematical precision.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F3": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "corrected and validated",
+          "detail": "Checked local symbols, prerequisite classes and generated statement links. Cross-unit sweep remains in Batch E.",
+          "evidence": [
+            "batch-b/ACADEMIC.md",
+            "batch-b/reader.json"
+          ]
         },
         "F4": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "corrected and validated",
+          "detail": "Refined mathematical motivation or an edge-case explanation. Retained the examples and existing chapter structure.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F5": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Rechecked ch16-convergence. Automatic playback is inapplicable to the static or deterministically scrubbed figure.",
+          "evidence": [
+            "batch-b/ch16.log",
+            "batch-b/FIGURES.md"
+          ]
         },
         "F6": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Actual reader tested at four Chromium widths. Physical-device checks pending.",
+          "evidence": "batch-b/reader.json"
         },
         "F7": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Essential inputs reconciled and targeted validation passed. Integrated gate pending in Batch E.",
+          "evidence": "batch-b/SOURCES.md",
+          "unresolved": []
         }
       }
     },
@@ -781,35 +865,49 @@
       "unit": "ch17",
       "batch": "B",
       "source": "src/chapters/17.html",
-      "source_sha256": "40aac32f906106e792f8e2d2b967ec4b2f4689d77ab4f4f6e366b87922585245",
+      "source_sha256": "519fab58a787687a0bf8e1c4554bcad0765dca45c72446af63f45763e10440d7",
       "areas": {
         "F1": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "verified using existing source-matched evidence",
+          "detail": "Baseline statement-level review bound by hash. Rechecked the amended statements and dependencies.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F2": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "corrected and validated",
+          "detail": "Inspected the manuscript and revised selected prose for mathematical precision.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F3": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Checked local symbols, prerequisite classes and generated statement links. Cross-unit sweep remains in Batch E.",
+          "evidence": [
+            "batch-b/ACADEMIC.md",
+            "batch-b/reader.json"
+          ]
         },
         "F4": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "corrected and validated",
+          "detail": "Refined mathematical motivation or an edge-case explanation. Retained the examples and existing chapter structure.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F5": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Rechecked ch17-drift. Automatic playback is inapplicable to the static or deterministically scrubbed figure.",
+          "evidence": [
+            "batch-b/ch17.log",
+            "batch-b/FIGURES.md"
+          ]
         },
         "F6": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Actual reader tested at four Chromium widths. Physical-device checks pending.",
+          "evidence": "batch-b/reader.json"
         },
         "F7": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Essential inputs reconciled and targeted validation passed. Integrated gate pending in Batch E.",
+          "evidence": "batch-b/SOURCES.md",
+          "unresolved": []
         }
       }
     },
@@ -817,35 +915,49 @@
       "unit": "ch18",
       "batch": "B",
       "source": "src/chapters/18.html",
-      "source_sha256": "2cf4ba3577c795f11ac3fb6b1092db2fab41f9ade75c5bb34a25d004e64f553f",
+      "source_sha256": "987a3bb8068f92d40a583076410782dd05171cbe704c51954138adfffaaa8695",
       "areas": {
         "F1": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "verified using existing source-matched evidence",
+          "detail": "Baseline statement-level review bound by hash. Rechecked the amended statements and dependencies.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F2": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "corrected and validated",
+          "detail": "Inspected the manuscript and revised selected prose for mathematical precision.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F3": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "corrected and validated",
+          "detail": "Checked local symbols, prerequisite classes and generated statement links. Cross-unit sweep remains in Batch E.",
+          "evidence": [
+            "batch-b/ACADEMIC.md",
+            "batch-b/reader.json"
+          ]
         },
         "F4": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "corrected and validated",
+          "detail": "Refined mathematical motivation or an edge-case explanation. Retained the examples and existing chapter structure.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F5": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Rechecked ch18-semigroup. Automatic playback is inapplicable to the static or deterministically scrubbed figure.",
+          "evidence": [
+            "batch-b/ch18.log",
+            "batch-b/FIGURES.md"
+          ]
         },
         "F6": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Actual reader tested at four Chromium widths. Physical-device checks pending.",
+          "evidence": "batch-b/reader.json"
         },
         "F7": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Essential inputs reconciled and targeted validation passed. Integrated gate pending in Batch E.",
+          "evidence": "batch-b/SOURCES.md",
+          "unresolved": []
         }
       }
     },
@@ -853,35 +965,54 @@
       "unit": "ch19",
       "batch": "B",
       "source": "src/chapters/19.html",
-      "source_sha256": "be83b32cadd91efe5330f6ef3647ae668eb4f13153904544ae2ad86c1ab76916",
+      "source_sha256": "837d9173ac028a4c5f49b24dd2f073d4a41e7520eb97d7c64b0af342a23f4f7a",
       "areas": {
         "F1": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "verified using existing source-matched evidence",
+          "detail": "Baseline statement-level review bound by hash. Rechecked the amended statements and dependencies.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F2": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "corrected and validated",
+          "detail": "Inspected the manuscript and revised selected prose for mathematical precision.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F3": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Checked local symbols, prerequisite classes and generated statement links. Cross-unit sweep remains in Batch E.",
+          "evidence": [
+            "batch-b/ACADEMIC.md",
+            "batch-b/reader.json"
+          ]
         },
         "F4": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "corrected and validated",
+          "detail": "Refined mathematical motivation or an edge-case explanation. Retained the examples and existing chapter structure.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F5": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Rechecked kernel, particles, smooth, mc. Playback and replay exercised.",
+          "evidence": [
+            "batch-b/ch19.log",
+            "batch-b/FIGURES.md"
+          ]
         },
         "F6": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Actual reader tested at four Chromium widths. Physical-device checks pending.",
+          "evidence": "batch-b/reader.json"
         },
         "F7": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Essential inputs reconciled and targeted validation passed. Integrated gate pending in Batch E.",
+          "evidence": "batch-b/SOURCES.md",
+          "unresolved": [
+            {
+              "status": "blocked",
+              "detail": "Chapter 19 historical exact contextual locators are inaccessible on the recorded author-hosted routes."
+            }
+          ]
         }
       }
     },
@@ -889,35 +1020,55 @@
       "unit": "ch20",
       "batch": "B",
       "source": "src/chapters/20.html",
-      "source_sha256": "1e7859f93009d200b68fe4b897b58b47980b85ad2c50c930ddbbf9e55718b992",
+      "source_sha256": "d2b1e3c9d778ba8f5f53e521852dca127d95476c248a503e0601b10cc204c207",
       "areas": {
         "F1": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "verified using existing source-matched evidence",
+          "detail": "Baseline statement-level review bound by hash. Rechecked the amended statements and dependencies.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F2": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "corrected and validated",
+          "detail": "Inspected the manuscript and revised selected prose for mathematical precision.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F3": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "corrected and validated",
+          "detail": "Checked local symbols, prerequisite classes and generated statement links. Cross-unit sweep remains in Batch E.",
+          "evidence": [
+            "batch-b/ACADEMIC.md",
+            "batch-b/reader.json"
+          ]
         },
         "F4": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "corrected and validated",
+          "detail": "Refined mathematical motivation or an edge-case explanation. Retained the examples and existing chapter structure.",
+          "evidence": "batch-b/ACADEMIC.md"
         },
         "F5": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Rechecked ch20-fig-current, ch20-fig-duality. Playback and replay exercised.",
+          "evidence": [
+            "batch-b/ch20.log",
+            "batch-b/FIGURES.md",
+            "batch-b/ch20-playback.log"
+          ]
         },
         "F6": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Actual reader tested at four Chromium widths. Physical-device checks pending.",
+          "evidence": "batch-b/reader.json"
         },
         "F7": {
-          "status": "pending",
-          "detail": "Global Batch B"
+          "status": "newly reviewed",
+          "detail": "Essential inputs reconciled and targeted validation passed. Integrated gate pending in Batch E.",
+          "evidence": "batch-b/SOURCES.md",
+          "unresolved": [
+            {
+              "status": "pending",
+              "detail": "Exact contextual Evans and Karatzas\u2013Shreve theorem/page correspondence remains open."
+            }
+          ]
         }
       }
     },

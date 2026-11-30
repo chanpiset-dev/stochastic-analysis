@@ -1,0 +1,9 @@
+Stage /workspace/work/global-b.G8txNF
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
++ python -B /workspace/work/github-academic-recovery/audits/integration-batch1/check_controls.py /workspace/work/global-b.G8txNF /workspace/work/github-academic-recovery/audits/global-review/batch-b 19
+19-heat-equation {'labs': 4, 'kernel_cases': 2, 'replay': ['particles', 'mc'], 'expanded_math': 226, 'width': 1280, 'browser': '156.0.8078.79', 'errors': []}
+19-heat-equation {'labs': 4, 'kernel_cases': 2, 'replay': ['particles', 'mc'], 'expanded_math': 226, 'width': 768, 'browser': '156.0.8078.79', 'errors': []}
+19-heat-equation {'labs': 4, 'kernel_cases': 2, 'replay': ['particles', 'mc'], 'expanded_math': 226, 'width': 390, 'browser': '156.0.8078.79', 'errors': []}
+19-heat-equation {'labs': 4, 'kernel_cases': 2, 'replay': ['particles', 'mc'], 'expanded_math': 226, 'width': 320, 'browser': '156.0.8078.79', 'errors': []}
+Exit code: 0

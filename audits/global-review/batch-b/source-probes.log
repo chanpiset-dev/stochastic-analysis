@@ -1,0 +1,12 @@
++ curl -fsSL --max-time 15 https://raw.githubusercontent.com/leanprover-community/mathlib4/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Process/Predictable.lean -o /workspace/work/global-b-refs.p0DvvK/Predictable.lean
+Exit code: 0
+25e31e0f3835ae28ecf667e07947d5787680e8db2dfdfc5102f895bfe8aff62a  /workspace/work/global-b-refs.p0DvvK/Predictable.lean
+51:def predictable [Preorder ι] [OrderBot ι] (𝓕 : Filtration ι m) : MeasurableSpace (ι × Ω) :=
++ curl -fsSL --max-time 15 https://raw.githubusercontent.com/leanprover-community/mathlib4/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Analysis/SpecialFunctions/Gaussian/GaussianIntegral.lean -o /workspace/work/global-b-refs.p0DvvK/GaussianIntegral.lean
+Exit code: 0
+a1e7bd31e2c9be1fc6b9cda182c5be18f457523752d4f60ffda981c536b9edf4  /workspace/work/global-b-refs.p0DvvK/GaussianIntegral.lean
+179:theorem integral_gaussian_sq_complex {b : ℂ} (hb : 0 < b.re) :
+210:theorem integral_gaussian (b : ℝ) : ∫ x : ℝ, exp (-b * x ^ 2) = √(π / b) := by
+236:theorem integral_gaussian_complex {b : ℂ} (hb : 0 < re b) :
+275:theorem integral_gaussian_complex_Ioi {b : ℂ} (hb : 0 < re b) :
+289:theorem integral_gaussian_Ioi (b : ℝ) :

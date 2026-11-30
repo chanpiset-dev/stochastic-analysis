@@ -234,3 +234,7 @@ Appendices G and H completed targeted G1–G4 validation. Eight proposed ledger 
 ## Global Batch A checkpoint
 
 The Appendix G and H closures are accepted, and global-review is the only counted integration prerequisite. Chapters 1–10 completed the first editorial and academic refinement batch. See audits/global-review/RESUME.md for coverage, validation, and continuation at Chapter 11.
+
+## Global Batch B checkpoint
+
+Chapters 11–20 completed targeted global review. The coverage matrix and validation evidence are in audits/global-review/. The next authorized scope is Global Batch C, beginning with Chapter 21. The official global-review task is pending.
