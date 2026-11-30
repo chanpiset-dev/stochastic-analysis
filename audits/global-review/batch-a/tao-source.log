@@ -1,0 +1,6 @@
++ curl -fsSL --max-time 20 https://terrytao.wordpress.com/wp-content/uploads/2011/01/measure-book1.pdf -o /workspace/work/global-a-tao.pdf
+Observed HTTP 403 in first probe.
+Exit code: 22
++ curl -fsSL --max-time 20 https://www.math.ucla.edu/~tao/preprints/measure-book1.pdf -o /workspace/work/global-a-tao-ucla.pdf
+curl: (22) The requested URL returned error: 403
+Exit code: 22

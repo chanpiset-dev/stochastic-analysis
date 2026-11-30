@@ -1,0 +1,375 @@
+[
+  {
+    "locator": "https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Independence/Basic.lean#L487",
+    "chapters": [
+      "Chapter 3 \u2014 Probability spaces and random variables"
+    ],
+    "command": [
+      "curl",
+      "-fsSL",
+      "--max-time",
+      "20",
+      "https://raw.githubusercontent.com/leanprover-community/mathlib4/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Independence/Basic.lean",
+      "-o",
+      "/workspace/work/global-a-source-cache/ae59b5c24d26887b.lean"
+    ],
+    "exit_code": 0,
+    "sha256": "10a7a9c3d53d33d26046abe81abaefe1c3db2d5c73e4fb6ffb5d6e6b8a61da28",
+    "line_count": 1129,
+    "declaration_at_or_near_locator": [
+      "487: theorem IndepSets.indep [IsZeroOrProbabilityMeasure \u03bc]",
+      "494: theorem IndepSets.indep' [IsZeroOrProbabilityMeasure \u03bc]"
+    ]
+  },
+  {
+    "locator": "https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Distributions/Gaussian/Multivariate.lean#L125",
+    "chapters": [
+      "Chapter 3 \u2014 Probability spaces and random variables"
+    ],
+    "command": [
+      "curl",
+      "-fsSL",
+      "--max-time",
+      "20",
+      "https://raw.githubusercontent.com/leanprover-community/mathlib4/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Distributions/Gaussian/Multivariate.lean",
+      "-o",
+      "/workspace/work/global-a-source-cache/dbfae93b7f3ca617.lean"
+    ],
+    "exit_code": 0,
+    "sha256": "e2cd4cd398ecb80aa17c6297a501b58e638da6d030b689222fb9b9f5201f8f4c",
+    "line_count": 305,
+    "declaration_at_or_near_locator": [
+      "119: lemma covarianceBilin_stdGaussian :",
+      "125: lemma stdGaussian_map {F : Type*} [NormedAddCommGroup F] [InnerProductSpace \u211d F] [MeasurableSpace F]",
+      "134: lemma map_pi_eq_stdGaussian :"
+    ]
+  },
+  {
+    "locator": "https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/StrongLaw.lean#L598",
+    "chapters": [
+      "Chapter 4 \u2014 Modes of convergence"
+    ],
+    "command": [
+      "curl",
+      "-fsSL",
+      "--max-time",
+      "20",
+      "https://raw.githubusercontent.com/leanprover-community/mathlib4/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/StrongLaw.lean",
+      "-o",
+      "/workspace/work/global-a-source-cache/8b99b0627ab30c49.lean"
+    ],
+    "exit_code": 0,
+    "sha256": "62b835f324f8ddca0dca4d2eb3fc05f08325957f27bec7964cd04d3dce47ec7c",
+    "line_count": 869,
+    "declaration_at_or_near_locator": [
+      "598: theorem strong_law_ae_real {\u03a9 : Type*} {m : MeasurableSpace \u03a9} {\u03bc : Measure \u03a9}"
+    ]
+  },
+  {
+    "locator": "https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/CentralLimitTheorem.lean#L89",
+    "chapters": [
+      "Chapter 4 \u2014 Modes of convergence",
+      "Chapter 7 \u2014 Random walks and diffusive scaling"
+    ],
+    "command": [
+      "curl",
+      "-fsSL",
+      "--max-time",
+      "20",
+      "https://raw.githubusercontent.com/leanprover-community/mathlib4/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/CentralLimitTheorem.lean",
+      "-o",
+      "/workspace/work/global-a-source-cache/057c1ea76f0e8581.lean"
+    ],
+    "exit_code": 0,
+    "sha256": "cf37a9a2f4dcf22a879db1071c7edc06301a3b7fa4566610d637eae7e094261b",
+    "line_count": 243,
+    "declaration_at_or_near_locator": [
+      "89: theorem tendstoInDistribution_inv_sqrt_mul_sum (hY : HasLaw Y (gaussianReal 0 1) P')"
+    ]
+  },
+  {
+    "locator": "https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Distributions/Gaussian/Real.lean#L483",
+    "chapters": [
+      "Chapter 4 \u2014 Modes of convergence"
+    ],
+    "command": [
+      "curl",
+      "-fsSL",
+      "--max-time",
+      "20",
+      "https://raw.githubusercontent.com/leanprover-community/mathlib4/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Distributions/Gaussian/Real.lean",
+      "-o",
+      "/workspace/work/global-a-source-cache/b9bb976eb8f5ef59.lean"
+    ],
+    "exit_code": 0,
+    "sha256": "1ea18fb643123ef48633a84e18e1f6fb374eea05d242f1a8e8788609f649eca4",
+    "line_count": 664,
+    "declaration_at_or_near_locator": [
+      "477: theorem complexMGF_gaussianReal (hX : HasLaw X (gaussianReal \u03bc v) p) (z : \u2102) :",
+      "483: theorem charFun_gaussianReal (t : \u211d) :",
+      "492: theorem mgf_gaussianReal (hX : HasLaw X (gaussianReal \u03bc v) p) (t : \u211d) :"
+    ]
+  },
+  {
+    "locator": "https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean#L26",
+    "chapters": [
+      "Chapter 5 \u2014 Conditional expectation"
+    ],
+    "command": [
+      "curl",
+      "-fsSL",
+      "--max-time",
+      "20",
+      "https://raw.githubusercontent.com/leanprover-community/mathlib4/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
+      "-o",
+      "/workspace/work/global-a-source-cache/04e50f874a5ed577.lean"
+    ],
+    "exit_code": 0,
+    "sha256": "613a49d8b56aea50cf77a5849cbd583ef34a1357327202304b3387b9a34e8cbe",
+    "line_count": 671,
+    "declaration_at_or_near_locator": [
+      "27:   the Radon-Nikodym theorem",
+      "29:   the Radon-Nikodym theorem for signed measures",
+      "31: The file also contains properties of `rnDeriv` that use the Radon-Nikodym theorem, notably"
+    ]
+  },
+  {
+    "locator": "https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean#L221",
+    "chapters": [
+      "Chapter 5 \u2014 Conditional expectation"
+    ],
+    "command": [
+      "curl",
+      "-fsSL",
+      "--max-time",
+      "20",
+      "https://raw.githubusercontent.com/leanprover-community/mathlib4/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+      "-o",
+      "/workspace/work/global-a-source-cache/e5602477f2f689cc.lean"
+    ],
+    "exit_code": 0,
+    "sha256": "1a29886ae77645001381777d7653c5fa8582717330cd662ce0dc83e0f964b7a6",
+    "line_count": 505,
+    "declaration_at_or_near_locator": [
+      "221: theorem integrable_condExp : Integrable (\u03bc[f | m]) \u03bc := by",
+      "230: theorem setIntegral_condExp (hm : m \u2264 m\u2080) [SigmaFinite (\u03bc.trim hm)] (hf : Integrable f \u03bc)"
+    ]
+  },
+  {
+    "locator": "https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/MeasureTheory/Function/ConditionalExpectation/CondJensen.lean#L212",
+    "chapters": [
+      "Chapter 5 \u2014 Conditional expectation"
+    ],
+    "command": [
+      "curl",
+      "-fsSL",
+      "--max-time",
+      "20",
+      "https://raw.githubusercontent.com/leanprover-community/mathlib4/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/MeasureTheory/Function/ConditionalExpectation/CondJensen.lean",
+      "-o",
+      "/workspace/work/global-a-source-cache/dab160c5eb6d44a3.lean"
+    ],
+    "exit_code": 0,
+    "sha256": "2a383de0ae0978096c14b5300409022625a1a0f6d30483274c0ac6e33b8cb8b6",
+    "line_count": 291,
+    "declaration_at_or_near_locator": [
+      "212: theorem ConvexOn.map_condExp_le_univ (hm : m \u2264 m\u03b1) [SigmaFinite (\u03bc.trim hm)]",
+      "219: theorem ConvexOn.map_condExp_le_trim_univ {mE : MeasurableSpace E} [BorelSpace E]"
+    ]
+  },
+  {
+    "locator": "https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Martingale/Basic.lean",
+    "chapters": [
+      "Chapter 6 \u2014 Stochastic processes and martingales"
+    ],
+    "command": [
+      "curl",
+      "-fsSL",
+      "--max-time",
+      "20",
+      "https://raw.githubusercontent.com/leanprover-community/mathlib4/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Martingale/Basic.lean",
+      "-o",
+      "/workspace/work/global-a-source-cache/5f6a23fa1f4834cc.lean"
+    ],
+    "exit_code": 0,
+    "sha256": "a86dc0eacd5cf3c36712fbd2c69bc7b50766f71fdc865b591940d832b8aee737",
+    "line_count": 620
+  },
+  {
+    "locator": "https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Martingale/OptionalSampling.lean#L142",
+    "chapters": [
+      "Chapter 6 \u2014 Stochastic processes and martingales"
+    ],
+    "command": [
+      "curl",
+      "-fsSL",
+      "--max-time",
+      "20",
+      "https://raw.githubusercontent.com/leanprover-community/mathlib4/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Martingale/OptionalSampling.lean",
+      "-o",
+      "/workspace/work/global-a-source-cache/66e5e00e80795018.lean"
+    ],
+    "exit_code": 0,
+    "sha256": "e4696213f006c4937e0ff63d56d9aba2471fe1e303ffd10d6989682728b8f7e6",
+    "line_count": 227,
+    "declaration_at_or_near_locator": [
+      "142: theorem stoppedValue_ae_eq_condExp_of_le [Countable \u03b9] (h : Martingale f \u2131 \u03bc)"
+    ]
+  },
+  {
+    "locator": "https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Martingale/Upcrossing.lean#L672",
+    "chapters": [
+      "Chapter 6 \u2014 Stochastic processes and martingales"
+    ],
+    "command": [
+      "curl",
+      "-fsSL",
+      "--max-time",
+      "20",
+      "https://raw.githubusercontent.com/leanprover-community/mathlib4/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Martingale/Upcrossing.lean",
+      "-o",
+      "/workspace/work/global-a-source-cache/0889a80d543b9769.lean"
+    ],
+    "exit_code": 0,
+    "sha256": "0dec91af5ae8e74e4a7d3c757429bdf8038847f2d0d350825cf04e874ddca3d1",
+    "line_count": 812,
+    "declaration_at_or_near_locator": [
+      "676: theorem Submartingale.mul_integral_upcrossingsBefore_le_integral_pos_part [IsFiniteMeasure \u03bc]"
+    ]
+  },
+  {
+    "locator": "https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Martingale/Convergence.lean#L189",
+    "chapters": [
+      "Chapter 6 \u2014 Stochastic processes and martingales"
+    ],
+    "command": [
+      "curl",
+      "-fsSL",
+      "--max-time",
+      "20",
+      "https://raw.githubusercontent.com/leanprover-community/mathlib4/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Martingale/Convergence.lean",
+      "-o",
+      "/workspace/work/global-a-source-cache/0b70373812c71e6e.lean"
+    ],
+    "exit_code": 0,
+    "sha256": "898bcdae34f5fa0bbcdf9c4feb4e2f91f8ec0f5c78c98150c6b2a54a299b7d5b",
+    "line_count": 441,
+    "declaration_at_or_near_locator": [
+      "189: theorem Submartingale.exists_ae_tendsto_of_bdd [IsFiniteMeasure \u03bc] (hf : Submartingale f \u2131 \u03bc)",
+      "195: theorem Submartingale.exists_ae_trim_tendsto_of_bdd [IsFiniteMeasure \u03bc] (hf : Submartingale f \u2131 \u03bc)"
+    ]
+  },
+  {
+    "locator": "https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Process/Kolmogorov.lean#L16",
+    "chapters": [
+      "Chapter 7 \u2014 Random walks and diffusive scaling"
+    ],
+    "command": [
+      "curl",
+      "-fsSL",
+      "--max-time",
+      "20",
+      "https://raw.githubusercontent.com/leanprover-community/mathlib4/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Process/Kolmogorov.lean",
+      "-o",
+      "/workspace/work/global-a-source-cache/13915a31bee909fc.lean"
+    ],
+    "exit_code": 0,
+    "sha256": "06043b02ffc9c9ea91ec197ef0e34abd0d75501ee17a57960d1725266328b792",
+    "line_count": 187,
+    "declaration_at_or_near_locator": [
+      "24: This condition is the main assumption of the Kolmogorov-Chentsov theorem, which gives the existence"
+    ]
+  },
+  {
+    "locator": "https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/BrownianMotion/GaussianProjectiveFamily.lean#L145",
+    "chapters": [
+      "Chapter 8 \u2014 Construction of Brownian motion"
+    ],
+    "command": [
+      "curl",
+      "-fsSL",
+      "--max-time",
+      "20",
+      "https://raw.githubusercontent.com/leanprover-community/mathlib4/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/BrownianMotion/GaussianProjectiveFamily.lean",
+      "-o",
+      "/workspace/work/global-a-source-cache/ef12ac0b4a7dcdbb.lean"
+    ],
+    "exit_code": 0,
+    "sha256": "62a82df62b5a2f40ba99d64f22fe9add1b0b58e30d4c034ab17e7f5aeb2f387f",
+    "line_count": 214,
+    "declaration_at_or_near_locator": [
+      "139: lemma integral_eval_projectiveFamily (I : Finset \u211d\u22650) (s : I) :",
+      "145: lemma covariance_eval_projectiveFamily (I : Finset \u211d\u22650) (s t : I) :",
+      "151: lemma variance_eval_projectiveFamily (s : I) :"
+    ]
+  },
+  {
+    "locator": "https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/BrownianMotion/Basic.lean#L104",
+    "chapters": [
+      "Chapter 8 \u2014 Construction of Brownian motion",
+      "Chapter 9 \u2014 Brownian path regularity"
+    ],
+    "command": [
+      "curl",
+      "-fsSL",
+      "--max-time",
+      "20",
+      "https://raw.githubusercontent.com/leanprover-community/mathlib4/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/BrownianMotion/Basic.lean",
+      "-o",
+      "/workspace/work/global-a-source-cache/917e827d7955d7e1.lean"
+    ],
+    "exit_code": 0,
+    "sha256": "ed9e16a33e4ee68de92c281effedd47dfa6cf5d86635309d173f8d9fc055b461",
+    "line_count": 333,
+    "declaration_at_or_near_locator": [
+      "98: lemma IsPreBrownianReal.eval_zero_ae_eq_zero (hB : IsPreBrownianReal B P) :",
+      "104: lemma IsPreBrownianReal.hasLaw_sub (hB : IsPreBrownianReal B P) (s t : \u211d\u22650) :",
+      "109: lemma IsPreBrownianReal.integral_eval (hB : IsPreBrownianReal B P) (t : \u211d\u22650) :",
+      "113: lemma IsPreBrownianReal.integrable_eval (hB : IsPreBrownianReal B P) (t : \u211d\u22650) :"
+    ]
+  },
+  {
+    "locator": "https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Process/Stopping.lean#L74",
+    "chapters": [
+      "Chapter 10 \u2014 Markov properties and first passage"
+    ],
+    "command": [
+      "curl",
+      "-fsSL",
+      "--max-time",
+      "20",
+      "https://raw.githubusercontent.com/leanprover-community/mathlib4/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Process/Stopping.lean",
+      "-o",
+      "/workspace/work/global-a-source-cache/e0604e21c05f4401.lean"
+    ],
+    "exit_code": 0,
+    "sha256": "4a12e4e82571891d27c36d152f53ae177a2989427f2db2ad46af58e534bab2e2",
+    "line_count": 1458,
+    "declaration_at_or_near_locator": [
+      "74: def IsStoppingTime [Preorder \u03b9] (f : Filtration \u03b9 m) (\u03c4 : \u03a9 \u2192 WithTop \u03b9) :=",
+      "77: theorem isStoppingTime_const [Preorder \u03b9] (f : Filtration \u03b9 m) (i : \u03b9) :",
+      "82: theorem IsStoppingTime.congr_ae [Preorder \u03b9] {f : Filtration \u03b9 m} {\u03bc : Measure \u03a9} [f.IsComplete \u03bc]"
+    ]
+  },
+  {
+    "locator": "https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/BrownianMotion/Basic.lean#L167",
+    "chapters": [
+      "Chapter 10 \u2014 Markov properties and first passage"
+    ],
+    "command": [
+      "curl",
+      "-fsSL",
+      "--max-time",
+      "20",
+      "https://raw.githubusercontent.com/leanprover-community/mathlib4/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/BrownianMotion/Basic.lean",
+      "-o",
+      "/workspace/work/global-a-source-cache/29fcd986aa56f90c.lean"
+    ],
+    "exit_code": 0,
+    "sha256": "ed9e16a33e4ee68de92c281effedd47dfa6cf5d86635309d173f8d9fc055b461",
+    "line_count": 333,
+    "declaration_at_or_near_locator": [
+      "168: lemma IsPreBrownianReal.hasIndepIncrements (hB : IsPreBrownianReal B P) :"
+    ]
+  }
+]
