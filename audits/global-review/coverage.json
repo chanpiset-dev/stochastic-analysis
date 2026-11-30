@@ -459,10 +459,10 @@
       "unit": "ch09",
       "batch": "A",
       "source": "src/chapters/09.html",
-      "source_sha256": "61e146231b68c7cb33731d91f56e87b5d8af6b8ea5d5f3164231b4061da5dba7",
+      "source_sha256": "4d97a57744928f8bde867d879db168e192c8c08cc0fa3b65afb605b712dc194c",
       "areas": {
         "F1": {
-          "status": "verified using existing source-matched evidence",
+          "status": "corrected and validated",
           "inherited_review": {
             "path": "audits/post-recovery/adversarial-ch04-ch11.md",
             "sha256": "ad9aeab59a8399b8be361e199f6149c19f52119bf18b0602a12a166bb2fc30c9",

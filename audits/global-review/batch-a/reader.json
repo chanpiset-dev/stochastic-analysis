@@ -477,46 +477,6 @@
       "raw_tex": []
     },
     {
-      "chapter": 9,
-      "width": 1280,
-      "chromium": "156.0.8078.79",
-      "formulas": 72,
-      "opened_with_keyboard": 6,
-      "sliders": 2,
-      "browser_errors": [],
-      "raw_tex": []
-    },
-    {
-      "chapter": 9,
-      "width": 768,
-      "chromium": "156.0.8078.79",
-      "formulas": 72,
-      "opened_with_keyboard": 6,
-      "sliders": 2,
-      "browser_errors": [],
-      "raw_tex": []
-    },
-    {
-      "chapter": 9,
-      "width": 390,
-      "chromium": "156.0.8078.79",
-      "formulas": 72,
-      "opened_with_keyboard": 6,
-      "sliders": 2,
-      "browser_errors": [],
-      "raw_tex": []
-    },
-    {
-      "chapter": 9,
-      "width": 320,
-      "chromium": "156.0.8078.79",
-      "formulas": 72,
-      "opened_with_keyboard": 6,
-      "sliders": 2,
-      "browser_errors": [],
-      "raw_tex": []
-    },
-    {
       "chapter": 10,
       "width": 1280,
       "chromium": "156.0.8078.79",
@@ -551,6 +511,46 @@
       "width": 320,
       "chromium": "156.0.8078.79",
       "formulas": 154,
+      "opened_with_keyboard": 6,
+      "sliders": 2,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "chapter": 9,
+      "width": 1280,
+      "chromium": "156.0.8078.79",
+      "formulas": 72,
+      "opened_with_keyboard": 6,
+      "sliders": 2,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "chapter": 9,
+      "width": 768,
+      "chromium": "156.0.8078.79",
+      "formulas": 72,
+      "opened_with_keyboard": 6,
+      "sliders": 2,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "chapter": 9,
+      "width": 390,
+      "chromium": "156.0.8078.79",
+      "formulas": 72,
+      "opened_with_keyboard": 6,
+      "sliders": 2,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "chapter": 9,
+      "width": 320,
+      "chromium": "156.0.8078.79",
+      "formulas": 72,
       "opened_with_keyboard": 6,
       "sliders": 2,
       "browser_errors": [],
