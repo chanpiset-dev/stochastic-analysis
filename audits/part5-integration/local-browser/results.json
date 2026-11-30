@@ -1,0 +1,662 @@
+{
+  "source": "65ff5dd09ea818a1744b98ff420ae6b345a6b332",
+  "base": "http://127.0.0.1:39213",
+  "pages": [
+    {
+      "chapter": 23,
+      "width": 1280,
+      "url": "http://127.0.0.1:39213/chapters/23-statistical-physics/index.html",
+      "expanded_math": 81,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figures": {
+        "fig": {
+          "defaults": [
+            "1",
+            "0"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.25,
+              "actual": 0.25003404994732187,
+              "expected": 0.25003404994732187
+            },
+            {
+              "parameter": 2.0,
+              "actual": 1.9999546000702375,
+              "expected": 1.9999546000702375
+            }
+          ]
+        }
+      }
+    },
+    {
+      "chapter": 24,
+      "width": 1280,
+      "url": "http://127.0.0.1:39213/chapters/24-random-transitions/index.html",
+      "expanded_math": 69,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figures": {
+        "fig": {
+          "defaults": [
+            "1"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.25,
+              "actual": 2.0,
+              "expected": 2.0
+            },
+            {
+              "parameter": 2.0,
+              "actual": 0.25,
+              "expected": 0.25
+            }
+          ]
+        },
+        "extra": {
+          "defaults": [
+            "0.5"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.1,
+              "actual": 1096.7854636603076,
+              "expected": 1096.8067683608342
+            },
+            {
+              "parameter": 1.0,
+              "actual": 0.2837302680905518,
+              "expected": 0.28373034836131167
+            }
+          ]
+        }
+      }
+    },
+    {
+      "chapter": 25,
+      "width": 1280,
+      "url": "http://127.0.0.1:39213/chapters/25-population-biology/index.html",
+      "expanded_math": 97,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figures": {
+        "fig": {
+          "defaults": [
+            "0.5"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.0,
+              "actual": 0.0,
+              "expected": 0.0
+            },
+            {
+              "parameter": 1.0,
+              "actual": 6.38905609893065,
+              "expected": 6.38905609893065
+            }
+          ]
+        },
+        "extra": {
+          "defaults": [
+            "1"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.1,
+              "actual": 0.0820849986238988,
+              "expected": 0.0820849986238988
+            },
+            {
+              "parameter": 2.0,
+              "actual": 0.8824969025845955,
+              "expected": 0.8824969025845955
+            }
+          ]
+        }
+      }
+    },
+    {
+      "chapter": 26,
+      "width": 1280,
+      "url": "http://127.0.0.1:39213/chapters/26-biological-transport/index.html",
+      "expanded_math": 58,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figures": {
+        "fig": {
+          "defaults": [
+            "0.5"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.0,
+              "actual": 1.0,
+              "expected": 1.0
+            },
+            {
+              "parameter": 1.0,
+              "actual": 0.01831563888873418,
+              "expected": 0.01831563888873418
+            }
+          ]
+        },
+        "extra": {
+          "defaults": [
+            "1"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.0,
+              "actual": 1.0,
+              "expected": 1.0
+            },
+            {
+              "parameter": 4.0,
+              "actual": 0.1353352832366127,
+              "expected": 0.1353352832366127
+            }
+          ]
+        }
+      }
+    },
+    {
+      "chapter": 23,
+      "width": 768,
+      "url": "http://127.0.0.1:39213/chapters/23-statistical-physics/index.html",
+      "expanded_math": 81,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figures": {
+        "fig": {
+          "defaults": [
+            "1",
+            "0"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.25,
+              "actual": 0.25003404994732187,
+              "expected": 0.25003404994732187
+            },
+            {
+              "parameter": 2.0,
+              "actual": 1.9999546000702375,
+              "expected": 1.9999546000702375
+            }
+          ]
+        }
+      }
+    },
+    {
+      "chapter": 24,
+      "width": 768,
+      "url": "http://127.0.0.1:39213/chapters/24-random-transitions/index.html",
+      "expanded_math": 69,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figures": {
+        "fig": {
+          "defaults": [
+            "1"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.25,
+              "actual": 2.0,
+              "expected": 2.0
+            },
+            {
+              "parameter": 2.0,
+              "actual": 0.25,
+              "expected": 0.25
+            }
+          ]
+        },
+        "extra": {
+          "defaults": [
+            "0.5"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.1,
+              "actual": 1096.7854636603076,
+              "expected": 1096.8067683608342
+            },
+            {
+              "parameter": 1.0,
+              "actual": 0.2837302680905518,
+              "expected": 0.28373034836131167
+            }
+          ]
+        }
+      }
+    },
+    {
+      "chapter": 25,
+      "width": 768,
+      "url": "http://127.0.0.1:39213/chapters/25-population-biology/index.html",
+      "expanded_math": 97,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figures": {
+        "fig": {
+          "defaults": [
+            "0.5"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.0,
+              "actual": 0.0,
+              "expected": 0.0
+            },
+            {
+              "parameter": 1.0,
+              "actual": 6.38905609893065,
+              "expected": 6.38905609893065
+            }
+          ]
+        },
+        "extra": {
+          "defaults": [
+            "1"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.1,
+              "actual": 0.0820849986238988,
+              "expected": 0.0820849986238988
+            },
+            {
+              "parameter": 2.0,
+              "actual": 0.8824969025845955,
+              "expected": 0.8824969025845955
+            }
+          ]
+        }
+      }
+    },
+    {
+      "chapter": 26,
+      "width": 768,
+      "url": "http://127.0.0.1:39213/chapters/26-biological-transport/index.html",
+      "expanded_math": 58,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figures": {
+        "fig": {
+          "defaults": [
+            "0.5"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.0,
+              "actual": 1.0,
+              "expected": 1.0
+            },
+            {
+              "parameter": 1.0,
+              "actual": 0.01831563888873418,
+              "expected": 0.01831563888873418
+            }
+          ]
+        },
+        "extra": {
+          "defaults": [
+            "1"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.0,
+              "actual": 1.0,
+              "expected": 1.0
+            },
+            {
+              "parameter": 4.0,
+              "actual": 0.1353352832366127,
+              "expected": 0.1353352832366127
+            }
+          ]
+        }
+      }
+    },
+    {
+      "chapter": 23,
+      "width": 390,
+      "url": "http://127.0.0.1:39213/chapters/23-statistical-physics/index.html",
+      "expanded_math": 81,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figures": {
+        "fig": {
+          "defaults": [
+            "1",
+            "0"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.25,
+              "actual": 0.25003404994732187,
+              "expected": 0.25003404994732187
+            },
+            {
+              "parameter": 2.0,
+              "actual": 1.9999546000702375,
+              "expected": 1.9999546000702375
+            }
+          ]
+        }
+      }
+    },
+    {
+      "chapter": 24,
+      "width": 390,
+      "url": "http://127.0.0.1:39213/chapters/24-random-transitions/index.html",
+      "expanded_math": 69,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figures": {
+        "fig": {
+          "defaults": [
+            "1"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.25,
+              "actual": 2.0,
+              "expected": 2.0
+            },
+            {
+              "parameter": 2.0,
+              "actual": 0.25,
+              "expected": 0.25
+            }
+          ]
+        },
+        "extra": {
+          "defaults": [
+            "0.5"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.1,
+              "actual": 1096.7854636603076,
+              "expected": 1096.8067683608342
+            },
+            {
+              "parameter": 1.0,
+              "actual": 0.2837302680905518,
+              "expected": 0.28373034836131167
+            }
+          ]
+        }
+      }
+    },
+    {
+      "chapter": 25,
+      "width": 390,
+      "url": "http://127.0.0.1:39213/chapters/25-population-biology/index.html",
+      "expanded_math": 97,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figures": {
+        "fig": {
+          "defaults": [
+            "0.5"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.0,
+              "actual": 0.0,
+              "expected": 0.0
+            },
+            {
+              "parameter": 1.0,
+              "actual": 6.38905609893065,
+              "expected": 6.38905609893065
+            }
+          ]
+        },
+        "extra": {
+          "defaults": [
+            "1"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.1,
+              "actual": 0.0820849986238988,
+              "expected": 0.0820849986238988
+            },
+            {
+              "parameter": 2.0,
+              "actual": 0.8824969025845955,
+              "expected": 0.8824969025845955
+            }
+          ]
+        }
+      }
+    },
+    {
+      "chapter": 26,
+      "width": 390,
+      "url": "http://127.0.0.1:39213/chapters/26-biological-transport/index.html",
+      "expanded_math": 58,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figures": {
+        "fig": {
+          "defaults": [
+            "0.5"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.0,
+              "actual": 1.0,
+              "expected": 1.0
+            },
+            {
+              "parameter": 1.0,
+              "actual": 0.01831563888873418,
+              "expected": 0.01831563888873418
+            }
+          ]
+        },
+        "extra": {
+          "defaults": [
+            "1"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.0,
+              "actual": 1.0,
+              "expected": 1.0
+            },
+            {
+              "parameter": 4.0,
+              "actual": 0.1353352832366127,
+              "expected": 0.1353352832366127
+            }
+          ]
+        }
+      }
+    },
+    {
+      "chapter": 23,
+      "width": 320,
+      "url": "http://127.0.0.1:39213/chapters/23-statistical-physics/index.html",
+      "expanded_math": 81,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figures": {
+        "fig": {
+          "defaults": [
+            "1",
+            "0"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.25,
+              "actual": 0.25003404994732187,
+              "expected": 0.25003404994732187
+            },
+            {
+              "parameter": 2.0,
+              "actual": 1.9999546000702375,
+              "expected": 1.9999546000702375
+            }
+          ]
+        }
+      }
+    },
+    {
+      "chapter": 24,
+      "width": 320,
+      "url": "http://127.0.0.1:39213/chapters/24-random-transitions/index.html",
+      "expanded_math": 69,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figures": {
+        "fig": {
+          "defaults": [
+            "1"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.25,
+              "actual": 2.0,
+              "expected": 2.0
+            },
+            {
+              "parameter": 2.0,
+              "actual": 0.25,
+              "expected": 0.25
+            }
+          ]
+        },
+        "extra": {
+          "defaults": [
+            "0.5"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.1,
+              "actual": 1096.7854636603076,
+              "expected": 1096.8067683608342
+            },
+            {
+              "parameter": 1.0,
+              "actual": 0.2837302680905518,
+              "expected": 0.28373034836131167
+            }
+          ]
+        }
+      }
+    },
+    {
+      "chapter": 25,
+      "width": 320,
+      "url": "http://127.0.0.1:39213/chapters/25-population-biology/index.html",
+      "expanded_math": 97,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figures": {
+        "fig": {
+          "defaults": [
+            "0.5"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.0,
+              "actual": 0.0,
+              "expected": 0.0
+            },
+            {
+              "parameter": 1.0,
+              "actual": 6.38905609893065,
+              "expected": 6.38905609893065
+            }
+          ]
+        },
+        "extra": {
+          "defaults": [
+            "1"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.1,
+              "actual": 0.0820849986238988,
+              "expected": 0.0820849986238988
+            },
+            {
+              "parameter": 2.0,
+              "actual": 0.8824969025845955,
+              "expected": 0.8824969025845955
+            }
+          ]
+        }
+      }
+    },
+    {
+      "chapter": 26,
+      "width": 320,
+      "url": "http://127.0.0.1:39213/chapters/26-biological-transport/index.html",
+      "expanded_math": 58,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figures": {
+        "fig": {
+          "defaults": [
+            "0.5"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.0,
+              "actual": 1.0,
+              "expected": 1.0
+            },
+            {
+              "parameter": 1.0,
+              "actual": 0.01831563888873418,
+              "expected": 0.01831563888873418
+            }
+          ]
+        },
+        "extra": {
+          "defaults": [
+            "1"
+          ],
+          "benchmark": [
+            {
+              "parameter": 0.0,
+              "actual": 1.0,
+              "expected": 1.0
+            },
+            {
+              "parameter": 4.0,
+              "actual": 0.1353352832366127,
+              "expected": 0.1353352832366127
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

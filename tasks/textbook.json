@@ -1682,8 +1682,9 @@
         "ch25-validate",
         "ch26-validate"
       ],
-      "status": "pending",
-      "description": "Integrated academic audit, CI and verified preview; continue without approval"
+      "status": "complete",
+      "description": "Integrated academic audit, CI and verified preview; continue without approval",
+      "evidence": "Chapters 23\u201326 integrated and verified on 65ff5dd09ea818a1744b98ff420ae6b345a6b332. The unchanged local and hosted development gates passed. GitHub Actions https://github.com/chanpiset-dev/stochastic-analysis-preview/actions/runs/46358680117 deployed https://chanpiset-dev.github.io/stochastic-analysis-preview/ and verified the source marker, navigation, seven interactive figures and expanded MathJax at all four widths. See audits/part5-integration/REPORT.md. Physical-device checks and final publication approval remain separate."
     },
     {
       "id": "part6-preview",

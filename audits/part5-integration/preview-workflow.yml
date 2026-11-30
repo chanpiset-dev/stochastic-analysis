@@ -1,0 +1,130 @@
+name: Publish textbook preview
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-preview.yml']
+  workflow_dispatch:
+    inputs:
+      source_ref:
+        description: Source branch, tag or commit to preview
+        required: true
+        default: feature/chapter-01
+        type: string
+  repository_dispatch:
+    types: [textbook-pr-preview]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: textbook-preview-pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout textbook source
+        uses: actions/checkout@v4
+        with:
+          repository: chanpiset-dev/stochastic-analysis
+          ref: ${{ github.event.client_payload.source_ref || inputs.source_ref || (github.event_name == 'push' && '65ff5dd09ea818a1744b98ff420ae6b345a6b332') || 'feature/chapter-01' }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install validation dependencies
+        run: |
+          python -m pip install beautifulsoup4 playwright
+          python -m playwright install --with-deps chromium
+      - name: Run textbook development gate on the pinned source
+        shell: bash
+        run: |
+          git rev-parse HEAD | tee source-validation-revision.txt
+          python scripts/quality_gate.py --batch textbook --stage development |& tee validation.log
+      - name: Save hosted CI evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: part5-hosted-ci
+          path: |
+            source-validation-revision.txt
+            validation.log
+            audits/all-chapters-results.json
+      - name: Build the reviewed Part V preview
+        run: python audits/part5-integration/preview_build.py part5-site
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload generated website
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: part5-site
+      - name: Wait for artifact metadata propagation
+        run: sleep 20
+      - name: Deploy GitHub Pages preview
+        id: deployment
+        uses: actions/deploy-pages@v4
+      - name: Verify the public Part V preview
+        env:
+          PREVIEW_URL: ${{ steps.deployment.outputs.page_url }}
+        shell: bash
+        run: |
+          revision=$(git rev-parse HEAD)
+          url=${PREVIEW_URL%/}
+          for attempt in {1..12}; do
+            published=$(curl -fsS --max-time 10 "$url/source-revision.txt?rev=$revision" || true)
+            if [[ "$published" == "$revision" ]]; then
+              python audits/part5-integration/preview_browser.py "$url" "$revision" hosted-browser |& tee hosted-browser.log
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "The deployed source marker did not converge to $revision."
+          exit 1
+      - name: Save hosted browser evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: part5-hosted-browser
+          path: |
+            hosted-browser/
+            hosted-browser.log
+          if-no-files-found: ignore
+
+# Revalidate corrected Chapter 1 extension widget IDs.
+
+# Revalidate pushforward fix and DOM ID uniqueness.
+
+# Rebuild with chapter-wide pedagogical revisions.
+
+# Validate expanded definitions and proof equations.
+
+# Validate professor-review corrections.
+
+# Validate numbered academic structure and roadmap.
+
+# Validate proof audit corrections.
+
+# Validate academic design system revision.
+
+# Validate semantic notation and scientific figure revision.
+
+# Deploy editorial benchmark revision c0fcc8c.
+
+# Revalidate with diagram-specific SVG selector.
+
+# Validate formal mathematical exposition revision 741b5c9.
+
+# Validate pedagogical coherence revision 7b19c35.
+
+# Preview half-open step graph 775fca5.
+
+# Preview final audit a13170b.
+
+# Rebuild expanded proofs 0526088.

@@ -1,0 +1,16 @@
+{
+  "next": {
+    "id": "ch28-manuscript",
+    "unit": "28",
+    "depends": [
+      "infrastructure",
+      "ch27-validate"
+    ],
+    "status": "pending",
+    "description": "Write complete original manuscript"
+  },
+  "ready": 1,
+  "complete": 138,
+  "total": 162,
+  "blocked": []
+}
