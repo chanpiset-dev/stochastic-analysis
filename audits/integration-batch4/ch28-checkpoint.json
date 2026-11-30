@@ -1,0 +1,99 @@
+{
+  "baseline": "3cbc03436426c25932dd045082d2cd5c7a67773d",
+  "official_ledger_sha256": "b614b944242b1573494a8e3b5c5b196448ad98a05cfac1a72e66d5a91161346f",
+  "chapter": 28,
+  "inherited_review": "audits/post-recovery/adversarial-ch27-ch30.md",
+  "inherited_review_sha256": "b0ff164b040ca84523b2799b259c58af7c99ca4e2a79892c596a03fc53a94a67",
+  "inherited_inputs_sha256": {
+    "src/chapters/28.html": "706fda08b770247df800ee53efbbba3a13c427c3c467a86d1d5c4c3a4417e1c4",
+    "assets/chapter28.js": "347cde74bc1af3ac7da7bcc6e5c8b412b6c4e7e0f080c6942c1d69f3d185c31d"
+  },
+  "tested_inputs_sha256": {
+    "src/chapters/28.html": "86ad3033a00726e04729d0a9a05072c1148e0f428f9eae55dad344224ff18073",
+    "assets/chapter28.js": "347cde74bc1af3ac7da7bcc6e5c8b412b6c4e7e0f080c6942c1d69f3d185c31d",
+    "build.py": "91fe20f5a66950c23e42a3d649c774287e1760834d7128ebff7242580db81621",
+    "src/manifest.json": "6bc958418d5bf909d7ee263679307befdd23fc5a1401da864acb10c122ee83a8",
+    "src/templates/chapter.html": "0a12c57cd75e099782ad88ae4cf274bb3f29c5aaf9902aed7f123ab54fee9b28",
+    "assets/reader.js": "78027f4451c5cb5ebbd3569b75dcfacfc0e05d2f57463d348cbb0f73d932d6cb",
+    "assets/labs.js": "0701d73df2c47085ad3c0001c6578ba2fa614615d768cc614a211c2b26d243c9",
+    "assets/scientific.js": "23f29910d2039e931e22b398bc9a743ee5cada5af7c94b9fac4226b7f6561f33",
+    "assets/style.css": "d91966df44690a371ac0ec5ce443a18c92c84a514fba697352aa6dc49aa7832e",
+    "assets/vendor/tex-svg.js": "0383da4c22a61555f3d99877f939f00012d2583381177302987ab04760cdadf3",
+    "tests/browser.py": "9624c7da1438f5ccf3b24be2a2664357b5ff6c41f24e2a8869e3768af08b0ed6",
+    "tests/offline_figure.py": "c745b7c9adcf936e9161e14fe45d0972e4460cb4e461c4bbe6c10dde11fff042",
+    "tests/chapter28.py": "cb5cefc707afa922fa6032b6f07845e8535b3b255cf6468ea3e9aa90427b1991",
+    "src/chapters/27.html": "811087fddff6dffd29775197eff65f0f39f254ea9b404ceec0c9461a93b0e160",
+    "src/appendices/a.html": "9da96d027394bbd72fc26fc2470d58a26d2ae512e7cffe9ed3af6b568697d1ad",
+    "src/appendices/b.html": "031c580db5ee8c19189dc6514cce134140bf77ae3cd7636bed2f6bd0c5745b82"
+  },
+  "supplemental_harness_sha256": "a42816c4952cc2338b6f1924f32250cfd08b4f4d0117739f3626c3e96c2157e5",
+  "acceptance": [
+    {
+      "id": "ch28-manuscript",
+      "gate": "G1",
+      "criterion": "Write complete original manuscript",
+      "depends": [
+        "infrastructure",
+        "ch27-validate"
+      ],
+      "evidence": [
+        "ch28-review.md"
+      ]
+    },
+    {
+      "id": "ch28-review",
+      "gate": "G2",
+      "criterion": "Statement-level adversarial review and source verification",
+      "depends": [
+        "ch28-manuscript"
+      ],
+      "evidence": [
+        "ch28-review.md"
+      ]
+    },
+    {
+      "id": "ch28-implement",
+      "gate": "G3",
+      "criterion": "Implement or preserve approved content and figures",
+      "depends": [
+        "ch28-review"
+      ],
+      "evidence": [
+        "ch28-review.md",
+        "ch28-browser.log"
+      ]
+    },
+    {
+      "id": "ch28-validate",
+      "gate": "G4",
+      "criterion": "Execute unit tests and checkpoint",
+      "depends": [
+        "ch28-implement"
+      ],
+      "evidence": [
+        "ch28-build.log",
+        "ch28-unit.log",
+        "ch28-browser.log",
+        "ch28-browser.json"
+      ]
+    }
+  ],
+  "exit_codes": {
+    "ch28-build.log": 0,
+    "ch28-unit.log": 0,
+    "ch28-browser.log": 0
+  },
+  "artifacts_sha256": {
+    "ch28-browser-initial.log": "c591dbdbfb04b98be4c9e089ee27e81d0cbfabf717dcfef840e37c82251754ce",
+    "ch28-browser.json": "63ce77831718d95e9d2d0194ce2c4d9da101782a0f1c009e44cb987d2a7218b2",
+    "ch28-browser.log": "2ee7786a3800f3e890efd791e8a9b69392bbb7415441d73ef9f221081cf02267",
+    "ch28-build.log": "2ea8bc425b891a95fb60f87f9a3b31c78f0743ff202de2d98f1e26e0ba9cdd5b",
+    "ch28-figure-1280.png": "f24bed78ace15973da288ef30b2c810ad3a6bd08812d5ce0aa8805659fed4e79",
+    "ch28-figure-320.png": "c634c8e395b271317bd9ca934499e8746f440d85e3b805cfda548a71b2e0f983",
+    "ch28-figure-390.png": "ae72908210766537105e70f507557c7dd1925da09934713b289a5cb4c5920183",
+    "ch28-figure-768.png": "6789f435c9950c64a822a445f9742c1828b5df80fbb14870f5f621586c863355",
+    "ch28-review.md": "2b8b131f1507a9235e6a65098a31943716fc2d54e6e0da497fc76624efc31960",
+    "ch28-unit.log": "fc07071feca14f93b91190f6674a9cc3a9346c460facbb701b1676a1fd4287a8"
+  },
+  "next_action": "Review Chapter 29 using Chapter 28 as provisional dependency evidence."
+}

@@ -1,0 +1,10 @@
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+Reusing chapter 28 build from /workspace/work/batch4.UeLCUQ
++ python -B audits/integration-batch4/check_chapter.py /workspace/work/batch4.UeLCUQ audits/integration-batch4 28
+{'chapter': 28, 'linked_references': ['../27-market-models/', '../../chapters/27-market-models/index.html#result-27-3', '../../appendices/a-real-analysis/index.html#result-A-8', '../../appendices/b-functional-analysis/index.html#result-B-7', '#result-28-2', '#result-28-2'], 'equations': [], 'statements': [1, 2, 3, 4], 'preserved_math_tokens': 62}
+{'width': 1280, 'states': 17, 'chromium': '156.0.8078.79', 'expanded_details': 2, 'math': 62, 'raw_tex': [], 'browser_errors': [], 'peak_residual': 0}
+{'width': 768, 'states': 17, 'chromium': '156.0.8078.79', 'expanded_details': 2, 'math': 62, 'raw_tex': [], 'browser_errors': [], 'peak_residual': 0}
+{'width': 390, 'states': 17, 'chromium': '156.0.8078.79', 'expanded_details': 2, 'math': 62, 'raw_tex': [], 'browser_errors': [], 'peak_residual': 0}
+{'width': 320, 'states': 17, 'chromium': '156.0.8078.79', 'expanded_details': 2, 'math': 62, 'raw_tex': [], 'browser_errors': [], 'peak_residual': 0}
+Exit code: 0

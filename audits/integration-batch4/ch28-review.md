@@ -1,0 +1,12 @@
+# Chapter 28 statement-level review
+
+The independent review in ../post-recovery/adversarial-ch27-ch30.md matches both starting hashes. This pass checked the model's assumptions and the adjusted proof against the accepted Chapter 27.
+
+| Result | Verification and disposition |
+| --- | --- |
+| Definition 28.1 | Under trivial initial information, deterministic unrestricted real holdings have a linear payoff map into the full-support state space. The constant asset finances a holding at zero cost after subtracting its initial value. The manuscript now states this no-arbitrage convention explicitly. Redundant holdings leave the replication condition unchanged. |
+| Theorem 28.2 | Any intersection of the increment space with the probability simplex gives a zero-cost nonnegative nonzero payoff. Theorem A.8 and Theorem B.7 supply compactness and orthogonal projection. The projected residual is nonzero, and its pairing with each simplex vertex is at least its squared norm by minimality. Normalization gives strictly positive weights. Since every column increment is annihilated, the weights reproduce all prices. Positivity gives the converse no-arbitrage implication. Full row rank is equivalent to a trivial transpose kernel. In the other case both sufficiently small signed perturbations preserve positivity, normalization and every price. The proof now establishes disjointness before using it. |
+| Example 28.3 | The payoff determinant is two. Direct substitution recovers both states and gives cost \(k/2\) for the full interval, including the zero claim. Distinct holdings can occur in other full-row-rank models with redundant columns. |
+| Example 28.4 | The two price equations give the open family stated. The middle indicator is outside the affine span, and its price expectation traverses the open interval, with excluded endpoints requiring zero state mass. Constancy forces orthogonality to each transpose-kernel vector using a signed perturbation. The converse now cites the replication price identity. |
+
+This is the finite-dimensional in-book separation argument of Theorem 27.3 with its in-book prerequisites, not a continuous-time theorem. No external edition or page mapping is required as an input. The initial model and examples are original to the manuscript. The figure draws separate paired bars with identical heights and reports the maximum absolute residual. Its slider output and dynamic result now have explicit accessible associations. The figure uses deterministic calculations and has no playback.

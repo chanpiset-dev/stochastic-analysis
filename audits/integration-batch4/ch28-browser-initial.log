@@ -1,0 +1,38 @@
+Directory /workspace/work/batch4.UeLCUQ
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
++ python + -B + /workspace/work/github-academic-recovery/audits/integration-batch4/check_chapter.py + /workspace/work/batch4.UeLCUQ + /workspace/work/github-academic-recovery/audits/integration-batch4 + 28
+{'chapter': 28, 'linked_references': ['../27-market-models/', '../../chapters/27-market-models/index.html#result-27-3', '../../appendices/a-real-analysis/index.html#result-A-8', '../../appendices/b-functional-analysis/index.html#result-B-7', '#result-28-2', '#result-28-2'], 'equations': [], 'statements': [1, 2, 3, 4], 'preserved_math_tokens': 62}
+Traceback (most recent call last):
+  File "/workspace/work/github-academic-recovery/audits/integration-batch4/check_chapter.py", line 159, in <module>
+    assert benchmark.inner_text().strip()
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/stochastic-analysis-tools/venv/lib/python3.12/site-packages/playwright/sync_api/_generated.py", line 12447, in inner_text
+    self._sync(self._impl_obj.inner_text(timeout=to_milliseconds(timeout)))
+  File "/workspace/scratch/stochastic-analysis-tools/venv/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 124, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "/workspace/scratch/stochastic-analysis-tools/venv/lib/python3.12/site-packages/playwright/_impl/locator.py", line 656, in inner_text
+    return await self._frame.inner_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/stochastic-analysis-tools/venv/lib/python3.12/site-packages/playwright/_impl/frame.py", line 903, in inner_text
+    await self._channel.innerText(
+  File "/workspace/scratch/stochastic-analysis-tools/venv/lib/python3.12/site-packages/playwright/_impl/channel_owner.py", line 398, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+  File "/workspace/scratch/stochastic-analysis-tools/venv/lib/python3.12/site-packages/playwright/_impl/channel_owner.py", line 387, in finish
+    raise e from None
+  File "/workspace/scratch/stochastic-analysis-tools/venv/lib/python3.12/site-packages/playwright/_impl/channel_owner.py", line 352, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/stochastic-analysis-tools/venv/lib/python3.12/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.Error: Locator.inner_text: Error: strict mode violation: locator("#ch28-fig").get_by_role("status") resolved to 2 elements:
+    1) <output for="ch28-parameter" class="parameter-value">0.00</output> aka get_by_text("0.00", exact=True)
+    2) <output role="status" data-cost="0" data-reading="" aria-live="polite" data-benchmark="0">Residual: 0 · Cost: 0 · Holdings: (0.00, 0.00)</output> aka get_by_text("Residual: 0 · Cost: 0 ·")
+
+Call log:
+  - waiting for locator("#ch28-fig").get_by_role("status")
+
+Exit code: 1
