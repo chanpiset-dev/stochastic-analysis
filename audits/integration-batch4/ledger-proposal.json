@@ -1,0 +1,338 @@
+{
+  "ledger": "tasks/textbook.json",
+  "expected_ledger_sha256": "b614b944242b1573494a8e3b5c5b196448ad98a05cfac1a72e66d5a91161346f",
+  "requires_approval": true,
+  "json_patch": [
+    {
+      "op": "test",
+      "path": "/tasks/129/id",
+      "value": "ch28-manuscript"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/129/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/129/depends",
+      "value": [
+        "infrastructure",
+        "ch27-validate"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/129/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/129/evidence",
+      "value": "Chapter 28 G1 checkpoint in audits/integration-batch4/. ch28-review.md. Input and validation hashes are in ch28-checkpoint.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/130/id",
+      "value": "ch28-review"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/130/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/130/depends",
+      "value": [
+        "ch28-manuscript"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/130/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/130/evidence",
+      "value": "Chapter 28 G2 checkpoint in audits/integration-batch4/. ch28-review.md. Input and validation hashes are in ch28-checkpoint.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/131/id",
+      "value": "ch28-implement"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/131/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/131/depends",
+      "value": [
+        "ch28-review"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/131/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/131/evidence",
+      "value": "Chapter 28 G3 checkpoint in audits/integration-batch4/. ch28-review.md, ch28-browser.log. Input and validation hashes are in ch28-checkpoint.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/132/id",
+      "value": "ch28-validate"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/132/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/132/depends",
+      "value": [
+        "ch28-implement"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/132/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/132/evidence",
+      "value": "Chapter 28 G4 checkpoint in audits/integration-batch4/. ch28-build.log, ch28-unit.log, ch28-browser.log, ch28-browser.json. Input and validation hashes are in ch28-checkpoint.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/133/id",
+      "value": "ch29-manuscript"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/133/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/133/depends",
+      "value": [
+        "infrastructure",
+        "ch28-validate",
+        "ch22-validate"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/133/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/133/evidence",
+      "value": "Chapter 29 G1 checkpoint in audits/integration-batch4/. ch29-review.md. Input and validation hashes are in ch29-checkpoint.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/134/id",
+      "value": "ch29-review"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/134/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/134/depends",
+      "value": [
+        "ch29-manuscript"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/134/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/134/evidence",
+      "value": "Chapter 29 G2 checkpoint in audits/integration-batch4/. ch29-review.md. Input and validation hashes are in ch29-checkpoint.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/135/id",
+      "value": "ch29-implement"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/135/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/135/depends",
+      "value": [
+        "ch29-review"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/135/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/135/evidence",
+      "value": "Chapter 29 G3 checkpoint in audits/integration-batch4/. ch29-review.md, ch29-browser.log. Input and validation hashes are in ch29-checkpoint.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/136/id",
+      "value": "ch29-validate"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/136/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/136/depends",
+      "value": [
+        "ch29-implement"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/136/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/136/evidence",
+      "value": "Chapter 29 G4 checkpoint in audits/integration-batch4/. ch29-build.log, ch29-unit.log, ch29-browser.log, ch29-browser.json. Input and validation hashes are in ch29-checkpoint.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/137/id",
+      "value": "ch30-manuscript"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/137/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/137/depends",
+      "value": [
+        "infrastructure",
+        "ch29-validate",
+        "ch16-validate"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/137/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/137/evidence",
+      "value": "Chapter 30 G1 checkpoint in audits/integration-batch4/. ch30-review.md. Input and validation hashes are in ch30-checkpoint.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/138/id",
+      "value": "ch30-review"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/138/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/138/depends",
+      "value": [
+        "ch30-manuscript"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/138/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/138/evidence",
+      "value": "Chapter 30 G2 checkpoint in audits/integration-batch4/. ch30-review.md. Input and validation hashes are in ch30-checkpoint.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/139/id",
+      "value": "ch30-implement"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/139/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/139/depends",
+      "value": [
+        "ch30-review"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/139/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/139/evidence",
+      "value": "Chapter 30 G3 checkpoint in audits/integration-batch4/. ch30-review.md, ch30-browser.log. Input and validation hashes are in ch30-checkpoint.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/140/id",
+      "value": "ch30-validate"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/140/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/140/depends",
+      "value": [
+        "ch30-implement"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/140/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/140/evidence",
+      "value": "Chapter 30 G4 checkpoint in audits/integration-batch4/. ch30-build.log, ch30-unit.log, ch30-browser.log, ch30-browser.json. Input and validation hashes are in ch30-checkpoint.json."
+    }
+  ],
+  "projected_remaining": 10,
+  "next_after_approval": "part6-preview"
+}

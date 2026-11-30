@@ -204,8 +204,15 @@ The finite-state theorem is proved here by Euclidean projection onto the subspac
 ## Chapter 23 — offline completion
 Original derivations from Chapter 14 (global Lipschitz SDE and moment estimates), Chapter 18 (Markov semigroup), Chapter 20 (current), and Chapter 15 (OU solution). The cutoff and synchronous coupling arguments are proved in the chapter. Exact external edition/page mappings remain open; no external source verification claimed.
 
-## Offline Chapters 28–30
-Original proofs: 28.2 uses Chapter 27 finite-state separation; 29.1 uses Gaussian convolution and localized Itô verification (Chapters 11, 15, 22, 27); 29.2 uses Itô; 30.1 uses conditional expectation and finite stopping; 30.3 uses the multidimensional Itô isometry. External edition/page mappings not independently verified; no external exact citation claimed.
+## Chapters 28–30 — Batch 4
+
+| Results | Verified in-book inputs and proof status |
+| --- | --- |
+| 28.1–28.4 | Theorem 27.3 supplies the finite-state model and separation argument. Theorem A.8 and Theorem B.7 give compactness and orthogonal projection. The matrix argument and examples derive the stated replication conclusions directly. |
+| 29.1–29.3 | Chapter 15 gives the geometric diffusion. Proposition 11.1 gives Gaussian exponential moments, and the proof of Theorem 11.2 bounds the Brownian maximum. Theorem 13.3 gives stopped Itô. Theorem 5.5, Theorem 11.2 and Theorems 12.5 and 12.7 give Jensen, bounded sampling, the isometry and localization. The chapter derives the PDE, uniqueness, replication identity and quadratic moment directly. |
+| 30.1–30.3 | Proposition 5.3 and Theorem 6.5 give conditional-expectation and stopped-process inputs. Corollary 13.4 and Theorem 12.5 supply the exponential identity and square-integrable approximation for the cross-expectation proof. Theorem 12.7 gives the local stochastic integral used in the discussion. The envelope proof and examples are in-book derivations. |
+
+Chapter-level evidence is in audits/integration-batch4/. Exact external edition and page correspondence retains its historical verification status. These proofs use the mapped in-book results.
 
 ## Offline autonomous audit, first batch
 

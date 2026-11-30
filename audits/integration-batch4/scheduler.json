@@ -1,0 +1,49 @@
+{
+  "current": {
+    "next": {
+      "id": "ch28-manuscript",
+      "unit": "28",
+      "depends": [
+        "infrastructure",
+        "ch27-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    "ready": 1,
+    "complete": 138,
+    "total": 162,
+    "blocked": []
+  },
+  "projected": {
+    "next": {
+      "id": "part6-preview",
+      "depends": [
+        "ch27-validate",
+        "ch28-validate",
+        "ch29-validate",
+        "ch30-validate"
+      ],
+      "status": "pending",
+      "description": "Integrated academic audit, CI and verified preview; continue without approval"
+    },
+    "ready": 3,
+    "complete": 150,
+    "total": 162,
+    "blocked": []
+  },
+  "current_integration_prerequisites": 22,
+  "projected_integration_prerequisites": 10,
+  "projected_pending_ids": [
+    "appG-manuscript",
+    "appG-review",
+    "appG-implement",
+    "appG-validate",
+    "appH-manuscript",
+    "appH-review",
+    "appH-implement",
+    "appH-validate",
+    "part6-preview",
+    "global-review"
+  ]
+}

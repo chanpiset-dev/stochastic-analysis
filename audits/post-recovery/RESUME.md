@@ -6,7 +6,9 @@ Batch 1 validation for Chapter 19 and Chapter 27 is approved and recorded in the
 
 All 12 Batch 2 entries and `part4-preview` are accepted and recorded. At that checkpoint, the ledger had 39 unfinished integration prerequisites. The [Part IV integration report](../part4-integration/REPORT.md) records the verified source SHA, hosted CI and separate Pages deployment. Physical-device checks and publication approval remain open.
 
-All eight Batch 3A entries and all eight Batch 3B entries are accepted and recorded. Part V preview is complete for Chapters 23–26. The prerequisite counts were 31 before Batch 3B acceptance, 23 after acceptance, and 22 after the preview closure. The [Part V report](../part5-integration/REPORT.md) links the exact reviewed and deployed source, the hosted run, and the public preview. The official scheduler selects `ch28-manuscript`. Begin that task only in the next authorized batch. Physical-device checks and final publication approval remain open.
+All eight Batch 3A entries and all eight Batch 3B entries are accepted and recorded. Part V preview is complete for Chapters 23–26. The prerequisite counts were 31 before Batch 3B acceptance, 23 after acceptance, and 22 after the preview closure. The [Part V report](../part5-integration/REPORT.md) links the exact reviewed and deployed source, the hosted run, and the public preview. Physical-device checks and final publication approval remain open.
+
+Batch 4 completed the Chapter 28–30 academic and targeted technical checks. Independently review the [Batch 4 report](../integration-batch4/REPORT.md), the chapter evidence and the [unapplied ledger proposal](../integration-batch4/ledger-proposal.json). The official backlog remains 22 and the scheduler still selects `ch28-manuscript`. On approval, verify the guarded proposal and apply justified entries in dependency order. Acceptance of all 12 would leave 10 prerequisites and make `part6-preview` the next scheduled task. Part VI integration, the full development gate, hosted validation and preview require the next authorized execution.
 
 ## Historical recovery checkpoint
 

@@ -218,3 +218,7 @@ Chapter 27 drafted on its independent dependency path. The model and gain classe
 Chapter 27 independent mathematical review complete. The discounting figure is next.
 
 Chapter 27 is registered. Its discounting identity and keyboard checks passed at four widths. The full development gate shares the validated snapshot with Chapter 19.
+
+## Batch 4 recovery checkpoint
+
+Chapters 28–30 completed targeted academic and technical validation on recovery/academic-audit. The 12-entry ledger proposal awaits independent review. See audits/integration-batch4/REPORT.md and audits/post-recovery/RESUME.md for evidence and the next action.

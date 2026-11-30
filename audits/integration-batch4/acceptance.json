@@ -1,0 +1,151 @@
+[
+  {
+    "id": "ch28-manuscript",
+    "gate": "G1",
+    "criterion": "Write complete original manuscript",
+    "depends": [
+      "infrastructure",
+      "ch27-validate"
+    ],
+    "evidence": [
+      "ch28-review.md"
+    ]
+  },
+  {
+    "id": "ch28-review",
+    "gate": "G2",
+    "criterion": "Statement-level adversarial review and source verification",
+    "depends": [
+      "ch28-manuscript"
+    ],
+    "evidence": [
+      "ch28-review.md"
+    ]
+  },
+  {
+    "id": "ch28-implement",
+    "gate": "G3",
+    "criterion": "Implement or preserve approved content and figures",
+    "depends": [
+      "ch28-review"
+    ],
+    "evidence": [
+      "ch28-review.md",
+      "ch28-browser.log"
+    ]
+  },
+  {
+    "id": "ch28-validate",
+    "gate": "G4",
+    "criterion": "Execute unit tests and checkpoint",
+    "depends": [
+      "ch28-implement"
+    ],
+    "evidence": [
+      "ch28-build.log",
+      "ch28-unit.log",
+      "ch28-browser.log",
+      "ch28-browser.json"
+    ]
+  },
+  {
+    "id": "ch29-manuscript",
+    "gate": "G1",
+    "criterion": "Write complete original manuscript",
+    "depends": [
+      "infrastructure",
+      "ch28-validate",
+      "ch22-validate"
+    ],
+    "evidence": [
+      "ch29-review.md"
+    ]
+  },
+  {
+    "id": "ch29-review",
+    "gate": "G2",
+    "criterion": "Statement-level adversarial review and source verification",
+    "depends": [
+      "ch29-manuscript"
+    ],
+    "evidence": [
+      "ch29-review.md"
+    ]
+  },
+  {
+    "id": "ch29-implement",
+    "gate": "G3",
+    "criterion": "Implement or preserve approved content and figures",
+    "depends": [
+      "ch29-review"
+    ],
+    "evidence": [
+      "ch29-review.md",
+      "ch29-browser.log"
+    ]
+  },
+  {
+    "id": "ch29-validate",
+    "gate": "G4",
+    "criterion": "Execute unit tests and checkpoint",
+    "depends": [
+      "ch29-implement"
+    ],
+    "evidence": [
+      "ch29-build.log",
+      "ch29-unit.log",
+      "ch29-browser.log",
+      "ch29-browser.json"
+    ]
+  },
+  {
+    "id": "ch30-manuscript",
+    "gate": "G1",
+    "criterion": "Write complete original manuscript",
+    "depends": [
+      "infrastructure",
+      "ch29-validate",
+      "ch16-validate"
+    ],
+    "evidence": [
+      "ch30-review.md"
+    ]
+  },
+  {
+    "id": "ch30-review",
+    "gate": "G2",
+    "criterion": "Statement-level adversarial review and source verification",
+    "depends": [
+      "ch30-manuscript"
+    ],
+    "evidence": [
+      "ch30-review.md"
+    ]
+  },
+  {
+    "id": "ch30-implement",
+    "gate": "G3",
+    "criterion": "Implement or preserve approved content and figures",
+    "depends": [
+      "ch30-review"
+    ],
+    "evidence": [
+      "ch30-review.md",
+      "ch30-browser.log"
+    ]
+  },
+  {
+    "id": "ch30-validate",
+    "gate": "G4",
+    "criterion": "Execute unit tests and checkpoint",
+    "depends": [
+      "ch30-implement"
+    ],
+    "evidence": [
+      "ch30-build.log",
+      "ch30-unit.log",
+      "ch30-browser.log",
+      "ch30-browser.json"
+    ]
+  }
+]
