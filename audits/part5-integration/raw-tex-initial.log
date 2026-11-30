@@ -1,0 +1,10 @@
+{'chapter': 23, 'width': 1280, 'url': 'http://127.0.0.1:39903/chapters/23-statistical-physics/index.html', 'expanded_math': 81, 'chromium': '156.0.8078.79', 'errors': [], 'raw_tex': [], 'figures': {'fig': {'defaults': ['1', '0'], 'benchmark': [{'parameter': 0.25, 'actual': 0.25003404994732187, 'expected': 0.25003404994732187}, {'parameter': 2.0, 'actual': 1.9999546000702375, 'expected': 1.9999546000702375}]}}}
+{'chapter': 24, 'width': 1280, 'url': 'http://127.0.0.1:39903/chapters/24-random-transitions/index.html', 'expanded_math': 69, 'chromium': '156.0.8078.79', 'errors': [], 'raw_tex': [], 'figures': {'fig': {'defaults': ['1'], 'benchmark': [{'parameter': 0.25, 'actual': 2.0, 'expected': 2.0}, {'parameter': 2.0, 'actual': 0.25, 'expected': 0.25}]}, 'extra': {'defaults': ['0.5'], 'benchmark': [{'parameter': 0.1, 'actual': 1096.7854636603076, 'expected': 1096.8067683608342}, {'parameter': 1.0, 'actual': 0.2837302680905518, 'expected': 0.28373034836131167}]}}}
+{'chapter': 25, 'width': 1280, 'url': 'http://127.0.0.1:39903/chapters/25-population-biology/index.html', 'expanded_math': 97, 'chromium': '156.0.8078.79', 'errors': [], 'raw_tex': [], 'figures': {'fig': {'defaults': ['0.5'], 'benchmark': [{'parameter': 0.0, 'actual': 0.0, 'expected': 0.0}, {'parameter': 1.0, 'actual': 6.38905609893065, 'expected': 6.38905609893065}]}, 'extra': {'defaults': ['1'], 'benchmark': [{'parameter': 0.1, 'actual': 0.0820849986238988, 'expected': 0.0820849986238988}, {'parameter': 2.0, 'actual': 0.8824969025845955, 'expected': 0.8824969025845955}]}}}
+Traceback (most recent call last):
+  File "/workspace/work/github-academic-recovery/audits/part5-integration/preview_browser.py", line 123, in <module>
+    check(local_url, revision, Path(evidence_path))
+  File "/workspace/work/github-academic-recovery/audits/part5-integration/preview_browser.py", line 93, in check
+    assert not raw_tex, raw_tex
+           ^^^^^^^^^^^
+AssertionError: [', where \\(0<\\varepsilon']

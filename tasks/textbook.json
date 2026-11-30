@@ -1269,8 +1269,9 @@
         "ch14-validate",
         "ch20-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Chapter 25 G1 checkpoint in audits/integration-batch3b/. See ch25-review.md and the input bindings in evidence.json."
     },
     {
       "id": "ch25-review",
@@ -1278,8 +1279,9 @@
       "depends": [
         "ch25-manuscript"
       ],
-      "status": "pending",
-      "description": "Statement-level adversarial review and source verification"
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Chapter 25 G2 checkpoint in audits/integration-batch3b/. See ch25-review.md and the input bindings in evidence.json."
     },
     {
       "id": "ch25-implement",
@@ -1287,8 +1289,9 @@
       "depends": [
         "ch25-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Chapter 25 G3 checkpoint in audits/integration-batch3b/. See REPORT.md and links.log and the input bindings in evidence.json."
     },
     {
       "id": "ch25-validate",
@@ -1296,8 +1299,9 @@
       "depends": [
         "ch25-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Chapter 25 G4 checkpoint in audits/integration-batch3b/. See ch25-unit.log and ch25-routed.json and the input bindings in evidence.json."
     },
     {
       "id": "ch26-manuscript",
@@ -1307,8 +1311,9 @@
         "ch25-validate",
         "ch22-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "Chapter 26 G1 checkpoint in audits/integration-batch3b/. See ch26-review.md and the input bindings in evidence.json."
     },
     {
       "id": "ch26-review",
@@ -1316,8 +1321,9 @@
       "depends": [
         "ch26-manuscript"
       ],
-      "status": "pending",
-      "description": "Statement-level adversarial review and source verification"
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "Chapter 26 G2 checkpoint in audits/integration-batch3b/. See ch26-review.md and the input bindings in evidence.json."
     },
     {
       "id": "ch26-implement",
@@ -1325,8 +1331,9 @@
       "depends": [
         "ch26-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "Chapter 26 G3 checkpoint in audits/integration-batch3b/. See REPORT.md and links.log and the input bindings in evidence.json."
     },
     {
       "id": "ch26-validate",
@@ -1334,8 +1341,9 @@
       "depends": [
         "ch26-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Chapter 26 G4 checkpoint in audits/integration-batch3b/. See ch26-unit.log and ch26-routed.json and the input bindings in evidence.json."
     },
     {
       "id": "ch27-manuscript",
