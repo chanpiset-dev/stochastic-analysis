@@ -1,0 +1,186 @@
+{
+  "run": "https://github.com/chanpiset-dev/stochastic-analysis-preview/actions/runs/46353910493",
+  "job": {
+    "jobs": [
+      {
+        "id": 141633438496,
+        "name": "deploy",
+        "status": "completed",
+        "conclusion": "success",
+        "run_id": 46353910493,
+        "logs_url": null,
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Checkout textbook source",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Run actions/setup-node@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Install validation dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Run textbook development gate on the pinned source",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Save hosted CI evidence",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          },
+          {
+            "name": "Build the reviewed Part IV preview",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8
+          },
+          {
+            "name": "Configure Pages",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 9
+          },
+          {
+            "name": "Upload generated website",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 10
+          },
+          {
+            "name": "Wait for artifact metadata propagation",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 11
+          },
+          {
+            "name": "Deploy GitHub Pages preview",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 12
+          },
+          {
+            "name": "Verify the public Part IV preview",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 13
+          },
+          {
+            "name": "Save hosted browser evidence",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 14
+          },
+          {
+            "name": "Post Run actions/setup-node@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 26
+          },
+          {
+            "name": "Post Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 27
+          },
+          {
+            "name": "Post Checkout textbook source",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 28
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 29
+          }
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "artifacts": [
+      {
+        "id": 15348185203,
+        "name": "github-pages",
+        "size_in_bytes": 989402,
+        "url": "https://api.github.com/repos/chanpiset-dev/stochastic-analysis-preview/actions/artifacts/15348185203",
+        "archive_download_url": "https://api.github.com/repos/chanpiset-dev/stochastic-analysis-preview/actions/artifacts/15348185203/zip",
+        "expired": false,
+        "created_at": "2026-11-30T04:37:34Z",
+        "expires_at": "2026-12-01T04:37:34Z",
+        "updated_at": "2026-11-30T04:37:34Z",
+        "digest": "sha256:4704faa099ad5005b900c1369a00ac17b8871437453cc995fb328ca115bb6323",
+        "workflow_run": {
+          "id": 46353910493,
+          "repository_id": 1475542412,
+          "head_repository_id": 1475542412,
+          "head_branch": "main",
+          "head_sha": "c10f983c8d050d96cf204693103e3ae4bb4e31cf"
+        }
+      },
+      {
+        "id": 15347388889,
+        "name": "part4-hosted-ci",
+        "size_in_bytes": 2546,
+        "url": "https://api.github.com/repos/chanpiset-dev/stochastic-analysis-preview/actions/artifacts/15347388889",
+        "archive_download_url": "https://api.github.com/repos/chanpiset-dev/stochastic-analysis-preview/actions/artifacts/15347388889/zip",
+        "expired": false,
+        "created_at": "2026-11-30T04:37:32Z",
+        "expires_at": "2027-02-28T04:32:32Z",
+        "updated_at": "2026-11-30T04:37:32Z",
+        "digest": "sha256:40ee558b0fc44bafa5e829d3673be959e246b21e9c4c94634c609a9fd9deb83f",
+        "workflow_run": {
+          "id": 46353910493,
+          "repository_id": 1475542412,
+          "head_repository_id": 1475542412,
+          "head_branch": "main",
+          "head_sha": "c10f983c8d050d96cf204693103e3ae4bb4e31cf"
+        }
+      },
+      {
+        "id": 15347349273,
+        "name": "part4-hosted-browser",
+        "size_in_bytes": 526165,
+        "url": "https://api.github.com/repos/chanpiset-dev/stochastic-analysis-preview/actions/artifacts/15347349273",
+        "archive_download_url": "https://api.github.com/repos/chanpiset-dev/stochastic-analysis-preview/actions/artifacts/15347349273/zip",
+        "expired": false,
+        "created_at": "2026-11-30T04:38:32Z",
+        "expires_at": "2027-02-28T04:32:32Z",
+        "updated_at": "2026-11-30T04:38:32Z",
+        "digest": "sha256:0ee38f462848ea7b3504204c98ec7001d2072de120dfe9417618ccea318af75d",
+        "workflow_run": {
+          "id": 46353910493,
+          "repository_id": 1475542412,
+          "head_repository_id": 1475542412,
+          "head_branch": "main",
+          "head_sha": "c10f983c8d050d96cf204693103e3ae4bb4e31cf"
+        }
+      }
+    ]
+  }
+}

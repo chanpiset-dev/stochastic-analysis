@@ -4,7 +4,7 @@
 
 Batch 1 validation for Chapter 19 and Chapter 27 is approved and recorded in the official ledger. Batch 2 contains the Chapter 20–22 corrections and targeted validation evidence. See [the Batch 2 report](../integration-batch2/REPORT.md) and [its evidence index](../integration-batch2/evidence.json).
 
-All 12 Batch 2 entries are accepted and recorded. The ledger has 40 unfinished integration prerequisites. The scheduler prioritizes `part4-preview`, whose evidence is under [Part IV integration](../part4-integration/). Require current hosted CI, an exact-source preview deployment, and hosted navigation and rendering evidence before closing that task. Track physical-device testing separately.
+All 12 Batch 2 entries and `part4-preview` are accepted and recorded. The ledger has 39 unfinished integration prerequisites. The [Part IV integration report](../part4-integration/REPORT.md) records the verified source SHA, hosted CI and separate Pages deployment. The scheduler's next task is `ch23-manuscript`. Physical-device checks and publication approval remain open.
 
 ## Historical recovery checkpoint
 
