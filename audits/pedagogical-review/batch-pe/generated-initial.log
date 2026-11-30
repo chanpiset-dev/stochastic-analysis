@@ -1,0 +1,32 @@
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B tests/generated.py
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+v24.22.3
+Traceback (most recent call last):
+  File "/tmp/stochastic-pe.SobaTsXc/tests/generated.py", line 11, in <module>
+    page=b.new_page(viewport={'width':width,'height':900});errors=[];page.on('pageerror',lambda e:errors.append(str(e)));page.set_content(h);page.evaluate('MathJax.startup.promise');page.locator('#search').fill('heat kernel');hits=page.locator('#search-results a').count();page.evaluate('document.querySelectorAll("main details").forEach(d=>d.open=true)');page.wait_for_timeout(500);lab=page.locator('[data-lab=particles]');lab.locator('input[type=range]').first.fill('2');page.wait_for_timeout(200);detail=lab.locator('svg').first;detail.screenshot(path=str(r/'audits'/f'paths-{width}.png'));paths=detail.locator('[data-trajectory]').count();lab.get_by_role('button',name='Reset',exact=True).click();zero=detail.locator('[data-trajectory]').count()==0;res=dict(width=width,scroll=page.evaluate('document.documentElement.scrollWidth'),hits=hits,paths=paths,reset=zero,errors=errors,math=page.locator('mjx-container').count(),mathErrors=page.locator('mjx-merror').count());lab.locator('.path-count').fill('200');lab.locator('input[aria-label="Time"]').fill('2');res['all_paths']=detail.locator('[data-trajectory]').count();lab.locator('input[aria-label="Samples"]').fill('50');res['clamped']=lab.locator('.path-count').input_value();page.evaluate("async()=>{for(const e of document.querySelectorAll('main .inline-math,main .display-math')){e.scrollIntoView();await new Promise(r=>setTimeout(r,5))}}");page.wait_for_timeout(500);res['final_math']=page.locator('mjx-container').count();res['final_math_errors']=page.locator('mjx-merror').count();a=page.locator('[data-lab=kernel]');a.get_by_role('button',name='Play',exact=True).click();page.wait_for_timeout(220);lab.get_by_role('button',name='Play',exact=True).click();old=a.locator('input[aria-label=Time]').input_value();page.wait_for_timeout(400);res['scheduler']=old==a.locator('input[aria-label=Time]').input_value() and not a.get_by_role('button',name='Play',exact=True).is_disabled();lab.get_by_role('button',name='Pause',exact=True).click();res['unlabelled_inputs']=page.locator('input:not([aria-label])').evaluate_all('(es)=>es.filter(e=>!e.labels.length).length');res['broken_local_anchors']=page.locator('a[href^="#"]').evaluate_all('(es)=>es.filter(e=>!document.getElementById(e.hash.slice(1))).length');results.append(res);page.close()
+                                                                                                                                                                                                                                                                                                                                                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/stochastic-analysis-tools/venv/lib/python3.12/site-packages/playwright/sync_api/_generated.py", line 11664, in fill
+    self._sync(
+  File "/workspace/scratch/stochastic-analysis-tools/venv/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 124, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "/workspace/scratch/stochastic-analysis-tools/venv/lib/python3.12/site-packages/playwright/_impl/locator.py", line 352, in fill
+    return await self._frame.fill(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/stochastic-analysis-tools/venv/lib/python3.12/site-packages/playwright/_impl/frame.py", line 736, in fill
+    return await self._channel.fill(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/stochastic-analysis-tools/venv/lib/python3.12/site-packages/playwright/_impl/channel_owner.py", line 387, in finish
+    raise e from None
+  File "/workspace/scratch/stochastic-analysis-tools/venv/lib/python3.12/site-packages/playwright/_impl/channel_owner.py", line 352, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/stochastic-analysis-tools/venv/lib/python3.12/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: Locator.fill: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("[data-lab=particles]").locator("input[type=range]").first
+
+Exit code: 1

@@ -47,3 +47,8 @@ main:has(.batch-pde) mjx-container[jax="SVG"]:not([display="true"]){display:inli
 /* Appendix H: contain long inline formulas and pseudocode at tablet widths. */
 main:has(#replay-contract) mjx-container[jax="SVG"]:not([display="true"]){display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle}
 main:has(#replay-contract) pre{max-width:100%;overflow-x:auto;font-size:14px;line-height:1.5}
+
+.layout > aside > label[for="search"]{display:block;margin-top:14px;font-weight:600}
+#search-results:not(:empty){margin-bottom:12px;border-bottom:1px solid var(--line);padding-bottom:8px}
+#search-results a{overflow-wrap:anywhere}
+.layout > aside > #nav{margin-top:12px}

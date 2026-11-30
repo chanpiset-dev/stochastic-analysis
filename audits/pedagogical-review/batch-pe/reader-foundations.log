@@ -1,0 +1,18 @@
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B /workspace/work/github-academic-recovery/audits/pedagogical-review/batch-pe/check_chapters.py /tmp/stochastic-pe.SobaTsXc /workspace/work/github-academic-recovery/audits/pedagogical-review/batch-pe/foundations 3 6 8
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+v24.22.3
+[{"chapter": 3, "formulas": 194, "equation_tags": ["3.1", "3.2"], "links": 27, "figures": ["ch03-dice", "ch03-cov"]}, {"chapter": 6, "formulas": 129, "equation_tags": ["6.1", "6.2", "6.3", "6.4", "6.5"], "links": 18, "figures": ["ch06-walk"]}, {"chapter": 8, "formulas": 93, "equation_tags": [], "links": 20, "figures": ["ch08-dyadic"]}]
+{'chapter': 3, 'width': 1280, 'chromium': '156.0.8078.79', 'formulas': 194, 'opened_with_keyboard': 10, 'sliders': 4, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 3, 'width': 768, 'chromium': '156.0.8078.79', 'formulas': 194, 'opened_with_keyboard': 10, 'sliders': 4, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 3, 'width': 390, 'chromium': '156.0.8078.79', 'formulas': 194, 'opened_with_keyboard': 10, 'sliders': 4, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 3, 'width': 320, 'chromium': '156.0.8078.79', 'formulas': 194, 'opened_with_keyboard': 10, 'sliders': 4, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 6, 'width': 1280, 'chromium': '156.0.8078.79', 'formulas': 129, 'opened_with_keyboard': 6, 'sliders': 2, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 6, 'width': 768, 'chromium': '156.0.8078.79', 'formulas': 129, 'opened_with_keyboard': 6, 'sliders': 2, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 6, 'width': 390, 'chromium': '156.0.8078.79', 'formulas': 129, 'opened_with_keyboard': 6, 'sliders': 2, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 6, 'width': 320, 'chromium': '156.0.8078.79', 'formulas': 129, 'opened_with_keyboard': 6, 'sliders': 2, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 8, 'width': 1280, 'chromium': '156.0.8078.79', 'formulas': 93, 'opened_with_keyboard': 8, 'sliders': 1, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 8, 'width': 768, 'chromium': '156.0.8078.79', 'formulas': 93, 'opened_with_keyboard': 8, 'sliders': 1, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 8, 'width': 390, 'chromium': '156.0.8078.79', 'formulas': 93, 'opened_with_keyboard': 8, 'sliders': 1, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 8, 'width': 320, 'chromium': '156.0.8078.79', 'formulas': 93, 'opened_with_keyboard': 8, 'sliders': 1, 'browser_errors': [], 'raw_tex': []}
+Exit code: 0

@@ -1,0 +1,6 @@
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B tests/generated.py
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+v24.22.3
+[{'width': 1280, 'scroll': 1280, 'hits': 8, 'paths': 6, 'reset': True, 'errors': [], 'math': 182, 'mathErrors': 0, 'all_paths': 200, 'clamped': '50', 'final_math': 183, 'final_math_errors': 0, 'scheduler': True, 'unlabelled_inputs': 0, 'broken_local_anchors': 0}, {'width': 768, 'scroll': 768, 'hits': 8, 'paths': 6, 'reset': True, 'errors': [], 'math': 175, 'mathErrors': 0, 'all_paths': 200, 'clamped': '50', 'final_math': 176, 'final_math_errors': 0, 'scheduler': True, 'unlabelled_inputs': 0, 'broken_local_anchors': 0}, {'width': 390, 'scroll': 390, 'hits': 8, 'paths': 6, 'reset': True, 'errors': [], 'math': 178, 'mathErrors': 0, 'all_paths': 200, 'clamped': '50', 'final_math': 179, 'final_math_errors': 0, 'scheduler': True, 'unlabelled_inputs': 0, 'broken_local_anchors': 0}, {'width': 320, 'scroll': 320, 'hits': 8, 'paths': 6, 'reset': True, 'errors': [], 'math': 183, 'mathErrors': 0, 'all_paths': 200, 'clamped': '50', 'final_math': 187, 'final_math_errors': 0, 'scheduler': True, 'unlabelled_inputs': 0, 'broken_local_anchors': 0}]
+Exit code: 0

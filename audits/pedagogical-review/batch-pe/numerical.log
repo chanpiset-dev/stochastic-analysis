@@ -1,0 +1,6 @@
+Command: node tests/numerical_test.js
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+v24.22.3
+31/31 checks passed
+Exit code: 0

@@ -1,0 +1,6 @@
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B tests/appendixH.py
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+v24.22.3
+[{"slug": "g-notation", "width": 1280, "math": 60, "errors": 0}, {"slug": "g-notation", "width": 768, "math": 60, "errors": 0}, {"slug": "g-notation", "width": 390, "math": 60, "errors": 0}, {"slug": "g-notation", "width": 320, "math": 60, "errors": 0}, {"slug": "h-algorithms-and-reproducibility", "width": 1280, "math": 40, "errors": 0}, {"slug": "h-algorithms-and-reproducibility", "width": 768, "math": 40, "errors": 0}, {"slug": "h-algorithms-and-reproducibility", "width": 390, "math": 40, "errors": 0}, {"slug": "h-algorithms-and-reproducibility", "width": 320, "math": 40, "errors": 0}]
+Exit code: 0

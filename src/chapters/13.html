@@ -52,6 +52,8 @@ F(t,X_t)-F(0,X_0)={}&amp;\int_0^t\left(F_t(u,X_u)+\nabla F(u,X_u)\cdot b_u
 <figcaption>On one seeded Brownian skeleton, the blue curve shows <span class="inline-math">\(B_t^2-t\)</span> and the orange curve shows twice the left-weighted increment sum at the selected partition points. At the horizon, the difference between the blue value and the orange sum equals the sum of squared increments minus elapsed time. Over all Brownian paths its root mean square equals <span class="inline-math">\(T\sqrt{2/n}\)</span> for horizon <span class="inline-math">\(T\)</span> and <span class="inline-math">\(n\)</span> equal subdivisions by Equation 9.1.</figcaption></figure>
 </section>
 <section id="tanaka"><h2>13.4 Tanaka's formula at a fixed level</h2>
+<p>The occupation convention in <a href="../../chapters/11-brownian-martingales/index.html#occupation">Chapter 11</a> uses the full width <span class="inline-math">\(2\varepsilon\)</span> of the band. With that convention the local-time term in the absolute-value formula below has coefficient one. Since <span class="inline-math">\(x^+=(|x|+x)/2\)</span>, applying the formula to <span class="inline-math">\(B_t-a\)</span> and adding the linear increment gives coefficient one half for the positive part.</p>
+
 <div class="theorem"><h3>Theorem 13.5 — Absolute value and local time</h3><p>For a fixed real level <span class="inline-math">\(a\)</span> and real Brownian motion,</p>
 <div class="display-math">\[|B_t-a|-|B_0-a|=\int_0^t\operatorname{sgn}(B_u-a)\,dB_u+L_t(a),\tag{13.7}\]</div>
 <p>simultaneously in time almost surely, where <span class="inline-math">\(\operatorname{sgn}(0)=0\)</span> and <span class="inline-math">\(L_t(a)\)</span> is the continuous fixed-level version from Chapter 11.</p>
