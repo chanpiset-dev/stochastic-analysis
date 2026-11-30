@@ -1,0 +1,231 @@
+{
+  "baseline": "8f629ce2ba905e6da57703f4f203f3ee8bddf21b",
+  "official_pending": 39,
+  "ledger_sha256": "6f7423b1336a3b8d2af9e31e835744a0816b56628a0b66d4db4f1f0829cba140",
+  "acceptance": [
+    {
+      "id": "ch23-manuscript",
+      "gate": "G1",
+      "criterion": "Write complete original manuscript",
+      "dependencies": [
+        "infrastructure",
+        "ch20-validate",
+        "ch16-validate"
+      ],
+      "evidence": "See audits/integration-batch3a/ch23-review.md, current manuscript and exact proof-input mappings."
+    },
+    {
+      "id": "ch23-review",
+      "gate": "G2",
+      "criterion": "Statement-level adversarial review and source verification",
+      "dependencies": [
+        "ch23-manuscript"
+      ],
+      "evidence": "See audits/integration-batch3a/ch23-review.md, current manuscript and exact proof-input mappings."
+    },
+    {
+      "id": "ch23-implement",
+      "gate": "G3",
+      "criterion": "Implement or preserve approved content and figures",
+      "dependencies": [
+        "ch23-review"
+      ],
+      "evidence": "See audits/integration-batch3a/REPORT.md, links.log and figure captures."
+    },
+    {
+      "id": "ch23-validate",
+      "gate": "G4",
+      "criterion": "Execute unit tests and checkpoint",
+      "dependencies": [
+        "ch23-implement"
+      ],
+      "evidence": "See audits/integration-batch3a/ch23-unit.log, audits/integration-batch3a/ch23-routed.json and evidence.json. Hosted and device evidence are separate."
+    },
+    {
+      "id": "ch24-manuscript",
+      "gate": "G1",
+      "criterion": "Write complete original manuscript",
+      "dependencies": [
+        "infrastructure",
+        "ch23-validate",
+        "ch21-validate"
+      ],
+      "evidence": "See audits/integration-batch3a/ch24-review.md, current manuscript and exact proof-input mappings."
+    },
+    {
+      "id": "ch24-review",
+      "gate": "G2",
+      "criterion": "Statement-level adversarial review and source verification",
+      "dependencies": [
+        "ch24-manuscript"
+      ],
+      "evidence": "See audits/integration-batch3a/ch24-review.md, current manuscript and exact proof-input mappings."
+    },
+    {
+      "id": "ch24-implement",
+      "gate": "G3",
+      "criterion": "Implement or preserve approved content and figures",
+      "dependencies": [
+        "ch24-review"
+      ],
+      "evidence": "See audits/integration-batch3a/REPORT.md, links.log and figure captures."
+    },
+    {
+      "id": "ch24-validate",
+      "gate": "G4",
+      "criterion": "Execute unit tests and checkpoint",
+      "dependencies": [
+        "ch24-implement"
+      ],
+      "evidence": "See audits/integration-batch3a/ch24-unit.log, audits/integration-batch3a/ch24-routed.json and evidence.json. Hosted and device evidence are separate."
+    }
+  ],
+  "inherited_independent_review": "audits/post-recovery/adversarial-ch20-ch24-ch26.md",
+  "inherited_independent_review_sha256": "8c182a01dd5fbc59553ad50b73b1cb700138e17c63c726830d952f68386028aa",
+  "reviewed_sources": {
+    "src/chapters/23.html": {
+      "inherited": "0adc57c5b8f574967a3c8a4e24f6c77994f81dbb9b27ccbbe339fcf858cfba7e",
+      "current": "12a9b06dad675c28c49f780a404d328dd5a8c8a9a409550fa02a0b70fe57f756"
+    },
+    "assets/chapter23.js": {
+      "inherited": "0e31b1efd2450e679bbd866781b22c4bfe8924ac5cd61d7a581223aa048f6b1e",
+      "current": "0e31b1efd2450e679bbd866781b22c4bfe8924ac5cd61d7a581223aa048f6b1e"
+    },
+    "src/chapters/24.html": {
+      "inherited": "ec6ec90f26c04108e3f5421d8c0b0f932f7ed26349828ef28f7fcb9d669171db",
+      "current": "5d760df610f707ad438e4153f5411687e3a32b1797d043b9b73d411af94741bb"
+    },
+    "assets/chapter24.js": {
+      "inherited": "9e06864be55e24ac6218cc33c72dd74b7218d6613c8234d637e5902fc181e696",
+      "current": "755a890f9ca5a432749a80d293d99d43d2be705d061bf0b3c87d6dd1f5ceab01"
+    }
+  },
+  "input_sha256": {
+    "build.py": "91fe20f5a66950c23e42a3d649c774287e1760834d7128ebff7242580db81621",
+    "src/manifest.json": "6bc958418d5bf909d7ee263679307befdd23fc5a1401da864acb10c122ee83a8",
+    "src/templates/chapter.html": "0a12c57cd75e099782ad88ae4cf274bb3f29c5aaf9902aed7f123ab54fee9b28",
+    "assets/reader.js": "78027f4451c5cb5ebbd3569b75dcfacfc0e05d2f57463d348cbb0f73d932d6cb",
+    "assets/style.css": "d91966df44690a371ac0ec5ce443a18c92c84a514fba697352aa6dc49aa7832e",
+    "assets/vendor/tex-svg.js": "0383da4c22a61555f3d99877f939f00012d2583381177302987ab04760cdadf3",
+    "assets/scientific.js": "23f29910d2039e931e22b398bc9a743ee5cada5af7c94b9fac4226b7f6561f33",
+    "assets/labs.js": "0701d73df2c47085ad3c0001c6578ba2fa614615d768cc614a211c2b26d243c9",
+    "tests/browser.py": "9624c7da1438f5ccf3b24be2a2664357b5ff6c41f24e2a8869e3768af08b0ed6",
+    "tests/offline_figure.py": "c745b7c9adcf936e9161e14fe45d0972e4460cb4e461c4bbe6c10dde11fff042",
+    "src/chapters/23.html": "12a9b06dad675c28c49f780a404d328dd5a8c8a9a409550fa02a0b70fe57f756",
+    "src/chapters/24.html": "5d760df610f707ad438e4153f5411687e3a32b1797d043b9b73d411af94741bb",
+    "assets/chapter23.js": "0e31b1efd2450e679bbd866781b22c4bfe8924ac5cd61d7a581223aa048f6b1e",
+    "assets/chapter24.js": "755a890f9ca5a432749a80d293d99d43d2be705d061bf0b3c87d6dd1f5ceab01",
+    "tests/chapter23.py": "303931bfd223fe6d522d1db523418256424e1b069e9df93f8c009262481efc7c",
+    "tests/chapter24.py": "700c548ea396e77543141064f3e6d3866543c9a072f8a3ba82b918052d8c3abd"
+  },
+  "runs": [
+    {
+      "cwd": "/workspace/work/batch3a.rSPbTk",
+      "commands": [
+        [
+          "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+          "-B",
+          "build.py"
+        ],
+        [
+          "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+          "-B",
+          "tests/chapter23.py"
+        ]
+      ],
+      "log": "ch23-unit.log",
+      "exit_code": 0
+    },
+    {
+      "cwd": "/workspace/work/github-academic-recovery",
+      "commands": [
+        [
+          "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+          "-B",
+          "audits/integration-batch3a/check_routed.py",
+          "/workspace/work/batch3a.rSPbTk",
+          "/workspace/work/github-academic-recovery/audits/integration-batch3a",
+          "23"
+        ]
+      ],
+      "log": "ch23-routed.log",
+      "exit_code": 0
+    },
+    {
+      "cwd": "/workspace/work/batch3a.rSPbTk",
+      "commands": [
+        [
+          "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+          "-B",
+          "build.py"
+        ],
+        [
+          "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+          "-B",
+          "tests/chapter24.py"
+        ]
+      ],
+      "log": "ch24-unit.log",
+      "exit_code": 0
+    },
+    {
+      "cwd": "/workspace/work/github-academic-recovery",
+      "commands": [
+        [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "-B",
+          "audits/integration-batch3a/check_routed.py",
+          "/workspace/work/batch3a.rSPbTk",
+          "/workspace/work/github-academic-recovery/audits/integration-batch3a",
+          "24"
+        ]
+      ],
+      "log": "ch24-routed.log",
+      "exit_code": 0
+    },
+    {
+      "cwd": "/workspace/work/github-academic-recovery",
+      "commands": [
+        [
+          "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+          "-B",
+          "audits/integration-batch3a/check_links.py",
+          "/workspace/work/batch3a.rSPbTk"
+        ]
+      ],
+      "log": "links.log",
+      "exit_code": 0
+    }
+  ],
+  "chapter23_harness_note": "The later harness change formatted Chapter 24 slider values only. It did not change the Chapter 23 path.",
+  "artifacts_sha256": {
+    "REPORT.md": "988ce0daa505b653bc290d38f1d72e296db60e8288e860dcf1ac91e43a795efe",
+    "ch23-checkpoint.json": "d667f00e2af4ad70c9ab7eb7cceaaf72e520a827b715386409ee3629ce469866",
+    "ch23-fig-1280.png": "254721ea874f3c520b1e89764326d4c0297cce6eca4b1107fa5053de0cbe91cc",
+    "ch23-fig-320.png": "f925717c0e5bc54f48ce6bbb98b9f43fd3c3ab35cfb31b51ce0b64e8125a21a6",
+    "ch23-fig-390.png": "f39450f16d4ef731ac85ba74ad1baaf7b79483808341c9b6a1265fc446d81c6f",
+    "ch23-fig-768.png": "fca57444ab87728105799b9afce09272623f12ee1997e50158af0372817fc835",
+    "ch23-review.md": "e7f3ac21f0dd12295169ede961deec55b13af36f961d97070666d849f99b5095",
+    "ch23-routed.json": "c0296d02c0e1d8f5ae095a455709c37e46a73ebd07cb3f5e0c224984c37ac7d0",
+    "ch23-routed.log": "6f88490e727cf49f9e9f8b61089cffc2e5dc9406122a276752f7f0b250626642",
+    "ch23-unit.log": "538cfabd8d43d11c864a28aeb3064317e7f02c2bf4b0f528b64c72d5f5930cc3",
+    "ch24-extra-1280.png": "eb36e96efc07bf3136a14a14a665bc4e828cbde820a315b5b10d4922cbaa3ecd",
+    "ch24-extra-320.png": "4b4bf1ed134494022779e55def6730cef63404a92e2153f8a8dc9292c8e804d6",
+    "ch24-extra-390.png": "47396604b38729e1e716e4a1fc0ffa3bfe60b3ff003042bf3e90a0b413660b93",
+    "ch24-extra-768.png": "1b57d12adeb7ee9517be6ac4be477d7acf47671e03ce203c81debfa229feeb4e",
+    "ch24-fig-1280.png": "a3b6f3e6faf204439f717a21e88bd49a6e785d7e5f0de0e92eb37eefeb8dd5b6",
+    "ch24-fig-320.png": "0e94483319d53d3bb2a8d6f968602d65af261b83a7b9b21ffd8d287a921fa986",
+    "ch24-fig-390.png": "6fa20755c9406fcca3868ee38fe0c891e83949789e7629bb912a932a7a84a8b6",
+    "ch24-fig-768.png": "3de261a7e0d2f7f90e010c8d7c19fa9ac8c23126b9280f446853c38ddd8a3beb",
+    "ch24-review.md": "e3a0b530f39caef4695d3b18a5af4e294b2f8200ed38a00f26e3d707fa5568dc",
+    "ch24-routed-initial.log": "2082b9f7938eb80dc062dfdfe397d59fbebde3e2dc7aa68192a06761fcc4fb3f",
+    "ch24-routed.json": "47734bf74e0badb937af4e0d3b034f8a7c88ffc3ecf11749aae906779128d709",
+    "ch24-routed.log": "26158e1d3806d9885ac5db68e541aca2afea0016e24b29f2289415000603d3d5",
+    "ch24-unit.log": "54399a099f64b03b0573ef3090277fd0248b515317b7db9bbc35cf59f6a1fb65",
+    "check_links.py": "f8a8f5acf7ade83ba2054a20c659e9605a783018d203fbf2f1085c70f7885705",
+    "check_routed.py": "024fd57e19b70f8425783fffe11ce482560ae616999a4e2fdb5bcc59a3abdc6f",
+    "commands.md": "3244ca77f7fdf51e6af58e766634a8084701c1092892b71b2aaf706fcd6192dd",
+    "ledger-proposal.json": "e22c0a18b1fe41c44a2a0c4280b7767112269fa75b4a5bb3b821c90981d3c944",
+    "links.log": "f4f67a12738a8aeacc5ded2e15aea179ab165ac35e6e95d0c04cd33daaef520b"
+  }
+}

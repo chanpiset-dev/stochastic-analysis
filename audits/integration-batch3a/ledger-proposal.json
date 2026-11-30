@@ -1,0 +1,229 @@
+{
+  "ledger": "tasks/textbook.json",
+  "requires_approval": true,
+  "expected_ledger_sha256": "6f7423b1336a3b8d2af9e31e835744a0816b56628a0b66d4db4f1f0829cba140",
+  "json_patch": [
+    {
+      "op": "test",
+      "path": "/tasks/109/id",
+      "value": "ch23-manuscript"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/109/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/109/depends",
+      "value": [
+        "infrastructure",
+        "ch20-validate",
+        "ch16-validate"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/109/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/109/evidence",
+      "value": "See audits/integration-batch3a/ch23-review.md, current manuscript and exact proof-input mappings."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/110/id",
+      "value": "ch23-review"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/110/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/110/depends",
+      "value": [
+        "ch23-manuscript"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/110/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/110/evidence",
+      "value": "See audits/integration-batch3a/ch23-review.md, current manuscript and exact proof-input mappings."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/111/id",
+      "value": "ch23-implement"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/111/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/111/depends",
+      "value": [
+        "ch23-review"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/111/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/111/evidence",
+      "value": "See audits/integration-batch3a/REPORT.md, links.log and figure captures."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/112/id",
+      "value": "ch23-validate"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/112/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/112/depends",
+      "value": [
+        "ch23-implement"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/112/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/112/evidence",
+      "value": "See audits/integration-batch3a/ch23-unit.log, audits/integration-batch3a/ch23-routed.json and evidence.json. Hosted and device evidence are separate."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/113/id",
+      "value": "ch24-manuscript"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/113/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/113/depends",
+      "value": [
+        "infrastructure",
+        "ch23-validate",
+        "ch21-validate"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/113/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/113/evidence",
+      "value": "See audits/integration-batch3a/ch24-review.md, current manuscript and exact proof-input mappings."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/114/id",
+      "value": "ch24-review"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/114/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/114/depends",
+      "value": [
+        "ch24-manuscript"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/114/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/114/evidence",
+      "value": "See audits/integration-batch3a/ch24-review.md, current manuscript and exact proof-input mappings."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/115/id",
+      "value": "ch24-implement"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/115/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/115/depends",
+      "value": [
+        "ch24-review"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/115/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/115/evidence",
+      "value": "See audits/integration-batch3a/REPORT.md, links.log and figure captures."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/116/id",
+      "value": "ch24-validate"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/116/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/116/depends",
+      "value": [
+        "ch24-implement"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/116/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/116/evidence",
+      "value": "See audits/integration-batch3a/ch24-unit.log, audits/integration-batch3a/ch24-routed.json and evidence.json. Hosted and device evidence are separate."
+    }
+  ],
+  "remaining_after_approval": 31,
+  "next_after_approval": "ch25-manuscript"
+}

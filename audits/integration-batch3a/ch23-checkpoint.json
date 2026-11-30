@@ -1,0 +1,22 @@
+{
+  "baseline": "8f629ce2ba905e6da57703f4f203f3ee8bddf21b",
+  "tested_inputs": {
+    "src/chapters/23.html": "12a9b06dad675c28c49f780a404d328dd5a8c8a9a409550fa02a0b70fe57f756",
+    "assets/chapter23.js": "0e31b1efd2450e679bbd866781b22c4bfe8924ac5cd61d7a581223aa048f6b1e",
+    "tests/chapter23.py": "303931bfd223fe6d522d1db523418256424e1b069e9df93f8c009262481efc7c",
+    "assets/reader.js": "78027f4451c5cb5ebbd3569b75dcfacfc0e05d2f57463d348cbb0f73d932d6cb",
+    "assets/style.css": "d91966df44690a371ac0ec5ce443a18c92c84a514fba697352aa6dc49aa7832e",
+    "src/templates/chapter.html": "0a12c57cd75e099782ad88ae4cf274bb3f29c5aaf9902aed7f123ab54fee9b28"
+  },
+  "results": {
+    "ch23-fig-390.png": "f39450f16d4ef731ac85ba74ad1baaf7b79483808341c9b6a1265fc446d81c6f",
+    "ch23-routed.log": "6f88490e727cf49f9e9f8b61089cffc2e5dc9406122a276752f7f0b250626642",
+    "ch23-unit.log": "538cfabd8d43d11c864a28aeb3064317e7f02c2bf4b0f528b64c72d5f5930cc3",
+    "ch23-routed.json": "c0296d02c0e1d8f5ae095a455709c37e46a73ebd07cb3f5e0c224984c37ac7d0",
+    "ch23-review.md": "e7f3ac21f0dd12295169ede961deec55b13af36f961d97070666d849f99b5095",
+    "ch23-fig-768.png": "fca57444ab87728105799b9afce09272623f12ee1997e50158af0372817fc835",
+    "ch23-fig-320.png": "f925717c0e5bc54f48ce6bbb98b9f43fd3c3ab35cfb31b51ce0b64e8125a21a6",
+    "ch23-fig-1280.png": "254721ea874f3c520b1e89764326d4c0297cce6eca4b1107fa5053de0cbe91cc"
+  },
+  "next": "Reconcile and validate Chapter 24 with locally verified Chapter 23 as provisional evidence. Leave the official ledger unchanged."
+}

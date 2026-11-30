@@ -1,0 +1,38 @@
+[
+  {
+    "flat_states": 8,
+    "double_well_states": 19,
+    "max_exit_relative_error": 1.9424297096935665e-05,
+    "width": 1280,
+    "expanded_math": 69,
+    "browser": "156.0.8078.79",
+    "errors": []
+  },
+  {
+    "flat_states": 8,
+    "double_well_states": 19,
+    "max_exit_relative_error": 1.9424297096935665e-05,
+    "width": 768,
+    "expanded_math": 69,
+    "browser": "156.0.8078.79",
+    "errors": []
+  },
+  {
+    "flat_states": 8,
+    "double_well_states": 19,
+    "max_exit_relative_error": 1.9424297096935665e-05,
+    "width": 390,
+    "expanded_math": 69,
+    "browser": "156.0.8078.79",
+    "errors": []
+  },
+  {
+    "flat_states": 8,
+    "double_well_states": 19,
+    "max_exit_relative_error": 1.9424297096935665e-05,
+    "width": 320,
+    "expanded_math": 69,
+    "browser": "156.0.8078.79",
+    "errors": []
+  }
+]
