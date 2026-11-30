@@ -1,0 +1,466 @@
+{
+  "source": "97e378333cdaf8627f891f4db8917a6a77ebe8a8",
+  "base": "http://127.0.0.1:40857",
+  "pages": [
+    {
+      "chapter": 27,
+      "width": 1280,
+      "url": "http://127.0.0.1:40857/chapters/27-market-models/index.html",
+      "expanded_math": 81,
+      "expanded_and_recollapsed": 3,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figure": {
+        "defaults": [
+          "0",
+          "0.25"
+        ],
+        "benchmarks": [
+          {
+            "elapsed": 1.0,
+            "rate": 0.5,
+            "raw_mean": 1.2840254166877414,
+            "account": 1.6487212707001282,
+            "discount_mean": 0.7788007830714048
+          },
+          {
+            "elapsed": 0.0,
+            "rate": 0.5,
+            "raw_mean": 1.0,
+            "account": 1.0,
+            "discount_mean": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "chapter": 28,
+      "width": 1280,
+      "url": "http://127.0.0.1:40857/chapters/28-arbitrage-and-replication/index.html",
+      "expanded_math": 62,
+      "expanded_and_recollapsed": 2,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figure": {
+        "defaults": [
+          "0"
+        ],
+        "benchmarks": [
+          {
+            "parameter": 4.0,
+            "cost": 2.0,
+            "residual": 0.0
+          },
+          {
+            "parameter": 0.0,
+            "cost": 0.0,
+            "residual": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "chapter": 29,
+      "width": 1280,
+      "url": "http://127.0.0.1:40857/chapters/29-black-scholes-theory/index.html",
+      "expanded_math": 74,
+      "expanded_and_recollapsed": 3,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figure": {
+        "defaults": [
+          "0"
+        ],
+        "benchmarks": [
+          {
+            "parameter": 1.0,
+            "value": 1.2969300866657718,
+            "finite_difference_residual": -3.835877282476474e-09
+          },
+          {
+            "parameter": 0.0,
+            "value": 1.0,
+            "finite_difference_residual": -2.951366845360681e-09
+          }
+        ]
+      }
+    },
+    {
+      "chapter": 30,
+      "width": 1280,
+      "url": "http://127.0.0.1:40857/chapters/30-advanced-pricing-and-limitations/index.html",
+      "expanded_math": 43,
+      "expanded_and_recollapsed": 2,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figure": {
+        "defaults": [
+          "0"
+        ],
+        "benchmarks": [
+          {
+            "parameter": 2.0,
+            "envelope": 2.0
+          },
+          {
+            "parameter": 1.0,
+            "envelope": 1.0
+          },
+          {
+            "parameter": 0.0,
+            "envelope": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "chapter": 27,
+      "width": 768,
+      "url": "http://127.0.0.1:40857/chapters/27-market-models/index.html",
+      "expanded_math": 81,
+      "expanded_and_recollapsed": 3,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figure": {
+        "defaults": [
+          "0",
+          "0.25"
+        ],
+        "benchmarks": [
+          {
+            "elapsed": 1.0,
+            "rate": 0.5,
+            "raw_mean": 1.2840254166877414,
+            "account": 1.6487212707001282,
+            "discount_mean": 0.7788007830714048
+          },
+          {
+            "elapsed": 0.0,
+            "rate": 0.5,
+            "raw_mean": 1.0,
+            "account": 1.0,
+            "discount_mean": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "chapter": 28,
+      "width": 768,
+      "url": "http://127.0.0.1:40857/chapters/28-arbitrage-and-replication/index.html",
+      "expanded_math": 62,
+      "expanded_and_recollapsed": 2,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figure": {
+        "defaults": [
+          "0"
+        ],
+        "benchmarks": [
+          {
+            "parameter": 4.0,
+            "cost": 2.0,
+            "residual": 0.0
+          },
+          {
+            "parameter": 0.0,
+            "cost": 0.0,
+            "residual": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "chapter": 29,
+      "width": 768,
+      "url": "http://127.0.0.1:40857/chapters/29-black-scholes-theory/index.html",
+      "expanded_math": 74,
+      "expanded_and_recollapsed": 3,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figure": {
+        "defaults": [
+          "0"
+        ],
+        "benchmarks": [
+          {
+            "parameter": 1.0,
+            "value": 1.2969300866657718,
+            "finite_difference_residual": -3.835877282476474e-09
+          },
+          {
+            "parameter": 0.0,
+            "value": 1.0,
+            "finite_difference_residual": -2.951366845360681e-09
+          }
+        ]
+      }
+    },
+    {
+      "chapter": 30,
+      "width": 768,
+      "url": "http://127.0.0.1:40857/chapters/30-advanced-pricing-and-limitations/index.html",
+      "expanded_math": 43,
+      "expanded_and_recollapsed": 2,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figure": {
+        "defaults": [
+          "0"
+        ],
+        "benchmarks": [
+          {
+            "parameter": 2.0,
+            "envelope": 2.0
+          },
+          {
+            "parameter": 1.0,
+            "envelope": 1.0
+          },
+          {
+            "parameter": 0.0,
+            "envelope": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "chapter": 27,
+      "width": 390,
+      "url": "http://127.0.0.1:40857/chapters/27-market-models/index.html",
+      "expanded_math": 81,
+      "expanded_and_recollapsed": 3,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figure": {
+        "defaults": [
+          "0",
+          "0.25"
+        ],
+        "benchmarks": [
+          {
+            "elapsed": 1.0,
+            "rate": 0.5,
+            "raw_mean": 1.2840254166877414,
+            "account": 1.6487212707001282,
+            "discount_mean": 0.7788007830714048
+          },
+          {
+            "elapsed": 0.0,
+            "rate": 0.5,
+            "raw_mean": 1.0,
+            "account": 1.0,
+            "discount_mean": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "chapter": 28,
+      "width": 390,
+      "url": "http://127.0.0.1:40857/chapters/28-arbitrage-and-replication/index.html",
+      "expanded_math": 62,
+      "expanded_and_recollapsed": 2,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figure": {
+        "defaults": [
+          "0"
+        ],
+        "benchmarks": [
+          {
+            "parameter": 4.0,
+            "cost": 2.0,
+            "residual": 0.0
+          },
+          {
+            "parameter": 0.0,
+            "cost": 0.0,
+            "residual": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "chapter": 29,
+      "width": 390,
+      "url": "http://127.0.0.1:40857/chapters/29-black-scholes-theory/index.html",
+      "expanded_math": 74,
+      "expanded_and_recollapsed": 3,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figure": {
+        "defaults": [
+          "0"
+        ],
+        "benchmarks": [
+          {
+            "parameter": 1.0,
+            "value": 1.2969300866657718,
+            "finite_difference_residual": -3.835877282476474e-09
+          },
+          {
+            "parameter": 0.0,
+            "value": 1.0,
+            "finite_difference_residual": -2.951366845360681e-09
+          }
+        ]
+      }
+    },
+    {
+      "chapter": 30,
+      "width": 390,
+      "url": "http://127.0.0.1:40857/chapters/30-advanced-pricing-and-limitations/index.html",
+      "expanded_math": 43,
+      "expanded_and_recollapsed": 2,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figure": {
+        "defaults": [
+          "0"
+        ],
+        "benchmarks": [
+          {
+            "parameter": 2.0,
+            "envelope": 2.0
+          },
+          {
+            "parameter": 1.0,
+            "envelope": 1.0
+          },
+          {
+            "parameter": 0.0,
+            "envelope": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "chapter": 27,
+      "width": 320,
+      "url": "http://127.0.0.1:40857/chapters/27-market-models/index.html",
+      "expanded_math": 81,
+      "expanded_and_recollapsed": 3,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figure": {
+        "defaults": [
+          "0",
+          "0.25"
+        ],
+        "benchmarks": [
+          {
+            "elapsed": 1.0,
+            "rate": 0.5,
+            "raw_mean": 1.2840254166877414,
+            "account": 1.6487212707001282,
+            "discount_mean": 0.7788007830714048
+          },
+          {
+            "elapsed": 0.0,
+            "rate": 0.5,
+            "raw_mean": 1.0,
+            "account": 1.0,
+            "discount_mean": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "chapter": 28,
+      "width": 320,
+      "url": "http://127.0.0.1:40857/chapters/28-arbitrage-and-replication/index.html",
+      "expanded_math": 62,
+      "expanded_and_recollapsed": 2,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figure": {
+        "defaults": [
+          "0"
+        ],
+        "benchmarks": [
+          {
+            "parameter": 4.0,
+            "cost": 2.0,
+            "residual": 0.0
+          },
+          {
+            "parameter": 0.0,
+            "cost": 0.0,
+            "residual": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "chapter": 29,
+      "width": 320,
+      "url": "http://127.0.0.1:40857/chapters/29-black-scholes-theory/index.html",
+      "expanded_math": 74,
+      "expanded_and_recollapsed": 3,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figure": {
+        "defaults": [
+          "0"
+        ],
+        "benchmarks": [
+          {
+            "parameter": 1.0,
+            "value": 1.2969300866657718,
+            "finite_difference_residual": -3.835877282476474e-09
+          },
+          {
+            "parameter": 0.0,
+            "value": 1.0,
+            "finite_difference_residual": -2.951366845360681e-09
+          }
+        ]
+      }
+    },
+    {
+      "chapter": 30,
+      "width": 320,
+      "url": "http://127.0.0.1:40857/chapters/30-advanced-pricing-and-limitations/index.html",
+      "expanded_math": 43,
+      "expanded_and_recollapsed": 2,
+      "chromium": "156.0.8078.79",
+      "errors": [],
+      "raw_tex": [],
+      "figure": {
+        "defaults": [
+          "0"
+        ],
+        "benchmarks": [
+          {
+            "parameter": 2.0,
+            "envelope": 2.0
+          },
+          {
+            "parameter": 1.0,
+            "envelope": 1.0
+          },
+          {
+            "parameter": 0.0,
+            "envelope": 1.0
+          }
+        ]
+      }
+    }
+  ]
+}

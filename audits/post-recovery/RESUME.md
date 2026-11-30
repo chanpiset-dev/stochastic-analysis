@@ -8,7 +8,8 @@ All 12 Batch 2 entries and `part4-preview` are accepted and recorded. At that ch
 
 All eight Batch 3A entries and all eight Batch 3B entries are accepted and recorded. Part V preview is complete for Chapters 23–26. The prerequisite counts were 31 before Batch 3B acceptance, 23 after acceptance, and 22 after the preview closure. The [Part V report](../part5-integration/REPORT.md) links the exact reviewed and deployed source, the hosted run, and the public preview. Physical-device checks and final publication approval remain open.
 
-Batch 4 completed the Chapter 28–30 academic and targeted technical checks. Independently review the [Batch 4 report](../integration-batch4/REPORT.md), the chapter evidence and the [unapplied ledger proposal](../integration-batch4/ledger-proposal.json). The official backlog remains 22 and the scheduler still selects `ch28-manuscript`. On approval, verify the guarded proposal and apply justified entries in dependency order. Acceptance of all 12 would leave 10 prerequisites and make `part6-preview` the next scheduled task. Part VI integration, the full development gate, hosted validation and preview require the next authorized execution.
+All 12 Batch 4 Chapter 28–30 entries are accepted. The backlog is 10 while Part VI awaits final gate and hosted deployment evidence. The [Part VI checkpoint](../part6-integration/REPORT.md) pins reviewed source `97e378333cdaf8627f891f4db8917a6a77ebe8a8` and [hosted run 46370640195](https://github.com/chanpiset-dev/stochastic-analysis-preview/actions/runs/46370640195). Verify both full development gates, the deployment archive and the hosted browser results before closing `part6-preview`.
+
 
 ## Historical recovery checkpoint
 
