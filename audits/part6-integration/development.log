@@ -1,0 +1,93 @@
+Baseline 2e1c81b8e6b3061f9f0f416efa3115c4854868e0
+Stage /workspace/work/part6-gate.H8sAfP
+5292d08883332bb85c57502cdee4b98dc4e2509cf371eec0dd6606342d8de3c2  tasks/textbook.json
+Python 3.12.14
+v24.22.3
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
++ python scripts/quality_gate.py --batch textbook --stage development
+Structure checks passed; mathematical review remains separate.
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python build.py
++ node tests/numerical_test.js
+31/31 checks passed
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/generated.py
+[{'width': 1280, 'scroll': 1280, 'hits': 5, 'paths': 6, 'reset': True, 'errors': [], 'math': 194, 'mathErrors': 0, 'all_paths': 200, 'clamped': '50', 'final_math': 217, 'final_math_errors': 0, 'scheduler': True, 'unlabelled_inputs': 0, 'broken_local_anchors': 0}, {'width': 768, 'scroll': 768, 'hits': 5, 'paths': 6, 'reset': True, 'errors': [], 'math': 194, 'mathErrors': 0, 'all_paths': 200, 'clamped': '50', 'final_math': 213, 'final_math_errors': 0, 'scheduler': True, 'unlabelled_inputs': 0, 'broken_local_anchors': 0}, {'width': 390, 'scroll': 390, 'hits': 5, 'paths': 6, 'reset': True, 'errors': [], 'math': 194, 'mathErrors': 0, 'all_paths': 200, 'clamped': '50', 'final_math': 217, 'final_math_errors': 0, 'scheduler': True, 'unlabelled_inputs': 0, 'broken_local_anchors': 0}, {'width': 320, 'scroll': 320, 'hits': 5, 'paths': 6, 'reset': True, 'errors': [], 'math': 194, 'mathErrors': 0, 'all_paths': 200, 'clamped': '50', 'final_math': 218, 'final_math_errors': 0, 'scheduler': True, 'unlabelled_inputs': 0, 'broken_local_anchors': 0}]
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter01.py
+Chapter 1 interactive smoke checks passed
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter02.py
+Chapter 2 figures and four-width numerical and keyboard benchmarks passed
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter03.py
+Chapter 3 figures passed exact probability, covariance, singular geometry and keyboard checks at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter04.py
+Chapter 4 dyadic, seeded mean and exact binomial benchmarks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter05.py
+Chapter 5 exact cell averages, weighted tower identity and keyboard checks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter06.py
+Chapter 6 stopping, path enumeration, maximal bound and keyboard checks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter07.py
+Chapter 7 variance, interpolation, seeded path and keyboard checks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter08.py
+Chapter 8 covariance, dyadic node preservation, replay and keyboard checks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter09.py
+Chapter 9 seeded partitions, variation sums, exact moments and keyboard checks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter10.py
+Chapter 10 reflection CDF, scale law and keyboard checks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter11.py
+Chapter 11 expected occupation quadrature, counted grid time and replay passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter12.py
+Chapter 12 predictable step weights and isometry passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter13.py
+Chapter 13 exact Brownian square correction and keyboard checks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter14.py
+Chapter 14 exact coupling, moment bound and keyboard checks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter15.py
+Chapter 15 exact OU mean, variance, paths and keyboard checks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter16.py
+Chapter 16 exact OU kernel quadrature and keyboard checks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter17.py
+Chapter 17 exact drift and likelihood quadrature passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter18.py
+Chapter 18 Gaussian convolution, composition and keyboard checks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter20.py
+Chapter 20 exact OU moments, flux, Gaussian duality, keyboard and four-width tests passed
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter21.py
+Chapter 21 Green kernel, exit probabilities, mean duration, controls and four-width render passed
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter22.py
+Chapter 22 constant-potential quadrature, source limit, controls and four-width render passed
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter23.py
+Chapter 23: benchmark and four widths passed
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter24.py
+Chapter 24: benchmark and four widths passed
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter25.py
+Chapter 25: benchmark and four widths passed
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter26.py
+Chapter 26: benchmark and four widths passed
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter27.py
+Chapter 27 exact discount identity and keyboard checks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter28.py
+Four viewport checks passed
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter29.py
+Four viewport checks passed
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/chapter30.py
+Four viewport checks passed
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/appendixA.py
+Appendix A exact figure benchmarks and keyboard controls passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/appendixB.py
+Appendix B norm and orthogonality benchmarks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/appendixC.py
+Appendix C Picard curve benchmarks and keyboard controls passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/appendixD.py
+Appendix D heat decay, endpoints, squared norm and keyboard checks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/appendixE.py
+Appendix E exact seeded prefix and inverse-size variance passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/appendixF.py
+Appendix F exact arcsine CDF and keyboard checks passed at four widths
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/appendixG.py
+40 registry links resolve; all 30 chapters represented
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/appendixH.py
+[{"slug": "g-notation", "width": 1280, "math": 51, "errors": 0}, {"slug": "g-notation", "width": 768, "math": 51, "errors": 0}, {"slug": "g-notation", "width": 390, "math": 51, "errors": 0}, {"slug": "g-notation", "width": 320, "math": 51, "errors": 0}, {"slug": "h-algorithms-and-reproducibility", "width": 1280, "math": 25, "errors": 0}, {"slug": "h-algorithms-and-reproducibility", "width": 768, "math": 25, "errors": 0}, {"slug": "h-algorithms-and-reproducibility", "width": 390, "math": 25, "errors": 0}, {"slug": "h-algorithms-and-reproducibility", "width": 320, "math": 25, "errors": 0}]
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/all_chapters.py
+All published chapters and appendices: generic browser checks passed
++ /workspace/scratch/stochastic-analysis-tools/venv/bin/python tests/appendix_infrastructure.py
+All published chapters and appendices: generic browser checks passed
+Appendix build, contents, references, search index and browser coverage passed
+Technical checks passed; consult academic and deployment gates.

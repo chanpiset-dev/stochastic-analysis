@@ -1,0 +1,18 @@
+{
+  "next": {
+    "id": "appG-manuscript",
+    "unit": "G",
+    "depends": [
+      "infrastructure",
+      "ch30-validate",
+      "ch26-validate",
+      "appF-validate"
+    ],
+    "status": "pending",
+    "description": "Write complete original manuscript"
+  },
+  "ready": 2,
+  "complete": 151,
+  "total": 162,
+  "blocked": []
+}

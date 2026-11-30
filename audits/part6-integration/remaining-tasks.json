@@ -1,0 +1,142 @@
+{
+  "prerequisite_count": 9,
+  "official_scheduler": {
+    "next": {
+      "id": "appG-manuscript",
+      "unit": "G",
+      "depends": [
+        "infrastructure",
+        "ch30-validate",
+        "ch26-validate",
+        "appF-validate"
+      ],
+      "status": "pending",
+      "description": "Write complete original manuscript"
+    },
+    "ready": 2,
+    "complete": 151,
+    "total": 162,
+    "blocked": []
+  },
+  "tasks_in_ledger_order": [
+    {
+      "id": "appG-manuscript",
+      "status": "pending",
+      "remaining_dependencies": [],
+      "satisfied_dependencies": [
+        "infrastructure",
+        "ch30-validate",
+        "ch26-validate",
+        "appF-validate"
+      ],
+      "counted_as_integration_prerequisite": true
+    },
+    {
+      "id": "appG-review",
+      "status": "pending",
+      "remaining_dependencies": [
+        "appG-manuscript"
+      ],
+      "satisfied_dependencies": [],
+      "counted_as_integration_prerequisite": true
+    },
+    {
+      "id": "appG-implement",
+      "status": "pending",
+      "remaining_dependencies": [
+        "appG-review"
+      ],
+      "satisfied_dependencies": [],
+      "counted_as_integration_prerequisite": true
+    },
+    {
+      "id": "appG-validate",
+      "status": "pending",
+      "remaining_dependencies": [
+        "appG-implement"
+      ],
+      "satisfied_dependencies": [],
+      "counted_as_integration_prerequisite": true
+    },
+    {
+      "id": "appH-manuscript",
+      "status": "pending",
+      "remaining_dependencies": [],
+      "satisfied_dependencies": [
+        "infrastructure",
+        "ch30-validate",
+        "ch26-validate",
+        "appE-validate"
+      ],
+      "counted_as_integration_prerequisite": true
+    },
+    {
+      "id": "appH-review",
+      "status": "pending",
+      "remaining_dependencies": [
+        "appH-manuscript"
+      ],
+      "satisfied_dependencies": [],
+      "counted_as_integration_prerequisite": true
+    },
+    {
+      "id": "appH-implement",
+      "status": "pending",
+      "remaining_dependencies": [
+        "appH-review"
+      ],
+      "satisfied_dependencies": [],
+      "counted_as_integration_prerequisite": true
+    },
+    {
+      "id": "appH-validate",
+      "status": "pending",
+      "remaining_dependencies": [
+        "appH-implement"
+      ],
+      "satisfied_dependencies": [],
+      "counted_as_integration_prerequisite": true
+    },
+    {
+      "id": "global-review",
+      "status": "pending",
+      "remaining_dependencies": [
+        "appG-validate",
+        "appH-validate"
+      ],
+      "satisfied_dependencies": [
+        "part1-preview",
+        "part2-preview",
+        "part3-preview",
+        "part4-preview",
+        "part5-preview",
+        "part6-preview",
+        "appA-validate",
+        "appC-validate",
+        "appB-validate",
+        "appD-validate",
+        "appE-validate",
+        "appF-validate"
+      ],
+      "counted_as_integration_prerequisite": true
+    },
+    {
+      "id": "final-preview",
+      "status": "pending",
+      "remaining_dependencies": [
+        "global-review"
+      ],
+      "satisfied_dependencies": [],
+      "counted_as_integration_prerequisite": false
+    },
+    {
+      "id": "author-review",
+      "status": "pending",
+      "remaining_dependencies": [
+        "final-preview"
+      ],
+      "satisfied_dependencies": [],
+      "counted_as_integration_prerequisite": false
+    }
+  ]
+}

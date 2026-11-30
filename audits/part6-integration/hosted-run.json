@@ -1,0 +1,185 @@
+{
+  "run": {
+    "url": "https://github.com/chanpiset-dev/stochastic-analysis-preview/actions/runs/46370640195",
+    "id": 46370640195,
+    "repo_id": 1475542412,
+    "head_sha": "182325e7c95e553abfe2c5c16d05449152f5020c"
+  },
+  "job": {
+    "id": 141686397370,
+    "name": "deploy",
+    "status": "completed",
+    "conclusion": "success",
+    "run_id": 46370640195,
+    "logs_url": null,
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1
+      },
+      {
+        "name": "Checkout textbook source",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 2
+      },
+      {
+        "name": "Run actions/setup-python@v5",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3
+      },
+      {
+        "name": "Run actions/setup-node@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 4
+      },
+      {
+        "name": "Install validation dependencies",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 5
+      },
+      {
+        "name": "Run textbook development gate on the pinned source",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 6
+      },
+      {
+        "name": "Save hosted CI evidence",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7
+      },
+      {
+        "name": "Build the reviewed Part VI preview",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 8
+      },
+      {
+        "name": "Configure Pages",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 9
+      },
+      {
+        "name": "Upload generated website",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 10
+      },
+      {
+        "name": "Wait for artifact metadata propagation",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 11
+      },
+      {
+        "name": "Deploy GitHub Pages preview",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 12
+      },
+      {
+        "name": "Verify the public Part VI preview",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 13
+      },
+      {
+        "name": "Save hosted browser evidence",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 14
+      },
+      {
+        "name": "Post Run actions/setup-node@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 26
+      },
+      {
+        "name": "Post Run actions/setup-python@v5",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 27
+      },
+      {
+        "name": "Post Checkout textbook source",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 28
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 29
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "id": 15355111105,
+      "name": "github-pages",
+      "size_in_bytes": 1029482,
+      "url": "https://api.github.com/repos/chanpiset-dev/stochastic-analysis-preview/actions/artifacts/15355111105",
+      "archive_download_url": "https://api.github.com/repos/chanpiset-dev/stochastic-analysis-preview/actions/artifacts/15355111105/zip",
+      "expired": false,
+      "created_at": "2026-11-30T07:07:51Z",
+      "expires_at": "2026-12-01T07:07:50Z",
+      "updated_at": "2026-11-30T07:07:51Z",
+      "digest": "sha256:f9fedbb699df58f2a1770926676f03bbc05ead5c714e78a1c9688765e2da1aee",
+      "workflow_run": {
+        "id": 46370640195,
+        "repository_id": 1475542412,
+        "head_repository_id": 1475542412,
+        "head_branch": "main",
+        "head_sha": "182325e7c95e553abfe2c5c16d05449152f5020c"
+      }
+    },
+    {
+      "id": 15355075386,
+      "name": "part6-hosted-browser",
+      "size_in_bytes": 392604,
+      "url": "https://api.github.com/repos/chanpiset-dev/stochastic-analysis-preview/actions/artifacts/15355075386",
+      "archive_download_url": "https://api.github.com/repos/chanpiset-dev/stochastic-analysis-preview/actions/artifacts/15355075386/zip",
+      "expired": false,
+      "created_at": "2026-11-30T07:08:43Z",
+      "expires_at": "2027-02-28T07:01:50Z",
+      "updated_at": "2026-11-30T07:08:43Z",
+      "digest": "sha256:ae9f1f7b283874a93ea657a98dfda178d46ba617bb40988107d8f31b3505454a",
+      "workflow_run": {
+        "id": 46370640195,
+        "repository_id": 1475542412,
+        "head_repository_id": 1475542412,
+        "head_branch": "main",
+        "head_sha": "182325e7c95e553abfe2c5c16d05449152f5020c"
+      }
+    },
+    {
+      "id": 15354611919,
+      "name": "part6-hosted-ci",
+      "size_in_bytes": 2546,
+      "url": "https://api.github.com/repos/chanpiset-dev/stochastic-analysis-preview/actions/artifacts/15354611919",
+      "archive_download_url": "https://api.github.com/repos/chanpiset-dev/stochastic-analysis-preview/actions/artifacts/15354611919/zip",
+      "expired": false,
+      "created_at": "2026-11-30T07:07:47Z",
+      "expires_at": "2027-02-28T07:01:50Z",
+      "updated_at": "2026-11-30T07:07:47Z",
+      "digest": "sha256:0b99a931f814f0cdd15c605799a0a9463ceec1d1d71fa7b32c6968df996c72ff",
+      "workflow_run": {
+        "id": 46370640195,
+        "repository_id": 1475542412,
+        "head_repository_id": 1475542412,
+        "head_branch": "main",
+        "head_sha": "182325e7c95e553abfe2c5c16d05449152f5020c"
+      }
+    }
+  ]
+}

@@ -222,3 +222,7 @@ Chapter 27 is registered. Its discounting identity and keyboard checks passed at
 ## Batch 4 recovery checkpoint
 
 Chapters 28–30 completed targeted academic and technical validation on recovery/academic-audit. The 12-entry ledger proposal awaits independent review. See audits/integration-batch4/REPORT.md and audits/post-recovery/RESUME.md for evidence and the next action.
+
+## Part VI recovery checkpoint
+
+All Batch 4 chapter entries and part6-preview are complete. The unchanged local and hosted gates, public preview and browser evidence are recorded in audits/part6-integration/REPORT.md. Nine integration prerequisites remain. The scheduler selects appG-manuscript for the next authorized batch.

@@ -8,8 +8,7 @@ All 12 Batch 2 entries and `part4-preview` are accepted and recorded. At that ch
 
 All eight Batch 3A entries and all eight Batch 3B entries are accepted and recorded. Part V preview is complete for Chapters 23–26. The prerequisite counts were 31 before Batch 3B acceptance, 23 after acceptance, and 22 after the preview closure. The [Part V report](../part5-integration/REPORT.md) links the exact reviewed and deployed source, the hosted run, and the public preview. Physical-device checks and final publication approval remain open.
 
-All 12 Batch 4 Chapter 28–30 entries are accepted. The backlog is 10 while Part VI awaits final gate and hosted deployment evidence. The [Part VI checkpoint](../part6-integration/REPORT.md) pins reviewed source `97e378333cdaf8627f891f4db8917a6a77ebe8a8` and [hosted run 46370640195](https://github.com/chanpiset-dev/stochastic-analysis-preview/actions/runs/46370640195). Verify both full development gates, the deployment archive and the hosted browser results before closing `part6-preview`.
-
+All 12 Batch 4 entries are accepted and Part VI is complete. The prerequisites moved from 22 to 10 after Batch 4 acceptance and to nine after the preview closure. The [Part VI report](../part6-integration/REPORT.md) records the exact deployed source, hosted run and public URL. The [remaining task graph](../part6-integration/remaining-tasks.json) records the still-open dependencies. The official scheduler selects `appG-manuscript`. Begin the appendix phase only in a subsequent authorized execution. Physical-device validation and publication approval remain open.
 
 ## Historical recovery checkpoint
 
