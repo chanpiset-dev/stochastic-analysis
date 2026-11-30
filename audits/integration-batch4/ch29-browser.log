@@ -1,0 +1,10 @@
+Directory /workspace/work/batch4.UeLCUQ
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
++ python -B /workspace/work/github-academic-recovery/audits/integration-batch4/check_chapter.py /workspace/work/batch4.UeLCUQ /workspace/work/github-academic-recovery/audits/integration-batch4 29
+{'chapter': 29, 'linked_references': ['../27-market-models/', '../../chapters/11-brownian-martingales/index.html#result-11-1', '../../chapters/13-ito-formula/index.html#result-13-3', '../../chapters/11-brownian-martingales/index.html#result-11-2', '#eq-29-1', '#result-29-1', '../../chapters/12-stochastic-integration/index.html#result-12-5', '../../chapters/05-conditional-expectation/index.html#result-5-5', '../../chapters/11-brownian-martingales/index.html#result-11-2', '#example-29-3'], 'equations': ['29.1', '29.2'], 'statements': [1, 2, 3], 'preserved_math_tokens': 74}
+{'width': 1280, 'states': 21, 'chromium': '156.0.8078.79', 'expanded_details': 3, 'math': 74, 'raw_tex': [], 'browser_errors': [], 'peak_residual': 3.835877282476474e-09}
+{'width': 768, 'states': 21, 'chromium': '156.0.8078.79', 'expanded_details': 3, 'math': 74, 'raw_tex': [], 'browser_errors': [], 'peak_residual': 3.835877282476474e-09}
+{'width': 390, 'states': 21, 'chromium': '156.0.8078.79', 'expanded_details': 3, 'math': 74, 'raw_tex': [], 'browser_errors': [], 'peak_residual': 3.835877282476474e-09}
+{'width': 320, 'states': 21, 'chromium': '156.0.8078.79', 'expanded_details': 3, 'math': 74, 'raw_tex': [], 'browser_errors': [], 'peak_residual': 3.835877282476474e-09}
+Exit code: 0
