@@ -1,0 +1,6 @@
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B /workspace/work/github-academic-recovery/audits/pedagogical-review/batch-pa/check_academic_binding.py /workspace/work/github-academic-recovery /tmp/stochastic-pedagogical-pa.OBwYz3Gy /workspace/work/github-academic-recovery/audits/pedagogical-review/batch-pa/academic-binding.json
+Python 3.12.14
+Batch D: 42 evidence hashes; global matrix: 38 manuscript hashes
+Batch A: 43 evidence hashes and 10 manuscript hashes
+Unchanged numbered results: 112
+Exit code: 0

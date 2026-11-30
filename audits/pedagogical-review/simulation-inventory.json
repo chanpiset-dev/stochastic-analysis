@@ -1,0 +1,1573 @@
+[
+  {
+    "unit": "ch01",
+    "figure": "ch01-f1",
+    "purpose": "Figure 1.1 — Rational points and length",
+    "classification": "static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Denominator \\(n\\)"
+    ],
+    "input_attributes": [
+      {
+        "id": "rationals",
+        "type": "range",
+        "min": "1",
+        "max": "30",
+        "value": "5"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "None. The controls change a parameter, method level, sample size or partition rather than elapsed time.",
+    "validation": "Chapter-specific and routed checks passed at all four widths."
+  },
+  {
+    "unit": "ch01",
+    "figure": "ch01-f2",
+    "purpose": "Figure 1.2 — Combining events",
+    "classification": "static illustration or parameter exploration",
+    "declared_control_labels": [],
+    "input_attributes": [],
+    "controls_generated_by_script": false,
+    "playback_action": "None. The controls change a parameter, method level, sample size or partition rather than elapsed time.",
+    "validation": "Chapter-specific and routed checks passed at all four widths."
+  },
+  {
+    "unit": "ch01",
+    "figure": "ch01-f3",
+    "purpose": "Figure 1.3 — Information and measurable events",
+    "classification": "static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Number of distinguishable blocks"
+    ],
+    "input_attributes": [
+      {
+        "id": "blocks",
+        "type": "range",
+        "min": "0",
+        "max": "3",
+        "step": "1",
+        "value": "1"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "None. The controls change a parameter, method level, sample size or partition rather than elapsed time.",
+    "validation": "Chapter-specific and routed checks passed at all four widths."
+  },
+  {
+    "unit": "ch01",
+    "figure": "ch01-f4",
+    "purpose": "Figure 1.4 — Limits of nested intervals",
+    "classification": "static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Index \\(n\\)"
+    ],
+    "input_attributes": [
+      {
+        "id": "continuity",
+        "type": "range",
+        "min": "1",
+        "max": "20",
+        "value": "1"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "None. The controls change a parameter, method level, sample size or partition rather than elapsed time.",
+    "validation": "Chapter-specific and routed checks passed at all four widths."
+  },
+  {
+    "unit": "ch01",
+    "figure": "ch01-f5",
+    "purpose": "Figure 1.5 — From elementary volume to measure",
+    "classification": "static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Construction stage"
+    ],
+    "input_attributes": [
+      {
+        "id": "extension-step",
+        "type": "range",
+        "min": "1",
+        "max": "4",
+        "value": "1"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "None. The controls change a parameter, method level, sample size or partition rather than elapsed time.",
+    "validation": "Chapter-specific and routed checks passed at all four widths."
+  },
+  {
+    "unit": "ch01",
+    "figure": "ch01-f6",
+    "purpose": "Figure 1.6 — An uncountable set of zero length",
+    "classification": "static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Removal stage \\(n\\)"
+    ],
+    "input_attributes": [
+      {
+        "id": "cantor",
+        "type": "range",
+        "min": "0",
+        "max": "7",
+        "value": "0"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "None. The controls change a parameter, method level, sample size or partition rather than elapsed time.",
+    "validation": "Chapter-specific and routed checks passed at all four widths."
+  },
+  {
+    "unit": "ch01",
+    "figure": "ch01-f7",
+    "purpose": "Figure 1.7 — Preimages of sublevel sets",
+    "classification": "static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Threshold \\(a\\)"
+    ],
+    "input_attributes": [
+      {
+        "id": "threshold",
+        "type": "range",
+        "min": "0",
+        "max": "1",
+        "step": ".01",
+        "value": ".25"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "None. The controls change a parameter, method level, sample size or partition rather than elapsed time.",
+    "validation": "Chapter-specific and routed checks passed at all four widths."
+  },
+  {
+    "unit": "ch01",
+    "figure": "ch01-f8",
+    "purpose": "Figure 1.8 — Approximating a function by steps",
+    "classification": "static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Dyadic refinement level \\(n\\)"
+    ],
+    "input_attributes": [
+      {
+        "id": "dyadic",
+        "type": "range",
+        "min": "1",
+        "max": "6",
+        "value": "1"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "None. The controls change a parameter, method level, sample size or partition rather than elapsed time.",
+    "validation": "Chapter-specific and routed checks passed at all four widths."
+  },
+  {
+    "unit": "ch01",
+    "figure": "ch01-f9",
+    "purpose": "Figure 1.9 — Distribution of a transformed random variable",
+    "classification": "static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Output threshold \\(y\\)"
+    ],
+    "input_attributes": [
+      {
+        "id": "pushforward-threshold",
+        "type": "range",
+        "min": "0",
+        "max": "100",
+        "value": "25"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "None. The controls change a parameter, method level, sample size or partition rather than elapsed time.",
+    "validation": "Chapter-specific and routed checks passed at all four widths."
+  },
+  {
+    "unit": "ch02",
+    "figure": "ch02-simple",
+    "purpose": "Figure 2.1 — Weighted rectangles",
+    "classification": "static illustration or parameter exploration",
+    "declared_control_labels": [],
+    "input_attributes": [],
+    "controls_generated_by_script": false,
+    "playback_action": "None. The controls change a parameter, method level, sample size or partition rather than elapsed time.",
+    "validation": "Chapter-specific and routed checks passed at all four widths."
+  },
+  {
+    "unit": "ch02",
+    "figure": "ch02-monotone",
+    "purpose": "Figure 2.2 — Increasing lower steps for the square function",
+    "classification": "static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Dyadic level"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch02-monotone-input",
+        "type": "range",
+        "min": "1",
+        "max": "6",
+        "step": "1",
+        "value": "2"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "None. The controls change a parameter, method level, sample size or partition rather than elapsed time.",
+    "validation": "Chapter-specific and routed checks passed at all four widths."
+  },
+  {
+    "unit": "ch02",
+    "figure": "ch02-spike",
+    "purpose": "Figure 2.3 — A shrinking spike with constant mass",
+    "classification": "static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Spike index"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch02-spike-input",
+        "type": "range",
+        "min": "1",
+        "max": "8",
+        "step": "1",
+        "value": "2"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "None. The controls change a parameter, method level, sample size or partition rather than elapsed time.",
+    "validation": "Chapter-specific and routed checks passed at all four widths."
+  },
+  {
+    "unit": "ch02",
+    "figure": "ch02-signed",
+    "purpose": "Figure 2.4 — Positive and negative contributions",
+    "classification": "static illustration or parameter exploration",
+    "declared_control_labels": [],
+    "input_attributes": [],
+    "controls_generated_by_script": false,
+    "playback_action": "None. The controls change a parameter, method level, sample size or partition rather than elapsed time.",
+    "validation": "Chapter-specific and routed checks passed at all four widths."
+  },
+  {
+    "unit": "ch02",
+    "figure": "ch02-dominated",
+    "purpose": "Figure 2.5 — A common integrable envelope",
+    "classification": "static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Power"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch02-dominated-input",
+        "type": "range",
+        "min": "1",
+        "max": "12",
+        "step": "1",
+        "value": "2"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "None. The controls change a parameter, method level, sample size or partition rather than elapsed time.",
+    "validation": "Chapter-specific and routed checks passed at all four widths."
+  },
+  {
+    "unit": "ch02",
+    "figure": "ch02-partitions",
+    "purpose": "Figure 2.6 — Vertical slices and horizontal levels",
+    "classification": "static illustration or parameter exploration",
+    "declared_control_labels": [],
+    "input_attributes": [],
+    "controls_generated_by_script": false,
+    "playback_action": "None. The controls change a parameter, method level, sample size or partition rather than elapsed time.",
+    "validation": "Chapter-specific and routed checks passed at all four widths."
+  },
+  {
+    "unit": "ch02",
+    "figure": "ch02-triangle",
+    "purpose": "Figure 2.7 — Sections of the unit triangle",
+    "classification": "static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Section position in percent"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch02-triangle-input",
+        "type": "range",
+        "min": "0",
+        "max": "100",
+        "step": "1",
+        "value": "50"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "None. The controls change a parameter, method level, sample size or partition rather than elapsed time.",
+    "validation": "Chapter-specific and routed checks passed at all four widths."
+  },
+  {
+    "unit": "ch03",
+    "figure": "ch03-dice",
+    "purpose": "Figure 3.1 — Joint and marginal probabilities for two dice",
+    "classification": "static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Largest selected face on the first die",
+      "Set the second cutoff separately",
+      "Largest selected face on the second die",
+      "Copy the first die’s result onto the second"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch03-dice-cutoff",
+        "type": "range",
+        "min": "1",
+        "max": "6",
+        "step": "1",
+        "value": "2"
+      },
+      {
+        "id": "ch03-dice-separate",
+        "type": "checkbox"
+      },
+      {
+        "id": "ch03-dice-second",
+        "type": "range",
+        "min": "1",
+        "max": "6",
+        "step": "1",
+        "value": "2"
+      },
+      {
+        "id": "ch03-dice-copy",
+        "type": "checkbox"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "None. The controls change a parameter, method level, sample size or partition rather than elapsed time.",
+    "validation": "Chapter-specific and routed checks passed at all four widths."
+  },
+  {
+    "unit": "ch03",
+    "figure": "ch03-cov",
+    "purpose": "Figure 3.2 — An affine image of the Gaussian unit contour",
+    "classification": "static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Coefficient \\(b\\) of the first normal",
+      "Included",
+      "Omitted",
+      "Second normal’s scale \\(\\sigma\\)"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch03-cov-weight",
+        "type": "range",
+        "min": "-2",
+        "max": "2",
+        "step": "0.1",
+        "value": "1"
+      },
+      {
+        "type": "radio",
+        "value": "1"
+      },
+      {
+        "type": "radio",
+        "value": "0"
+      },
+      {
+        "id": "ch03-cov-scale",
+        "type": "range",
+        "min": "0",
+        "max": "1",
+        "step": "0.1",
+        "value": "1"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "None. The controls change a parameter, method level, sample size or partition rather than elapsed time.",
+    "validation": "Chapter-specific and routed checks passed at all four widths."
+  },
+  {
+    "unit": "ch04",
+    "figure": "ch04-typewriter",
+    "purpose": "Figure 4.1 — A dyadic sequence that converges in probability",
+    "classification": "static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Sequence index"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch04-typewriter-input",
+        "type": "range",
+        "min": "1",
+        "max": "126",
+        "step": "1",
+        "value": "1"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "None. The controls change a parameter, method level, sample size or partition rather than elapsed time.",
+    "validation": "Chapter-specific and routed checks passed at all four widths."
+  },
+  {
+    "unit": "ch04",
+    "figure": "ch04-mean",
+    "purpose": "Figure 4.2 — A fixed sample path of Bernoulli averages",
+    "classification": "static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Sample size"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch04-mean-input",
+        "type": "range",
+        "min": "1",
+        "max": "128",
+        "step": "1",
+        "value": "1"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "None. The controls change a parameter, method level, sample size or partition rather than elapsed time.",
+    "validation": "Chapter-specific and routed checks passed at all four widths."
+  },
+  {
+    "unit": "ch04",
+    "figure": "ch04-normal",
+    "purpose": "Figure 4.3 — Exact standardized binomial masses and the normal density",
+    "classification": "static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Number of summands"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch04-normal-input",
+        "type": "range",
+        "min": "4",
+        "max": "64",
+        "step": "1",
+        "value": "4"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "None. The controls change a parameter, method level, sample size or partition rather than elapsed time.",
+    "validation": "Chapter-specific and routed checks passed at all four widths."
+  },
+  {
+    "unit": "ch05",
+    "figure": "ch05-partition",
+    "purpose": "Figure 5.1 — Weighted means across nested partitions",
+    "classification": "static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Individual outcomes",
+      "Consecutive pairs",
+      "No distinction"
+    ],
+    "input_attributes": [
+      {
+        "type": "radio",
+        "value": "4"
+      },
+      {
+        "type": "radio",
+        "value": "2"
+      },
+      {
+        "type": "radio",
+        "value": "1"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "None. The controls change a parameter, method level, sample size or partition rather than elapsed time.",
+    "validation": "Chapter-specific and routed checks passed at all four widths."
+  },
+  {
+    "unit": "ch06",
+    "figure": "ch06-walk",
+    "purpose": "Reveal the seeded walk and its stopped counterpart; compare with exact crossing and stopped-mean statistics.",
+    "classification": "time-dependent path",
+    "declared_control_labels": [
+      "Step horizon",
+      "Absolute threshold",
+      "Play",
+      "Pause",
+      "Reset"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch06-horizon",
+        "type": "range",
+        "min": "0",
+        "max": "12",
+        "step": "1",
+        "value": "0"
+      },
+      {
+        "id": "ch06-barrier",
+        "type": "range",
+        "min": "1",
+        "max": "5",
+        "step": "1",
+        "value": "2"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Added shared playback, pause, reset, seek, reduced-motion handling and keyboard focus handling.",
+    "validation": "Chapter-specific benchmark and routed playback passed at all four widths."
+  },
+  {
+    "unit": "ch07",
+    "figure": "ch07-scaling",
+    "purpose": "Reveal the diffusive interpolation; compare its finite-grid variance with Brownian variance.",
+    "classification": "time-dependent path",
+    "declared_control_labels": [
+      "Steps per unit time",
+      "Time in hundredths of a unit",
+      "Play",
+      "Pause",
+      "Reset"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch07-steps",
+        "type": "range",
+        "min": "1",
+        "max": "64",
+        "step": "1",
+        "value": "16"
+      },
+      {
+        "id": "ch07-time",
+        "type": "range",
+        "min": "0",
+        "max": "100",
+        "step": "1",
+        "value": "0"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Added shared playback, pause, reset, seek, reduced-motion handling and keyboard focus handling.",
+    "validation": "Chapter-specific benchmark and routed playback passed at all four widths."
+  },
+  {
+    "unit": "ch08",
+    "figure": "ch08-dyadic",
+    "purpose": "Figure 8.1 — A Brownian path revealed one dyadic grid at a time",
+    "classification": "static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Refinement level"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch08-level",
+        "type": "range",
+        "min": "0",
+        "max": "6",
+        "step": "1",
+        "value": "0"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "None. The controls change a parameter, method level, sample size or partition rather than elapsed time.",
+    "validation": "Chapter-specific and routed checks passed at all four widths."
+  },
+  {
+    "unit": "ch09",
+    "figure": "ch09-variation",
+    "purpose": "Accumulate squared and absolute increments along a seeded Brownian grid and compare with exact moments.",
+    "classification": "time-dependent path",
+    "declared_control_labels": [
+      "Elapsed time in quarter units",
+      "Partition refinement level",
+      "Play",
+      "Pause",
+      "Reset"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch09-horizon",
+        "type": "range",
+        "min": "0",
+        "max": "4",
+        "step": "1",
+        "value": "0"
+      },
+      {
+        "id": "ch09-mesh",
+        "type": "range",
+        "min": "0",
+        "max": "8",
+        "step": "1",
+        "value": "2"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Added shared playback, pause, reset, seek, reduced-motion handling and keyboard focus handling.",
+    "validation": "Chapter-specific benchmark and routed playback passed at all four widths."
+  },
+  {
+    "unit": "ch10",
+    "figure": "ch10-first-passage",
+    "purpose": "Move the time marker along a numerically evaluated reflection CDF; no trajectories are sampled.",
+    "classification": "time-dependent numerical CDF",
+    "declared_control_labels": [
+      "Level in half units",
+      "Time in twentieths of a unit",
+      "Play",
+      "Pause",
+      "Reset"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch10-level",
+        "type": "range",
+        "min": "1",
+        "max": "6",
+        "step": "1",
+        "value": "2"
+      },
+      {
+        "id": "ch10-time",
+        "type": "range",
+        "min": "0",
+        "max": "80",
+        "step": "1",
+        "value": "0"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Added shared playback, pause, reset, seek, reduced-motion handling and keyboard focus handling.",
+    "validation": "Chapter-specific benchmark and routed playback passed at all four widths."
+  },
+  {
+    "unit": "ch11",
+    "figure": "ch11-occupation",
+    "purpose": "Figure 11.1 — Time spent in a band around zero",
+    "classification": "possible time-dependent visualization",
+    "declared_control_labels": [
+      "Band half-width in quarter units",
+      "Time horizon in quarter units"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch11-band",
+        "type": "range",
+        "min": "1",
+        "max": "4",
+        "step": "1",
+        "value": "2"
+      },
+      {
+        "id": "ch11-horizon",
+        "type": "range",
+        "min": "0",
+        "max": "4",
+        "step": "1",
+        "value": "0"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "ch12",
+    "figure": "ch12-integral",
+    "purpose": "Figure 12.1 — Step weights chosen before the next increment",
+    "classification": "possible time-dependent visualization",
+    "declared_control_labels": [
+      "First weight",
+      "Time in sixty-fourths of a unit"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch12-weight",
+        "type": "range",
+        "min": "-2",
+        "max": "2",
+        "step": "1",
+        "value": "1"
+      },
+      {
+        "id": "ch12-time",
+        "type": "range",
+        "min": "0",
+        "max": "64",
+        "step": "1",
+        "value": "0"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "ch13",
+    "figure": "ch13-correction",
+    "purpose": "Figure 13.1 — The correction in the Brownian square",
+    "classification": "possible time-dependent visualization",
+    "declared_control_labels": [
+      "Time in quarter units",
+      "Partition refinement level"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch13-time",
+        "type": "range",
+        "min": "0",
+        "max": "4",
+        "step": "1",
+        "value": "0"
+      },
+      {
+        "id": "ch13-refinement",
+        "type": "range",
+        "min": "0",
+        "max": "6",
+        "step": "1",
+        "value": "2"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "ch14",
+    "figure": "ch14-synchronous",
+    "purpose": "Figure 14.1 — Coupled solutions",
+    "classification": "possible time-dependent visualization",
+    "declared_control_labels": [
+      "Time in quarter units",
+      "Restoring rate"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch14-time",
+        "type": "range",
+        "min": "0",
+        "max": "4",
+        "step": "1",
+        "value": "0"
+      },
+      {
+        "id": "ch14-rate",
+        "type": "range",
+        "min": "0.125",
+        "max": "2",
+        "step": "0.125",
+        "value": "1"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "ch15",
+    "figure": "ch15-ou",
+    "purpose": "Figure 15.1 — Ornstein–Uhlenbeck paths and laws",
+    "classification": "possible time-dependent visualization",
+    "declared_control_labels": [
+      "Time in quarter units",
+      "Restoring rate"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch15-time",
+        "type": "range",
+        "min": "0",
+        "max": "4",
+        "step": "1",
+        "value": "0"
+      },
+      {
+        "id": "ch15-rate",
+        "type": "range",
+        "min": "0.25",
+        "max": "2",
+        "step": "0.25",
+        "value": "1"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "ch16",
+    "figure": "ch16-convergence",
+    "purpose": "Figure 16.1 — Coupled Euler endpoint convergence",
+    "classification": "provisional static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Restoring rate",
+      "Grid refinement level"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch16-rate",
+        "type": "range",
+        "min": "0.5",
+        "max": "2",
+        "step": "0.25",
+        "value": "1"
+      },
+      {
+        "id": "ch16-refinement",
+        "type": "range",
+        "min": "2",
+        "max": "8",
+        "step": "1",
+        "value": "2"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Confirm classification during the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "ch17",
+    "figure": "ch17-drift",
+    "purpose": "Figure 17.1 — Brownian endpoint under a change of measure",
+    "classification": "possible time-dependent visualization",
+    "declared_control_labels": [
+      "Time in quarter units",
+      "Drift under the new measure"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch17-time",
+        "type": "range",
+        "min": "0",
+        "max": "4",
+        "step": "1",
+        "value": "0"
+      },
+      {
+        "id": "ch17-rate",
+        "type": "range",
+        "min": "-2",
+        "max": "2",
+        "step": "0.25",
+        "value": "1"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "ch18",
+    "figure": "ch18-semigroup",
+    "purpose": "Figure 18.1 — Gaussian semigroup evolution",
+    "classification": "possible time-dependent visualization",
+    "declared_control_labels": [
+      "First duration in quarter units",
+      "Second duration in quarter units"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch18-first",
+        "type": "range",
+        "min": "0",
+        "max": "4",
+        "step": "1",
+        "value": "0"
+      },
+      {
+        "id": "ch18-second",
+        "type": "range",
+        "min": "0",
+        "max": "4",
+        "step": "1",
+        "value": "0"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "ch19",
+    "figure": "kernel",
+    "purpose": "Heat kernel",
+    "classification": "possible time-dependent visualization",
+    "declared_control_labels": [
+      "Play",
+      "Pause",
+      "Reset",
+      "Time"
+    ],
+    "input_attributes": [],
+    "controls_generated_by_script": true,
+    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "ch19",
+    "figure": "particles",
+    "purpose": "Seeded particle paths and exact density",
+    "classification": "possible time-dependent visualization",
+    "declared_control_labels": [
+      "Play",
+      "Pause",
+      "Reset",
+      "Time"
+    ],
+    "input_attributes": [],
+    "controls_generated_by_script": true,
+    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "ch19",
+    "figure": "smooth",
+    "purpose": "Heat smoothing of a triangular profile",
+    "classification": "possible time-dependent visualization",
+    "declared_control_labels": [
+      "Play",
+      "Pause",
+      "Reset",
+      "Time"
+    ],
+    "input_attributes": [],
+    "controls_generated_by_script": true,
+    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "ch19",
+    "figure": "mc",
+    "purpose": "Monte Carlo endpoint estimator",
+    "classification": "possible time-dependent visualization",
+    "declared_control_labels": [
+      "Play",
+      "Pause",
+      "Reset",
+      "Time"
+    ],
+    "input_attributes": [],
+    "controls_generated_by_script": true,
+    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "ch20",
+    "figure": "ch20-fig-current",
+    "purpose": "Figure 20.1 — Gaussian density and probability current",
+    "classification": "possible time-dependent visualization",
+    "declared_control_labels": [
+      "Elapsed time \\(t\\)",
+      "Initial mean \\(q_0\\)",
+      "Initial variance \\(v_0\\)",
+      "Play",
+      "Reset time"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch20-current-time",
+        "type": "range",
+        "min": "0",
+        "max": "4",
+        "step": "0.05",
+        "value": "0"
+      },
+      {
+        "id": "ch20-mean",
+        "type": "range",
+        "min": "-2",
+        "max": "2",
+        "step": "0.25",
+        "value": "2"
+      },
+      {
+        "id": "ch20-variance",
+        "type": "range",
+        "min": "0.25",
+        "max": "2",
+        "step": "0.25",
+        "value": "0.25"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "ch20",
+    "figure": "ch20-fig-duality",
+    "purpose": "Figure 20.2 — Two sides of semigroup duality",
+    "classification": "possible time-dependent visualization",
+    "declared_control_labels": [
+      "Elapsed time \\(t\\)",
+      "Detector frequency \\(k\\)",
+      "Reset time"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch20-dual-time",
+        "type": "range",
+        "min": "0",
+        "max": "4",
+        "step": "0.05",
+        "value": "0"
+      },
+      {
+        "id": "ch20-frequency",
+        "type": "range",
+        "min": "0",
+        "max": "3",
+        "step": "0.25",
+        "value": "1"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "ch21",
+    "figure": "ch21-fig-exit",
+    "purpose": "Figure 21.1 — Exit side and expected exit duration",
+    "classification": "provisional static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Starting position \\(x\\in[0,1]\\)",
+      "Diffusivity \\(D\\)"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch21-position",
+        "type": "range",
+        "min": "0",
+        "max": "1",
+        "step": "0.05",
+        "value": "0.3"
+      },
+      {
+        "id": "ch21-diffusivity",
+        "type": "range",
+        "min": "0.25",
+        "max": "2",
+        "step": "0.25",
+        "value": "1"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Confirm classification during the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "ch22",
+    "figure": "ch22-fig-potential",
+    "purpose": "Figure 22.1 — Terminal weight and accumulated source",
+    "classification": "possible time-dependent visualization",
+    "declared_control_labels": [
+      "Remaining time \\(h\\)",
+      "Constant potential \\(c\\)"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch22-horizon",
+        "type": "range",
+        "min": "0",
+        "max": "4",
+        "step": "0.05",
+        "value": "2"
+      },
+      {
+        "id": "ch22-potential",
+        "type": "range",
+        "min": "0",
+        "max": "2",
+        "step": "0.25",
+        "value": "0.5"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "ch23",
+    "figure": "ch23-fig",
+    "purpose": "Figure 23.1 — Relaxation toward thermal equilibrium",
+    "classification": "possible time-dependent visualization",
+    "declared_control_labels": [
+      "Thermal energy \\(\\theta\\)",
+      "Elapsed time \\(t\\)"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch23-parameter",
+        "type": "range",
+        "min": "0.25",
+        "max": "2",
+        "step": "0.25",
+        "value": "1"
+      },
+      {
+        "id": "ch23-time",
+        "type": "range",
+        "min": "0",
+        "max": "5",
+        "step": "0.25",
+        "value": "0"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "ch24",
+    "figure": "ch24-fig",
+    "purpose": "Figure 24.1 — Mean exit time",
+    "classification": "provisional static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Diffusivity \\(D\\)"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch24-parameter",
+        "type": "range",
+        "min": "0.25",
+        "max": "2",
+        "step": "0.25",
+        "value": "1"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Confirm classification during the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "ch24",
+    "figure": "ch24-extra",
+    "purpose": "Figure 24.2 — Double-well escape",
+    "classification": "provisional static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Diffusivity"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch24-extra-param",
+        "type": "range",
+        "min": "0.1",
+        "max": "1",
+        "step": "0.05",
+        "value": "0.5"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Confirm classification during the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "ch25",
+    "figure": "ch25-fig",
+    "purpose": "Figure 25.1 — Variance",
+    "classification": "provisional static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Noise intensity \\(\\sigma\\)"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch25-parameter",
+        "type": "range",
+        "min": "0",
+        "max": "1",
+        "step": "0.1",
+        "value": "0.5"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Confirm classification during the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "ch25",
+    "figure": "ch25-extra",
+    "purpose": "Figure 25.2 — Critical branching extinction",
+    "classification": "provisional static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Branching intensity"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch25-extra-param",
+        "type": "range",
+        "min": "0.1",
+        "max": "2",
+        "step": "0.1",
+        "value": "1"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Confirm classification during the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "ch26",
+    "figure": "ch26-fig",
+    "purpose": "Figure 26.1 — Surviving mass",
+    "classification": "provisional static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Loss rate \\(k\\)"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch26-parameter",
+        "type": "range",
+        "min": "0",
+        "max": "1",
+        "step": "0.1",
+        "value": "0.5"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Confirm classification during the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "ch26",
+    "figure": "ch26-extra",
+    "purpose": "Figure 26.2 — Spatial transport",
+    "classification": "possible time-dependent visualization",
+    "declared_control_labels": [
+      "Elapsed time"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch26-extra-param",
+        "type": "range",
+        "min": "0",
+        "max": "4",
+        "step": "0.1",
+        "value": "1"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "ch27",
+    "figure": "ch27-discount",
+    "purpose": "Figure 27.1 — Reference distribution after discounting",
+    "classification": "possible time-dependent visualization",
+    "declared_control_labels": [
+      "Time in quarter units",
+      "Account rate"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch27-time",
+        "type": "range",
+        "min": "0",
+        "max": "4",
+        "step": "1",
+        "value": "0"
+      },
+      {
+        "id": "ch27-rate",
+        "type": "range",
+        "min": "0",
+        "max": "0.5",
+        "step": "0.05",
+        "value": "0.25"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "ch28",
+    "figure": "ch28-fig",
+    "purpose": "Figure 28.1 — Target and replicated payoff",
+    "classification": "provisional static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Second-state target"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch28-parameter",
+        "type": "range",
+        "min": "0",
+        "max": "4",
+        "step": "0.25",
+        "value": "0"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Confirm classification during the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "ch29",
+    "figure": "ch29-fig",
+    "purpose": "Figure 29.1 — Exact solution and finite-difference PDE residual",
+    "classification": "possible time-dependent visualization",
+    "declared_control_labels": [
+      "Time remaining"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch29-parameter",
+        "type": "range",
+        "min": "0",
+        "max": "1",
+        "step": "0.05",
+        "value": "0"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "ch30",
+    "figure": "ch30-fig",
+    "purpose": "Figure 30.1 — Stopping envelope",
+    "classification": "provisional static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Immediate reward"
+    ],
+    "input_attributes": [
+      {
+        "id": "ch30-parameter",
+        "type": "range",
+        "min": "0",
+        "max": "2",
+        "step": "0.05",
+        "value": "0"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Confirm classification during the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "appA",
+    "figure": "figure-a1",
+    "purpose": "Figure A.1 — Geometric partial sums and their limit",
+    "classification": "provisional static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Final partial-sum index \\(n\\)"
+    ],
+    "input_attributes": [
+      {
+        "id": "a-tail-index",
+        "type": "range",
+        "min": "0",
+        "max": "12",
+        "step": "1",
+        "value": "3"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Confirm classification during the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "appA",
+    "figure": "figure-a2",
+    "purpose": "Figure A.2 — The same powers on two intervals",
+    "classification": "provisional static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Power \\(n\\)"
+    ],
+    "input_attributes": [
+      {
+        "id": "a-power",
+        "type": "range",
+        "min": "1",
+        "max": "12",
+        "step": "1",
+        "value": "2"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Confirm classification during the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "appB",
+    "figure": "b-norm",
+    "purpose": "Figure B.1 — Integral norms of the identity function",
+    "classification": "provisional static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Exponent"
+    ],
+    "input_attributes": [
+      {
+        "id": "b-norm-input",
+        "type": "range",
+        "min": "1",
+        "max": "8",
+        "step": "1",
+        "value": "2"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Confirm classification during the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "appB",
+    "figure": "b-projection",
+    "purpose": "Figure B.2 — Orthogonal projection onto the diagonal",
+    "classification": "provisional static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Vertical coordinate of the point"
+    ],
+    "input_attributes": [
+      {
+        "id": "b-projection-input",
+        "type": "range",
+        "min": "0",
+        "max": "4",
+        "step": "1",
+        "value": "1"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Confirm classification during the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "appC",
+    "figure": "figure-c1",
+    "purpose": "Figure C.1 — Picard iterates for the exponential solution",
+    "classification": "provisional static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Iteration index \\(n\\)"
+    ],
+    "input_attributes": [
+      {
+        "id": "c-picard-index",
+        "type": "range",
+        "min": "0",
+        "max": "10",
+        "step": "1",
+        "value": "0"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Confirm classification during the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "appD",
+    "figure": "d-mode",
+    "purpose": "Figure D.1 — Decay of a single Dirichlet heat mode",
+    "classification": "possible time-dependent visualization",
+    "declared_control_labels": [
+      "Mode number \\(n\\)",
+      "Time \\(t\\)"
+    ],
+    "input_attributes": [
+      {
+        "id": "d-mode-index",
+        "type": "range",
+        "min": "1",
+        "max": "5",
+        "step": "1",
+        "value": "1"
+      },
+      {
+        "id": "d-mode-time",
+        "type": "range",
+        "min": "0",
+        "max": "1",
+        "step": "0.05",
+        "value": "0"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Inspect actual behavior and assess P10–P11 in the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "appE",
+    "figure": "e-monte-carlo",
+    "purpose": "Figure E.1 — Seeded Monte Carlo estimates of the uniform mean",
+    "classification": "provisional static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Sample size \\(n\\)",
+      "11",
+      "29"
+    ],
+    "input_attributes": [
+      {
+        "id": "e-sample-size",
+        "type": "range",
+        "min": "1",
+        "max": "128",
+        "step": "1",
+        "value": "1"
+      },
+      {
+        "type": "radio",
+        "value": "11"
+      },
+      {
+        "type": "radio",
+        "value": "29"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Confirm classification during the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "appF",
+    "figure": "appf-arcsine",
+    "purpose": "Figure F.1 — Positive occupation distribution",
+    "classification": "provisional static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Threshold in hundredths"
+    ],
+    "input_attributes": [
+      {
+        "id": "appf-threshold",
+        "type": "range",
+        "min": "0",
+        "max": "100",
+        "step": "1",
+        "value": "0"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Confirm classification during the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  },
+  {
+    "unit": "appH",
+    "figure": "apph-replay",
+    "purpose": "Figure H.1 — Replay the uniform stream",
+    "classification": "provisional static illustration or parameter exploration",
+    "declared_control_labels": [
+      "Seed",
+      "Draw count",
+      "Reset draw count"
+    ],
+    "input_attributes": [
+      {
+        "id": "apph-seed",
+        "type": "range",
+        "min": "0",
+        "max": "10",
+        "step": "1",
+        "value": "1"
+      },
+      {
+        "id": "apph-count",
+        "type": "range",
+        "min": "0",
+        "max": "32",
+        "step": "1",
+        "value": "0"
+      }
+    ],
+    "controls_generated_by_script": false,
+    "playback_action": "Confirm classification during the assigned later batch.",
+    "validation": "Pending. Source markup inventory only."
+  }
+]

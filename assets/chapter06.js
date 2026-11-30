@@ -83,7 +83,7 @@
             ' · Exact stopped mean: ' + result.stoppedSum / result.paths;
     }
 
-    horizonInput.addEventListener('input', draw);
+    bindFigurePlayback(figure, horizonInput, draw, {stepsPerTick: 1, interval: 260});
     barrierInput.addEventListener('input', draw);
     draw();
 })();

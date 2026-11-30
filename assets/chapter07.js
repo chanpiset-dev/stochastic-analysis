@@ -59,6 +59,6 @@
             ' · Variance deficit: ' + varianceDeficit.toFixed(6);
     }
     steps.addEventListener('input', draw);
-    time.addEventListener('input', draw);
+    bindFigurePlayback(figure, time, draw, {stepsPerTick: 2, interval: 90});
     draw();
 })();

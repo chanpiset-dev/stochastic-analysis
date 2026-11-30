@@ -17,10 +17,18 @@
 <figure id="ch07-scaling"><h3>Figure 7.1 — Diffusive scaling on a fixed time interval</h3>
 <div class="figure-control"><label for="ch07-steps">Steps per unit time</label><input id="ch07-steps" type="range" min="1" max="64" step="1" value="16"><output class="parameter-value" for="ch07-steps">16</output></div>
 <div class="figure-control"><label for="ch07-time">Time in hundredths of a unit</label><input id="ch07-time" type="range" min="0" max="100" step="1" value="0"><output class="parameter-value" for="ch07-time">0.00</output></div>
+<div class="transport" role="group" aria-label="Time playback">
+  <button type="button" data-play>Play</button>
+  <button type="button" data-pause disabled>Pause</button>
+  <button type="button" data-reset>Reset</button>
+</div>
+<p data-motion-note hidden>Automatic playback is off with reduced motion. Use the time slider to seek.</p>
 <svg viewBox="0 0 420 256" width="420" role="img" aria-label="Linearly interpolated scaled walk ending at the selected time"></svg><output data-reading></output>
 <figcaption>The blue line uses a fixed seeded sequence of signs. Each successive vertex is divided by the square root of the chosen step rate. The orange point marks the selected time, and the variance readout evaluates Equation 7.2 for the law of all fair sign paths. The variance deficit from <span class="inline-math">\(t\)</span> is <span class="inline-math">\(r(1-r)/n\)</span>. It is zero at grid times and largest halfway between them.</figcaption></figure>
 </section>
 <section id="tightness"><h2>7.3 Tightness on a path interval</h2>
+<p>Agreement at every fixed time can leave large excursions uncontrolled. For example on \([0,1]\), the continuous functions \(g_n(t)=\max(1-2n|t-1/n|,0)\) converge to zero at every fixed time, yet \(\|g_n\|_\infty=1\) for each positive integer \(n\). The peak at \(1/n\) is missed eventually by each fixed observation time. This is why the finite-dimensional central limit argument needs a separate estimate of the path modulus.</p>
+
 <div class="definition"><h3>Definition 7.5 — Tightness in path space</h3><p>Write <span class="inline-math">\(C[0,1]\)</span> for real continuous functions on the unit interval, with distance given by the uniform norm. A family of probability laws on its uniform-metric Borel sigma-algebra is tight if for each <span class="inline-math">\(\varepsilon&gt;0\)</span> one compact subset has probability at least <span class="inline-math">\(1-\varepsilon\)</span> under every law in the family.</p></div>
 <div class="theorem"><h3>Lemma 7.6 — Fourth moments of interpolated increments</h3><p>For <span class="inline-math">\(0\le s\le t\le1\)</span>, one has <span class="inline-math">\(\mathbb E|W_n(t)-W_n(s)|^4\le3(t-s)^2\)</span>, uniformly in <span class="inline-math">\(n\)</span>.</p>
 <details><summary>Proof</summary><p>Represent the increment by <span class="inline-math">\(n^{-1/2}\sum_i a_i\xi_i\)</span> where <span class="inline-math">\(a_i\)</span> is <span class="inline-math">\(n\)</span> times the length of the intersection of <span class="inline-math">\([s,t]\)</span> with grid cell <span class="inline-math">\(i\)</span>. Then <span class="inline-math">\(0\le a_i\le1\)</span> and <span class="inline-math">\(\sum_i a_i=n(t-s)\)</span>. In the fourth moment, only terms with every index repeated evenly can survive. Their sum before dividing by <span class="inline-math">\(n^2\)</span> is <span class="inline-math">\(\sum_i a_i^4+6\sum_{i&lt;j}a_i^2a_j^2\le3(\sum_i a_i^2)^2\)</span>. Use <span class="inline-math">\(a_i^2\le a_i\)</span> to get the stated bound.</p></details></div>

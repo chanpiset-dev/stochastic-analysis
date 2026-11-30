@@ -1,0 +1,25 @@
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B /workspace/work/github-academic-recovery/audits/pedagogical-review/batch-pa/check_reader.py /tmp/stochastic-pedagogical-pa.OBwYz3Gy /workspace/work/github-academic-recovery/audits/pedagogical-review/batch-pa/paths 6 7 8 9 10
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+[{"chapter": 1, "formulas": 425, "equation_tags": ["1.1", "1.2", "1.3", "1.4", "1.5", "1.6", "1.7", "1.8"], "links": 36, "figures": ["ch01-f1", "ch01-f2", "ch01-f3", "ch01-f4", "ch01-f5", "ch01-f6", "ch01-f7", "ch01-f8", "ch01-f9"]}, {"chapter": 2, "formulas": 173, "equation_tags": ["2.1", "2.2", "2.3", "2.4", "2.5", "2.6", "2.7", "2.8"], "links": 40, "figures": ["ch02-simple", "ch02-monotone", "ch02-spike", "ch02-signed", "ch02-dominated", "ch02-partitions", "ch02-triangle"]}, {"chapter": 3, "formulas": 189, "equation_tags": ["3.1", "3.2"], "links": 26, "figures": ["ch03-dice", "ch03-cov"]}, {"chapter": 4, "formulas": 160, "equation_tags": ["4.1", "4.2", "4.3", "4.4", "4.5", "4.6"], "links": 29, "figures": ["ch04-typewriter", "ch04-mean", "ch04-normal"]}, {"chapter": 5, "formulas": 129, "equation_tags": ["5.1", "5.2", "5.3", "5.4", "5.5"], "links": 16, "figures": ["ch05-partition"]}, {"chapter": 6, "formulas": 125, "equation_tags": ["6.1", "6.2", "6.3", "6.4", "6.5"], "links": 17, "figures": ["ch06-walk"]}, {"chapter": 7, "formulas": 94, "equation_tags": ["7.1", "7.2"], "links": 11, "figures": ["ch07-scaling"]}, {"chapter": 8, "formulas": 93, "equation_tags": [], "links": 20, "figures": ["ch08-dyadic"]}, {"chapter": 9, "formulas": 79, "equation_tags": ["9.1"], "links": 10, "figures": ["ch09-variation"]}, {"chapter": 10, "formulas": 154, "equation_tags": ["10.1"], "links": 18, "figures": ["ch10-first-passage"]}]
+{'chapter': 6, 'width': 1280, 'chromium': '156.0.8078.79', 'formulas': 125, 'opened_with_keyboard': 6, 'sliders': 2, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 6, 'width': 768, 'chromium': '156.0.8078.79', 'formulas': 125, 'opened_with_keyboard': 6, 'sliders': 2, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 6, 'width': 390, 'chromium': '156.0.8078.79', 'formulas': 125, 'opened_with_keyboard': 6, 'sliders': 2, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 6, 'width': 320, 'chromium': '156.0.8078.79', 'formulas': 125, 'opened_with_keyboard': 6, 'sliders': 2, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 7, 'width': 1280, 'chromium': '156.0.8078.79', 'formulas': 94, 'opened_with_keyboard': 5, 'sliders': 2, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 7, 'width': 768, 'chromium': '156.0.8078.79', 'formulas': 94, 'opened_with_keyboard': 5, 'sliders': 2, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 7, 'width': 390, 'chromium': '156.0.8078.79', 'formulas': 94, 'opened_with_keyboard': 5, 'sliders': 2, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 7, 'width': 320, 'chromium': '156.0.8078.79', 'formulas': 94, 'opened_with_keyboard': 5, 'sliders': 2, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 8, 'width': 1280, 'chromium': '156.0.8078.79', 'formulas': 93, 'opened_with_keyboard': 8, 'sliders': 1, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 8, 'width': 768, 'chromium': '156.0.8078.79', 'formulas': 93, 'opened_with_keyboard': 8, 'sliders': 1, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 8, 'width': 390, 'chromium': '156.0.8078.79', 'formulas': 93, 'opened_with_keyboard': 8, 'sliders': 1, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 8, 'width': 320, 'chromium': '156.0.8078.79', 'formulas': 93, 'opened_with_keyboard': 8, 'sliders': 1, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 9, 'width': 1280, 'chromium': '156.0.8078.79', 'formulas': 79, 'opened_with_keyboard': 6, 'sliders': 2, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 9, 'width': 768, 'chromium': '156.0.8078.79', 'formulas': 79, 'opened_with_keyboard': 6, 'sliders': 2, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 9, 'width': 390, 'chromium': '156.0.8078.79', 'formulas': 79, 'opened_with_keyboard': 6, 'sliders': 2, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 9, 'width': 320, 'chromium': '156.0.8078.79', 'formulas': 79, 'opened_with_keyboard': 6, 'sliders': 2, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 10, 'width': 1280, 'chromium': '156.0.8078.79', 'formulas': 154, 'opened_with_keyboard': 6, 'sliders': 2, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 10, 'width': 768, 'chromium': '156.0.8078.79', 'formulas': 154, 'opened_with_keyboard': 6, 'sliders': 2, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 10, 'width': 390, 'chromium': '156.0.8078.79', 'formulas': 154, 'opened_with_keyboard': 6, 'sliders': 2, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 10, 'width': 320, 'chromium': '156.0.8078.79', 'formulas': 154, 'opened_with_keyboard': 6, 'sliders': 2, 'browser_errors': [], 'raw_tex': []}
+Exit code: 0

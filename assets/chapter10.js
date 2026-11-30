@@ -52,6 +52,6 @@
         reading.textContent = 'First-passage probability: ' + display;
     }
     barrier.addEventListener('input', draw);
-    horizon.addEventListener('input', draw);
+    bindFigurePlayback(figure, horizon, draw, {stepsPerTick: 2, interval: 100});
     draw();
 })();

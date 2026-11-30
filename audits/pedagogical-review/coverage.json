@@ -1,0 +1,1936 @@
+{
+  "units": [
+    {
+      "unit": "ch01",
+      "criteria": {
+        "P1": {
+          "status": "reviewed",
+          "finding": "Event probabilities require measurable observations",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P2": {
+          "status": "reviewed",
+          "finding": "Preimages to path evaluations and path laws",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P3": {
+          "status": "reviewed",
+          "finding": "Lipschitz path evaluation and threshold event",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P4": {
+          "status": "reviewed",
+          "finding": "Sup-norm estimate",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P5": {
+          "status": "reviewed",
+          "finding": "Parity example still distinguishes observable events",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P6": {
+          "status": "reviewed",
+          "finding": "Nine benchmarked panels",
+          "evidence": "simulation-inventory.json"
+        },
+        "P7": {
+          "status": "reviewed",
+          "finding": "Chapter 8 path-space Borel generation",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P8": {
+          "status": "reviewed",
+          "finding": "Law on paths determined via countable evaluations",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P9": {
+          "status": "reviewed",
+          "finding": "Explicit source metric, time and threshold domains",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P10": {
+          "status": "not applicable",
+          "finding": "Set, construction-stage and parameter controls",
+          "evidence": "simulation-inventory.json"
+        },
+        "P11": {
+          "status": "not applicable",
+          "finding": "No simulation clock",
+          "evidence": "simulation-inventory.json"
+        },
+        "P12": {
+          "status": "reviewed",
+          "finding": "Length and exact approximants distinguished",
+          "evidence": "simulation-inventory.json"
+        },
+        "P13": {
+          "status": "reviewed",
+          "finding": "Moves from measurable information and length to distributions",
+          "evidence": "batch-pa/CHAPTERS.md"
+        }
+      }
+    },
+    {
+      "unit": "ch02",
+      "criteria": {
+        "P1": {
+          "status": "reviewed",
+          "finding": "Ambiguity of cancellation motivates signed integration",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P2": {
+          "status": "reviewed",
+          "finding": "Finite exhaustion before positive and negative parts",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P3": {
+          "status": "reviewed",
+          "finding": "Two truncations of the sign function",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P4": {
+          "status": "reviewed",
+          "finding": "Finite sums zero and one",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P5": {
+          "status": "reviewed",
+          "finding": "Both contributions infinite",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P6": {
+          "status": "reviewed",
+          "finding": "Seven benchmarked panels",
+          "evidence": "simulation-inventory.json"
+        },
+        "P7": {
+          "status": "reviewed",
+          "finding": "Functions and preimages build on Chapter 1",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P8": {
+          "status": "reviewed",
+          "finding": "Signed cancellation differs from convergence under domination",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P9": {
+          "status": "reviewed",
+          "finding": "Specified counting measure and domain",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P10": {
+          "status": "not applicable",
+          "finding": "Partition and sequence parameters",
+          "evidence": "simulation-inventory.json"
+        },
+        "P11": {
+          "status": "not applicable",
+          "finding": "No simulation clock",
+          "evidence": "simulation-inventory.json"
+        },
+        "P12": {
+          "status": "reviewed",
+          "finding": "Exact areas and spike mass",
+          "evidence": "simulation-inventory.json"
+        },
+        "P13": {
+          "status": "reviewed",
+          "finding": "Builds integration from weights to convergence and product measures",
+          "evidence": "batch-pa/CHAPTERS.md"
+        }
+      }
+    },
+    {
+      "unit": "ch03",
+      "criteria": {
+        "P1": {
+          "status": "reviewed",
+          "finding": "Spread of a sum motivates covariance",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P2": {
+          "status": "reviewed",
+          "finding": "Centering before the mixed moment",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P3": {
+          "status": "reviewed",
+          "finding": "Centered two-variable expansion",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P4": {
+          "status": "reviewed",
+          "finding": "Compute the mixed term",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P5": {
+          "status": "reviewed",
+          "finding": "Square integrability and non-Gaussian dependence example",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P6": {
+          "status": "reviewed",
+          "finding": "Die probabilities and Gaussian contours",
+          "evidence": "simulation-inventory.json"
+        },
+        "P7": {
+          "status": "reviewed",
+          "finding": "Chapter 7 walk variance",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P8": {
+          "status": "reviewed",
+          "finding": "Law, covariance and independence distinct",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P9": {
+          "status": "reviewed",
+          "finding": "Explicit variables and centered identity",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P10": {
+          "status": "not applicable",
+          "finding": "Threshold and covariance parameters",
+          "evidence": "simulation-inventory.json"
+        },
+        "P11": {
+          "status": "not applicable",
+          "finding": "No simulation clock",
+          "evidence": "simulation-inventory.json"
+        },
+        "P12": {
+          "status": "reviewed",
+          "finding": "Cell masses and affine contours have explicit model meanings",
+          "evidence": "simulation-inventory.json"
+        },
+        "P13": {
+          "status": "reviewed",
+          "finding": "Connects laws to dependence and Gaussian structure",
+          "evidence": "batch-pa/CHAPTERS.md"
+        }
+      }
+    },
+    {
+      "unit": "ch04",
+      "criteria": {
+        "P1": {
+          "status": "reviewed",
+          "finding": "Escaping mass motivates uniform integrability",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P2": {
+          "status": "reviewed",
+          "finding": "Earlier spike example to tail criterion",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P3": {
+          "status": "reviewed",
+          "finding": "Uniform unit-interval spikes",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P4": {
+          "status": "reviewed",
+          "finding": "Tail expectation identically one for n>K",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P5": {
+          "status": "reviewed",
+          "finding": "Almost-sure convergence alone allows persistent expectation mass",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P6": {
+          "status": "reviewed",
+          "finding": "Dyadic indicators, averages and standardized binomial",
+          "evidence": "simulation-inventory.json"
+        },
+        "P7": {
+          "status": "reviewed",
+          "finding": "Reuses Chapter 2 convergence examples",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P8": {
+          "status": "reviewed",
+          "finding": "Event size versus expectation",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P9": {
+          "status": "reviewed",
+          "finding": "Threshold quantifier and exact tail bound",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P10": {
+          "status": "not applicable",
+          "finding": "Sequence index and sample-size controls",
+          "evidence": "simulation-inventory.json"
+        },
+        "P11": {
+          "status": "not applicable",
+          "finding": "No simulation clock",
+          "evidence": "simulation-inventory.json"
+        },
+        "P12": {
+          "status": "reviewed",
+          "finding": "Empirical average, exact variance and limiting normal curve distinguished",
+          "evidence": "simulation-inventory.json"
+        },
+        "P13": {
+          "status": "reviewed",
+          "finding": "Links convergence distinctions to LLN and CLT",
+          "evidence": "batch-pa/CHAPTERS.md"
+        }
+      }
+    },
+    {
+      "unit": "ch05",
+      "criteria": {
+        "P1": {
+          "status": "reviewed",
+          "finding": "A prediction with incomplete information must preserve observable averages",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P2": {
+          "status": "reviewed",
+          "finding": "Parity cells to arbitrary sigma-algebras",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P3": {
+          "status": "reviewed",
+          "finding": "Fair die conditioned on parity",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P4": {
+          "status": "reviewed",
+          "finding": "Compute both cell values from their integral equations",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P5": {
+          "status": "reviewed",
+          "finding": "Constant on information cells, null cells handled in existing text",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P6": {
+          "status": "reviewed",
+          "finding": "Nested partition weighted-mean plot",
+          "evidence": "simulation-inventory.json"
+        },
+        "P7": {
+          "status": "reviewed",
+          "finding": "Revisits Chapter 1 die partition and prepares Chapter 6",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P8": {
+          "status": "reviewed",
+          "finding": "Matching test-event measures gives the general construction",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P9": {
+          "status": "reviewed",
+          "finding": "Explicit cell weights and moments",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P10": {
+          "status": "not applicable",
+          "finding": "Categorical information levels",
+          "evidence": "simulation-inventory.json"
+        },
+        "P11": {
+          "status": "not applicable",
+          "finding": "No simulation clock",
+          "evidence": "simulation-inventory.json"
+        },
+        "P12": {
+          "status": "reviewed",
+          "finding": "Exact conditional means and overall mean",
+          "evidence": "simulation-inventory.json"
+        },
+        "P13": {
+          "status": "reviewed",
+          "finding": "Connects Radon–Nikodym to information and prediction",
+          "evidence": "batch-pa/CHAPTERS.md"
+        }
+      }
+    },
+    {
+      "unit": "ch06",
+      "criteria": {
+        "P1": {
+          "status": "reviewed",
+          "finding": "Available information motivates the stopping-time requirement",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P2": {
+          "status": "reviewed",
+          "finding": "Walk and predictable increments to sampling",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P3": {
+          "status": "reviewed",
+          "finding": "Two-valued anticipative rule",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P4": {
+          "status": "reviewed",
+          "finding": "Stopped mean equals −1/2",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P5": {
+          "status": "reviewed",
+          "finding": "Bounded horizon alone gives no optional-sampling identity",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P6": {
+          "status": "reviewed",
+          "finding": "Stopped path and enumerated crossing benchmark",
+          "evidence": "simulation-inventory.json"
+        },
+        "P7": {
+          "status": "reviewed",
+          "finding": "Chapter 5 conditioning and Chapter 7 walk model",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P8": {
+          "status": "reviewed",
+          "finding": "Detectable first visit versus anticipative time",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P9": {
+          "status": "reviewed",
+          "finding": "Explicit zero-time threshold event",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P10": {
+          "status": "reviewed",
+          "finding": "Added playback to the walk and its stopped path",
+          "evidence": "batch-pa/playback.log"
+        },
+        "P11": {
+          "status": "reviewed",
+          "finding": "Time 0–12, exact replay and reduced-motion seek",
+          "evidence": "batch-pa/playback.log"
+        },
+        "P12": {
+          "status": "reviewed",
+          "finding": "One seeded path and exact crossing/stopped statistics",
+          "evidence": "simulation-inventory.json"
+        },
+        "P13": {
+          "status": "reviewed",
+          "finding": "From filtrations and fair increments to sampling and upcrossings",
+          "evidence": "batch-pa/CHAPTERS.md"
+        }
+      }
+    },
+    {
+      "unit": "ch07",
+      "criteria": {
+        "P1": {
+          "status": "reviewed",
+          "finding": "Finite-dimensional information misses excursions",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P2": {
+          "status": "reviewed",
+          "finding": "Scalar and joint limits to tightness",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P3": {
+          "status": "reviewed",
+          "finding": "Continuous triangular peaks with pointwise limit zero",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P4": {
+          "status": "reviewed",
+          "finding": "Peak and support give sup distance one",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P5": {
+          "status": "reviewed",
+          "finding": "Uniform path topology requires more than point observations",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P6": {
+          "status": "reviewed",
+          "finding": "Scaled path and exact variance deficit",
+          "evidence": "simulation-inventory.json"
+        },
+        "P7": {
+          "status": "reviewed",
+          "finding": "Chapter 3 covariance and Chapter 8 path-law limit",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P8": {
+          "status": "reviewed",
+          "finding": "Path modulus complements finite-dimensional convergence",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P9": {
+          "status": "reviewed",
+          "finding": "Explicit bump formula on the fixed interval",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P10": {
+          "status": "reviewed",
+          "finding": "Added interpolated walk playback",
+          "evidence": "batch-pa/playback.log"
+        },
+        "P11": {
+          "status": "reviewed",
+          "finding": "Time 0–1, resume, reset, deterministic replay and reduced motion",
+          "evidence": "batch-pa/playback.log"
+        },
+        "P12": {
+          "status": "reviewed",
+          "finding": "Seeded path and theoretical ensemble variance",
+          "evidence": "simulation-inventory.json"
+        },
+        "P13": {
+          "status": "reviewed",
+          "finding": "Connects walk geometry and Gaussian limits to path tightness",
+          "evidence": "batch-pa/CHAPTERS.md"
+        }
+      }
+    },
+    {
+      "unit": "ch08",
+      "criteria": {
+        "P1": {
+          "status": "reviewed",
+          "finding": "Midpoints must preserve the existing grid",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P2": {
+          "status": "reviewed",
+          "finding": "Finite grids to continuous laws and midpoint refinement",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P3": {
+          "status": "reviewed",
+          "finding": "Conditional midpoint given endpoint two",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P4": {
+          "status": "reviewed",
+          "finding": "Add endpoint variance and innovation variance",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P5": {
+          "status": "reviewed",
+          "finding": "Continuity and separability matter for path-law identification",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P6": {
+          "status": "reviewed",
+          "finding": "Dyadic refinement and covariance benchmark",
+          "evidence": "simulation-inventory.json"
+        },
+        "P7": {
+          "status": "reviewed",
+          "finding": "Chapter 1 Borel measurability and Chapter 7 tightness",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P8": {
+          "status": "reviewed",
+          "finding": "Conditional scatter versus unconditional variance",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P9": {
+          "status": "reviewed",
+          "finding": "Conditional normal mean and variance specified",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P10": {
+          "status": "not applicable",
+          "finding": "Grid refinement changes resolution on a fixed interval",
+          "evidence": "simulation-inventory.json"
+        },
+        "P11": {
+          "status": "not applicable",
+          "finding": "No simulation clock",
+          "evidence": "simulation-inventory.json"
+        },
+        "P12": {
+          "status": "reviewed",
+          "finding": "One seeded grid versus exact covariance",
+          "evidence": "simulation-inventory.json"
+        },
+        "P13": {
+          "status": "reviewed",
+          "finding": "Builds from Gaussian laws to Wiener measure and Donsker",
+          "evidence": "batch-pa/CHAPTERS.md"
+        }
+      }
+    },
+    {
+      "unit": "ch09",
+      "criteria": {
+        "P1": {
+          "status": "reviewed",
+          "finding": "Smooth variation comparison motivates the squared scale",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P2": {
+          "status": "reviewed",
+          "finding": "Path regularity to the surviving second-order term",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P3": {
+          "status": "reviewed",
+          "finding": "Smooth path on a compact interval",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P4": {
+          "status": "reviewed",
+          "finding": "Squared sum bounded by mesh times squared derivative bound",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P5": {
+          "status": "reviewed",
+          "finding": "Deterministic partitions for exact Brownian expectation",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P6": {
+          "status": "reviewed",
+          "finding": "Nested seeded skeleton and exact variance benchmark",
+          "evidence": "simulation-inventory.json"
+        },
+        "P7": {
+          "status": "reviewed",
+          "finding": "Chapter 13 Itô formula",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P8": {
+          "status": "reviewed",
+          "finding": "Smooth and Brownian quadratic scales differ",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P9": {
+          "status": "reviewed",
+          "finding": "Explicit derivative bound and sum estimate",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P10": {
+          "status": "reviewed",
+          "finding": "Added accumulated variation playback",
+          "evidence": "batch-pa/playback.log"
+        },
+        "P11": {
+          "status": "reviewed",
+          "finding": "Time 0–1 on quarter grid, same seeded path after reset and reduced-motion seek",
+          "evidence": "batch-pa/playback.log"
+        },
+        "P12": {
+          "status": "reviewed",
+          "finding": "Seeded sums versus exact mean and variance",
+          "evidence": "simulation-inventory.json"
+        },
+        "P13": {
+          "status": "reviewed",
+          "finding": "Connects roughness to the finite second-order scale",
+          "evidence": "batch-pa/CHAPTERS.md"
+        }
+      }
+    },
+    {
+      "unit": "ch10",
+      "criteria": {
+        "P1": {
+          "status": "reviewed",
+          "finding": "Discrete stopping explains how restarting follows from fresh increments",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P2": {
+          "status": "reviewed",
+          "finding": "Deterministic restart to stopping and reflection",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P3": {
+          "status": "reviewed",
+          "finding": "First-hit CDF and discrete event decomposition",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P4": {
+          "status": "reviewed",
+          "finding": "Factorize on each time event before passing to the limit",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P5": {
+          "status": "reviewed",
+          "finding": "A discrete stopping event is measurable at its grid point",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P6": {
+          "status": "reviewed",
+          "finding": "Reflection probability and normal-tail benchmark",
+          "evidence": "simulation-inventory.json"
+        },
+        "P7": {
+          "status": "reviewed",
+          "finding": "Uses Chapter 6 stopping events and prepares occupation/exit arguments",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P8": {
+          "status": "reviewed",
+          "finding": "Restart uses stopping measurability and continuity",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P9": {
+          "status": "reviewed",
+          "finding": "Specified upper approximations and eventwise identity",
+          "evidence": "batch-pa/CHAPTERS.md"
+        },
+        "P10": {
+          "status": "reviewed",
+          "finding": "Added playback for the numerical CDF cursor",
+          "evidence": "batch-pa/playback.log"
+        },
+        "P11": {
+          "status": "reviewed",
+          "finding": "Time 0–4, exact replay of cursor and reduced-motion seek",
+          "evidence": "batch-pa/playback.log"
+        },
+        "P12": {
+          "status": "reviewed",
+          "finding": "Numerically evaluated analytical CDF, no sampled paths",
+          "evidence": "simulation-inventory.json"
+        },
+        "P13": {
+          "status": "reviewed",
+          "finding": "Connects Brownian information to first passage and recurrence",
+          "evidence": "batch-pa/CHAPTERS.md"
+        }
+      }
+    },
+    {
+      "unit": "ch11",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "unit": "ch12",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "unit": "ch13",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "unit": "ch14",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "unit": "ch15",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "unit": "ch16",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "unit": "ch17",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "unit": "ch18",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "unit": "ch19",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "unit": "ch20",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "unit": "ch21",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "unit": "ch22",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "unit": "ch23",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "unit": "ch24",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "unit": "ch25",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "unit": "ch26",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "unit": "ch27",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "unit": "ch28",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "unit": "ch29",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "unit": "ch30",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "unit": "appA",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "unit": "appB",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "unit": "appC",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "unit": "appD",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "unit": "appE",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "unit": "appF",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "unit": "appG",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "unit": "appH",
+      "criteria": {
+        "P1": {
+          "status": "pending"
+        },
+        "P2": {
+          "status": "pending"
+        },
+        "P3": {
+          "status": "pending"
+        },
+        "P4": {
+          "status": "pending"
+        },
+        "P5": {
+          "status": "pending"
+        },
+        "P6": {
+          "status": "pending"
+        },
+        "P7": {
+          "status": "pending"
+        },
+        "P8": {
+          "status": "pending"
+        },
+        "P9": {
+          "status": "pending"
+        },
+        "P10": {
+          "status": "pending"
+        },
+        "P11": {
+          "status": "pending"
+        },
+        "P12": {
+          "status": "pending"
+        },
+        "P13": {
+          "status": "pending"
+        }
+      }
+    }
+  ]
+}

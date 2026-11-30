@@ -1,0 +1,27 @@
+{
+  "next": {
+    "id": "global-review",
+    "depends": [
+      "part1-preview",
+      "part2-preview",
+      "part3-preview",
+      "part4-preview",
+      "part5-preview",
+      "part6-preview",
+      "appA-validate",
+      "appC-validate",
+      "appB-validate",
+      "appD-validate",
+      "appE-validate",
+      "appF-validate",
+      "appG-validate",
+      "appH-validate"
+    ],
+    "status": "pending",
+    "description": "Global statement dependencies, bibliography, notation, accessibility and full regression audit"
+  },
+  "ready": 1,
+  "complete": 159,
+  "total": 162,
+  "blocked": []
+}

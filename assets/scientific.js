@@ -17,3 +17,61 @@ function twiceStandardNormalTail(start) {
     }
     return Math.sqrt(2 / Math.PI) * step * sum / 3;
 }
+
+function bindFigurePlayback(figure, time, draw, {stepsPerTick = 1, interval = 180} = {}) {
+    const play = figure.querySelector('[data-play]');
+    const pauseButton = figure.querySelector('[data-pause]');
+    const reset = figure.querySelector('[data-reset]');
+    const motionNote = figure.querySelector('[data-motion-note]');
+    const motion = matchMedia('(prefers-reduced-motion: reduce)');
+    const min = Number(time.min);
+    const max = Number(time.max);
+    const stride = Number(time.step) * stepsPerTick;
+    let timer = null;
+
+    function updateControls() {
+        play.disabled = timer !== null || motion.matches;
+        pauseButton.disabled = timer === null;
+        motionNote.hidden = !motion.matches;
+    }
+
+    function pause() {
+        LabScheduler.stop(timer);
+        timer = null;
+        updateControls();
+    }
+
+    play.addEventListener('click', () => {
+        if (timer !== null || motion.matches) return;
+        if (Number(time.value) >= max) {
+            time.value = min;
+            draw();
+        }
+        timer = LabScheduler.start(pause, () => {
+            const nextTime = Math.min(max, Number(time.value) + stride);
+            time.value = nextTime;
+            draw();
+            if (nextTime === max) pause();
+        }, interval);
+        updateControls();
+        pauseButton.focus({preventScroll: true});
+    });
+    pauseButton.addEventListener('click', () => {
+        pause();
+        play.focus({preventScroll: true});
+    });
+    reset.addEventListener('click', () => {
+        pause();
+        time.value = min;
+        draw();
+    });
+    time.addEventListener('input', () => {
+        pause();
+        draw();
+    });
+    motion.addEventListener('change', pause);
+    document.addEventListener('visibilitychange', () => {
+        if (document.hidden) pause();
+    });
+    updateControls();
+}
