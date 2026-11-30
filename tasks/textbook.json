@@ -1185,8 +1185,9 @@
         "ch20-validate",
         "ch16-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "See audits/integration-batch3a/ch23-review.md, current manuscript and exact proof-input mappings."
     },
     {
       "id": "ch23-review",
@@ -1194,8 +1195,9 @@
       "depends": [
         "ch23-manuscript"
       ],
-      "status": "pending",
-      "description": "Statement-level adversarial review and source verification"
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "See audits/integration-batch3a/ch23-review.md, current manuscript and exact proof-input mappings."
     },
     {
       "id": "ch23-implement",
@@ -1203,8 +1205,9 @@
       "depends": [
         "ch23-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "See audits/integration-batch3a/REPORT.md, links.log and figure captures."
     },
     {
       "id": "ch23-validate",
@@ -1212,8 +1215,9 @@
       "depends": [
         "ch23-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "See audits/integration-batch3a/ch23-unit.log, audits/integration-batch3a/ch23-routed.json and evidence.json. Hosted and device evidence are separate."
     },
     {
       "id": "ch24-manuscript",
@@ -1223,8 +1227,9 @@
         "ch23-validate",
         "ch21-validate"
       ],
-      "status": "pending",
-      "description": "Write complete original manuscript"
+      "status": "complete",
+      "description": "Write complete original manuscript",
+      "evidence": "See audits/integration-batch3a/ch24-review.md, current manuscript and exact proof-input mappings."
     },
     {
       "id": "ch24-review",
@@ -1232,8 +1237,9 @@
       "depends": [
         "ch24-manuscript"
       ],
-      "status": "pending",
-      "description": "Statement-level adversarial review and source verification"
+      "status": "complete",
+      "description": "Statement-level adversarial review and source verification",
+      "evidence": "See audits/integration-batch3a/ch24-review.md, current manuscript and exact proof-input mappings."
     },
     {
       "id": "ch24-implement",
@@ -1241,8 +1247,9 @@
       "depends": [
         "ch24-review"
       ],
-      "status": "pending",
-      "description": "Implement or preserve approved content and figures"
+      "status": "complete",
+      "description": "Implement or preserve approved content and figures",
+      "evidence": "See audits/integration-batch3a/REPORT.md, links.log and figure captures."
     },
     {
       "id": "ch24-validate",
@@ -1250,8 +1257,9 @@
       "depends": [
         "ch24-implement"
       ],
-      "status": "pending",
-      "description": "Execute unit tests and checkpoint"
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "See audits/integration-batch3a/ch24-unit.log, audits/integration-batch3a/ch24-routed.json and evidence.json. Hosted and device evidence are separate."
     },
     {
       "id": "ch25-manuscript",

@@ -1,0 +1,19 @@
+{
+  "checkpoint": "b270bd7f4f5e6a9313968c8e983e23cef20cc364",
+  "accepted": [
+    "ch23-manuscript",
+    "ch23-review",
+    "ch23-implement",
+    "ch23-validate",
+    "ch24-manuscript",
+    "ch24-review",
+    "ch24-implement",
+    "ch24-validate"
+  ],
+  "previous": 39,
+  "current": 31,
+  "prior_ledger_sha256": "6f7423b1336a3b8d2af9e31e835744a0816b56628a0b66d4db4f1f0829cba140",
+  "ledger_sha256": "d634d8e4fd13766636be816dba79c74514b6225bc5d1db0cda15bc250967c160",
+  "verified_inputs": 16,
+  "verified_artifacts": 28
+}

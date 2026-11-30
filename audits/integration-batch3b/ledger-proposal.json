@@ -1,0 +1,229 @@
+{
+  "ledger": "tasks/textbook.json",
+  "expected_ledger_sha256": "d634d8e4fd13766636be816dba79c74514b6225bc5d1db0cda15bc250967c160",
+  "requires_approval": true,
+  "json_patch": [
+    {
+      "op": "test",
+      "path": "/tasks/117/id",
+      "value": "ch25-manuscript"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/117/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/117/depends",
+      "value": [
+        "infrastructure",
+        "ch14-validate",
+        "ch20-validate"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/117/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/117/evidence",
+      "value": "Chapter 25 G1 checkpoint in audits/integration-batch3b/. See ch25-review.md and the input bindings in evidence.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/118/id",
+      "value": "ch25-review"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/118/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/118/depends",
+      "value": [
+        "ch25-manuscript"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/118/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/118/evidence",
+      "value": "Chapter 25 G2 checkpoint in audits/integration-batch3b/. See ch25-review.md and the input bindings in evidence.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/119/id",
+      "value": "ch25-implement"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/119/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/119/depends",
+      "value": [
+        "ch25-review"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/119/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/119/evidence",
+      "value": "Chapter 25 G3 checkpoint in audits/integration-batch3b/. See REPORT.md and links.log and the input bindings in evidence.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/120/id",
+      "value": "ch25-validate"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/120/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/120/depends",
+      "value": [
+        "ch25-implement"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/120/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/120/evidence",
+      "value": "Chapter 25 G4 checkpoint in audits/integration-batch3b/. See ch25-unit.log and ch25-routed.json and the input bindings in evidence.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/121/id",
+      "value": "ch26-manuscript"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/121/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/121/depends",
+      "value": [
+        "infrastructure",
+        "ch25-validate",
+        "ch22-validate"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/121/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/121/evidence",
+      "value": "Chapter 26 G1 checkpoint in audits/integration-batch3b/. See ch26-review.md and the input bindings in evidence.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/122/id",
+      "value": "ch26-review"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/122/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/122/depends",
+      "value": [
+        "ch26-manuscript"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/122/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/122/evidence",
+      "value": "Chapter 26 G2 checkpoint in audits/integration-batch3b/. See ch26-review.md and the input bindings in evidence.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/123/id",
+      "value": "ch26-implement"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/123/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/123/depends",
+      "value": [
+        "ch26-review"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/123/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/123/evidence",
+      "value": "Chapter 26 G3 checkpoint in audits/integration-batch3b/. See REPORT.md and links.log and the input bindings in evidence.json."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/124/id",
+      "value": "ch26-validate"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/124/status",
+      "value": "pending"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/124/depends",
+      "value": [
+        "ch26-implement"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/124/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/124/evidence",
+      "value": "Chapter 26 G4 checkpoint in audits/integration-batch3b/. See ch26-unit.log and ch26-routed.json and the input bindings in evidence.json."
+    }
+  ],
+  "projected_remaining": 23,
+  "next_after_approval": "part5-preview"
+}

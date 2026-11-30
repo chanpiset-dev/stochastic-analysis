@@ -1,0 +1,229 @@
+{
+  "baseline": "b270bd7f4f5e6a9313968c8e983e23cef20cc364",
+  "test_inputs_sha256": {
+    "build.py": "91fe20f5a66950c23e42a3d649c774287e1760834d7128ebff7242580db81621",
+    "src/manifest.json": "6bc958418d5bf909d7ee263679307befdd23fc5a1401da864acb10c122ee83a8",
+    "src/templates/chapter.html": "0a12c57cd75e099782ad88ae4cf274bb3f29c5aaf9902aed7f123ab54fee9b28",
+    "assets/reader.js": "78027f4451c5cb5ebbd3569b75dcfacfc0e05d2f57463d348cbb0f73d932d6cb",
+    "assets/style.css": "d91966df44690a371ac0ec5ce443a18c92c84a514fba697352aa6dc49aa7832e",
+    "assets/vendor/tex-svg.js": "0383da4c22a61555f3d99877f939f00012d2583381177302987ab04760cdadf3",
+    "assets/scientific.js": "23f29910d2039e931e22b398bc9a743ee5cada5af7c94b9fac4226b7f6561f33",
+    "assets/labs.js": "0701d73df2c47085ad3c0001c6578ba2fa614615d768cc614a211c2b26d243c9",
+    "tests/browser.py": "9624c7da1438f5ccf3b24be2a2664357b5ff6c41f24e2a8869e3768af08b0ed6",
+    "tests/offline_figure.py": "c745b7c9adcf936e9161e14fe45d0972e4460cb4e461c4bbe6c10dde11fff042",
+    "src/chapters/25.html": "8caa6216635a2fe272f25fa3ff55ad8402550374d6f6d446407edcb736c2e380",
+    "assets/chapter25.js": "e5d8ffd9b8893b25aba1a0f289ed18b9bf4097cfbbfa4e00a95fb853c8ad1c66",
+    "tests/chapter25.py": "a27d424832ff2d1376ca3245a50045443f0b340f8b488dee0d17a7d52e04da90",
+    "src/chapters/26.html": "9201803fb44964a39c913a96dc3f9f6a19e1f5589e59743c70dd03f2d0eb36df",
+    "assets/chapter26.js": "38df7b5e50360005920f025155ea252dbf6045a15a1da2ce89a7da38857d323c",
+    "tests/chapter26.py": "cce9adbd4d92ec0fd68d8f7b5ff8382974ed281aa7050196a721d25347bce218"
+  },
+  "ledger_sha256": "d634d8e4fd13766636be816dba79c74514b6225bc5d1db0cda15bc250967c160",
+  "reviews": {
+    "25": {
+      "inherited": "2c645758bd2308c0a880f05ba10b2318f2ec1614f77de6be9a155381d4a7e9f4",
+      "current": "8caa6216635a2fe272f25fa3ff55ad8402550374d6f6d446407edcb736c2e380",
+      "figure": "e5d8ffd9b8893b25aba1a0f289ed18b9bf4097cfbbfa4e00a95fb853c8ad1c66",
+      "review": "audits/post-recovery/adversarial-ch25.md",
+      "review_sha256": "2eb07a7ce1ff82ecbb55fce35c7f1bf3dc458a13538d912e8db368cca6530c5d"
+    },
+    "26": {
+      "inherited": "2c6356071e969a0a8bfbe1d28e64fc34c2dc93483cb5acd45b116a82aa9b3794",
+      "current": "9201803fb44964a39c913a96dc3f9f6a19e1f5589e59743c70dd03f2d0eb36df",
+      "figure": "38df7b5e50360005920f025155ea252dbf6045a15a1da2ce89a7da38857d323c",
+      "review": "audits/post-recovery/adversarial-ch20-ch24-ch26.md",
+      "review_sha256": "8c182a01dd5fbc59553ad50b73b1cb700138e17c63c726830d952f68386028aa"
+    }
+  },
+  "acceptance": [
+    {
+      "id": "ch25-manuscript",
+      "gate": "G1",
+      "criterion": "Write complete original manuscript",
+      "depends": [
+        "infrastructure",
+        "ch14-validate",
+        "ch20-validate"
+      ],
+      "evidence": "Chapter 25 G1 checkpoint in audits/integration-batch3b/. See ch25-review.md and the input bindings in evidence.json."
+    },
+    {
+      "id": "ch25-review",
+      "gate": "G2",
+      "criterion": "Statement-level adversarial review and source verification",
+      "depends": [
+        "ch25-manuscript"
+      ],
+      "evidence": "Chapter 25 G2 checkpoint in audits/integration-batch3b/. See ch25-review.md and the input bindings in evidence.json."
+    },
+    {
+      "id": "ch25-implement",
+      "gate": "G3",
+      "criterion": "Implement or preserve approved content and figures",
+      "depends": [
+        "ch25-review"
+      ],
+      "evidence": "Chapter 25 G3 checkpoint in audits/integration-batch3b/. See REPORT.md and links.log and the input bindings in evidence.json."
+    },
+    {
+      "id": "ch25-validate",
+      "gate": "G4",
+      "criterion": "Execute unit tests and checkpoint",
+      "depends": [
+        "ch25-implement"
+      ],
+      "evidence": "Chapter 25 G4 checkpoint in audits/integration-batch3b/. See ch25-unit.log and ch25-routed.json and the input bindings in evidence.json."
+    },
+    {
+      "id": "ch26-manuscript",
+      "gate": "G1",
+      "criterion": "Write complete original manuscript",
+      "depends": [
+        "infrastructure",
+        "ch25-validate",
+        "ch22-validate"
+      ],
+      "evidence": "Chapter 26 G1 checkpoint in audits/integration-batch3b/. See ch26-review.md and the input bindings in evidence.json."
+    },
+    {
+      "id": "ch26-review",
+      "gate": "G2",
+      "criterion": "Statement-level adversarial review and source verification",
+      "depends": [
+        "ch26-manuscript"
+      ],
+      "evidence": "Chapter 26 G2 checkpoint in audits/integration-batch3b/. See ch26-review.md and the input bindings in evidence.json."
+    },
+    {
+      "id": "ch26-implement",
+      "gate": "G3",
+      "criterion": "Implement or preserve approved content and figures",
+      "depends": [
+        "ch26-review"
+      ],
+      "evidence": "Chapter 26 G3 checkpoint in audits/integration-batch3b/. See REPORT.md and links.log and the input bindings in evidence.json."
+    },
+    {
+      "id": "ch26-validate",
+      "gate": "G4",
+      "criterion": "Execute unit tests and checkpoint",
+      "depends": [
+        "ch26-implement"
+      ],
+      "evidence": "Chapter 26 G4 checkpoint in audits/integration-batch3b/. See ch26-unit.log and ch26-routed.json and the input bindings in evidence.json."
+    }
+  ],
+  "runs": [
+    {
+      "cwd": "/workspace/work/batch3b.dwK4EE",
+      "commands": [
+        [
+          "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+          "-B",
+          "build.py"
+        ],
+        [
+          "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+          "-B",
+          "tests/chapter25.py"
+        ]
+      ],
+      "exit_code": 0,
+      "log": "ch25-unit.log"
+    },
+    {
+      "cwd": "/workspace/work/github-academic-recovery",
+      "commands": [
+        [
+          "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+          "-B",
+          "audits/integration-batch3b/check_routed.py",
+          "/workspace/work/batch3b.dwK4EE",
+          "/workspace/work/github-academic-recovery/audits/integration-batch3b",
+          "25"
+        ]
+      ],
+      "exit_code": 0,
+      "log": "ch25-routed.log"
+    },
+    {
+      "cwd": "/workspace/work/batch3b.dwK4EE",
+      "commands": [
+        [
+          "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+          "-B",
+          "build.py"
+        ],
+        [
+          "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+          "-B",
+          "tests/chapter26.py"
+        ]
+      ],
+      "exit_code": 0,
+      "log": "ch26-unit.log"
+    },
+    {
+      "cwd": "/workspace/work/github-academic-recovery",
+      "commands": [
+        [
+          "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+          "-B",
+          "audits/integration-batch3b/check_routed.py",
+          "/workspace/work/batch3b.dwK4EE",
+          "/workspace/work/github-academic-recovery/audits/integration-batch3b",
+          "26"
+        ]
+      ],
+      "exit_code": 0,
+      "log": "ch26-routed.log"
+    },
+    {
+      "cwd": "/workspace/work/github-academic-recovery",
+      "commands": [
+        [
+          "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+          "-B",
+          "audits/integration-batch3b/check_links.py",
+          "/workspace/work/batch3b.dwK4EE"
+        ]
+      ],
+      "exit_code": 0,
+      "log": "links.log"
+    }
+  ],
+  "artifacts_sha256": {
+    "REPORT.md": "7db181c92cee28920815094b4afe1db030bd76fc629c10d8953c4fc891075259",
+    "batch3a-acceptance.json": "4c2f08fe15642f3593a2d540283d7b4779f7a0da9da126a555c01ca008e0a8db",
+    "ch25-checkpoint.json": "8f20229b9f4563db50724c76f674dd52e0c31a2fb294a4ee6e185ae215bf8ccb",
+    "ch25-extra-1280.png": "1bee6fe972814f0bc1713d3a4aa52f619d098078d052b64b4be8f8a36f6d95b6",
+    "ch25-extra-320.png": "cbea9bea75935b2bb3d2b933409162ffbfb0496a95422005a70bcfa7cbd47af7",
+    "ch25-extra-390.png": "8bdc552d661930be3b2bd1454d57b50721e73b951370a75e076369a0c0fcc398",
+    "ch25-extra-768.png": "82d66d201f7c78d206707f4f5550396258aae0710f3f39d91d3c21a0b4ce8c87",
+    "ch25-fig-1280.png": "cff7a44068caead97ce4611602fbf3fb2efce73aa3cdfd0f22ae64b6446f4225",
+    "ch25-fig-320.png": "8ad8047fd7ce7b1223cd8df52aa344956b2e0f312ac14ee43b37856a42f34421",
+    "ch25-fig-390.png": "15b79c57f6f67c68297e02d135a2de186d5eaf7bdef22d6c13c2d2c077d4dc09",
+    "ch25-fig-768.png": "66756ef23719aebd4ae52997ffdf60a88e7a6ccae5471d995043a3c2e7ac71d5",
+    "ch25-review.md": "36955aad37f4b7101d4da2ad332a343fab14319268366914437a9c6c910be810",
+    "ch25-routed.json": "1a107b2c5fd566448a24b6cee98e0cc3891654e7a89bd1e34bc79c5ba16a75e4",
+    "ch25-routed.log": "a2683579e64127e63317dbd194b5cb2438ecd10f0f06cab39db12ce8f1be2997",
+    "ch25-unit.log": "b7045b064600600eac310ea5f7b68d1285c730d3a15e83c76d2a502a4d91c01b",
+    "ch26-extra-1280.png": "ac2a001c6a677e79b14ef40e69b457ff27f0e142e08a2013b2591a51b2f98c8f",
+    "ch26-extra-320.png": "2491afa7937398cc2fee4b51e3507b5534fc0497f39b2b4885b74419d7108d7d",
+    "ch26-extra-390.png": "72be47e340c67a73b0a734a3b17abe8bb2594f77259d4ae819093c9613cb88df",
+    "ch26-extra-768.png": "14a49deeaa6c2cbedac5ace04b3868f3a02b0620046510a0546835c4145f503d",
+    "ch26-fig-1280.png": "ca7a4fce5c6651f4cc56c6efb29137e21b41a7beb53c31037f4341233c507c92",
+    "ch26-fig-320.png": "f9fa8b9af0c5c0c6af21c5657b6f0d9d384c911ec1b77411a37580032dfdaa4b",
+    "ch26-fig-390.png": "ed22810e7fc06c6c3a352ca34ade6f2366bec2e2bc62767d63595a60051e55b5",
+    "ch26-fig-768.png": "2104cb03890fa43d64af1768b2a0f695c4ac8fbbe071d5da8a898091d3b13701",
+    "ch26-review.md": "760b72d9f9fef16391ea8e373d94ab777521b6a644075a066d97c8777842f2b4",
+    "ch26-routed.json": "55f3454f5a8e5ee1d0b8567eedfb9ad09bd132219d9dec36a8cb15de0c077f33",
+    "ch26-routed.log": "7a91858a4f7daf75e0611092213cbb8a00e17fc9d55db1aaef8078e89b9b8bcd",
+    "ch26-unit.log": "5612ed8dd6196e88e1c551b290ed20418f83c863d493b0d9e91a9d8f7416c0ee",
+    "check_links.py": "ee7e35db2b3a70149701a945c81c35df7875eb305aa465b8cccc43aadb4b46ce",
+    "check_routed.py": "6247329fddad36de20d86c763d889cbb52a91c578645a1b0eb83f9b6acbd4481",
+    "commands.md": "05184916dfbc5bd557bad36938adc9b2e8b36924217ca7cd547d8682ad56a525",
+    "ledger-proposal.json": "9277e49d2b3653261817d6559acb8dffbf7c4c24ad7b062ae0883124856cc372",
+    "links.log": "1dfd1c22a6f696aa4f622ad30e9a208883786c757671f6b5ae48637cebb63b1e"
+  }
+}
