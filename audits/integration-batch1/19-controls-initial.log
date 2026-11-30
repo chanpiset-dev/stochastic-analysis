@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/work/github-academic-recovery/audits/integration-batch1/check_controls.py", line 177, in <module>
+    result = check(page)
+             ^^^^^^^^^^^
+  File "/workspace/work/github-academic-recovery/audits/integration-batch1/check_controls.py", line 103, in check_heat
+    estimate, exact, se = mc_numbers()
+                          ^^^^^^^^^^^^
+  File "/workspace/work/github-academic-recovery/audits/integration-batch1/check_controls.py", line 101, in mc_numbers
+    return list(map(float, re.search(r'estimate ([\d.]+), exact ([\d.]+), SE ([\d.]+)', reading(mc)).groups()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: could not convert string to float: '0.00000.'

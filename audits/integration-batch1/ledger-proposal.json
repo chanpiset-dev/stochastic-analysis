@@ -1,0 +1,48 @@
+{
+  "ledger": "tasks/textbook.json",
+  "requires_approval": true,
+  "expected_ledger_sha256": "231ff790870633b8deea82c814b567abbbf281ab7749c734b5f447f44b024060",
+  "json_patch": [
+    {
+      "op": "test",
+      "path": "/tasks/96/id",
+      "value": "ch19-validate"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/96/status",
+      "value": "pending"
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/96/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/96/evidence",
+      "value": "Chapter 19 G4 evidence at 26ffd365f8fd55650f2e1dea3b88f3783ecc2223 plus the local delta recorded in audits/integration-batch1/evidence.json. See audits/integration-batch1/REPORT.md and the raw test results. Hosted and device evidence is separate."
+    },
+    {
+      "op": "test",
+      "path": "/tasks/128/id",
+      "value": "ch27-validate"
+    },
+    {
+      "op": "test",
+      "path": "/tasks/128/status",
+      "value": "pending"
+    },
+    {
+      "op": "replace",
+      "path": "/tasks/128/status",
+      "value": "complete"
+    },
+    {
+      "op": "add",
+      "path": "/tasks/128/evidence",
+      "value": "Chapter 27 G4 evidence at 26ffd365f8fd55650f2e1dea3b88f3783ecc2223 plus the local delta recorded in audits/integration-batch1/evidence.json. See audits/integration-batch1/REPORT.md and the raw test results. Hosted and device evidence is separate."
+    }
+  ],
+  "first_ready_after_approval": "ch20-manuscript"
+}

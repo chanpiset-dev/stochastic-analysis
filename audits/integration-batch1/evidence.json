@@ -1,0 +1,337 @@
+{
+  "baseline_commit": "26ffd365f8fd55650f2e1dea3b88f3783ecc2223",
+  "verified_remote_commit": "26ffd365f8fd55650f2e1dea3b88f3783ecc2223",
+  "local_application_delta": [
+    "assets/labs.js"
+  ],
+  "ledger_sha256": "231ff790870633b8deea82c814b567abbbf281ab7749c734b5f447f44b024060",
+  "runtime": {
+    "python": "Python 3.12.14",
+    "chromium": "Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)"
+  },
+  "input_sha256": {
+    "assets/labs.js": "0701d73df2c47085ad3c0001c6578ba2fa614615d768cc614a211c2b26d243c9",
+    "assets/chapter27.js": "bb8f64065c9e1eb1d52ba2f19c3edebed729e0a54110273ac585869768d1c6c1",
+    "assets/reader.js": "78027f4451c5cb5ebbd3569b75dcfacfc0e05d2f57463d348cbb0f73d932d6cb",
+    "assets/scientific.js": "23f29910d2039e931e22b398bc9a743ee5cada5af7c94b9fac4226b7f6561f33",
+    "assets/style.css": "d91966df44690a371ac0ec5ce443a18c92c84a514fba697352aa6dc49aa7832e",
+    "build.py": "91fe20f5a66950c23e42a3d649c774287e1760834d7128ebff7242580db81621",
+    "src/manifest.json": "6bc958418d5bf909d7ee263679307befdd23fc5a1401da864acb10c122ee83a8",
+    "src/templates/chapter.html": "0a12c57cd75e099782ad88ae4cf274bb3f29c5aaf9902aed7f123ab54fee9b28",
+    "src/chapters/19.html": "be83b32cadd91efe5330f6ef3647ae668eb4f13153904544ae2ad86c1ab76916",
+    "src/chapters/27.html": "811087fddff6dffd29775197eff65f0f39f254ea9b404ceec0c9461a93b0e160",
+    "tests/browser.py": "9624c7da1438f5ccf3b24be2a2664357b5ff6c41f24e2a8869e3768af08b0ed6",
+    "tests/generated.py": "6a8c5c80b0f37437c43040983389c1b5b5e05be0accb008782d18dbeaffc41a3",
+    "tests/chapter27.py": "719851fc724298a23bf593e552959cd6db6ca2c3de38b9af824e740175cede05",
+    "tests/numerical_test.js": "7b306bb0c43457b93e0f5dd7882c5b2913aae94368d406024d9ae18f1b2cc69b",
+    "audits/integration-batch1/check_controls.py": "f2561d3028bcd562886e09a7999217eea567d017207516806bc5ef31f4213749"
+  },
+  "archived_runs": {
+    "development": {
+      "metadata": "audits/post-recovery/development.json",
+      "log_hash_matches": true,
+      "archived_input_differences_from_commit": {
+        "academic-audit/update_batch1.py": "549801cced02b46706638b8d12d2f2920ce4dc60e70de988baae469b0352401d",
+        "academic-audit/update_unit_progress.py": "9f648f4f6f5e2ae023965ad27a956c83a7cdcc50e671571c5111cc5c42ce52ba"
+      }
+    },
+    "cross-references": {
+      "metadata": "audits/post-recovery/cross-references.json",
+      "log_hash_matches": true,
+      "archived_input_differences_from_commit": {
+        "academic-audit/update_batch1.py": "549801cced02b46706638b8d12d2f2920ce4dc60e70de988baae469b0352401d",
+        "academic-audit/update_unit_progress.py": "9f648f4f6f5e2ae023965ad27a956c83a7cdcc50e671571c5111cc5c42ce52ba"
+      }
+    },
+    "reader": {
+      "metadata": "audits/post-recovery/reader.json",
+      "log_hash_matches": true,
+      "archived_input_differences_from_commit": {
+        "academic-audit/update_batch1.py": "549801cced02b46706638b8d12d2f2920ce4dc60e70de988baae469b0352401d",
+        "academic-audit/update_unit_progress.py": "9f648f4f6f5e2ae023965ad27a956c83a7cdcc50e671571c5111cc5c42ce52ba"
+      }
+    },
+    "figure-layout": {
+      "metadata": "audits/post-recovery/figure-layout.json",
+      "log_hash_matches": true,
+      "archived_input_differences_from_commit": {}
+    }
+  },
+  "tasks": {
+    "ch19-validate": {
+      "official_row": {
+        "id": "ch19-validate",
+        "unit": "19",
+        "depends": [
+          "ch19-implement"
+        ],
+        "status": "pending",
+        "description": "Execute unit tests and checkpoint"
+      },
+      "transitive_dependencies_complete": [
+        "appA-implement",
+        "appA-manuscript",
+        "appA-review",
+        "appA-validate",
+        "appB-implement",
+        "appB-manuscript",
+        "appB-review",
+        "appB-validate",
+        "appC-implement",
+        "appC-manuscript",
+        "appC-review",
+        "appC-validate",
+        "appD-implement",
+        "appD-manuscript",
+        "appD-review",
+        "appD-validate",
+        "ch01-implement",
+        "ch01-manuscript",
+        "ch01-review",
+        "ch01-validate",
+        "ch02-implement",
+        "ch02-manuscript",
+        "ch02-review",
+        "ch02-validate",
+        "ch03-implement",
+        "ch03-manuscript",
+        "ch03-review",
+        "ch03-validate",
+        "ch04-implement",
+        "ch04-manuscript",
+        "ch04-review",
+        "ch04-validate",
+        "ch05-implement",
+        "ch05-manuscript",
+        "ch05-review",
+        "ch05-validate",
+        "ch06-implement",
+        "ch06-manuscript",
+        "ch06-review",
+        "ch06-validate",
+        "ch07-implement",
+        "ch07-manuscript",
+        "ch07-review",
+        "ch07-validate",
+        "ch08-implement",
+        "ch08-manuscript",
+        "ch08-review",
+        "ch08-validate",
+        "ch09-implement",
+        "ch09-manuscript",
+        "ch09-review",
+        "ch09-validate",
+        "ch10-implement",
+        "ch10-manuscript",
+        "ch10-review",
+        "ch10-validate",
+        "ch11-implement",
+        "ch11-manuscript",
+        "ch11-review",
+        "ch11-validate",
+        "ch12-implement",
+        "ch12-manuscript",
+        "ch12-review",
+        "ch12-validate",
+        "ch13-implement",
+        "ch13-manuscript",
+        "ch13-review",
+        "ch13-validate",
+        "ch14-implement",
+        "ch14-manuscript",
+        "ch14-review",
+        "ch14-validate",
+        "ch18-implement",
+        "ch18-manuscript",
+        "ch18-review",
+        "ch18-validate",
+        "ch19-implement",
+        "ch19-manuscript",
+        "ch19-review",
+        "infrastructure"
+      ],
+      "recommended_status": "complete after approval",
+      "release_evidence_open": [
+        "hosted CI and preview",
+        "physical devices"
+      ],
+      "review": "audits/post-recovery/verification-ch19-appF-appH.md"
+    },
+    "ch27-validate": {
+      "official_row": {
+        "id": "ch27-validate",
+        "unit": "27",
+        "depends": [
+          "ch27-implement"
+        ],
+        "status": "pending",
+        "description": "Execute unit tests and checkpoint"
+      },
+      "transitive_dependencies_complete": [
+        "appA-implement",
+        "appA-manuscript",
+        "appA-review",
+        "appA-validate",
+        "appB-implement",
+        "appB-manuscript",
+        "appB-review",
+        "appB-validate",
+        "appC-implement",
+        "appC-manuscript",
+        "appC-review",
+        "appC-validate",
+        "ch01-implement",
+        "ch01-manuscript",
+        "ch01-review",
+        "ch01-validate",
+        "ch02-implement",
+        "ch02-manuscript",
+        "ch02-review",
+        "ch02-validate",
+        "ch03-implement",
+        "ch03-manuscript",
+        "ch03-review",
+        "ch03-validate",
+        "ch04-implement",
+        "ch04-manuscript",
+        "ch04-review",
+        "ch04-validate",
+        "ch05-implement",
+        "ch05-manuscript",
+        "ch05-review",
+        "ch05-validate",
+        "ch06-implement",
+        "ch06-manuscript",
+        "ch06-review",
+        "ch06-validate",
+        "ch07-implement",
+        "ch07-manuscript",
+        "ch07-review",
+        "ch07-validate",
+        "ch08-implement",
+        "ch08-manuscript",
+        "ch08-review",
+        "ch08-validate",
+        "ch09-implement",
+        "ch09-manuscript",
+        "ch09-review",
+        "ch09-validate",
+        "ch10-implement",
+        "ch10-manuscript",
+        "ch10-review",
+        "ch10-validate",
+        "ch11-implement",
+        "ch11-manuscript",
+        "ch11-review",
+        "ch11-validate",
+        "ch12-implement",
+        "ch12-manuscript",
+        "ch12-review",
+        "ch12-validate",
+        "ch13-implement",
+        "ch13-manuscript",
+        "ch13-review",
+        "ch13-validate",
+        "ch14-implement",
+        "ch14-manuscript",
+        "ch14-review",
+        "ch14-validate",
+        "ch15-implement",
+        "ch15-manuscript",
+        "ch15-review",
+        "ch15-validate",
+        "ch17-implement",
+        "ch17-manuscript",
+        "ch17-review",
+        "ch17-validate",
+        "ch27-implement",
+        "ch27-manuscript",
+        "ch27-review",
+        "infrastructure"
+      ],
+      "recommended_status": "complete after approval",
+      "release_evidence_open": [
+        "hosted CI and preview",
+        "physical devices"
+      ],
+      "review": "audits/post-recovery/adversarial-ch27-ch30.md"
+    }
+  },
+  "fresh_commands": [
+    {
+      "cwd": "/workspace/work/integration-batch1-run.jCpz8A",
+      "argv": [
+        "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+        "-B",
+        "build.py"
+      ],
+      "exit_code": 0,
+      "log": "build.log"
+    },
+    {
+      "cwd": "/workspace/work/integration-batch1-run.jCpz8A",
+      "argv": [
+        "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+        "-B",
+        "tests/generated.py"
+      ],
+      "exit_code": 0,
+      "log": "19-generated.log"
+    },
+    {
+      "cwd": "/workspace/work/github-academic-recovery",
+      "argv": [
+        "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+        "-B",
+        "/workspace/work/github-academic-recovery/audits/integration-batch1/check_controls.py",
+        "/workspace/work/integration-batch1-run.jCpz8A",
+        "/workspace/work/github-academic-recovery/audits/integration-batch1",
+        "19"
+      ],
+      "exit_code": 0,
+      "log": "19-controls.log",
+      "executed_harness_sha256": "5e24d1523ef94f57a934f6e64f9c29ff89f266ad058005385a524e7bbc521b1a",
+      "harness_delta_after_run": "Added only the Chapter 27 screenshot branch."
+    },
+    {
+      "cwd": "/workspace/work/github-academic-recovery",
+      "argv": [
+        "/workspace/scratch/stochastic-analysis-tools/venv/bin/python",
+        "-B",
+        "/workspace/work/github-academic-recovery/audits/integration-batch1/check_controls.py",
+        "/workspace/work/integration-batch1-run.jCpz8A",
+        "/workspace/work/github-academic-recovery/audits/integration-batch1",
+        "27"
+      ],
+      "exit_code": 0,
+      "log": "27-controls.log"
+    }
+  ],
+  "earlier_runs": [
+    "19-controls-initial.log records a test-only parsing error (exit 1).",
+    "27-controls-initial.log records the preliminary check before figure captures (exit 0)."
+  ],
+  "evidence_artifact_sha256": {
+    "19-controls-initial.log": "56f78188a9ad1a574eb639d5f598b4d0b8d12259e373c230999eace3828613b7",
+    "19-controls.json": "eab60a49655990dba83f95702f8bb0cfb471cc330745e5d42157d70a39b06528",
+    "19-controls.log": "94b0d5f300d6d93396ccd9e861b33f49930d865ddd9ada84f665cadfced83d1a",
+    "19-generated-results.json": "1050a740d8da0ac5b812a77c291b4b4362ac959268c11eae51f30ca2f58f54d2",
+    "19-generated.log": "5895807b219d9204f0bb4ec4db6c84e15f4a75b8d571a47c9bf201d6f3289502",
+    "19-particle-1280.png": "136e3aac5296c091ac79d06475ba8f0fce58ea23b97611679e7037bc6b935cea",
+    "19-particle-320.png": "ba6dda3396b880f3a624ba791d53b60d5a5d565aaf2c5c4b4fe100c03cfcbc23",
+    "19-particle-390.png": "148624fcabf552d6a8283de14544dd6f619420a436f074c2832df957e92ed866",
+    "19-particle-768.png": "b389dc9d5f645b3a4134e10318b844616a09d9bce64f8569a6c94d828aab28bb",
+    "27-controls-initial.log": "f0a500fd3eda1868d1e7a42f87a27c123ed2a53b9492a721462878f92c84ad08",
+    "27-controls.json": "132387fd98d466f3d87843c024f5a1cd05e8b54e5a2ccb3ae89a34cafed3c04c",
+    "27-controls.log": "f0a500fd3eda1868d1e7a42f87a27c123ed2a53b9492a721462878f92c84ad08",
+    "27-discount-1280.png": "40e21bc2b38932314c40bcb5589cbc4c9a6441496cf2840521a329db798869a2",
+    "27-discount-320.png": "068b35183db5c725c16891143d6c52c331d96b229464e9566bbafcef6748facc",
+    "27-discount-390.png": "62907fefa7875dcb85d6dc9860d1424ab97def854b5ac108aa7079917b5c1f89",
+    "27-discount-768.png": "a80ca8f8d05a617aab8b446efb6edbf30c3bb61086eb2bf52a5664ed548fd3ab",
+    "REPORT.md": "f184067586a23aa39322b3133023989899590446070d3d1435a8d9d374783213",
+    "build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "check_controls.py": "f2561d3028bcd562886e09a7999217eea567d017207516806bc5ef31f4213749",
+    "hosted-evidence.json": "f3041fd40e13e2825ef88dcbd7c8e3026af86908b917be5bda3c2812c024d420",
+    "ledger-proposal.json": "a1b48dee6b643526a3bfe64c63945a7858902c0e02724ce0e18cfcc03667106f"
+  }
+}

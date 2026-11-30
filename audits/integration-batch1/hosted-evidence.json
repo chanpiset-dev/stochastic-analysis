@@ -1,0 +1,9 @@
+{
+  "repository": "chanpiset-dev/stochastic-analysis",
+  "commit_sha": "26ffd365f8fd55650f2e1dea3b88f3783ecc2223",
+  "read_only_results": {
+    "github_fetch_commit_workflow_runs": {"workflow_runs": []},
+    "github_get_commit_combined_status": {"statuses": []}
+  },
+  "limitations": "The workflow connector queries pull-request runs on its first page. Empty connector results establish no positive CI evidence. This batch did not arrange a hosted preview or a physical-device session. Part 4 and Part 6 preview statuses remain untouched."
+}
