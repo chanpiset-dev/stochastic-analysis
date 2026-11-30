@@ -238,3 +238,7 @@ The Appendix G and H closures are accepted, and global-review is the only counte
 ## Global Batch B checkpoint
 
 Chapters 11–20 completed targeted global review. The coverage matrix and validation evidence are in audits/global-review/. The next authorized scope is Global Batch C, beginning with Chapter 21. The official global-review task is pending.
+
+## Global Batch C checkpoint
+
+Chapters 21–30 completed the targeted academic and technical review. The evidence and coverage matrix are in audits/global-review/. The official task global-review is pending. The next authorized batch begins at Appendix A.

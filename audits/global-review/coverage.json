@@ -1353,35 +1353,52 @@
       "unit": "ch26",
       "batch": "C",
       "source": "src/chapters/26.html",
-      "source_sha256": "4c60fe5e956cf0ec125521000bd0c972d79fc92bda6a70195ac8fb9a3ec4740a",
+      "source_sha256": "0e797a9ef8c86299925f40c36baff100006a71af8d0748437f8109682f3e6495",
       "areas": {
         "F1": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "corrected and validated",
+          "evidence": "batch-c/ACADEMIC.md",
+          "detail": "Rechecked proof scope and mathematical amendments against the accepted baseline statement review."
         },
         "F2": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "corrected and validated",
+          "evidence": "batch-c/ACADEMIC.md",
+          "detail": "Read actual chapter and refined selected exposition."
         },
         "F3": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "corrected and validated",
+          "evidence": [
+            "batch-c/ACADEMIC.md",
+            "batch-c/reader.log"
+          ],
+          "detail": "Checked local domains, symbols and in-book dependencies. Cross-unit consistency remains for Batch E."
         },
         "F4": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "corrected and validated",
+          "evidence": "batch-c/ACADEMIC.md",
+          "detail": "Clarified a transition, proof step or scope. Retained examples."
         },
         "F5": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-c/ch26.log",
+            "batch-c/FIGURES.md",
+            "batch-c/prior-evidence.json"
+          ],
+          "detail": "Benchmark and figure review. No automatic playback applies to these deterministic manual controls."
         },
         "F6": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "newly reviewed",
+          "evidence": "batch-c/reader.log",
+          "detail": "Live reader, keyboard and MathJax checks at four Chromium widths. Physical-device checks remain open."
         },
         "F7": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-c/SOURCES.md",
+            "batch-c/prior-evidence.json"
+          ],
+          "detail": "Essential in-book inputs and accepted evidence reconciled. Full regression pending in Batch E."
         }
       }
     },
@@ -1389,35 +1406,52 @@
       "unit": "ch27",
       "batch": "C",
       "source": "src/chapters/27.html",
-      "source_sha256": "811087fddff6dffd29775197eff65f0f39f254ea9b404ceec0c9461a93b0e160",
+      "source_sha256": "44faf2e11e49e88b3a0f9e3697bc1fc6c9ba10b093e69347ffbf0566f6a63977",
       "areas": {
         "F1": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "verified using existing source-matched evidence",
+          "evidence": "batch-c/ACADEMIC.md",
+          "detail": "Rechecked proof scope and mathematical amendments against the accepted baseline statement review."
         },
         "F2": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "corrected and validated",
+          "evidence": "batch-c/ACADEMIC.md",
+          "detail": "Read actual chapter and refined selected exposition."
         },
         "F3": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-c/ACADEMIC.md",
+            "batch-c/reader.log"
+          ],
+          "detail": "Checked local domains, symbols and in-book dependencies. Cross-unit consistency remains for Batch E."
         },
         "F4": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "corrected and validated",
+          "evidence": "batch-c/ACADEMIC.md",
+          "detail": "Clarified a transition, proof step or scope. Retained examples."
         },
         "F5": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-c/ch27.log",
+            "batch-c/FIGURES.md",
+            "batch-c/prior-evidence.json"
+          ],
+          "detail": "Benchmark and figure review. No automatic playback applies to these deterministic manual controls."
         },
         "F6": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "newly reviewed",
+          "evidence": "batch-c/reader.log",
+          "detail": "Live reader, keyboard and MathJax checks at four Chromium widths. Physical-device checks remain open."
         },
         "F7": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-c/SOURCES.md",
+            "batch-c/prior-evidence.json"
+          ],
+          "detail": "Essential in-book inputs and accepted evidence reconciled. Full regression pending in Batch E."
         }
       }
     },
@@ -1425,35 +1459,52 @@
       "unit": "ch28",
       "batch": "C",
       "source": "src/chapters/28.html",
-      "source_sha256": "86ad3033a00726e04729d0a9a05072c1148e0f428f9eae55dad344224ff18073",
+      "source_sha256": "b3dbd409b53adc45f723c182e1fd4fdc276490bb74f850cc834a936d632283b5",
       "areas": {
         "F1": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "corrected and validated",
+          "evidence": "batch-c/ACADEMIC.md",
+          "detail": "Rechecked proof scope and mathematical amendments against the accepted baseline statement review."
         },
         "F2": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "corrected and validated",
+          "evidence": "batch-c/ACADEMIC.md",
+          "detail": "Read actual chapter and refined selected exposition."
         },
         "F3": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "corrected and validated",
+          "evidence": [
+            "batch-c/ACADEMIC.md",
+            "batch-c/reader.log"
+          ],
+          "detail": "Checked local domains, symbols and in-book dependencies. Cross-unit consistency remains for Batch E."
         },
         "F4": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "corrected and validated",
+          "evidence": "batch-c/ACADEMIC.md",
+          "detail": "Clarified a transition, proof step or scope. Retained examples."
         },
         "F5": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-c/ch28.log",
+            "batch-c/FIGURES.md",
+            "batch-c/prior-evidence.json"
+          ],
+          "detail": "Benchmark and figure review. No automatic playback applies to these deterministic manual controls."
         },
         "F6": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "newly reviewed",
+          "evidence": "batch-c/reader.log",
+          "detail": "Live reader, keyboard and MathJax checks at four Chromium widths. Physical-device checks remain open."
         },
         "F7": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-c/SOURCES.md",
+            "batch-c/prior-evidence.json"
+          ],
+          "detail": "Essential in-book inputs and accepted evidence reconciled. Full regression pending in Batch E."
         }
       }
     },
@@ -1461,35 +1512,52 @@
       "unit": "ch29",
       "batch": "C",
       "source": "src/chapters/29.html",
-      "source_sha256": "9c4d6be2375c0601dad88aec2848c76f4a1b2de79d806d415fd7438cecd04d70",
+      "source_sha256": "ed9cf295404f15114b8d8d8ca8b41d8138762ec53a63b9f4c9c129379c70e389",
       "areas": {
         "F1": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "corrected and validated",
+          "evidence": "batch-c/ACADEMIC.md",
+          "detail": "Rechecked proof scope and mathematical amendments against the accepted baseline statement review."
         },
         "F2": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "corrected and validated",
+          "evidence": "batch-c/ACADEMIC.md",
+          "detail": "Read actual chapter and refined selected exposition."
         },
         "F3": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "corrected and validated",
+          "evidence": [
+            "batch-c/ACADEMIC.md",
+            "batch-c/reader.log"
+          ],
+          "detail": "Checked local domains, symbols and in-book dependencies. Cross-unit consistency remains for Batch E."
         },
         "F4": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "corrected and validated",
+          "evidence": "batch-c/ACADEMIC.md",
+          "detail": "Clarified a transition, proof step or scope. Retained examples."
         },
         "F5": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-c/ch29.log",
+            "batch-c/FIGURES.md",
+            "batch-c/prior-evidence.json"
+          ],
+          "detail": "Benchmark and figure review. No automatic playback applies to these deterministic manual controls."
         },
         "F6": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "newly reviewed",
+          "evidence": "batch-c/reader.log",
+          "detail": "Live reader, keyboard and MathJax checks at four Chromium widths. Physical-device checks remain open."
         },
         "F7": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-c/SOURCES.md",
+            "batch-c/prior-evidence.json"
+          ],
+          "detail": "Essential in-book inputs and accepted evidence reconciled. Full regression pending in Batch E."
         }
       }
     },
@@ -1497,35 +1565,52 @@
       "unit": "ch30",
       "batch": "C",
       "source": "src/chapters/30.html",
-      "source_sha256": "4ff44b82a5de6f68f7e6ecd9fa64f60ced8bb32af81bff25e0a89a84b9f9cb10",
+      "source_sha256": "4c861509e7b4fe97f041452e116ab6f08c030a2283d0a8ef0d04a203838cbfa2",
       "areas": {
         "F1": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "corrected and validated",
+          "evidence": "batch-c/ACADEMIC.md",
+          "detail": "Rechecked proof scope and mathematical amendments against the accepted baseline statement review."
         },
         "F2": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "corrected and validated",
+          "evidence": "batch-c/ACADEMIC.md",
+          "detail": "Read actual chapter and refined selected exposition."
         },
         "F3": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "corrected and validated",
+          "evidence": [
+            "batch-c/ACADEMIC.md",
+            "batch-c/reader.log"
+          ],
+          "detail": "Checked local domains, symbols and in-book dependencies. Cross-unit consistency remains for Batch E."
         },
         "F4": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "corrected and validated",
+          "evidence": "batch-c/ACADEMIC.md",
+          "detail": "Clarified a transition, proof step or scope. Retained examples."
         },
         "F5": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-c/ch30.log",
+            "batch-c/FIGURES.md",
+            "batch-c/prior-evidence.json"
+          ],
+          "detail": "Benchmark and figure review. No automatic playback applies to these deterministic manual controls."
         },
         "F6": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "newly reviewed",
+          "evidence": "batch-c/reader.log",
+          "detail": "Live reader, keyboard and MathJax checks at four Chromium widths. Physical-device checks remain open."
         },
         "F7": {
-          "status": "pending",
-          "detail": "Global Batch C"
+          "status": "newly reviewed",
+          "evidence": [
+            "batch-c/SOURCES.md",
+            "batch-c/prior-evidence.json"
+          ],
+          "detail": "Essential in-book inputs and accepted evidence reconciled. Full regression pending in Batch E."
         }
       }
     },

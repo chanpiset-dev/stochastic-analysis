@@ -28,3 +28,19 @@ Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
 {'chapter': 26, 'width': 390, 'chromium': '156.0.8078.79', 'formulas': 60, 'opened_with_keyboard': 4, 'sliders': 2, 'browser_errors': [], 'raw_tex': []}
 {'chapter': 26, 'width': 320, 'chromium': '156.0.8078.79', 'formulas': 60, 'opened_with_keyboard': 4, 'sliders': 2, 'browser_errors': [], 'raw_tex': []}
 {'chapter': 27, 'width': 1280, 'chromium': '156.0.8078.79', 'formulas': 81, 'opened_with_keyboard': 3, 'sliders': 2, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 27, 'width': 768, 'chromium': '156.0.8078.79', 'formulas': 81, 'opened_with_keyboard': 3, 'sliders': 2, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 27, 'width': 390, 'chromium': '156.0.8078.79', 'formulas': 81, 'opened_with_keyboard': 3, 'sliders': 2, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 27, 'width': 320, 'chromium': '156.0.8078.79', 'formulas': 81, 'opened_with_keyboard': 3, 'sliders': 2, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 28, 'width': 1280, 'chromium': '156.0.8078.79', 'formulas': 62, 'opened_with_keyboard': 2, 'sliders': 1, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 28, 'width': 768, 'chromium': '156.0.8078.79', 'formulas': 62, 'opened_with_keyboard': 2, 'sliders': 1, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 28, 'width': 390, 'chromium': '156.0.8078.79', 'formulas': 62, 'opened_with_keyboard': 2, 'sliders': 1, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 28, 'width': 320, 'chromium': '156.0.8078.79', 'formulas': 62, 'opened_with_keyboard': 2, 'sliders': 1, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 29, 'width': 1280, 'chromium': '156.0.8078.79', 'formulas': 77, 'opened_with_keyboard': 3, 'sliders': 1, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 29, 'width': 768, 'chromium': '156.0.8078.79', 'formulas': 77, 'opened_with_keyboard': 3, 'sliders': 1, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 29, 'width': 390, 'chromium': '156.0.8078.79', 'formulas': 77, 'opened_with_keyboard': 3, 'sliders': 1, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 29, 'width': 320, 'chromium': '156.0.8078.79', 'formulas': 77, 'opened_with_keyboard': 3, 'sliders': 1, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 30, 'width': 1280, 'chromium': '156.0.8078.79', 'formulas': 43, 'opened_with_keyboard': 2, 'sliders': 1, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 30, 'width': 768, 'chromium': '156.0.8078.79', 'formulas': 43, 'opened_with_keyboard': 2, 'sliders': 1, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 30, 'width': 390, 'chromium': '156.0.8078.79', 'formulas': 43, 'opened_with_keyboard': 2, 'sliders': 1, 'browser_errors': [], 'raw_tex': []}
+{'chapter': 30, 'width': 320, 'chromium': '156.0.8078.79', 'formulas': 43, 'opened_with_keyboard': 2, 'sliders': 1, 'browser_errors': [], 'raw_tex': []}
+Exit code: 0

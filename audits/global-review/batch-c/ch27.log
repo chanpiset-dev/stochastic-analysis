@@ -1,0 +1,6 @@
+Stage /workspace/work/global-c.xJKmOt
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
++ python -B tests/chapter27.py
+Chapter 27 exact discount identity and keyboard checks passed at four widths
+Exit code: 0
