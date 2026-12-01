@@ -1,0 +1,84 @@
+{"figure": "ch06-walk", "width": 1280, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch06-walk", "width": 768, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch06-walk", "width": 390, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch06-walk", "width": 320, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch07-scaling", "width": 1280, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch07-scaling", "width": 768, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch07-scaling", "width": 390, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch07-scaling", "width": 320, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch09-variation", "width": 1280, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch09-variation", "width": 768, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch09-variation", "width": 390, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch09-variation", "width": 320, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch10-first-passage", "width": 1280, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch10-first-passage", "width": 768, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch10-first-passage", "width": 390, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "ch10-first-passage", "width": 320, "keyboard": true, "automatic": true, "paused": true, "resumed": true, "reset": true, "single_tick": true, "replay": true, "end": true, "reduced_motion": true, "errors": []}
+{"figure": "#ch11-occupation", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch11-occupation", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch11-occupation", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch11-occupation", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch12-integral", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch12-integral", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch12-integral", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch12-integral", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch13-correction", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch13-correction", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch13-correction", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch13-correction", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch14-synchronous", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch14-synchronous", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch14-synchronous", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch14-synchronous", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch15-ou", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch15-ou", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch15-ou", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch15-ou", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch17-drift", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch17-drift", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch17-drift", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch17-drift", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"kernel\"]", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"kernel\"]", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"kernel\"]", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"kernel\"]", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"particles\"]", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"particles\"]", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"particles\"]", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"particles\"]", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"smooth\"]", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"smooth\"]", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"smooth\"]", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"smooth\"]", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"mc\"]", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"mc\"]", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"mc\"]", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"mc\"]", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch20-fig-duality", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch20-fig-duality", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch20-fig-duality", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch20-fig-duality", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch23-fig", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch23-fig", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch23-fig", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch23-fig", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch26-extra", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch26-extra", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch26-extra", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch26-extra", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch27-discount", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch27-discount", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch27-discount", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch27-discount", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch29-fig", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch29-fig", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch29-fig", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch29-fig", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "d-mode", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "d-mode", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "d-mode", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "d-mode", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+Chapter 20: {'width': 1280, 'expanded_math': 191, 'keyboard_sliders': 5, 'playback': True, 'browser': '158.0.8127.0', 'errors': []}
+Chapter 20: {'width': 768, 'expanded_math': 191, 'keyboard_sliders': 5, 'playback': True, 'browser': '158.0.8127.0', 'errors': []}
+Chapter 20: {'width': 390, 'expanded_math': 191, 'keyboard_sliders': 5, 'playback': True, 'browser': '158.0.8127.0', 'errors': []}
+Chapter 20: {'width': 320, 'expanded_math': 191, 'keyboard_sliders': 5, 'playback': True, 'browser': '158.0.8127.0', 'errors': []}

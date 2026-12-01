@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "id": 15445870177,
+      "name": "final-hosted-ci",
+      "size_in_bytes": 2560,
+      "url": "https://api.github.com/repos/chanpiset-dev/stochastic-analysis-preview/actions/artifacts/15445870177",
+      "archive_download_url": "https://api.github.com/repos/chanpiset-dev/stochastic-analysis-preview/actions/artifacts/15445870177/zip",
+      "expired": false,
+      "created_at": "2026-12-01T02:14:48Z",
+      "expires_at": "2027-03-01T02:07:51Z",
+      "updated_at": "2026-12-01T02:14:48Z",
+      "digest": "sha256:0b087a1f0cea5b49d9d7d764a315b6880e76fd9c86bc85d7fbb6de8afe379d21",
+      "workflow_run": {
+        "id": 46558705041,
+        "repository_id": 1475542412,
+        "head_repository_id": 1475542412,
+        "head_branch": "main",
+        "head_sha": "044d4e9f2f4657220c077f43e36d140bd57a6161"
+      }
+    },
+    {
+      "id": 15445531417,
+      "name": "final-hosted-browser",
+      "size_in_bytes": 737,
+      "url": "https://api.github.com/repos/chanpiset-dev/stochastic-analysis-preview/actions/artifacts/15445531417",
+      "archive_download_url": "https://api.github.com/repos/chanpiset-dev/stochastic-analysis-preview/actions/artifacts/15445531417/zip",
+      "expired": false,
+      "created_at": "2026-12-01T02:15:56Z",
+      "expires_at": "2027-03-01T02:07:51Z",
+      "updated_at": "2026-12-01T02:15:56Z",
+      "digest": "sha256:0fe06f027daade96afabcf192f967716e973683157364747faeccd000afc806b",
+      "workflow_run": {
+        "id": 46558705041,
+        "repository_id": 1475542412,
+        "head_repository_id": 1475542412,
+        "head_branch": "main",
+        "head_sha": "044d4e9f2f4657220c077f43e36d140bd57a6161"
+      }
+    },
+    {
+      "id": 15444502728,
+      "name": "github-pages",
+      "size_in_bytes": 1062178,
+      "url": "https://api.github.com/repos/chanpiset-dev/stochastic-analysis-preview/actions/artifacts/15444502728",
+      "archive_download_url": "https://api.github.com/repos/chanpiset-dev/stochastic-analysis-preview/actions/artifacts/15444502728/zip",
+      "expired": false,
+      "created_at": "2026-12-01T02:14:50Z",
+      "expires_at": "2026-12-02T02:14:49Z",
+      "updated_at": "2026-12-01T02:14:50Z",
+      "digest": "sha256:ba69934156cf80d94d9e59bb1b3bcd9fb1a2f27ba7a165ab30303e9b5cbc57d3",
+      "workflow_run": {
+        "id": 46558705041,
+        "repository_id": 1475542412,
+        "head_repository_id": 1475542412,
+        "head_branch": "main",
+        "head_sha": "044d4e9f2f4657220c077f43e36d140bd57a6161"
+      }
+    }
+  ]
+}

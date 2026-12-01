@@ -1,0 +1,46 @@
+name: Verify deployed complete textbook
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/verify-final-preview.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  public-browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        suite: [reader, playback]
+    env:
+      PREVIEW_URL: https://chanpiset-dev.github.io/stochastic-analysis-preview
+      DEPLOYED_SOURCE: ceea3740e70d42234d5e388079ef778a21e8ddf4
+    steps:
+      - name: Checkout pinned validation harness
+        uses: actions/checkout@v4
+        with:
+          repository: chanpiset-dev/stochastic-analysis
+          ref: 29c8d46ab3d447bcafe17cee8d55d0dd7f864a9f
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install validation dependencies
+        run: |
+          python -m pip install beautifulsoup4 playwright
+          python -m playwright install --with-deps chromium
+      - name: Check the public preview
+        shell: bash
+        run: |
+          git rev-parse HEAD
+          python -B -u audits/final-preview/hosted.py "$PREVIEW_URL" "$DEPLOYED_SOURCE" "${{ matrix.suite }}" |& tee "hosted-${{ matrix.suite }}.log"
+      - name: Save public browser evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: final-public-${{ matrix.suite }}
+          path: |
+            final-hosted/
+            hosted-${{ matrix.suite }}.log

@@ -1,0 +1,14 @@
+{
+  "next": {
+    "id": "author-review",
+    "depends": [
+      "final-preview"
+    ],
+    "status": "pending",
+    "description": "Stop for final author publication review; never merge"
+  },
+  "ready": 1,
+  "complete": 161,
+  "total": 162,
+  "blocked": []
+}

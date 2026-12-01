@@ -1,0 +1,34 @@
+[
+  {
+    "width": 1280,
+    "expanded_math": 191,
+    "keyboard_sliders": 5,
+    "playback": true,
+    "browser": "158.0.8127.0",
+    "errors": []
+  },
+  {
+    "width": 768,
+    "expanded_math": 191,
+    "keyboard_sliders": 5,
+    "playback": true,
+    "browser": "158.0.8127.0",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "expanded_math": 191,
+    "keyboard_sliders": 5,
+    "playback": true,
+    "browser": "158.0.8127.0",
+    "errors": []
+  },
+  {
+    "width": 320,
+    "expanded_math": 191,
+    "keyboard_sliders": 5,
+    "playback": true,
+    "browser": "158.0.8127.0",
+    "errors": []
+  }
+]

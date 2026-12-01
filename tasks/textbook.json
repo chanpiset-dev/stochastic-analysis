@@ -1745,8 +1745,9 @@
       "depends": [
         "global-review"
       ],
-      "status": "pending",
-      "description": "Full textbook technical integration and verified preview"
+      "status": "complete",
+      "description": "Full textbook technical integration and verified preview",
+      "evidence": "Complete 38-unit GitHub Pages preview on source ceea3740e70d42234d5e388079ef778a21e8ddf4. Unchanged integration gate and Pages deployment passed in https://github.com/chanpiset-dev/stochastic-analysis-preview/actions/runs/46558705041. Follow-up public verification passed 152 reader and 84 playback cases in https://github.com/chanpiset-dev/stochastic-analysis-preview/actions/runs/46559982660. The Pages artifact matched all 84 reviewed files. Evidence and author guide are in audits/final-preview/. Physical-device and author approval remain separate."
     },
     {
       "id": "author-review",
