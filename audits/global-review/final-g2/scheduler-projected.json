@@ -1,0 +1,14 @@
+{
+  "next": {
+    "id": "final-preview",
+    "depends": [
+      "global-review"
+    ],
+    "status": "pending",
+    "description": "Full textbook technical integration and verified preview"
+  },
+  "ready": 1,
+  "complete": 160,
+  "total": 162,
+  "blocked": []
+}

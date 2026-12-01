@@ -1,0 +1,7 @@
+Python 3.12.14
+Isolated build and ledger-stage tree: /tmp/stochastic-final-g2.1uwuBA
+Command: python -B -u build.py
+Command: python -B -u scripts/quality_gate.py --batch textbook --stage development --structure-only
+Structure checks passed; mathematical review remains separate.
+PARTIAL CHECK ONLY
+Exit code: 0

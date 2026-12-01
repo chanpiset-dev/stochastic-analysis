@@ -1,0 +1,4 @@
+Command: python -B audits/global-review/final-g2/check_proposal.py
+14 prerequisite records, 146 tested inputs, and 17 proposal evidence hashes verified.
+The proposal is unapplied and the ledger remains pending.
+Exit code: 0

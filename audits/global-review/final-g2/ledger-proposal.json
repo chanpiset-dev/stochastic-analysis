@@ -1,0 +1,126 @@
+{
+  "repository": "chanpiset-dev/stochastic-analysis",
+  "branch": "recovery/academic-audit",
+  "status": "proposed; unapplied",
+  "preconditions": {
+    "base_acceptance_commit": "d61e8019d0c1659cc8f0f31f8acc117371a33a69",
+    "checkpoint": "The recovery-branch commit introducing this exact proposal or a descendant with matching source, evidence and ledger guards.",
+    "path": "tasks/textbook.json",
+    "sha256": "5013ae3179bb665c5383625ba2048c3dd2ecc31429cdb7c65da2ec6ec4cc22d2",
+    "task": "global-review",
+    "current_status": "pending",
+    "current_evidence": null,
+    "requires_separate_approval": true,
+    "prerequisites_in_ledger_order": [
+      {
+        "id": "part1-preview",
+        "status": "complete",
+        "evidence_sha256": "9156d3c0f0ed0b061223ad6952b2f99434a8827bff22de61e45cd4d48bcc281f"
+      },
+      {
+        "id": "part2-preview",
+        "status": "complete",
+        "evidence_sha256": "7db4d153e2f7583ddbdfdefeff2464857caf9b758331e6832607ce58836b14ae"
+      },
+      {
+        "id": "part3-preview",
+        "status": "complete",
+        "evidence_sha256": "62bed367d40b1ac00d0484fbc53b0e239438a7b24283c6cdc6f159f1d1f1edf7"
+      },
+      {
+        "id": "part4-preview",
+        "status": "complete",
+        "evidence_sha256": "18dd2d7c65a3daf2fc36448ca9172e45cb128ea1d80bb12c2b704919a1542712"
+      },
+      {
+        "id": "part5-preview",
+        "status": "complete",
+        "evidence_sha256": "f8c67a63758c7d99e4456893e1cfce626190d8a600d61a64aec9f6ca5f64cc9a"
+      },
+      {
+        "id": "part6-preview",
+        "status": "complete",
+        "evidence_sha256": "8888f74f56bb64202d986d49fba6e2efb72d4b62c22901827cdbb91a0725d0e5"
+      },
+      {
+        "id": "appA-validate",
+        "status": "complete",
+        "evidence_sha256": "704a25710616f763d4a6373d0eb7d6992d3fc7196d3ec7a441cd875cff5e2dd4"
+      },
+      {
+        "id": "appC-validate",
+        "status": "complete",
+        "evidence_sha256": "cb22287ac79935f659574946e01dd2f703732f0381bd2a47436e2d43a4df702f"
+      },
+      {
+        "id": "appB-validate",
+        "status": "complete",
+        "evidence_sha256": "99d8a27fa957d7dd92dca59fbee4254670bc13899ac3602fc7da9738b872209f"
+      },
+      {
+        "id": "appD-validate",
+        "status": "complete",
+        "evidence_sha256": "d4bd60fd4b45579026de74939d6ee0f768df41af8aa19002cce06f34cfbac2dd"
+      },
+      {
+        "id": "appE-validate",
+        "status": "complete",
+        "evidence_sha256": "f5202d6ed48603312592d9cc3096c79520000a6ae5ebb0dca5b049031d6961e6"
+      },
+      {
+        "id": "appF-validate",
+        "status": "complete",
+        "evidence_sha256": "48557211f4745debc0cd46bad66e6a623cf1ec02fa07b4166fb9950151f6ac88"
+      },
+      {
+        "id": "appG-validate",
+        "status": "complete",
+        "evidence_sha256": "024a0edea87a9e9067c69e71df2b6217533f789ad69a2736064f70005486d449"
+      },
+      {
+        "id": "appH-validate",
+        "status": "complete",
+        "evidence_sha256": "bedd6b71a870daf0138befba39b74de7007610a92a52494dbf39d627eea395aa"
+      }
+    ]
+  },
+  "tested_source": {
+    "passing_gate_checkpoint": "69b493ba30a9c6d6502ae82ebd2e2dd560810ee5",
+    "tested_input_manifest": "audits/global-review/batch-e/source-bindings.json",
+    "source_ledger_sha256": "7a5edd0a20a110a1d2eef1a846ef3cba0e4260872e7b0e66a7b59cb01cd60e76",
+    "quality_gates_sha256": "17926f3a26078cb1b69c12fc2cc56805c1d761389cbe0560f300846301bfe632",
+    "identical_tested_inputs": 146,
+    "identical_rebuilt_reader_artifacts": 45
+  },
+  "evidence_sha256": {
+    "audits/global-review/final-g2/DISPOSITIONS.md": "cbbb18fe3ce0a78e5cf8612fb0df6d58d725b007901b2678ca2a1a2ccb96d671",
+    "audits/global-review/final-g2/TAO-LOCATORS.md": "0b27cc35754c95507c8476aa9130bc039c2aab497d9ca712ae9d7d0865673c97",
+    "audits/global-review/final-g2/SOURCE-VERIFICATION.md": "2c5fbf3e871254e146efd02038e8448840f76b81a985cc8a825ca268a258ff52",
+    "audits/global-review/final-g2/REPORT.md": "257924a45d2c74103394cfa1ac8a65be8571ca5e1c3221017c1907779944c565",
+    "audits/global-review/final-g2/build.log": "abae8f82725c2d08bc573b754aaaa48da22d3250369b5b7e91bcf2b4386b0c13",
+    "audits/global-review/final-g2/structure.log": "3f700c26aa88284554020b9779d420e271de61413b2dd014809e2fdb91f750b7",
+    "audits/global-review/final-g2/structure.json": "5c4f7845cde614bdb27c535dc5627259d152409e828d5ebde26a2ae7fe4428a8",
+    "audits/global-review/final-g2/scheduler-current.json": "83345b4dba8b741a4736aefaf161e4bd66336c387cb900aa61d1bf94f413ec2a",
+    "audits/global-review/final-g2/scheduler-projected.json": "9b1a20708a9f9ae7038f0ff77f392a60a2ad969b08297989c4e77042efa55f55",
+    "audits/global-review/acceptance/DYNKIN.md": "9d22c1dd0e17c5b5232abfa5aff7f68b7d622236c4d20d6d0052042bd2272779",
+    "audits/global-review/acceptance/hashes.json": "ec640c6511374bb9df0784d0c4f7ea9084db5128ca8294519189988924e13886",
+    "audits/global-review/batch-e/source-bindings.json": "d1cd35b5049ab8928055b835486c9f233d66abc626e9d74c7dbeac01f5d0cd8f",
+    "audits/global-review/batch-e/evidence-hashes.json": "cd9d76ab5984a12bb950c163d2e46a2fe8b5345d3a5b951ba03ad2126d689ae2",
+    "audits/global-review/batch-e/development.log": "3bf0aaf9230c142541345bfb84555276f2c4ac7cfe33b0e86c9130b8026cfcd2",
+    "audits/global-review/batch-e/pe-generated-timeout.log": "e3ec4d70e58609fe39691bfff3f17f68b69ab0148cb7429421536db148dacecc",
+    "audits/global-review/batch-e/all-chapters-results.json": "54bda67a164e3e38cffffb5f3922cafa5313c3bc232f4fafce12263d973f839e",
+    "audits/global-review/batch-e/playback.json": "6b01f5675e88ed82dd9d76a20e1390fd96aa3fc88258a1d5e1cdd283ad718c2a"
+  },
+  "proposed_change": {
+    "id": "global-review",
+    "status": "complete",
+    "evidence": "Final G2 mapping dispositions in audits/global-review/final-g2/DISPOSITIONS.md and TAO-LOCATORS.md. Source-bound Batch E full development gate passed with 31 numerical benchmarks and 152 browser cases, plus 84 supplemental playback cases. Final hosted and physical-device evidence remain separate."
+  },
+  "rationale": "Separate adversarial proof review and named verified proof dependencies are retained. Each contextual mapping in the scoped register has a verified active citation or an explicit historical retirement. Passing development evidence is source-matched.",
+  "remaining_limitations": [
+    "The retired historical Tao PDF fingerprint was not reauthenticated.",
+    "The preserved Chapter 19 startup timeout has no established root cause.",
+    "Final hosted browser and physical-device results remain open. Local viewport evidence is emulation."
+  ],
+  "expected_next_scheduled_task": "final-preview"
+}

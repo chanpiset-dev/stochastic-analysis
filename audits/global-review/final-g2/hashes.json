@@ -1,0 +1,17 @@
+{
+  "audits/global-review/final-g2/DISPOSITIONS.md": "cbbb18fe3ce0a78e5cf8612fb0df6d58d725b007901b2678ca2a1a2ccb96d671",
+  "audits/global-review/final-g2/REPORT.md": "257924a45d2c74103394cfa1ac8a65be8571ca5e1c3221017c1907779944c565",
+  "audits/global-review/final-g2/SOURCE-VERIFICATION.md": "2c5fbf3e871254e146efd02038e8448840f76b81a985cc8a825ca268a258ff52",
+  "audits/global-review/final-g2/TAO-LOCATORS.md": "0b27cc35754c95507c8476aa9130bc039c2aab497d9ca712ae9d7d0865673c97",
+  "audits/global-review/final-g2/build.log": "abae8f82725c2d08bc573b754aaaa48da22d3250369b5b7e91bcf2b4386b0c13",
+  "audits/global-review/final-g2/check_proposal.py": "1cc01040b9ba229141f939b02f2982baf5dbfeddb8dd34f20f01a02a7172166d",
+  "audits/global-review/final-g2/ledger-proposal.json": "e37faa6a922a1e9ce8c4bc8dd223ab32d34360892dd7d74175cff07341f490f8",
+  "audits/global-review/final-g2/proposal-check.log": "191cc73d309459f86c7504b708e389b3d7c6530a5c86be8bb73e4688917bd8a0",
+  "audits/global-review/final-g2/scheduler-current.json": "83345b4dba8b741a4736aefaf161e4bd66336c387cb900aa61d1bf94f413ec2a",
+  "audits/global-review/final-g2/scheduler-projected.json": "9b1a20708a9f9ae7038f0ff77f392a60a2ad969b08297989c4e77042efa55f55",
+  "audits/global-review/final-g2/structure.json": "5c4f7845cde614bdb27c535dc5627259d152409e828d5ebde26a2ae7fe4428a8",
+  "audits/global-review/final-g2/structure.log": "3f700c26aa88284554020b9779d420e271de61413b2dd014809e2fdb91f750b7",
+  "audits/global-review/final-g2/verification.log": "f5ff748f9ec8b2626380980d7f0ec5885e27241c4066316557fd0dfdbaf35d8e",
+  "SOURCE_LEDGER.md": "7a5edd0a20a110a1d2eef1a846ef3cba0e4260872e7b0e66a7b59cb01cd60e76",
+  "audits/global-review/RESUME.md": "63908d8544fdbeed2338934cc7f9e4fd21fb4739a7c65f4451a0f20a4f799eab"
+}

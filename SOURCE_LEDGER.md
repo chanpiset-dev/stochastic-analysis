@@ -2,29 +2,29 @@
 
 ## Chapter 1 — Measure theory
 
-Inspected the author-supplied PDF of Terence Tao, *An Introduction to Measure Theory*, preliminary version of AMS GSM 126. SHA-256: `64498329b65eea0145b3dec77ace89bc9f34df82ed4f35dd7c467125c2a3dfec`. Locators below use printed pages. The textbook proofs are independently written.
+Terence Tao, *An Introduction to Measure Theory*, [author-hosted preliminary version](https://terrytao.wordpress.com/wp-content/uploads/2012/12/gsm-126-tao5-measure-book.pdf), AMS GSM 126. The citations support contextual comparison. The proofs are in-book derivations. The [locator record](audits/global-review/final-g2/TAO-LOCATORS.md) identifies newly verified and retired exact references and preserves the historical PDF fingerprint.
 
 | Chapter result | Tao locator | Correspondence |
 |---|---|---|
-| 1.1 | Def. 1.4.12, p. 85, proof of Lem. 1.2.13, p. 33 | Independently proved countable set identities underlying the closure discussion. |
-| 1.2 | Def. 1.4.14 and Ex. 1.4.13, p. 86 | Same generation by intersection. |
-| 1.3 | Def. 1.4.16 and Ex. 1.4.14, p. 87 | Euclidean Borel generators. Our countable rational half-open box formulation is proved explicitly. |
-| 1.4 | Exs. 1.4.20 and 1.4.23(i), pp. 91, 93 | Standard measure properties. |
-| 1.5 | Ex. 1.4.23(ii–iii), p. 93, Ex. 1.2.11, p. 37 | Abstract continuity and Euclidean companion. Decreasing continuity requires finite initial measure. |
-| 1.6 | Def. 1.7.1, p. 180, proof of Thm. 1.7.8, pp. 185–187 | Related cover construction. Our covering-cost proposition separates the outer-measure axioms from the premeasure application. |
-| 1.7 | Def. 1.7.2, Ex. 1.7.1 and Thm. 1.7.3, pp. 181–183, Rem. 1.7.5, p. 184 | Same splitting criterion and complete extension. |
-| 1.8 | Def. 1.7.7 and Thm. 1.7.8, pp. 185–187, Ex. 1.7.7, p. 187 | Tao starts from a Boolean algebra. Our countably covering ring extension and finite-cover uniqueness are established independently. |
-| 1.9 | Lem. 1.7.14, p. 200 | Related monotone-class theorem for a Boolean algebra. Our pi–lambda statement and proof are separate. |
-| 1.10 | Lems. 1.2.6 and 1.2.9, pp. 25, 28, Ex. 1.7.5, p. 185 | Euclidean volume and premeasure counterpart. Our half-open grid and compact approximation proof is independent. |
-| 1.11 | Ex. 1.2.23, p. 42, Thm. 1.7.8, p. 185 | Related characterization of completed Lebesgue measure and general extension input. Chapter 1 constructs the Borel restriction first. |
-| 1.12 | Def. 1.4.31 and Ex. 1.4.26, p. 94 | Completion and its sandwich description. |
-| 1.13 | Prop. 1.2.18, pp. 44–45 | Same rational-translation nonmeasurability argument. |
-| 1.14 | Def. 1.4.32 and Ex. 1.4.29, p. 95 | Measurable-function definition and generator criterion. |
-| 1.15 | Ex. 1.4.29, pp. 95–96 | Algebraic operations and countable limit closure, with our explicit extended-real convention. |
-| 1.16 | Ex. 1.4.30, p. 96 | Finite partition case of the atomic-space characterization. |
-| 1.17 | Lem. 1.3.9, pp. 57–60, Ex. 1.4.29, pp. 95–96 | Simple approximation and abstract extension. Our explicit capped dyadic sequence is independently derived. |
-| 1.18 | Ex. 1.4.38, p. 103, §2.3, p. 232 | Same pushforward formula in the change-of-variables exercise. §2.3 supplies probability context. |
-| 1.19 | Ex. 1.4.27, p. 94, and Ex. 1.7.2, p. 181 | Completion and outer-measure compatibility. Our proof identifies the box-ring construction using Borel envelopes. |
+| 1.1 | §§1.2 and 1.4 | Independently proved countable set identities underlying the closure discussion. |
+| 1.2 | §1.4 | Same generation by intersection. |
+| 1.3 | §1.4 | Euclidean Borel generators. Our countable rational half-open box formulation is proved explicitly. |
+| 1.4 | §1.4 | Standard measure properties. |
+| 1.5 | §§1.2 and 1.4 | Abstract continuity and Euclidean companion. Decreasing continuity requires finite initial measure. |
+| 1.6 | §1.7 | Related cover construction. Our covering-cost proposition separates the outer-measure axioms from the premeasure application. |
+| 1.7 | §1.7 | Same splitting criterion and complete extension. |
+| 1.8 | §1.7, Theorem 1.7.8 (Boolean-algebra extension) | Tao starts from a Boolean algebra. Our countably covering ring extension and finite-cover uniqueness are established independently. |
+| 1.9 | §1.7, Lemma 1.7.14, printed p. 200 (Boolean-algebra monotone class) | Related monotone-class theorem for a Boolean algebra. Our pi–lambda statement and proof are separate. |
+| 1.10 | §§1.2 and 1.7 | Euclidean volume and premeasure counterpart. Our half-open grid and compact approximation proof is independent. |
+| 1.11 | §§1.2 and 1.7 | Related characterization of completed Lebesgue measure and general extension input. Chapter 1 constructs the Borel restriction first. |
+| 1.12 | §1.4 | Completion and its sandwich description. |
+| 1.13 | §1.2, Proposition 1.2.18 (Vitali construction) | Same rational-translation nonmeasurability argument. |
+| 1.14 | §1.4 | Measurable-function definition and generator criterion. |
+| 1.15 | §1.4 | Algebraic operations and countable limit closure, with our explicit extended-real convention. |
+| 1.16 | §1.4 | Finite partition case of the atomic-space characterization. |
+| 1.17 | §§1.3 and 1.4 | Simple approximation and abstract extension. Our explicit capped dyadic sequence is independently derived. |
+| 1.18 | §1.4, Exercise 1.4.38, printed p. 103; §2.3 for probability context | Same pushforward formula in the change-of-variables exercise. §2.3 supplies probability context. |
+| 1.19 | §§1.4 and 1.7 | Completion and outer-measure compatibility. Our proof identifies the box-ring construction using Borel envelopes. |
 
 ## Appendix A — Real analysis
 
@@ -50,17 +50,17 @@ Source inspected: Jiří Lebl, *Basic Analysis I: Introduction to Real Analysis*
 
 ## Chapter 2 — Lebesgue integration
 
-The locators refer to the same inspected Tao preliminary PDF and use printed pages.
+These contextual locators refer to the Tao preliminary version identified in Chapter 1. Any page numbers refer to printed pages.
 
 | Chapter results | Tao locator | Correspondence |
 |---|---|---|
-| 2.1–2.3 | Lem. 1.3.4, pp. 51–52. Def. 1.4.35, p. 98, Ex. 1.4.34, p. 99, Def. 1.4.37, p. 100 | Same common refinement and supremum construction. Chapter 2 uses only finite-valued simple minorants. |
-| 2.4–2.6 | Thm. 1.4.44, p. 107, and Cor. 1.4.47, p. 110 | Monotone convergence and Fatou. Nonnegative additivity and countable summation follow here from monotone convergence. |
-| 2.7–2.9 | Def. 1.4.39, p. 104, and Thm. 1.4.49, p. 111 | Absolute integrability and dominated convergence. The manuscript explicitly handles measurable representatives in a possibly incomplete space. |
-| 2.10 | Ex. 1.3.17, p. 66 | Riemann comparison, here proved using measurable step bounds and completeness. |
-| 2.11–2.13 | Ex. 1.7.18, p. 194, Prop. 1.7.11, pp. 197–198, Thm. 1.7.15, pp. 200–201, Cor. 1.7.19, p. 203 | Product sigma-algebra and Tonelli on the product sigma-algebra before completion. The manuscript constructs product measure directly by section integration. |
-| 2.14 | Thm. 1.7.21, pp. 204–205; Ex. 1.7.23, p. 205 | Signed Fubini and the need for absolute integrability. Chapter 2 states the product-measurable case and proves the counting-measure counterexample independently. |
-| 2.15 | Ex. 1.4.38(ii), p. 103 | Change of measure by pushforward. The independently written proof treats the nonnegative case and the integrability equivalence. |
+| 2.1–2.3 | §§1.3 and 1.4 | Same common refinement and supremum construction. Chapter 2 uses only finite-valued simple minorants. |
+| 2.4–2.6 | §1.4, including Corollary 1.4.47, printed p. 110 (Fatou) | Monotone convergence and Fatou. Nonnegative additivity and countable summation follow here from monotone convergence. |
+| 2.7–2.9 | §1.4, including Theorem 1.4.49, printed p. 111 (dominated convergence) | Absolute integrability and dominated convergence. The manuscript explicitly handles measurable representatives in a possibly incomplete space. |
+| 2.10 | §1.3 | Riemann comparison, here proved using measurable step bounds and completeness. |
+| 2.11–2.13 | §1.7, including Proposition 1.7.11 and Theorem 1.7.15 | Product sigma-algebra and Tonelli on the product sigma-algebra before completion. The manuscript constructs product measure directly by section integration. |
+| 2.14 | §1.7, including Theorem 1.7.21, printed pp. 204–205 (complete-space Fubini) | Signed Fubini and the need for absolute integrability. Chapter 2 states the product-measurable case and proves the counting-measure counterexample independently. |
+| 2.15 | §1.4, Exercise 1.4.38(ii), printed p. 103 | Change of measure by pushforward. The independently written proof treats the nonnegative case and the integrability equivalence. |
 
 ## Appendix B — Functional analysis
 
@@ -68,7 +68,7 @@ Cross-checked against mathlib source pinned to revision 02a839bc624a28155c9f37ed
 
 | Results | Inspected source locator | Scope |
 |---|---|---|
-| B.1–B.4 | [MeanInequalities.lean](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/MeasureTheory/Integral/MeanInequalities.lean#L202) \`lintegral_mul_le_Lp_mul_Lq\` and \`lintegral_Lp_add_le\`. [Complete.lean](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/MeasureTheory/Function/LpSpace/Complete.lean#L387) \`Lp.instCompleteSpace\`. Tao preliminary PDF, pp. 69–70, also describes the quotient and the real-norm completeness question at exponent one. | Verified finite Hölder and Minkowski counterparts and completeness. The appendix directly proves real-valued results and also treats the endpoint inequalities separately. |
+| B.1–B.4 | [MeanInequalities.lean](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/MeasureTheory/Integral/MeanInequalities.lean#L202) \`lintegral_mul_le_Lp_mul_Lq\` and \`lintegral_Lp_add_le\`. [Complete.lean](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/MeasureTheory/Function/LpSpace/Complete.lean#L387) \`Lp.instCompleteSpace\`. Tao preliminary version, §1.3, provides contextual reading on the Lebesgue integral and integrable functions. | Verified finite Hölder and Minkowski counterparts and completeness. The appendix directly proves real-valued results and also treats the endpoint inequalities separately. |
 | B.5–B.7 | [Projection/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean#L164) \`starProjection_inner_eq_zero\` and \`starProjection_minimal\`. | Verified orthogonality and minimum distance. Bilinear identities are derived independently. |
 | B.8 | [Dual.lean](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Analysis/InnerProductSpace/Dual.lean#L133) \`InnerProductSpace.toDual\`. | Verified Fréchet–Riesz as an isometric representation. Our real-valued specialization proceeds directly from projection onto the kernel. |
 
@@ -84,17 +84,17 @@ Cross-checked against mathlib source pinned to revision 02a839bc624a28155c9f37ed
 
 | Results | Inspected source locator | Correspondence |
 |---|---|---|
-| 3.1–3.3 | Tao preliminary PDF, Def. 2.3.1, p. 232, Ex. 1.4.38, p. 103, Thm. 1.7.9 and CDF discussion, pp. 188–192 | Probability, pushforward integration and Lebesgue–Stieltjes construction. Chapter 3 constructs probability laws directly with a generalized inverse. |
-| 3.4–3.6 | Tao preliminary PDF, Ex. 1.4.36(vi), p. 100 | Markov's inequality; Chebyshev follows by applying it to the squared deviation. Covariance algebra is derived independently. |
-| 3.7–3.9 | [mathlib `IndepSets.indep`](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Independence/Basic.lean#L487); Tao preliminary PDF, Prop. 1.7.11 and Thm. 1.7.21 | Generator extension and factorization context. The finite-family proof uses successive lambda-system extensions. |
+| 3.1–3.3 | §§1.4, 1.7 and 2.3, including Exercise 1.4.38 and Theorem 1.7.9 | Probability, pushforward integration and Lebesgue–Stieltjes construction. Chapter 3 constructs probability laws directly with a generalized inverse. |
+| 3.4–3.6 | §1.4, abstract integration and the integral bound | Markov's inequality; Chebyshev follows by applying it to the squared deviation. Covariance algebra is derived independently. |
+| 3.7–3.9 | [mathlib `IndepSets.indep`](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Independence/Basic.lean#L487); Tao preliminary version, §1.7, Proposition 1.7.11 and Theorem 1.7.21 (product integration context) | Generator extension and factorization context. The finite-family proof uses successive lambda-system extensions. |
 | 3.10–3.12 | [mathlib `stdGaussian_map`, `multivariateGaussian` and `covarianceBilin_multivariateGaussian`](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Distributions/Gaussian/Multivariate.lean#L125) | Verified orthogonal invariance, Gaussian construction and covariance expressions, including positive semidefinite matrices. The manuscript proves uniqueness by comparing Gram factors. |
 
 ## Chapter 4 — Modes of convergence
 
 | Results | Inspected source locator | Correspondence |
 |---|---|---|
-| 4.1–4.4 | Tao preliminary PDF, §1.5, pp. 114–131, Ex. 1.5.19, p. 131, Ex. 1.4.44, p. 109 | Convergence modes, CDF criterion and Borel–Cantelli summability. The independent-events converse and subsequence argument are proved in the manuscript. |
-| 4.5–4.6 | Tao preliminary PDF, Def. 1.5.11, p. 126, and Thm. 1.5.13, p. 128 | Uniform integrability and mean convergence; Chapter 4 specializes to probability spaces. |
+| 4.1–4.4 | §§1.4 and 1.5, including Exercise 1.4.44 (summability direction) | Convergence modes, CDF criterion and Borel–Cantelli summability. The independent-events converse and subsequence argument are proved in the manuscript. |
+| 4.5–4.6 | §1.5, Definition 1.5.11 and Theorem 1.5.13, printed pp. 126 and 128 | Uniform integrability and mean convergence; Chapter 4 specializes to probability spaces. |
 | 4.7–4.8 | [mathlib \`strong_law_ae_real\`](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/StrongLaw.lean#L598) | The inspected law assumes pairwise independence and identical distributions. The chapter proves the mutual independence case using the maximal bound, truncation and summation by parts. |
 | 4.9–4.11 | [mathlib \`tendstoInDistribution_inv_sqrt_mul_sum\`](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/CentralLimitTheorem.lean#L89), [normal characteristic function](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/Distributions/Gaussian/Real.lean#L483) | Verified the centered unit-variance CLT and Gaussian characteristic function. The manuscript directly proves the tight-subsequence and uniqueness steps it uses. |
 
@@ -137,7 +137,7 @@ The inspected declarations below are pinned to mathlib revision 02a839bc624a2815
 
 | Results | Inspected source locator | Correspondence |
 |---|---|---|
-| 8.1–8.2 | [mathlib Gaussian projective family](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/BrownianMotion/GaussianProjectiveFamily.lean#L145) and Tao preliminary PDF, Thm. 2.4.3, pp. 237–240 | The covariance kernel and inner-regular cylinder extension match. The chapter proves the real-coordinate specialization. |
+| 8.1–8.2 | [mathlib Gaussian projective family](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/BrownianMotion/GaussianProjectiveFamily.lean#L145); Tao preliminary version, §2.4, Theorem 2.4.3 (inner-regular finite-coordinate extension) | The covariance kernel and inner-regular cylinder extension match. The chapter proves the real-coordinate specialization. |
 | 8.3–8.4 | [mathlib Brownian laws and covariance](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Probability/BrownianMotion/Basic.lean#L104) and the related moment condition recorded for Chapter 7 | Gaussian increment laws and covariance. The continuity and path measurability arguments are developed in the chapter. |
 | 8.5–8.7 | Original derivations from centered Gaussian covariance, uniform compactness and the finite-dimensional limits from Chapter 7 | Exact dyadic refinement, bridge independence and convergence of the interpolated symmetric walks. |
 
@@ -195,14 +195,14 @@ The isometry, Itô formula and stopped moment input are documented in Chapters 1
 | 19.1, 19.10–19.11 | Pinned mathlib [integral_gaussian](https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/Mathlib/Analysis/SpecialFunctions/Gaussian/GaussianIntegral.lean#L210) at parameter 1, and the heat normalization and approximation in Appendix D | Gaussian integral checked. The PDE identity, distributional initial value and derivative estimates are proved directly. |
 | 19.2–19.9 | Gaussian covariance and Brownian increments verified in Chapters 3 and 8, and product and generator identities proved in Chapters 13 and 18 | Independent verification of the kernel semigroup, initial convergence, scaling, process representation, and the stated limits. |
 | 19.12–19.17 | Itô verification in Section 19.4, Appendix D bounded-cylinder maximum principle, and Appendix E elementary sampling identities | Independent uniqueness, stability and sampling estimates, mass conservation, comparison and decay. |
-| Retained further reading | Evans, *An Introduction to Stochastic Differential Equations*, v1.2, earlier locator chapters 3 and 6. Mörters and Peres, *Brownian Motion*, earlier locator §7.4. | Exact external section correspondence remains open. Author-hosted PDFs returned HTTP 403 in the cloud. The reader retains the books as further reading without asserting exact theorem or section correspondence. |
+| Retained further reading | Lawrence C. Evans, *An Introduction to Stochastic Differential Equations*, v1.2, Chapters 3 and 6 A–B, verified in the [university-hosted notes](https://www.math.uh.edu/~sanders/Math3338/LawrenceEvans-SDE-course.pdf); Peter Mörters and Yuval Peres, *Brownian Motion*, §7.4, verified in the [author-hosted copy](https://www.mi.uni-koeln.de/~moerters/book/book.pdf#page=225). | Contextual Brownian and boundary comparisons. The whole-space heat proofs use the in-book premises above. |
 
 ## Chapter 27 — Abstract market models
 
 The finite-state theorem is proved here by Euclidean projection onto the subspace of terminal gains and separation from the probability simplex. The continuous example uses the geometric diffusion of Chapter 15, the constant Brownian drift change of Chapter 17, and the step-integral construction established in Chapter 12. Its equivalence and no-arbitrage result is restricted to the stated bounded gain class.
 
 ## Chapter 23 — offline completion
-Original derivations from Chapter 14 (global Lipschitz SDE and moment estimates), Chapter 18 (Markov semigroup), Chapter 20 (current), and Chapter 15 (OU solution). The cutoff and synchronous coupling arguments are proved in the chapter. Exact external edition/page mappings remain open; no external source verification claimed.
+Original derivations from Chapter 14 (global Lipschitz SDE and moment estimates), Chapter 18 (Markov semigroup), Chapter 20 (current), and Chapter 15 (OU solution). The cutoff and synchronous coupling arguments are proved in the chapter. The active mapping uses the named in-book results. The unspecified historical external edition/page comparison is retired.
 
 ## Chapters 28–30 — Batch 4
 
@@ -212,17 +212,17 @@ Original derivations from Chapter 14 (global Lipschitz SDE and moment estimates)
 | 29.1–29.3 | Chapter 15 gives the geometric diffusion. Proposition 11.1 gives Gaussian exponential moments, and the proof of Theorem 11.2 bounds the Brownian maximum. Theorem 13.3 gives stopped Itô. Theorem 5.5, Theorem 11.2 and Theorems 12.5 and 12.7 give Jensen, bounded sampling, the isometry and localization. The chapter derives the PDE, uniqueness, replication identity and quadratic moment directly. |
 | 30.1–30.3 | Proposition 5.3 and Theorem 6.5 give conditional-expectation and stopped-process inputs. Corollary 13.4 and Theorem 12.5 supply the exponential identity and square-integrable approximation for the cross-expectation proof. Theorem 12.7 gives the local stochastic integral used in the discussion. The envelope proof and examples are in-book derivations. |
 
-Chapter-level evidence is in audits/integration-batch4/. Exact external edition and page correspondence retains its historical verification status. These proofs use the mapped in-book results.
+Chapter-level evidence is in audits/integration-batch4/. These proofs use the mapped in-book results. Unspecified historical external comparisons are retired as active mappings.
 
 ## Offline autonomous audit, first batch
 
 The audit reconstructed the revised proofs against their in-book prerequisites. Existing external locators retain their historical status. The audit workspace contains no external reference volumes for a fresh edition- and page-level check. The new Corollary 3.13 derives independence of jointly Gaussian blocks from Corollary 3.9 and Theorem 3.12. The open-interval comparison in Appendix A derives total boundedness from Theorem A.8 and Corollary A.9. The unbounded stopping example in Chapter 6 uses independent fair tosses and Theorem 6.5. All three additions are original in-book arguments.
 
-The Brownian foundations audit uses the new Corollary 3.13 in the dyadic-refinement and bridge arguments of Chapter 8. Its truncated fourth-moment computation uses Proposition 3.11. The first-passage infinite-mean argument uses Equation 10.1 and Tonelli. The grid occupation limit uses continuous paths and no occupation time at fixed boundary levels. These proofs were verified against the in-book inputs. External locators for Chapters 7–11 retain their historical status pending fresh inspection of the cited editions.
+The Brownian foundations audit uses the new Corollary 3.13 in the dyadic-refinement and bridge arguments of Chapter 8. Its truncated fourth-moment computation uses Proposition 3.11. The first-passage infinite-mean argument uses Equation 10.1 and Tonelli. The grid occupation limit uses continuous paths and no occupation time at fixed boundary levels. These proofs were verified against the in-book inputs. For Chapters 7–11 the named in-book and pinned mappings above are the active records. The vague historical edition/page comparison is retired.
 
 Chapter 12 now proves the local stopping identity used by Chapters 13 and 14. The proof compares cutoff integrals using Proposition 12.6. Appendix C’s remainder benchmark uses the in-book integral Taylor remainder. The new Chapter 17 pathwise likelihood statement follows from the Chapter 12 isometry and limits of step-integral functions on continuous path space. Chapter 18’s conditional-expectation step uses Theorem 18.1 and Fubini. Existing external locators retain their historical status.
 
-The later offline revisions were reconstructed against the preserved in-book proofs. The Chapter 2 diagonal example uses its measurable-section definitions. Chapter 22’s weighted kernel measurability uses Theorem 18.1 and bounded convergence. Chapter 25’s conditional transform uniqueness uses the Bernstein argument in Appendix F and the absorption step uses bounded sampling and conditional Fatou. Chapter 29’s integrable supremum follows from Chapter 11. Exact edition and page mapping remains open for references absent from the offline workspace.
+The later offline revisions were reconstructed against the preserved in-book proofs. The Chapter 2 diagonal example uses its measurable-section definitions. Chapter 22’s weighted kernel measurability uses Theorem 18.1 and bounded convergence. Chapter 25’s conditional transform uniqueness uses the Bernstein argument in Appendix F and the absorption step uses bounded sampling and conditional Fatou. Chapter 29’s integrable supremum follows from Chapter 11. The historical request for exact locators in unspecified external references is retired. The preceding named in-book dependencies remain active.
 
 ## Chapters 20–22 — integration Batch 2
 
@@ -233,7 +233,7 @@ The later offline revisions were reconstructed against the preserved in-book pro
 | 21.1–21.7 | Chapter 13 Theorem 13.3 for the stopped square and coordinate identities, Appendix D Proposition D.2 for the same interval Poisson problem after translation and division by D, and Chapter 18 Theorem 18.1 for finite-sample transition expectations | Original derivation of occupation and exit representations, including killed-operator Borel measurability. |
 | 22.1–22.7 | Chapter 13 §§13.2–13.3 for Itô and products, Chapter 18 Theorems 18.1–18.2 for weighted-kernel inputs, Theorem 21.6 for compact exhaustion, and Chapter 19 §19.9 for the Fourier benchmark | Original weighted verification, semigroup and counterexample arguments. The stated domain and regularity conditions delimit the claims. |
 
-The contextual Karatzas–Shreve and Evans edition listings in the earlier crosswalk remain bibliographic references. Exact theorem or page correspondence in those books is open. See audits/integration-batch2/ch20-review.md through ch22-review.md for the separate proof reconciliation and limitations.
+The contextual references are Karatzas and Shreve, *Brownian Motion and Stochastic Calculus*, 2nd ed., Springer, [Brownian Motion and Partial Differential Equations, pp. 239–280](https://link.springer.com/book/10.1007/978-1-4612-0949-2), and Evans, [*An Introduction to Stochastic Differential Equations*](https://doi.org/10.1090/mbk/082), AMS, 2013, and [*Partial Differential Equations*](https://math.berkeley.edu/~evans/), 2nd ed., AMS, 2010. The verified chapter range and book-level citations replace unspecified historical theorem and page comparisons. See audits/integration-batch2/ch20-review.md through ch22-review.md for the separate proof reconciliation and limitations.
 
 ## Appendices G–H — Batch 5
 
@@ -251,8 +251,8 @@ No external edition or page locator is used as a proof premise for these entries
 
 The archived statement-level reviews were matched to the pre-edit manuscripts and the updated proofs were checked against the same in-book dependencies. Chapter 8 now establishes separability of each finite-horizon path space by polygonal interpolation with rational heights, using uniform continuity on compact intervals. Chapter 10 constructs its multidimensional process from Theorem 8.4 and the finite iteration of Theorem 2.12. The real-valued and completed-space conventions in Chapters 1–2 continue to apply to the updated statements.
 
-The pinned mathlib source probes, declarations and SHA-256 hashes are in audits/global-review/batch-a/source-probes.json. For the Chapter 3 multivariate Gaussian correspondence, the pinned file has the construction at line 165 and the covariance theorem at line 196. For Chapter 5 Radon–Nikodym, the density identity is withDensity_rnDeriv_eq at line 58 of the pinned file. The proof in the manuscript uses Appendix B. The two Tao PDF probes returned HTTP 403. Earlier printed-page mappings retain their recorded historical status and the complete log is in audits/global-review/batch-a/tao-source.log.
+The pinned mathlib source probes, declarations and SHA-256 hashes are in audits/global-review/batch-a/source-probes.json. For the Chapter 3 multivariate Gaussian correspondence, the pinned file has the construction at line 165 and the covariance theorem at line 196. For Chapter 5 Radon–Nikodym, the density identity is withDensity_rnDeriv_eq at line 58 of the pinned file. The proof in the manuscript uses Appendix B. The two Tao PDF probes returned HTTP 403. The complete probe log is in audits/global-review/batch-a/tao-source.log. The final locator record linked above supersedes the older exact mapping status.
 
 ## Global Batch E — final source readback
 
-The [bibliography reconciliation](audits/global-review/batch-e/BIBLIOGRAPHY.md) records the primary and publisher sources reopened in this batch. It confirms selected Tao preliminary theorem identifiers, Hunter's divergence theorem used by Chapter 20, and the contextual book metadata and Springer chapter range. The Mörters–Peres §7.4 comparison was narrowed to its killed Brownian representation in Theorem 7.44. Evans section correspondence and other uninspected contextual theorem mappings remain open. The book's proofs and verified internal dependencies support the integrated arguments.
+The [bibliography reconciliation](audits/global-review/batch-e/BIBLIOGRAPHY.md) records the primary and publisher sources reopened in this batch. It confirms selected Tao preliminary theorem identifiers, Hunter's divergence theorem used by Chapter 20, and the contextual book metadata and Springer chapter range. The Mörters–Peres §7.4 comparison was narrowed to its killed Brownian representation in Theorem 7.44. The later acceptance pass verified the Evans v1.2 sections. The [final G2 register](audits/global-review/final-g2/DISPOSITIONS.md) records the disposition of the remaining historical comparisons. The book's proofs and verified internal dependencies support the integrated arguments.

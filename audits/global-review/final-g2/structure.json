@@ -1,0 +1,344 @@
+[
+  {
+    "unit": "ch01",
+    "path": "src/chapters/01.html",
+    "before_sha256": "e13fa6ff5c265b93ff326857a103a6a72b2ac6304dd0405059ab73baceaad325",
+    "after_sha256": "e13fa6ff5c265b93ff326857a103a6a72b2ac6304dd0405059ab73baceaad325",
+    "math": 425,
+    "numbered_equations": 8,
+    "internal_links": 37
+  },
+  {
+    "unit": "ch02",
+    "path": "src/chapters/02.html",
+    "before_sha256": "6912f7f2b39966c0dc30f7818e416d0b7cc4d3689468150c502305452b14a86e",
+    "after_sha256": "6912f7f2b39966c0dc30f7818e416d0b7cc4d3689468150c502305452b14a86e",
+    "math": 173,
+    "numbered_equations": 8,
+    "internal_links": 41
+  },
+  {
+    "unit": "ch03",
+    "path": "src/chapters/03.html",
+    "before_sha256": "53a169804bda2712571bbc39e4952a7f8dfbe62c86d507ecb746d435b2d81015",
+    "after_sha256": "53a169804bda2712571bbc39e4952a7f8dfbe62c86d507ecb746d435b2d81015",
+    "math": 194,
+    "numbered_equations": 2,
+    "internal_links": 28
+  },
+  {
+    "unit": "ch04",
+    "path": "src/chapters/04.html",
+    "before_sha256": "f5ab5f597cdc51e2615896bdb8531d51e77146b75bd7cba8881e477ed282b7f9",
+    "after_sha256": "f5ab5f597cdc51e2615896bdb8531d51e77146b75bd7cba8881e477ed282b7f9",
+    "math": 160,
+    "numbered_equations": 6,
+    "internal_links": 30
+  },
+  {
+    "unit": "ch05",
+    "path": "src/chapters/05.html",
+    "before_sha256": "b0507d5a9e64fdff081eea2e60ab5cfbac2d21f4404bda36306100e51db2b278",
+    "after_sha256": "b0507d5a9e64fdff081eea2e60ab5cfbac2d21f4404bda36306100e51db2b278",
+    "math": 129,
+    "numbered_equations": 5,
+    "internal_links": 17
+  },
+  {
+    "unit": "ch06",
+    "path": "src/chapters/06.html",
+    "before_sha256": "0f43ca353055e6141bd40fe506bec17738a183c3640036a30b1d55f207fb83d7",
+    "after_sha256": "0f43ca353055e6141bd40fe506bec17738a183c3640036a30b1d55f207fb83d7",
+    "math": 129,
+    "numbered_equations": 5,
+    "internal_links": 19
+  },
+  {
+    "unit": "ch07",
+    "path": "src/chapters/07.html",
+    "before_sha256": "c959ac79a631b7677396197d85cacf5f6f32b13a8a664e3c773088abfaba3ba6",
+    "after_sha256": "c959ac79a631b7677396197d85cacf5f6f32b13a8a664e3c773088abfaba3ba6",
+    "math": 94,
+    "numbered_equations": 2,
+    "internal_links": 12
+  },
+  {
+    "unit": "ch08",
+    "path": "src/chapters/08.html",
+    "before_sha256": "a3aee02b2c5ed037b863c99432a24562c211f6b405cf4a6730033620fb400b5b",
+    "after_sha256": "a3aee02b2c5ed037b863c99432a24562c211f6b405cf4a6730033620fb400b5b",
+    "math": 93,
+    "numbered_equations": 0,
+    "internal_links": 21
+  },
+  {
+    "unit": "ch09",
+    "path": "src/chapters/09.html",
+    "before_sha256": "33658ccb138ff54b0519b305336055b173f1bace54d7d214195a53374cee0ca3",
+    "after_sha256": "33658ccb138ff54b0519b305336055b173f1bace54d7d214195a53374cee0ca3",
+    "math": 79,
+    "numbered_equations": 1,
+    "internal_links": 11
+  },
+  {
+    "unit": "ch10",
+    "path": "src/chapters/10.html",
+    "before_sha256": "27c9d1aaed5dd4fcb51acba781d6d7570289838977c00094a3d6d211bab0c01f",
+    "after_sha256": "27c9d1aaed5dd4fcb51acba781d6d7570289838977c00094a3d6d211bab0c01f",
+    "math": 154,
+    "numbered_equations": 1,
+    "internal_links": 19
+  },
+  {
+    "unit": "ch11",
+    "path": "src/chapters/11.html",
+    "before_sha256": "a3f079303800498f5e0b1764dab826648b9dca7b595f92157c1bd33f718ef5ab",
+    "after_sha256": "a3f079303800498f5e0b1764dab826648b9dca7b595f92157c1bd33f718ef5ab",
+    "math": 109,
+    "numbered_equations": 5,
+    "internal_links": 16
+  },
+  {
+    "unit": "ch12",
+    "path": "src/chapters/12.html",
+    "before_sha256": "b5549518fe58731a58adde497bf9b17bea2496088ace071088f31beff4485939",
+    "after_sha256": "b5549518fe58731a58adde497bf9b17bea2496088ace071088f31beff4485939",
+    "math": 77,
+    "numbered_equations": 4,
+    "internal_links": 28
+  },
+  {
+    "unit": "ch13",
+    "path": "src/chapters/13.html",
+    "before_sha256": "7a47a814c3f23d94c38ef7152995d3670b2e25c72d50f94174876b3f32278d62",
+    "after_sha256": "7a47a814c3f23d94c38ef7152995d3670b2e25c72d50f94174876b3f32278d62",
+    "math": 67,
+    "numbered_equations": 7,
+    "internal_links": 19
+  },
+  {
+    "unit": "ch14",
+    "path": "src/chapters/14.html",
+    "before_sha256": "3de87914a142dcebced8213cd8c03375d57037b6df6e5d444618d99601cddaff",
+    "after_sha256": "3de87914a142dcebced8213cd8c03375d57037b6df6e5d444618d99601cddaff",
+    "math": 121,
+    "numbered_equations": 5,
+    "internal_links": 6
+  },
+  {
+    "unit": "ch15",
+    "path": "src/chapters/15.html",
+    "before_sha256": "f7503ba2ba1fad695f77c51734153d69685ab68b332edd6d4b54d0f51165b4f8",
+    "after_sha256": "f7503ba2ba1fad695f77c51734153d69685ab68b332edd6d4b54d0f51165b4f8",
+    "math": 100,
+    "numbered_equations": 4,
+    "internal_links": 5
+  },
+  {
+    "unit": "ch16",
+    "path": "src/chapters/16.html",
+    "before_sha256": "af97572a8d5811dec6fb16bfcf245382c93a45f5f5b6a1b06bdb5058762e4a1d",
+    "after_sha256": "af97572a8d5811dec6fb16bfcf245382c93a45f5f5b6a1b06bdb5058762e4a1d",
+    "math": 120,
+    "numbered_equations": 2,
+    "internal_links": 6
+  },
+  {
+    "unit": "ch17",
+    "path": "src/chapters/17.html",
+    "before_sha256": "bea939fcb8001c920a362d9e0de2f5087dd2276931565113c38ecd5e4b81880c",
+    "after_sha256": "bea939fcb8001c920a362d9e0de2f5087dd2276931565113c38ecd5e4b81880c",
+    "math": 127,
+    "numbered_equations": 4,
+    "internal_links": 7
+  },
+  {
+    "unit": "ch18",
+    "path": "src/chapters/18.html",
+    "before_sha256": "db5093b5a878c144700167753b0d15ace338427c00219ae997bd0a6a391ba0bd",
+    "after_sha256": "b5a5896aaeaa13ffdd5e84b072717734c476ce62a03de1103cad84c8e1f0328a",
+    "math": 128,
+    "numbered_equations": 2,
+    "internal_links": 5
+  },
+  {
+    "unit": "ch19",
+    "path": "src/chapters/19.html",
+    "before_sha256": "df8e1af4ceff7edd83bc9cf9ba26e6711272b32b1f6b9a71c1f507ee4f0e3c23",
+    "after_sha256": "df8e1af4ceff7edd83bc9cf9ba26e6711272b32b1f6b9a71c1f507ee4f0e3c23",
+    "math": 240,
+    "numbered_equations": 6,
+    "internal_links": 19
+  },
+  {
+    "unit": "ch20",
+    "path": "src/chapters/20.html",
+    "before_sha256": "ff52c8a64c359ccd410970a857fe4e7b3d4665721ed876c6317776a2302e3902",
+    "after_sha256": "ff52c8a64c359ccd410970a857fe4e7b3d4665721ed876c6317776a2302e3902",
+    "math": 191,
+    "numbered_equations": 8,
+    "internal_links": 9
+  },
+  {
+    "unit": "ch21",
+    "path": "src/chapters/21.html",
+    "before_sha256": "ee120853202175581878117dced552a421dbbea35d6d57e1542c29ba58d4cb66",
+    "after_sha256": "ee120853202175581878117dced552a421dbbea35d6d57e1542c29ba58d4cb66",
+    "math": 166,
+    "numbered_equations": 6,
+    "internal_links": 11
+  },
+  {
+    "unit": "ch22",
+    "path": "src/chapters/22.html",
+    "before_sha256": "9df01d631fee4cbddbaf6f77c2b818bf14a5c2182b9627a7f191cbd09591e067",
+    "after_sha256": "9df01d631fee4cbddbaf6f77c2b818bf14a5c2182b9627a7f191cbd09591e067",
+    "math": 213,
+    "numbered_equations": 9,
+    "internal_links": 13
+  },
+  {
+    "unit": "ch23",
+    "path": "src/chapters/23.html",
+    "before_sha256": "e890558d13736676e601ec9d53c0abda6ad43023090407b9ba0e4d76dde91440",
+    "after_sha256": "e890558d13736676e601ec9d53c0abda6ad43023090407b9ba0e4d76dde91440",
+    "math": 91,
+    "numbered_equations": 6,
+    "internal_links": 9
+  },
+  {
+    "unit": "ch24",
+    "path": "src/chapters/24.html",
+    "before_sha256": "c6f933dcd5153a52cd2eb9c0633de789f9088929c95360426b63afc795e2a9f2",
+    "after_sha256": "c6f933dcd5153a52cd2eb9c0633de789f9088929c95360426b63afc795e2a9f2",
+    "math": 82,
+    "numbered_equations": 4,
+    "internal_links": 9
+  },
+  {
+    "unit": "ch25",
+    "path": "src/chapters/25.html",
+    "before_sha256": "f281948890780a81be22c72a796418783ad431f2417caf391587b48e1f594357",
+    "after_sha256": "f281948890780a81be22c72a796418783ad431f2417caf391587b48e1f594357",
+    "math": 106,
+    "numbered_equations": 4,
+    "internal_links": 8
+  },
+  {
+    "unit": "ch26",
+    "path": "src/chapters/26.html",
+    "before_sha256": "357c95efd6f4fe9abeddd1ab64509552f60dffbb6efdd98721cbcb056718b156",
+    "after_sha256": "357c95efd6f4fe9abeddd1ab64509552f60dffbb6efdd98721cbcb056718b156",
+    "math": 65,
+    "numbered_equations": 4,
+    "internal_links": 7
+  },
+  {
+    "unit": "ch27",
+    "path": "src/chapters/27.html",
+    "before_sha256": "262f436168babca8aae1d8dc613eea6b8202268315d772eaea05342ae2a8b507",
+    "after_sha256": "262f436168babca8aae1d8dc613eea6b8202268315d772eaea05342ae2a8b507",
+    "math": 107,
+    "numbered_equations": 1,
+    "internal_links": 7
+  },
+  {
+    "unit": "ch28",
+    "path": "src/chapters/28.html",
+    "before_sha256": "39ecf158008d85f88a52107a1eb703328e3cc0317295bb42e48053da26930cc9",
+    "after_sha256": "39ecf158008d85f88a52107a1eb703328e3cc0317295bb42e48053da26930cc9",
+    "math": 66,
+    "numbered_equations": 0,
+    "internal_links": 10
+  },
+  {
+    "unit": "ch29",
+    "path": "src/chapters/29.html",
+    "before_sha256": "724620c8ff0a93d30ed37459a53149067939a8b6541fa6f90cec42e19a577811",
+    "after_sha256": "724620c8ff0a93d30ed37459a53149067939a8b6541fa6f90cec42e19a577811",
+    "math": 85,
+    "numbered_equations": 2,
+    "internal_links": 14
+  },
+  {
+    "unit": "ch30",
+    "path": "src/chapters/30.html",
+    "before_sha256": "57ec2cfa48d2429aeb35d33f445c188e389eac2e7288af17e708a2ec3cb3ef65",
+    "after_sha256": "57ec2cfa48d2429aeb35d33f445c188e389eac2e7288af17e708a2ec3cb3ef65",
+    "math": 44,
+    "numbered_equations": 1,
+    "internal_links": 9
+  },
+  {
+    "unit": "appA",
+    "path": "src/appendices/a.html",
+    "before_sha256": "710b59fe620b78a69554331464b7b70bb59e91b300b7c569c7b180ea6486c345",
+    "after_sha256": "710b59fe620b78a69554331464b7b70bb59e91b300b7c569c7b180ea6486c345",
+    "math": 226,
+    "numbered_equations": 5,
+    "internal_links": 21
+  },
+  {
+    "unit": "appB",
+    "path": "src/appendices/b.html",
+    "before_sha256": "5e941d6d2d948b0878743916d9f4e4ba1c401827ecfe0c5dbf6d50bc998f302b",
+    "after_sha256": "5e941d6d2d948b0878743916d9f4e4ba1c401827ecfe0c5dbf6d50bc998f302b",
+    "math": 150,
+    "numbered_equations": 5,
+    "internal_links": 19
+  },
+  {
+    "unit": "appC",
+    "path": "src/appendices/c.html",
+    "before_sha256": "5cc0ba9297673ee8d4b7dc446abca1f479c53f737f261bab87a14c0888a257f7",
+    "after_sha256": "5cc0ba9297673ee8d4b7dc446abca1f479c53f737f261bab87a14c0888a257f7",
+    "math": 181,
+    "numbered_equations": 7,
+    "internal_links": 25
+  },
+  {
+    "unit": "appD",
+    "path": "src/appendices/d.html",
+    "before_sha256": "64d5466fab7528091e604db72ee5864673154d0b3f70d62a03642f19dae555a3",
+    "after_sha256": "64d5466fab7528091e604db72ee5864673154d0b3f70d62a03642f19dae555a3",
+    "math": 130,
+    "numbered_equations": 5,
+    "internal_links": 17
+  },
+  {
+    "unit": "appE",
+    "path": "src/appendices/e.html",
+    "before_sha256": "72d3e7ab3dbe9201f0ec8605facf64a65b3519da7cd959acba2c97eb65e0cee7",
+    "after_sha256": "72d3e7ab3dbe9201f0ec8605facf64a65b3519da7cd959acba2c97eb65e0cee7",
+    "math": 78,
+    "numbered_equations": 5,
+    "internal_links": 21
+  },
+  {
+    "unit": "appF",
+    "path": "src/appendices/f.html",
+    "before_sha256": "205a2e1ce25898abbd5a4fd4a4c24cc9af2dcdf63d10f2ad7719c5edb6f4c82b",
+    "after_sha256": "205a2e1ce25898abbd5a4fd4a4c24cc9af2dcdf63d10f2ad7719c5edb6f4c82b",
+    "math": 106,
+    "numbered_equations": 2,
+    "internal_links": 7
+  },
+  {
+    "unit": "appG",
+    "path": "src/appendices/g.html",
+    "before_sha256": "616798853cc74602fda6652e4692ee11731403db81cf0f79d52b5cb522570175",
+    "after_sha256": "616798853cc74602fda6652e4692ee11731403db81cf0f79d52b5cb522570175",
+    "math": 60,
+    "numbered_equations": 0,
+    "internal_links": 50
+  },
+  {
+    "unit": "appH",
+    "path": "src/appendices/h.html",
+    "before_sha256": "286e6d84ec69608e687e00a889552316aae9fc434eb4b46ae48996815a76939d",
+    "after_sha256": "286e6d84ec69608e687e00a889552316aae9fc434eb4b46ae48996815a76939d",
+    "math": 40,
+    "numbered_equations": 2,
+    "internal_links": 16
+  }
+]
