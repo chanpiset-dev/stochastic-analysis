@@ -1,0 +1,12 @@
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B /workspace/work/github-academic-recovery/audits/global-review/batch-e/evidence_status.py /workspace/work/github-academic-recovery /workspace/work/github-academic-recovery/audits/global-review/batch-e/evidence-status.json
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+v24.22.3
+All 14 prerequisites remain complete. Both 38-unit matrices were preserved.
+Part 1 historical source differences: src/chapters/01.html, src/chapters/02.html, src/chapters/03.html, src/chapters/04.html, src/chapters/05.html, src/chapters/06.html, assets/style.css, assets/reader.js, assets/scientific.js, assets/labs.js
+Part 2 historical source differences: src/chapters/07.html, src/chapters/08.html, src/chapters/09.html, src/chapters/10.html, src/chapters/11.html, assets/style.css, assets/reader.js, assets/scientific.js, assets/labs.js
+Part 3 historical source differences: src/chapters/12.html, src/chapters/13.html, src/chapters/14.html, src/chapters/15.html, src/chapters/16.html, src/chapters/17.html, assets/style.css, assets/reader.js, assets/scientific.js, assets/labs.js
+Part 4 historical source differences: src/chapters/18.html, src/chapters/19.html, src/chapters/20.html, src/chapters/21.html, src/chapters/22.html, assets/style.css, assets/scientific.js, assets/labs.js
+Part 5 historical source differences: src/chapters/23.html, src/chapters/24.html, src/chapters/25.html, src/chapters/26.html, assets/style.css, assets/scientific.js, assets/labs.js
+Part 6 historical source differences: src/chapters/27.html, src/chapters/28.html, src/chapters/29.html, src/chapters/30.html, assets/style.css, assets/scientific.js, assets/labs.js
+Exit code: 0

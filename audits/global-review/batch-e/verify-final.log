@@ -1,0 +1,3 @@
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B audits/global-review/batch-e/verify_final.py /tmp/stochastic-global-e.55zxl9RI
+152 full-gate browser cases, 84 playback cases, 146 tested input hashes.
+Exit code: 0

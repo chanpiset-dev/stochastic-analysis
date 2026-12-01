@@ -1,0 +1,49 @@
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B /workspace/work/github-academic-recovery/audits/pedagogical-review/batch-pb/check_playback.py /tmp/stochastic-global-e.55zxl9RI
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+v24.22.3
+{"figure": "#ch11-occupation", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch11-occupation", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch11-occupation", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch11-occupation", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch12-integral", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch12-integral", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch12-integral", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch12-integral", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch13-correction", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch13-correction", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch13-correction", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch13-correction", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch14-synchronous", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch14-synchronous", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch14-synchronous", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch14-synchronous", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch15-ou", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch15-ou", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch15-ou", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch15-ou", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch17-drift", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch17-drift", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch17-drift", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch17-drift", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"kernel\"]", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"kernel\"]", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"kernel\"]", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"kernel\"]", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"particles\"]", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"particles\"]", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"particles\"]", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"particles\"]", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"smooth\"]", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"smooth\"]", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"smooth\"]", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"smooth\"]", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"mc\"]", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"mc\"]", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"mc\"]", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "[data-lab=\"mc\"]", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch20-fig-duality", "width": 1280, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch20-fig-duality", "width": 768, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch20-fig-duality", "width": 390, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+{"figure": "#ch20-fig-duality", "width": 320, "keyboard": true, "reset": true, "replay": true, "automatic": true, "pause_resume": true, "reduced_motion": true, "single_loop": true, "errors": []}
+Exit code: 0

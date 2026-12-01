@@ -1,0 +1,6 @@
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B audits/pedagogical-review/batch-pe/check_prior.py
+A: 47 Global and 45 Pedagogical artifacts, 10 source matches per stage.
+B: 41 Global and 51 Pedagogical artifacts, 10 source matches per stage.
+C: 34 Global and 49 Pedagogical artifacts, 10 source matches per stage.
+D: 42 Global and 41 Pedagogical artifacts, 8 source matches per stage.
+Exit code: 0

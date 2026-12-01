@@ -1,0 +1,8 @@
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B /workspace/work/github-academic-recovery/audits/global-review/batch-e/check_structure.py /workspace/work/github-academic-recovery /tmp/stochastic-global-e.55zxl9RI /workspace/work/github-academic-recovery/audits/global-review/batch-e/structure.json
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+v24.22.3
+62 P-E evidence hashes, 38 manifests and 63 figures verified.
+21 time-dependent figures and 42 static or index-based figures.
+4906 source formulas, 153 equation anchors, 628 internal link occurrences verified.
+Exit code: 0

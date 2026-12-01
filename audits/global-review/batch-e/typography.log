@@ -1,0 +1,13 @@
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B /workspace/work/github-academic-recovery/audits/global-review/batch-e/check_typography.py /tmp/stochastic-global-e.55zxl9RI /workspace/work/github-academic-recovery/audits/global-review/batch-e
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+v24.22.3
+{"unit": "chapters/18-markov-semigroups", "width": 1280, "centered": true, "rightTagged": true, "pageWidth": 1280}
+{"unit": "chapters/18-markov-semigroups", "width": 768, "centered": true, "rightTagged": true, "pageWidth": 768}
+{"unit": "chapters/18-markov-semigroups", "width": 390, "centered": true, "rightTagged": true, "pageWidth": 390}
+{"unit": "chapters/18-markov-semigroups", "width": 320, "centered": true, "rightTagged": true, "pageWidth": 320}
+{"unit": "appendices/d-partial-differential-equations", "width": 1280, "centered": true, "rightTagged": true, "pageWidth": 1280}
+{"unit": "appendices/d-partial-differential-equations", "width": 768, "centered": true, "rightTagged": true, "pageWidth": 768}
+{"unit": "appendices/d-partial-differential-equations", "width": 390, "centered": true, "rightTagged": true, "pageWidth": 390}
+{"unit": "appendices/d-partial-differential-equations", "width": 320, "centered": true, "rightTagged": true, "pageWidth": 320}
+Exit code: 0

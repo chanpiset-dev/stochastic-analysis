@@ -1,0 +1,13 @@
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B /workspace/work/github-academic-recovery/audits/global-review/batch-e/check_navigation.py /tmp/stochastic-global-e.55zxl9RI
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+v24.22.3
+{"chapter": "15-classical-sdes", "width": 1280, "keyboard_navigation": true, "visibility_event_paused": true, "revisit_at_zero": true, "timer_inactive_after_revisit": true}
+{"chapter": "15-classical-sdes", "width": 768, "keyboard_navigation": true, "visibility_event_paused": true, "revisit_at_zero": true, "timer_inactive_after_revisit": true}
+{"chapter": "15-classical-sdes", "width": 390, "keyboard_navigation": true, "visibility_event_paused": true, "revisit_at_zero": true, "timer_inactive_after_revisit": true}
+{"chapter": "15-classical-sdes", "width": 320, "keyboard_navigation": true, "visibility_event_paused": true, "revisit_at_zero": true, "timer_inactive_after_revisit": true}
+{"chapter": "19-heat-equation", "width": 1280, "keyboard_navigation": true, "visibility_event_paused": true, "revisit_at_zero": true, "timer_inactive_after_revisit": true}
+{"chapter": "19-heat-equation", "width": 768, "keyboard_navigation": true, "visibility_event_paused": true, "revisit_at_zero": true, "timer_inactive_after_revisit": true}
+{"chapter": "19-heat-equation", "width": 390, "keyboard_navigation": true, "visibility_event_paused": true, "revisit_at_zero": true, "timer_inactive_after_revisit": true}
+{"chapter": "19-heat-equation", "width": 320, "keyboard_navigation": true, "visibility_event_paused": true, "revisit_at_zero": true, "timer_inactive_after_revisit": true}
+Exit code: 0

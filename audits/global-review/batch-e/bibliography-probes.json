@@ -1,0 +1,46 @@
+{
+  "Tao AMS": {
+    "url": "https://bookstore.ams.org/gsm-126/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  "Tao author": {
+    "url": "https://terrytao.wordpress.com/books/an-introduction-to-measure-theory/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  "Evans SDE AMS": {
+    "url": "https://bookstore.ams.org/mbk-82/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  "Evans PDE AMS": {
+    "url": "https://bookstore.ams.org/gsm-19-r/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  "Evans author": {
+    "url": "https://math.berkeley.edu/~evans/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  "Mörters–Peres Cambridge DOI": {
+    "url": "https://api.crossref.org/works/10.1017/CBO9780511750489",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  "Karatzas–Shreve Springer DOI": {
+    "url": "https://api.crossref.org/works/10.1007/978-1-4612-0949-2",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  "Hunter notes": {
+    "url": "https://math.ucdavis.edu/~hunter/pdes/pde_notes.pdf",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  "Tao Crossref": {
+    "url": "https://api.crossref.org/works/10.1090/gsm/126",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  "Evans SDE Crossref": {
+    "url": "https://api.crossref.org/works/10.1090/mbk/082",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  "Evans PDE Crossref": {
+    "url": "https://api.crossref.org/works/10.1090/gsm/019",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  }
+}

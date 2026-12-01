@@ -1,0 +1,311 @@
+{
+  "ledger_sha256": "5013ae3179bb665c5383625ba2048c3dd2ecc31429cdb7c65da2ec6ec4cc22d2",
+  "selected_task": {
+    "id": "global-review",
+    "depends": [
+      "part1-preview",
+      "part2-preview",
+      "part3-preview",
+      "part4-preview",
+      "part5-preview",
+      "part6-preview",
+      "appA-validate",
+      "appC-validate",
+      "appB-validate",
+      "appD-validate",
+      "appE-validate",
+      "appF-validate",
+      "appG-validate",
+      "appH-validate"
+    ],
+    "status": "pending",
+    "description": "Global statement dependencies, bibliography, notation, accessibility and full regression audit"
+  },
+  "accepted_prerequisites": [
+    {
+      "id": "part1-preview",
+      "depends": [
+        "ch01-validate",
+        "ch02-validate",
+        "ch03-validate",
+        "ch04-validate",
+        "ch05-validate",
+        "ch06-validate"
+      ],
+      "status": "complete",
+      "description": "Integrated academic audit, CI and verified preview; continue without approval",
+      "evidence": "Local and GitHub gates passed on a81558a; preview-only commit 2b19e53 and Pages deploy 46213467211 succeeded. Coverage and 37 links verified locally; hosted check 403. See audits/part01-preview.md."
+    },
+    {
+      "id": "part2-preview",
+      "depends": [
+        "ch07-validate",
+        "ch08-validate",
+        "ch09-validate",
+        "ch10-validate",
+        "ch11-validate"
+      ],
+      "status": "complete",
+      "description": "Integrated academic audit, CI and verified preview; continue without approval",
+      "evidence": "Full local and GitHub regression on 475f4d0; exact-source preview commit 8e2a792 deployed in Pages run 46215983463. Direct hosted check blocked by proxy."
+    },
+    {
+      "id": "part3-preview",
+      "depends": [
+        "ch12-validate",
+        "ch13-validate",
+        "ch14-validate",
+        "ch15-validate",
+        "ch16-validate",
+        "ch17-validate"
+      ],
+      "status": "complete",
+      "description": "Integrated academic audit, CI and verified preview; continue without approval",
+      "evidence": "Verified local and GitHub regression on bed364a. Preview-only pin 121d0bb deployed in Pages run 46218712454. See audits/part03-preview.md."
+    },
+    {
+      "id": "part4-preview",
+      "depends": [
+        "ch18-validate",
+        "ch19-validate",
+        "ch20-validate",
+        "ch21-validate",
+        "ch22-validate"
+      ],
+      "status": "complete",
+      "description": "Integrated academic audit, CI and verified preview; continue without approval",
+      "evidence": "Chapters 18\u201322 integrated on 46627f05fce7a84b940b1bb8987f8d953e6383fd. Unchanged local and hosted development gates passed. GitHub Actions https://github.com/chanpiset-dev/stochastic-analysis-preview/actions/runs/46353910493 deployed https://chanpiset-dev.github.io/stochastic-analysis-preview/ and verified the exact source marker, navigation, figures and expanded MathJax at all four widths. See audits/part4-integration/REPORT.md. Physical-device and final publication evidence remain separate."
+    },
+    {
+      "id": "part5-preview",
+      "depends": [
+        "ch23-validate",
+        "ch24-validate",
+        "ch25-validate",
+        "ch26-validate"
+      ],
+      "status": "complete",
+      "description": "Integrated academic audit, CI and verified preview; continue without approval",
+      "evidence": "Chapters 23\u201326 integrated and verified on 65ff5dd09ea818a1744b98ff420ae6b345a6b332. The unchanged local and hosted development gates passed. GitHub Actions https://github.com/chanpiset-dev/stochastic-analysis-preview/actions/runs/46358680117 deployed https://chanpiset-dev.github.io/stochastic-analysis-preview/ and verified the source marker, navigation, seven interactive figures and expanded MathJax at all four widths. See audits/part5-integration/REPORT.md. Physical-device checks and final publication approval remain separate."
+    },
+    {
+      "id": "part6-preview",
+      "depends": [
+        "ch27-validate",
+        "ch28-validate",
+        "ch29-validate",
+        "ch30-validate"
+      ],
+      "status": "complete",
+      "description": "Integrated academic audit, CI and verified preview; continue without approval",
+      "evidence": "Chapters 27\u201330 integrated and verified on 97e378333cdaf8627f891f4db8917a6a77ebe8a8. Unchanged local and hosted development gates passed. GitHub Actions https://github.com/chanpiset-dev/stochastic-analysis-preview/actions/runs/46370640195 deployed https://chanpiset-dev.github.io/stochastic-analysis-preview/ and verified its exact source marker, chapter navigation, collapsed and expanded MathJax, figure benchmarks and four viewport widths. See audits/part6-integration/REPORT.md. Physical-device checks and publication approval remain separate."
+    },
+    {
+      "id": "appA-validate",
+      "unit": "A",
+      "depends": [
+        "appA-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full development gate passed on f928971; audits/appendixA-review.md, appendixA-browser-results.json and four-width exact figure checks"
+    },
+    {
+      "id": "appC-validate",
+      "unit": "C",
+      "depends": [
+        "appC-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full development gate passed on 062e120; four-width math and Picard benchmarks; audits/appendixC-review.md"
+    },
+    {
+      "id": "appB-validate",
+      "unit": "B",
+      "depends": [
+        "appB-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full development gate passed, including four-width norm and projection benchmarks plus expanded-math checks. See audits/appendixB-review.md."
+    },
+    {
+      "id": "appD-validate",
+      "unit": "D",
+      "depends": [
+        "appD-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full development gate passed; four-width heat decay, endpoint, squared integral, keyboard, and generic expanded math checks."
+    },
+    {
+      "id": "appE-validate",
+      "unit": "E",
+      "depends": [
+        "appE-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Recovered successful full development gate and verified tested implementation files byte-for-byte. Four-width seeded replay, variance, keyboard and expanded-math evidence in audits/appendixE-review.md and audits/appendixE-browser-results.json."
+    },
+    {
+      "id": "appF-validate",
+      "unit": "F",
+      "depends": [
+        "appF-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "Full local textbook development gate passed on 064ed75. See audits/appendixF-review.md and audits/appendixF-browser-results.json."
+    },
+    {
+      "id": "appG-validate",
+      "unit": "G",
+      "depends": [
+        "appG-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "G4 evidence in audits/integration-batch5/ for appG-validate. See acceptance.json and evidence-hashes.json."
+    },
+    {
+      "id": "appH-validate",
+      "unit": "H",
+      "depends": [
+        "appH-implement"
+      ],
+      "status": "complete",
+      "description": "Execute unit tests and checkpoint",
+      "evidence": "G4 evidence in audits/integration-batch5/ for appH-validate. See acceptance.json and evidence-hashes.json."
+    }
+  ],
+  "coverage": {
+    "formal": {
+      "matrix": "audits/global-review/coverage.json",
+      "units": 38,
+      "dispositions": {
+        "corrected and validated": 109,
+        "newly reviewed": 138,
+        "verified using existing source-matched evidence": 18,
+        "not applicable": 1
+      }
+    },
+    "pedagogical": {
+      "matrix": "audits/pedagogical-review/coverage.json",
+      "units": 38,
+      "dispositions": {
+        "reviewed": 449,
+        "not applicable": 45
+      }
+    }
+  },
+  "historical_previews": [
+    {
+      "part": 1,
+      "source": "a81558a142a97f47c2c60a9ec3f84e14ca190e0f",
+      "historical_record": "audits/part01-preview.md",
+      "historical_hosted_run": "https://github.com/chanpiset-dev/stochastic-analysis-preview/actions/runs/46213467211",
+      "changed_inputs": [
+        "src/chapters/01.html",
+        "src/chapters/02.html",
+        "src/chapters/03.html",
+        "src/chapters/04.html",
+        "src/chapters/05.html",
+        "src/chapters/06.html",
+        "assets/style.css",
+        "assets/reader.js",
+        "assets/scientific.js",
+        "assets/labs.js"
+      ],
+      "applies_to_final_hosted_build": false
+    },
+    {
+      "part": 2,
+      "source": "475f4d0b6ae930042c40c74ac330f8811fbb44a3",
+      "historical_record": "audits/part02-preview.md",
+      "historical_hosted_run": "https://github.com/chanpiset-dev/stochastic-analysis-preview/actions/runs/46215983463",
+      "changed_inputs": [
+        "src/chapters/07.html",
+        "src/chapters/08.html",
+        "src/chapters/09.html",
+        "src/chapters/10.html",
+        "src/chapters/11.html",
+        "assets/style.css",
+        "assets/reader.js",
+        "assets/scientific.js",
+        "assets/labs.js"
+      ],
+      "applies_to_final_hosted_build": false
+    },
+    {
+      "part": 3,
+      "source": "bed364a1a410fcd343033b1f151d896dac616470",
+      "historical_record": "audits/part03-preview.md",
+      "historical_hosted_run": "https://github.com/chanpiset-dev/stochastic-analysis-preview/actions/runs/46218712454",
+      "changed_inputs": [
+        "src/chapters/12.html",
+        "src/chapters/13.html",
+        "src/chapters/14.html",
+        "src/chapters/15.html",
+        "src/chapters/16.html",
+        "src/chapters/17.html",
+        "assets/style.css",
+        "assets/reader.js",
+        "assets/scientific.js",
+        "assets/labs.js"
+      ],
+      "applies_to_final_hosted_build": false
+    },
+    {
+      "part": 4,
+      "source": "46627f05fce7a84b940b1bb8987f8d953e6383fd",
+      "historical_record": "audits/part4-integration/source-bindings.json",
+      "historical_hosted_run": "https://github.com/chanpiset-dev/stochastic-analysis-preview/actions/runs/46353910493",
+      "changed_inputs": [
+        "src/chapters/18.html",
+        "src/chapters/19.html",
+        "src/chapters/20.html",
+        "src/chapters/21.html",
+        "src/chapters/22.html",
+        "assets/style.css",
+        "assets/scientific.js",
+        "assets/labs.js"
+      ],
+      "applies_to_final_hosted_build": false
+    },
+    {
+      "part": 5,
+      "source": "65ff5dd09ea818a1744b98ff420ae6b345a6b332",
+      "historical_record": "audits/part5-integration/source-bindings.json",
+      "historical_hosted_run": "https://github.com/chanpiset-dev/stochastic-analysis-preview/actions/runs/46358680117",
+      "changed_inputs": [
+        "src/chapters/23.html",
+        "src/chapters/24.html",
+        "src/chapters/25.html",
+        "src/chapters/26.html",
+        "assets/style.css",
+        "assets/scientific.js",
+        "assets/labs.js"
+      ],
+      "applies_to_final_hosted_build": false
+    },
+    {
+      "part": 6,
+      "source": "97e378333cdaf8627f891f4db8917a6a77ebe8a8",
+      "historical_record": "audits/part6-integration/source-bindings.json",
+      "historical_hosted_run": "https://github.com/chanpiset-dev/stochastic-analysis-preview/actions/runs/46370640195",
+      "changed_inputs": [
+        "src/chapters/27.html",
+        "src/chapters/28.html",
+        "src/chapters/29.html",
+        "src/chapters/30.html",
+        "assets/style.css",
+        "assets/scientific.js",
+        "assets/labs.js"
+      ],
+      "applies_to_final_hosted_build": false
+    }
+  ]
+}

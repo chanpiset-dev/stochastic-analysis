@@ -1,0 +1,58 @@
+{
+  "inventory": [
+    {
+      "chapter": 18,
+      "formulas": 128,
+      "equation_tags": [
+        "18.1",
+        "18.2"
+      ],
+      "links": 4,
+      "figures": [
+        "ch18-semigroup"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "chapter": 18,
+      "width": 1280,
+      "chromium": "156.0.8078.79",
+      "formulas": 128,
+      "opened_with_keyboard": 4,
+      "sliders": 2,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "chapter": 18,
+      "width": 768,
+      "chromium": "156.0.8078.79",
+      "formulas": 128,
+      "opened_with_keyboard": 4,
+      "sliders": 2,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "chapter": 18,
+      "width": 390,
+      "chromium": "156.0.8078.79",
+      "formulas": 128,
+      "opened_with_keyboard": 4,
+      "sliders": 2,
+      "browser_errors": [],
+      "raw_tex": []
+    },
+    {
+      "chapter": 18,
+      "width": 320,
+      "chromium": "156.0.8078.79",
+      "formulas": 128,
+      "opened_with_keyboard": 4,
+      "sliders": 2,
+      "browser_errors": [],
+      "raw_tex": []
+    }
+  ]
+}

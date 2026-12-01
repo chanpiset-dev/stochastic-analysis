@@ -1,0 +1,9 @@
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B /workspace/work/github-academic-recovery/audits/integration-batch2/check_routed.py /tmp/stochastic-global-e.55zxl9RI /tmp/stochastic-global-e.55zxl9RI/final-evidence 20
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+v24.22.3
+Chapter 20: {'width': 1280, 'expanded_math': 191, 'keyboard_sliders': 5, 'playback': True, 'browser': '156.0.8078.79', 'errors': []}
+Chapter 20: {'width': 768, 'expanded_math': 191, 'keyboard_sliders': 5, 'playback': True, 'browser': '156.0.8078.79', 'errors': []}
+Chapter 20: {'width': 390, 'expanded_math': 191, 'keyboard_sliders': 5, 'playback': True, 'browser': '156.0.8078.79', 'errors': []}
+Chapter 20: {'width': 320, 'expanded_math': 191, 'keyboard_sliders': 5, 'playback': True, 'browser': '156.0.8078.79', 'errors': []}
+Exit code: 0

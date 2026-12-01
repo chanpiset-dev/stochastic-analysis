@@ -1,0 +1,13 @@
+Command: /workspace/scratch/stochastic-analysis-tools/venv/bin/python -B /workspace/work/github-academic-recovery/audits/global-review/batch-e/check_reader_startup.py /tmp/stochastic-global-e.55zxl9RI
+Python 3.12.14
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+v24.22.3
+{"fixture": "inlined", "width": 1280, "startup": {"ready": "complete", "controls": 9, "particleControls": 4, "math": true}, "trajectories": 6, "errors": []}
+{"fixture": "inlined", "width": 768, "startup": {"ready": "complete", "controls": 9, "particleControls": 4, "math": true}, "trajectories": 6, "errors": []}
+{"fixture": "inlined", "width": 390, "startup": {"ready": "complete", "controls": 9, "particleControls": 4, "math": true}, "trajectories": 6, "errors": []}
+{"fixture": "inlined", "width": 320, "startup": {"ready": "complete", "controls": 9, "particleControls": 4, "math": true}, "trajectories": 6, "errors": []}
+{"fixture": "routed", "width": 1280, "startup": {"ready": "complete", "controls": 9, "particleControls": 4, "math": true}, "trajectories": 6, "errors": []}
+{"fixture": "routed", "width": 768, "startup": {"ready": "complete", "controls": 9, "particleControls": 4, "math": true}, "trajectories": 6, "errors": []}
+{"fixture": "routed", "width": 390, "startup": {"ready": "complete", "controls": 9, "particleControls": 4, "math": true}, "trajectories": 6, "errors": []}
+{"fixture": "routed", "width": 320, "startup": {"ready": "complete", "controls": 9, "particleControls": 4, "math": true}, "trajectories": 6, "errors": []}
+Exit code: 0
