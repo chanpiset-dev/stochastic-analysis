@@ -65,12 +65,16 @@ def check_site():
             assert page.locator('main li a').count() == 38
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
             page.get_by_role('link', name='Chapter 1:', exact=False).press('Enter')
+            page.wait_for_url('**/chapters/01-measure-theory/index.html', wait_until='domcontentloaded')
+            page.wait_for_function("typeof window.renderExpandedMath === 'function' && Array.isArray(window.BOOK_INDEX)")
             target = urlsplit(page.url).path
             assert target.endswith('/chapters/01-measure-theory/index.html'), target
             search = page.get_by_role('searchbox', name='Search textbook')
             search.fill('the feller property')
             hit = page.locator('#search-results a').filter(has_text='The Feller property').first
             hit.press('Enter')
+            page.wait_for_url('**/chapters/18-markov-semigroups/index.html#feller', wait_until='domcontentloaded')
+            page.wait_for_function("typeof window.renderExpandedMath === 'function'")
             assert page.url.endswith('/index.html#feller') and page.locator('#feller').is_visible()
             proof = page.locator('main details').filter(has=page.get_by_text('Proof', exact=True)).first
             assert proof.get_attribute('open') is None
