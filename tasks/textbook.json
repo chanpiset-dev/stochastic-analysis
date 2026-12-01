@@ -1736,8 +1736,9 @@
         "appG-validate",
         "appH-validate"
       ],
-      "status": "pending",
-      "description": "Global statement dependencies, bibliography, notation, accessibility and full regression audit"
+      "status": "complete",
+      "description": "Global statement dependencies, bibliography, notation, accessibility and full regression audit",
+      "evidence": "Final G2 mapping dispositions in audits/global-review/final-g2/DISPOSITIONS.md and TAO-LOCATORS.md. Source-bound Batch E full development gate passed with 31 numerical benchmarks and 152 browser cases, plus 84 supplemental playback cases. Final hosted and physical-device evidence remain separate."
     },
     {
       "id": "final-preview",
