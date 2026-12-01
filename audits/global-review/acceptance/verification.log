@@ -1,0 +1,14 @@
+Incoming checkpoint and clean working-tree inspection occurred before evidence files were created.
+a1e25232042f5c027037317890e252e3781d7e4d	refs/heads/main
+69b493ba30a9c6d6502ae82ebd2e2dd560810ee5	refs/heads/recovery/academic-audit
+Command: python -B audits/global-review/acceptance/verify_checkpoint.py --build /tmp/stochastic-global-e.55zxl9RI
+Incoming evidence hashes: 53
+Tested inputs in current tree: 146
+Reference-only inputs in current tree: 4
+Unchanged evidence in current tree: 52
+Existing generated-reader hashes: 45
+Official ledger SHA-256: 5013ae3179bb665c5383625ba2048c3dd2ecc31429cdb7c65da2ec6ec4cc22d2
+Verified inherited gate exit 0, 31 numerical checks, 152 browser cases, 84 playback cases.
+Original Chapter 19 timeout log matches byte for byte.
+global-review is pending with 14 completed dependencies. Its direct successor is final-preview.
+Exit code: 0
